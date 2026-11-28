@@ -8,7 +8,8 @@
   "neutral": false,
   "notes": [
    "ORL: Anthony Black (espalda) cuestionable, RotoWire lo da titular; Kevin Porter Jr. OUT (no lesión)",
-   "WAS: sin cambios en el quinteto (Young, George, Dybantsa, Davis, Sarr)"
+   "WAS: sin cambios en el quinteto (Young, George, Dybantsa, Davis, Sarr)",
+   "Revisión 16:20 ET: Anthony Black OUT (espalda), NBC Sports 28-nov"
   ],
   "out": [
    "Paolo Banchero",
@@ -20,11 +21,10 @@
    "Tristan Vukcevic",
    "Reece Beekman",
    "Justin Champagnie",
-   "Jamir Watkins"
+   "Jamir Watkins",
+   "Anthony Black"
   ],
-  "gtd": {
-   "Anthony Black": 0.65
-  },
+  "gtd": {},
   "reserves": {
    "ORL": [],
    "WAS": [
@@ -102,13 +102,13 @@
     "pace": 100.84
    },
    "adj": {
-    "o": 0.0,
+    "o": -0.5,
     "d": 0.0,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": ""
+    "roster_note": "Anthony Black (15.3 ppg) OUT, además de Banchero"
    }
   }
  },
@@ -537,7 +537,7 @@
    "name": "Franz Wagner",
    "pos": "SF",
    "starter": true,
-   "min": 31.4,
+   "min": 35.5,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -579,7 +579,7 @@
    "name": "Desmond Bane",
    "pos": "SG",
    "starter": true,
-   "min": 29.8,
+   "min": 33.8,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -614,56 +614,14 @@
     "ftm": 3.83,
     "fta": 4.22
    },
-   "slot": "SF"
-  },
-  {
-   "team": "ORL",
-   "name": "Anthony Black",
-   "pos": "PG",
-   "starter": true,
-   "min": 28.1,
-   "g_cur": 14,
-   "p_play": 0.65,
-   "cur": {
-    "min": 32.7,
-    "pts": 15.3,
-    "reb": 5.0,
-    "ast": 5.1,
-    "fg3m": 1.9,
-    "fgm": 5.1,
-    "fga": 11.9,
-    "fg3a": 4.9,
-    "stl": 1.8,
-    "blk": 0.9,
-    "tov": 3.3,
-    "pf": 3.1,
-    "ftm": 3.1,
-    "fta": 4.4
-   },
-   "prior": {
-    "min": 29.9,
-    "pts": 14.98,
-    "reb": 3.81,
-    "ast": 3.69,
-    "fg3m": 1.56,
-    "fgm": 5.39,
-    "fga": 12.06,
-    "fg3a": 4.69,
-    "stl": 1.42,
-    "blk": 0.7,
-    "tov": 2.06,
-    "pf": 2.66,
-    "ftm": 2.64,
-    "fta": 3.61
-   },
-   "slot": "PG"
+   "slot": "SG"
   },
   {
    "team": "ORL",
    "name": "Wendell Carter Jr.",
    "pos": "C",
    "starter": true,
-   "min": 27.8,
+   "min": 31.5,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -705,7 +663,7 @@
    "name": "Tristan da Silva",
    "pos": "SF",
    "starter": false,
-   "min": 25.7,
+   "min": 29.1,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -746,7 +704,7 @@
    "name": "Jalen Suggs",
    "pos": "PG",
    "starter": true,
-   "min": 25.0,
+   "min": 28.3,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -781,14 +739,14 @@
     "ftm": 1.75,
     "fta": 2.05
    },
-   "slot": "SG"
+   "slot": "PG"
   },
   {
    "team": "ORL",
    "name": "Jase Richardson",
    "pos": "SG",
-   "starter": false,
-   "min": 16.2,
+   "starter": true,
+   "min": 18.4,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -822,14 +780,15 @@
     "pf": 0.98,
     "ftm": 0.61,
     "fta": 0.85
-   }
+   },
+   "slot": "SF"
   },
   {
    "team": "ORL",
    "name": "Jamal Cain",
    "pos": "SF",
    "starter": false,
-   "min": 13.1,
+   "min": 14.9,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -870,7 +829,7 @@
    "name": "Jevon Carter",
    "pos": "PG",
    "starter": false,
-   "min": 12.6,
+   "min": 14.3,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -911,7 +870,7 @@
    "name": "Goga Bitadze",
    "pos": "C",
    "starter": false,
-   "min": 11.3,
+   "min": 12.7,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -952,7 +911,7 @@
    "name": "Nikola Vučević",
    "pos": "C",
    "starter": false,
-   "min": 9.8,
+   "min": 11.1,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -993,7 +952,7 @@
    "name": "Alex Morales",
    "pos": "PG",
    "starter": false,
-   "min": 9.1,
+   "min": 10.3,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -1032,14 +991,14 @@
  ],
  "market": {
   "source": "NBA.com/games 28-nov (5 partidos de liga); consenso scoresandodds.com/nba?date=2026-11-28 (~11:30 ET) en odds/2026-11-28.json; Covers matchups 388783-388787 (solo IND@CHI con líneas)",
-  "ml_home": 140,
-  "ml_away": -167,
+  "ml_home": 142,
+  "ml_away": -170,
   "spread_home": 3.5,
-  "total": 220.5,
-  "spread_odds_home": -109,
-  "spread_odds_away": -111,
-  "over_odds": -105,
-  "under_odds": -115
+  "total": 218.5,
+  "spread_odds_home": -105,
+  "spread_odds_away": -115,
+  "over_odds": -110,
+  "under_odds": -110
  },
  "prop_lines": {
   "Anthony Davis": {
@@ -1147,23 +1106,6 @@
     2.5,
     120,
     -134
-   ]
-  },
-  "Anthony Black": {
-   "reb": [
-    4.5,
-    118,
-    -145
-   ],
-   "ast": [
-    4.5,
-    114,
-    -130
-   ],
-   "fg3m": [
-    1.5,
-    105,
-    -118
    ]
   },
   "Desmond Bane": {
