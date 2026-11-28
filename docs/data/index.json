@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:23+00:00",
+ "generated": "2026-11-28T23:34+00:00",
  "value_ev": 0.03,
  "min_p": 0.5,
  "model": "1.7.1",
@@ -73,7 +73,7 @@
   },
   "2026-11-28": {
    "morning": "2026-11-28T16:26+00:00",
-   "pregame": "2026-11-28T21:23+00:00"
+   "pregame": "2026-11-28T23:34+00:00"
   }
  },
  "history": [
@@ -226857,7 +226857,7 @@
    },
    "proj_total": 230.9,
    "used_db": true,
-   "n_value": 2,
+   "n_value": 1,
    "top_bets": [
     {
      "kind": "prop",
@@ -226868,17 +226868,17 @@
      "odds": -132,
      "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.659,
+     "p": 0.657,
      "implied": 0.569,
-     "fair": -193,
-     "edge": 0.09,
-     "ev": 0.158,
+     "fair": -192,
+     "edge": 0.088,
+     "ev": 0.154,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.659,
+     "p_model": 0.657,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -226899,10 +226899,56 @@
        "n": 30
       }
      },
-     "mean": 9.1,
+     "mean": 9.2,
      "open": [
       10.5,
       1.757
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kelly Oubre Jr. Under 4.5 Rebotes",
+     "player": "Kelly Oubre Jr.",
+     "team": "IND",
+     "line": 4.5,
+     "odds": -167,
+     "dec": 1.598,
+     "odds_assumed": false,
+     "p": 0.692,
+     "implied": 0.626,
+     "fair": -225,
+     "edge": 0.066,
+     "ev": 0.106,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -150,
+     "dec_ref": 1.667,
+     "p_model": 0.692,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 30,
+       "value": 9.9,
+       "lg": 8.1,
+       "n": 30
+      }
+     },
+     "mean": 3.6,
+     "open": [
+      4.5,
+      1.598
      ]
     },
     {
@@ -226914,17 +226960,17 @@
      "odds": -198,
      "dec": 1.506,
      "odds_assumed": false,
-     "p": 0.761,
+     "p": 0.721,
      "implied": 0.664,
-     "fair": -318,
-     "edge": 0.097,
-     "ev": 0.146,
+     "fair": -258,
+     "edge": 0.057,
+     "ev": 0.086,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -175,
      "dec_ref": 1.571,
-     "p_model": 0.761,
+     "p_model": 0.721,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -226945,56 +226991,10 @@
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 2.6,
      "open": [
       3.5,
       1.506
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Josh Giddey Under 9.5 Asistencias",
-     "player": "Josh Giddey",
-     "team": "CHI",
-     "line": 9.5,
-     "odds": -144,
-     "dec": 1.695,
-     "odds_assumed": false,
-     "p": 0.666,
-     "implied": 0.59,
-     "fair": -199,
-     "edge": 0.076,
-     "ev": 0.129,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.666,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 24,
-       "value": 8.6,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 8.1,
-     "open": [
-      9.5,
-      1.695
      ]
     }
    ],
@@ -227008,17 +227008,17 @@
      "odds": -114,
      "dec": 1.877,
      "odds_assumed": false,
-     "p": 0.56,
+     "p": 0.569,
      "implied": 0.533,
-     "fair": -127,
-     "edge": 0.027,
-     "ev": 0.05,
+     "fair": -132,
+     "edge": 0.036,
+     "ev": 0.067,
      "value": true,
      "stat": "reb",
      "side": "over",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.758,
+     "p_model": 0.794,
      "p_mkt": 0.493,
      "cand": true,
      "hr": {
@@ -227038,55 +227038,10 @@
        "n": 30
       }
      },
-     "mean": 8.8,
+     "mean": 9.3,
      "open": [
       5.5,
       1.877
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Nic Claxton Under 5.5 Rebotes",
-     "player": "Nic Claxton",
-     "team": "CHI",
-     "line": 5.5,
-     "odds": -108,
-     "dec": 1.922,
-     "odds_assumed": false,
-     "p": 0.537,
-     "implied": 0.52,
-     "fair": -116,
-     "edge": 0.017,
-     "ev": 0.033,
-     "value": true,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.705,
-     "p_mkt": 0.482,
-     "cand": true,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 24,
-       "value": 10.9,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 4.3,
-     "open": [
-      5.5,
-      1.922
      ]
     }
    ],
@@ -227095,121 +227050,17 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "stat": "fgm",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.579,
-     "fair": 1.73,
-     "min_dec": 1.78,
-     "ref": 4.9,
-     "p_model": 0.764,
-     "label": "Buddy Hield Over 4.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 7.3
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "stat": "fga",
-     "side": "over",
-     "line": 10.5,
-     "p": 0.567,
-     "fair": 1.76,
-     "min_dec": 1.82,
-     "ref": 10.1,
-     "p_model": 0.722,
-     "label": "Buddy Hield Over 10.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 14.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Matas Buzelis",
      "team": "CHI",
      "stat": "fga",
      "side": "over",
-     "line": 10.5,
-     "p": 0.565,
-     "fair": 1.77,
-     "min_dec": 1.82,
-     "ref": 10.5,
-     "p_model": 0.717,
-     "label": "Matas Buzelis Over 10.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ]
-     },
-     "mean": 13.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "fgm",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.563,
-     "fair": 1.78,
-     "min_dec": 1.83,
-     "ref": 4.9,
-     "p_model": 0.708,
-     "label": "Matas Buzelis Over 4.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ]
-     },
-     "mean": 6.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 6.5,
-     "p": 0.561,
-     "fair": 1.78,
-     "min_dec": 1.83,
-     "ref": 6.9,
-     "p_model": 0.705,
-     "label": "Buddy Hield Over 6.5 Triples intentados",
+     "line": 11.5,
+     "p": 0.559,
+     "fair": 1.79,
+     "min_dec": 1.84,
+     "ref": 11.6,
+     "p_model": 0.697,
+     "label": "Matas Buzelis Over 11.5 Tiros de campo intentados",
      "hr": {
       "l10": [
        5,
@@ -227217,62 +227068,10 @@
       ],
       "h2h": [
        0,
-       2
-      ]
-     },
-     "mean": 9.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "fg2a",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.553,
-     "fair": 1.81,
-     "min_dec": 1.86,
-     "ref": 5.0,
-     "p_model": 0.678,
-     "label": "Matas Buzelis Over 4.5 Dobles intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
        4
       ]
      },
-     "mean": 6.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "fg2m",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.54,
-     "fair": 1.85,
-     "min_dec": 1.91,
-     "ref": 2.9,
-     "p_model": 0.634,
-     "label": "Matas Buzelis Over 2.5 Dobles anotados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ]
-     },
-     "mean": 4.2
+     "mean": 14.5
     },
     {
      "kind": "prop",
@@ -227282,11 +227081,11 @@
      "stat": "fg2a",
      "side": "over",
      "line": 10.5,
-     "p": 0.539,
+     "p": 0.541,
      "fair": 1.85,
-     "min_dec": 1.91,
+     "min_dec": 1.9,
      "ref": 11.0,
-     "p_model": 0.631,
+     "p_model": 0.636,
      "label": "Pascal Siakam Over 10.5 Dobles intentados",
      "hr": {
       "l10": [
@@ -227303,42 +227102,16 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 5.5,
-     "p": 0.539,
-     "fair": 1.86,
-     "min_dec": 1.91,
-     "ref": 5.5,
-     "p_model": 0.629,
-     "label": "Matas Buzelis Over 5.5 Triples intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ]
-     },
-     "mean": 6.9
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Pascal Siakam",
      "team": "IND",
      "stat": "fg2m",
      "side": "over",
      "line": 5.5,
-     "p": 0.538,
-     "fair": 1.86,
+     "p": 0.54,
+     "fair": 1.85,
      "min_dec": 1.91,
      "ref": 5.9,
-     "p_model": 0.628,
+     "p_model": 0.632,
      "label": "Pascal Siakam Over 5.5 Dobles anotados",
      "hr": {
       "l10": [
@@ -227355,16 +227128,68 @@
     {
      "kind": "prop",
      "model_only": true,
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "stat": "fgm",
+     "side": "over",
+     "line": 5.5,
+     "p": 0.536,
+     "fair": 1.87,
+     "min_dec": 1.92,
+     "ref": 5.4,
+     "p_model": 0.619,
+     "label": "Matas Buzelis Over 5.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ]
+     },
+     "mean": 7.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "stat": "fg2a",
+     "side": "over",
+     "line": 5.5,
+     "p": 0.534,
+     "fair": 1.87,
+     "min_dec": 1.93,
+     "ref": 5.5,
+     "p_model": 0.612,
+     "label": "Matas Buzelis Over 5.5 Dobles intentados",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       4
+      ]
+     },
+     "mean": 7.2
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
      "player": "Pascal Siakam",
      "team": "IND",
      "stat": "fgm",
      "side": "over",
      "line": 7.5,
-     "p": 0.534,
+     "p": 0.533,
      "fair": 1.87,
      "min_dec": 1.93,
      "ref": 7.4,
-     "p_model": 0.612,
+     "p_model": 0.611,
      "label": "Pascal Siakam Over 7.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -227376,7 +227201,7 @@
        4
       ]
      },
-     "mean": 9.6
+     "mean": 9.5
     },
     {
      "kind": "prop",
@@ -227387,7 +227212,7 @@
      "side": "over",
      "line": 15.5,
      "p": 0.533,
-     "fair": 1.88,
+     "fair": 1.87,
      "min_dec": 1.93,
      "ref": 15.2,
      "p_model": 0.611,
@@ -227402,7 +227227,85 @@
        4
       ]
      },
-     "mean": 18.0
+     "mean": 17.9
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "stat": "fga",
+     "side": "over",
+     "line": 11.5,
+     "p": 0.531,
+     "fair": 1.88,
+     "min_dec": 1.94,
+     "ref": 11.3,
+     "p_model": 0.604,
+     "label": "Buddy Hield Over 11.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 13.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "stat": "pf",
+     "side": "over",
+     "line": 2.5,
+     "p": 0.603,
+     "fair": 1.66,
+     "min_dec": 1.71,
+     "ref": 2.7,
+     "p_model": 0.603,
+     "label": "Matas Buzelis Over 2.5 Faltas",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       4
+      ]
+     },
+     "mean": 3.1
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "stat": "fgm",
+     "side": "over",
+     "line": 5.5,
+     "p": 0.53,
+     "fair": 1.89,
+     "min_dec": 1.94,
+     "ref": 5.4,
+     "p_model": 0.601,
+     "label": "Buddy Hield Over 5.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 6.8
     },
     {
      "kind": "prop",
@@ -227412,11 +227315,11 @@
      "stat": "pf",
      "side": "over",
      "line": 1.5,
-     "p": 0.596,
+     "p": 0.595,
      "fair": 1.68,
      "min_dec": 1.73,
      "ref": 1.9,
-     "p_model": 0.596,
+     "p_model": 0.595,
      "label": "Andrew Nembhard Over 1.5 Faltas",
      "hr": {
       "l10": [
@@ -227440,9 +227343,9 @@
      "line": 4.5,
      "p": 0.527,
      "fair": 1.9,
-     "min_dec": 1.95,
+     "min_dec": 1.96,
      "ref": 4.9,
-     "p_model": 0.59,
+     "p_model": 0.588,
      "label": "Aaron Nesmith Over 4.5 Triples intentados",
      "hr": {
       "l10": [
@@ -227459,101 +227362,16 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "ftm",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.526,
-     "fair": 1.9,
-     "min_dec": 1.96,
-     "ref": 2.9,
-     "p_model": 0.588,
-     "label": "Matas Buzelis Over 2.5 Tiros libres anotados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ]
-     },
-     "mean": 4.0
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Andrew Nembhard",
-     "team": "IND",
-     "stat": "fg2m",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.523,
-     "fair": 1.91,
-     "min_dec": 1.97,
-     "ref": 3.0,
-     "p_model": 0.578,
-     "label": "Andrew Nembhard Over 2.5 Dobles anotados",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 3.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "stat": "tov",
-     "side": "over",
-     "line": 1.5,
-     "p": 0.577,
-     "fair": 1.73,
-     "min_dec": 1.79,
-     "ref": 1.6,
-     "p_model": 0.577,
-     "label": "Buddy Hield Over 1.5 Pérdidas",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 3.0,
-       "lg": 3.1,
-       "n": 30
-      }
-     },
-     "mean": 2.1
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Andrew Nembhard",
      "team": "IND",
      "stat": "fgm",
      "side": "over",
      "line": 4.5,
-     "p": 0.523,
+     "p": 0.524,
      "fair": 1.91,
      "min_dec": 1.97,
      "ref": 4.9,
-     "p_model": 0.577,
+     "p_model": 0.579,
      "label": "Andrew Nembhard Over 4.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -227570,28 +227388,132 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "stat": "pf",
+     "player": "Andrew Nembhard",
+     "team": "IND",
+     "stat": "fg2m",
      "side": "over",
      "line": 2.5,
-     "p": 0.568,
-     "fair": 1.76,
-     "min_dec": 1.81,
-     "ref": 2.4,
-     "p_model": 0.568,
-     "label": "Matas Buzelis Over 2.5 Faltas",
+     "p": 0.523,
+     "fair": 1.91,
+     "min_dec": 1.97,
+     "ref": 3.0,
+     "p_model": 0.577,
+     "label": "Andrew Nembhard Over 2.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 3.6
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Isaac Okoro",
+     "team": "CHI",
+     "stat": "fg3a",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.522,
+     "fair": 1.91,
+     "min_dec": 1.97,
+     "ref": 3.7,
+     "p_model": 0.574,
+     "label": "Isaac Okoro Over 3.5 Triples intentados",
      "hr": {
       "l10": [
        5,
        10
       ],
       "h2h": [
-       0,
-       4
+       1,
+       2
       ]
      },
-     "mean": 3.0
+     "mean": 4.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "stat": "fg3a",
+     "side": "over",
+     "line": 7.5,
+     "p": 0.521,
+     "fair": 1.92,
+     "min_dec": 1.98,
+     "ref": 7.7,
+     "p_model": 0.571,
+     "label": "Buddy Hield Over 7.5 Triples intentados",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 8.6
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Nic Claxton",
+     "team": "CHI",
+     "stat": "fgm",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.518,
+     "fair": 1.93,
+     "min_dec": 1.99,
+     "ref": 3.9,
+     "p_model": 0.56,
+     "label": "Nic Claxton Over 3.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ]
+     },
+     "mean": 4.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Nic Claxton",
+     "team": "CHI",
+     "stat": "fg2m",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.517,
+     "fair": 1.93,
+     "min_dec": 1.99,
+     "ref": 3.9,
+     "p_model": 0.558,
+     "label": "Nic Claxton Over 3.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ]
+     },
+     "mean": 4.3
     },
     {
      "kind": "prop",
@@ -227601,11 +227523,11 @@
      "stat": "fga",
      "side": "over",
      "line": 11.5,
-     "p": 0.519,
+     "p": 0.517,
      "fair": 1.93,
      "min_dec": 1.99,
      "ref": 11.3,
-     "p_model": 0.562,
+     "p_model": 0.557,
      "label": "Andrew Nembhard Over 11.5 Tiros de campo intentados",
      "hr": {
       "l10": [
@@ -227617,85 +227539,7 @@
        3
       ]
      },
-     "mean": 12.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "stat": "pf",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.558,
-     "fair": 1.79,
-     "min_dec": 1.85,
-     "ref": 2.3,
-     "p_model": 0.558,
-     "label": "Buddy Hield Over 2.5 Faltas",
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 2.9
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jalen Smith",
-     "team": "CHI",
-     "stat": "fgm",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.517,
-     "fair": 1.93,
-     "min_dec": 1.99,
-     "ref": 4.8,
-     "p_model": 0.557,
-     "label": "Jalen Smith Over 4.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ]
-     },
-     "mean": 5.4
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jalen Smith",
-     "team": "CHI",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.517,
-     "fair": 1.93,
-     "min_dec": 1.99,
-     "ref": 4.8,
-     "p_model": 0.557,
-     "label": "Jalen Smith Over 4.5 Triples intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ]
-     },
-     "mean": 5.3
+     "mean": 12.5
     },
     {
      "kind": "prop",
@@ -227705,11 +227549,11 @@
      "stat": "ftm",
      "side": "over",
      "line": 3.5,
-     "p": 0.516,
-     "fair": 1.94,
-     "min_dec": 2.0,
+     "p": 0.517,
+     "fair": 1.93,
+     "min_dec": 1.99,
      "ref": 3.7,
-     "p_model": 0.553,
+     "p_model": 0.556,
      "label": "Pascal Siakam Over 3.5 Tiros libres anotados",
      "hr": {
       "l10": [
@@ -227721,7 +227565,117 @@
        4
       ]
      },
-     "mean": 4.5
+     "mean": 4.6
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "stat": "fta",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.516,
+     "fair": 1.94,
+     "min_dec": 2.0,
+     "ref": 3.8,
+     "p_model": 0.552,
+     "label": "Matas Buzelis Over 3.5 Tiros libres intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ]
+     },
+     "mean": 5.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "stat": "tov",
+     "side": "over",
+     "line": 1.5,
+     "p": 0.551,
+     "fair": 1.81,
+     "min_dec": 1.87,
+     "ref": 1.8,
+     "p_model": 0.551,
+     "label": "Buddy Hield Over 1.5 Pérdidas",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 15,
+       "value": 3.6,
+       "lg": 3.5,
+       "n": 30
+      }
+     },
+     "mean": 2.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "stat": "fg3a",
+     "side": "over",
+     "line": 6.5,
+     "p": 0.515,
+     "fair": 1.94,
+     "min_dec": 2.0,
+     "ref": 6.1,
+     "p_model": 0.55,
+     "label": "Matas Buzelis Over 6.5 Triples intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ]
+     },
+     "mean": 7.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jalen Smith",
+     "team": "CHI",
+     "stat": "dd",
+     "side": "over",
+     "line": 0.5,
+     "p": 0.405,
+     "fair": 2.47,
+     "min_dec": 2.54,
+     "ref": null,
+     "p_model": 0.405,
+     "label": "Jalen Smith Doble-doble: Sí",
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ]
+     }
     },
     {
      "kind": "prop",
@@ -227731,11 +227685,11 @@
      "stat": "dd",
      "side": "over",
      "line": 0.5,
-     "p": 0.36,
-     "fair": 2.78,
-     "min_dec": 2.86,
+     "p": 0.399,
+     "fair": 2.5,
+     "min_dec": 2.58,
      "ref": null,
-     "p_model": 0.36,
+     "p_model": 0.399,
      "label": "Matas Buzelis Doble-doble: Sí",
      "hr": {
       "l10": [
@@ -227759,16 +227713,16 @@
      "odds": -163,
      "dec": 1.612,
      "odds_assumed": false,
-     "p": 0.592,
+     "p": 0.599,
      "implied": 0.62,
-     "edge": -0.029,
-     "ev": -0.046,
+     "edge": -0.022,
+     "ev": -0.035,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -150,
      "dec_ref": 1.667,
-     "p_model": 0.644,
+     "p_model": 0.671,
      "p_mkt": 0.574,
      "cand": false,
      "err": {
@@ -227797,7 +227751,7 @@
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 2.5,
      "open": [
       1.5,
       1.612
@@ -227813,16 +227767,16 @@
      "odds": -152,
      "dec": 1.659,
      "odds_assumed": false,
-     "p": 0.552,
+     "p": 0.551,
      "implied": 0.603,
-     "edge": -0.051,
-     "ev": -0.085,
+     "edge": -0.052,
+     "ev": -0.086,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -135,
      "dec_ref": 1.741,
-     "p_model": 0.532,
+     "p_model": 0.529,
      "p_mkt": 0.558,
      "cand": false,
      "err": {
@@ -227869,16 +227823,16 @@
      "odds": -132,
      "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.659,
+     "p": 0.657,
      "implied": 0.569,
-     "edge": 0.09,
-     "ev": 0.158,
+     "edge": 0.088,
+     "ev": 0.154,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.659,
+     "p_model": 0.657,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -227899,100 +227853,10 @@
        "n": 30
       }
      },
-     "mean": 9.1,
+     "mean": 9.2,
      "open": [
       10.5,
       1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Isaac Okoro Under 3.5 Rebotes",
-     "player": "Isaac Okoro",
-     "team": "CHI",
-     "line": 3.5,
-     "odds": -198,
-     "dec": 1.506,
-     "odds_assumed": false,
-     "p": 0.761,
-     "implied": 0.664,
-     "edge": 0.097,
-     "ev": 0.146,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -175,
-     "dec_ref": 1.571,
-     "p_model": 0.761,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 11,
-       "value": 6.6,
-       "lg": 6.8,
-       "n": 30
-      }
-     },
-     "mean": 2.4,
-     "open": [
-      3.5,
-      1.506
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Josh Giddey Under 9.5 Asistencias",
-     "player": "Josh Giddey",
-     "team": "CHI",
-     "line": 9.5,
-     "odds": -144,
-     "dec": 1.695,
-     "odds_assumed": false,
-     "p": 0.666,
-     "implied": 0.59,
-     "edge": 0.076,
-     "ev": 0.129,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.666,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 24,
-       "value": 8.6,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 8.1,
-     "open": [
-      9.5,
-      1.695
      ]
     },
     {
@@ -228004,16 +227868,16 @@
      "odds": -167,
      "dec": 1.598,
      "odds_assumed": false,
-     "p": 0.697,
+     "p": 0.692,
      "implied": 0.626,
-     "edge": 0.071,
-     "ev": 0.114,
+     "edge": 0.066,
+     "ev": 0.106,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -150,
      "dec_ref": 1.667,
-     "p_model": 0.697,
+     "p_model": 0.692,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -228042,6 +227906,95 @@
     },
     {
      "kind": "prop",
+     "label": "Isaac Okoro Under 3.5 Rebotes",
+     "player": "Isaac Okoro",
+     "team": "CHI",
+     "line": 3.5,
+     "odds": -198,
+     "dec": 1.506,
+     "odds_assumed": false,
+     "p": 0.721,
+     "implied": 0.664,
+     "edge": 0.057,
+     "ev": 0.086,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -175,
+     "dec_ref": 1.571,
+     "p_model": 0.721,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 11,
+       "value": 6.6,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 2.6,
+     "open": [
+      3.5,
+      1.506
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Matas Buzelis Over 5.5 Rebotes",
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "line": 5.5,
+     "odds": -114,
+     "dec": 1.877,
+     "odds_assumed": false,
+     "p": 0.569,
+     "implied": 0.533,
+     "edge": 0.036,
+     "ev": 0.067,
+     "value": true,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.794,
+     "p_mkt": 0.493,
+     "cand": true,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       4,
+       4
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 27,
+       "value": 8.8,
+       "lg": 8.1,
+       "n": 30
+      }
+     },
+     "mean": 9.3,
+     "open": [
+      5.5,
+      1.877
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Andrew Nembhard Under 8.5 Asistencias",
      "player": "Andrew Nembhard",
      "team": "IND",
@@ -228049,16 +228002,16 @@
      "odds": -156,
      "dec": 1.643,
      "odds_assumed": false,
-     "p": 0.645,
+     "p": 0.647,
      "implied": 0.609,
-     "edge": 0.036,
-     "ev": 0.06,
+     "edge": 0.038,
+     "ev": 0.063,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.645,
+     "p_model": 0.647,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -228083,182 +228036,6 @@
      "open": [
       8.5,
       1.643
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matas Buzelis Over 5.5 Rebotes",
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "line": 5.5,
-     "odds": -114,
-     "dec": 1.877,
-     "odds_assumed": false,
-     "p": 0.56,
-     "implied": 0.533,
-     "edge": 0.027,
-     "ev": 0.05,
-     "value": true,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.758,
-     "p_mkt": 0.493,
-     "cand": true,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       4,
-       4
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 27,
-       "value": 8.8,
-       "lg": 8.1,
-       "n": 30
-      }
-     },
-     "mean": 8.8,
-     "open": [
-      5.5,
-      1.877
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Nic Claxton Under 5.5 Rebotes",
-     "player": "Nic Claxton",
-     "team": "CHI",
-     "line": 5.5,
-     "odds": -108,
-     "dec": 1.922,
-     "odds_assumed": false,
-     "p": 0.537,
-     "implied": 0.52,
-     "edge": 0.017,
-     "ev": 0.033,
-     "value": true,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.705,
-     "p_mkt": 0.482,
-     "cand": true,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 24,
-       "value": 10.9,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 4.3,
-     "open": [
-      5.5,
-      1.922
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Tre Jones Under 4.5 Asistencias",
-     "player": "Tre Jones",
-     "team": "CHI",
-     "line": 4.5,
-     "odds": -112,
-     "dec": 1.893,
-     "odds_assumed": false,
-     "p": 0.539,
-     "implied": 0.528,
-     "edge": 0.011,
-     "ev": 0.02,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.688,
-     "p_mkt": 0.489,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 24,
-       "value": 8.6,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 3.6,
-     "open": [
-      4.5,
-      1.893
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Isaac Okoro Under 11.5 Puntos",
-     "player": "Isaac Okoro",
-     "team": "CHI",
-     "line": 11.5,
-     "odds": -118,
-     "dec": 1.848,
-     "odds_assumed": false,
-     "p": 0.544,
-     "implied": 0.541,
-     "edge": 0.003,
-     "ev": 0.005,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
-     "p_model": 0.673,
-     "p_mkt": 0.501,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 24.7,
-       "lg": 24.0,
-       "n": 30
-      }
-     },
-     "mean": 9.8,
-     "open": [
-      11.5,
-      1.848
      ]
     },
     {
@@ -228294,46 +228071,90 @@
     },
     {
      "kind": "prop",
-     "label": "Buddy Hield Over 3.5 Rebotes",
-     "player": "Buddy Hield",
+     "label": "Tre Jones Under 4.5 Asistencias",
+     "player": "Tre Jones",
      "team": "CHI",
-     "line": 3.5,
-     "odds": -116,
-     "dec": 1.86,
+     "line": 4.5,
+     "odds": -112,
+     "dec": 1.893,
      "odds_assumed": false,
-     "p": 0.536,
-     "implied": 0.538,
-     "edge": -0.002,
-     "ev": -0.003,
+     "p": 0.529,
+     "implied": 0.528,
+     "edge": 0.001,
+     "ev": 0.002,
      "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 105,
+     "dec_ref": 2.05,
      "p_model": 0.65,
-     "p_mkt": 0.498,
+     "p_mkt": 0.489,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 24,
+       "value": 8.6,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 3.9,
+     "open": [
+      4.5,
+      1.893
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jalen Smith Over 1.5 Triples",
+     "player": "Jalen Smith",
+     "team": "CHI",
+     "line": 1.5,
+     "odds": -186,
+     "dec": 1.539,
+     "odds_assumed": false,
+     "p": 0.65,
+     "implied": 0.65,
+     "edge": 0.0,
+     "ev": 0.0,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -165,
+     "dec_ref": 1.606,
+     "p_model": 0.65,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
        10
       ],
       "h2h": [
        1,
-       2
+       1
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 11,
-       "value": 6.6,
-       "lg": 6.8,
+       "pos": "C",
+       "rank": 15,
+       "value": 1.2,
+       "lg": 1.3,
        "n": 30
       }
      },
-     "mean": 5.0,
+     "mean": 2.5,
      "open": [
-      3.5,
-      1.86
+      1.5,
+      1.539
      ]
     },
     {
@@ -228381,6 +228202,50 @@
      ]
     },
     {
+     "kind": "prop",
+     "label": "Buddy Hield Over 3.5 Rebotes",
+     "player": "Buddy Hield",
+     "team": "CHI",
+     "line": 3.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.533,
+     "implied": 0.538,
+     "edge": -0.005,
+     "ev": -0.009,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.637,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 28,
+       "value": 6.8,
+       "lg": 5.6,
+       "n": 30
+      }
+     },
+     "mean": 4.8,
+     "open": [
+      3.5,
+      1.86
+     ]
+    },
+    {
      "kind": "total",
      "label": "Under 234.5",
      "player": null,
@@ -228413,24 +228278,24 @@
     },
     {
      "kind": "prop",
-     "label": "Nic Claxton Under 8.5 Puntos",
-     "player": "Nic Claxton",
+     "label": "Isaac Okoro Under 11.5 Puntos",
+     "player": "Isaac Okoro",
      "team": "CHI",
-     "line": 8.5,
-     "odds": -116,
-     "dec": 1.86,
+     "line": 11.5,
+     "odds": -118,
+     "dec": 1.848,
      "odds_assumed": false,
      "p": 0.531,
-     "implied": 0.538,
-     "edge": -0.007,
-     "ev": -0.013,
+     "implied": 0.541,
+     "edge": -0.01,
+     "ev": -0.019,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.63,
-     "p_mkt": 0.498,
+     "odds_ref": -106,
+     "dec_ref": 1.943,
+     "p_model": 0.621,
+     "p_mkt": 0.501,
      "cand": false,
      "hr": {
       "l10": [
@@ -228438,43 +228303,43 @@
        10
       ],
       "h2h": [
-       0,
-       1
+       1,
+       2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 16,
-       "value": 23.3,
-       "lg": 23.1,
+       "pos": "SG",
+       "rank": 20,
+       "value": 24.7,
+       "lg": 24.0,
        "n": 30
       }
      },
-     "mean": 7.8,
+     "mean": 10.6,
      "open": [
-      8.5,
-      1.86
+      11.5,
+      1.848
      ]
     },
     {
      "kind": "prop",
-     "label": "Jalen Smith Under 15.5 Puntos",
-     "player": "Jalen Smith",
-     "team": "CHI",
-     "line": 15.5,
-     "odds": -114,
-     "dec": 1.873,
+     "label": "Aaron Nesmith Under 1.5 Triples",
+     "player": "Aaron Nesmith",
+     "team": "IND",
+     "line": 1.5,
+     "odds": 115,
+     "dec": 2.153,
      "odds_assumed": false,
-     "p": 0.525,
-     "implied": 0.534,
-     "edge": -0.009,
-     "ev": -0.017,
+     "p": 0.453,
+     "implied": 0.464,
+     "edge": -0.011,
+     "ev": -0.024,
      "value": false,
-     "stat": "pts",
+     "stat": "fg3m",
      "side": "under",
-     "odds_ref": -102,
-     "dec_ref": 1.98,
-     "p_model": 0.617,
-     "p_mkt": 0.494,
+     "odds_ref": 121,
+     "dec_ref": 2.21,
+     "p_model": 0.524,
+     "p_mkt": 0.43,
      "cand": false,
      "hr": {
       "l10": [
@@ -228482,21 +228347,21 @@
        10
       ],
       "h2h": [
-       1,
+       0,
        1
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 17,
-       "value": 22.2,
-       "lg": 21.9,
+       "pos": "SG",
+       "rank": 2,
+       "value": 2.5,
+       "lg": 3.4,
        "n": 30
       }
      },
-     "mean": 14.4,
+     "mean": 1.7,
      "open": [
-      15.5,
-      1.873
+      1.5,
+      2.153
      ]
     },
     {
@@ -228532,90 +228397,46 @@
     },
     {
      "kind": "prop",
-     "label": "Josh Giddey Under 1.5 Triples",
-     "player": "Josh Giddey",
+     "label": "Jalen Smith Over 7.5 Rebotes",
+     "player": "Jalen Smith",
      "team": "CHI",
-     "line": 1.5,
-     "odds": -151,
-     "dec": 1.664,
+     "line": 7.5,
+     "odds": -139,
+     "dec": 1.717,
      "odds_assumed": false,
-     "p": 0.586,
-     "implied": 0.601,
+     "p": 0.567,
+     "implied": 0.582,
      "edge": -0.015,
-     "ev": -0.025,
+     "ev": -0.026,
      "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.674,
-     "p_mkt": 0.556,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.652,
+     "p_mkt": 0.539,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       4,
        10
       ],
       "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 26,
-       "value": 4.2,
-       "lg": 3.7,
-       "n": 30
-      }
-     },
-     "mean": 1.2,
-     "open": [
-      1.5,
-      1.664
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Aaron Nesmith Under 1.5 Triples",
-     "player": "Aaron Nesmith",
-     "team": "IND",
-     "line": 1.5,
-     "odds": 115,
-     "dec": 2.153,
-     "odds_assumed": false,
-     "p": 0.453,
-     "implied": 0.464,
-     "edge": -0.011,
-     "ev": -0.025,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 121,
-     "dec_ref": 2.21,
-     "p_model": 0.522,
-     "p_mkt": 0.43,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
+       1,
        1
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 2,
-       "value": 2.5,
-       "lg": 3.4,
+       "pos": "C",
+       "rank": 25,
+       "value": 16.2,
+       "lg": 14.6,
        "n": 30
       }
      },
-     "mean": 1.7,
+     "mean": 9.9,
      "open": [
-      1.5,
-      2.153
+      7.5,
+      1.717
      ]
     },
     {
@@ -228627,16 +228448,16 @@
      "odds": -108,
      "dec": 1.926,
      "odds_assumed": false,
-     "p": 0.501,
+     "p": 0.502,
      "implied": 0.519,
-     "edge": -0.018,
-     "ev": -0.035,
+     "edge": -0.017,
+     "ev": -0.034,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 102,
      "dec_ref": 2.02,
-     "p_model": 0.562,
+     "p_model": 0.565,
      "p_mkt": 0.481,
      "cand": false,
      "hr": {
@@ -228664,6 +228485,60 @@
     },
     {
      "kind": "prop",
+     "label": "Matas Buzelis Over 1.5 Asistencias",
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "line": 1.5,
+     "odds": -163,
+     "dec": 1.612,
+     "odds_assumed": false,
+     "p": 0.599,
+     "implied": 0.62,
+     "edge": -0.022,
+     "ev": -0.035,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -150,
+     "dec_ref": 1.667,
+     "p_model": 0.671,
+     "p_mkt": 0.574,
+     "cand": false,
+     "err": {
+      "r": "B",
+      "why": "promedia 1.8 asistencias (28 min) y la línea es 1.5; la casa paga 1.61 (57% sin margen)",
+      "p": 0.694,
+      "ev": 0.119,
+      "hit": 0.643,
+      "casa": 0.521,
+      "n": 115
+     },
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 3,
+       "value": 3.8,
+       "lg": 4.5,
+       "n": 30
+      }
+     },
+     "mean": 2.5,
+     "open": [
+      1.5,
+      1.612
+     ],
+     "err_pick": true
+    },
+    {
+     "kind": "prop",
      "label": "Aaron Nesmith Under 3.5 Rebotes",
      "player": "Aaron Nesmith",
      "team": "IND",
@@ -228671,16 +228546,16 @@
      "odds": -100,
      "dec": 1.996,
      "odds_assumed": false,
-     "p": 0.483,
+     "p": 0.482,
      "implied": 0.501,
-     "edge": -0.018,
-     "ev": -0.036,
+     "edge": -0.019,
+     "ev": -0.037,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 108,
      "dec_ref": 2.08,
-     "p_model": 0.54,
+     "p_model": 0.538,
      "p_mkt": 0.464,
      "cand": false,
      "hr": {
@@ -228708,68 +228583,68 @@
     },
     {
      "kind": "prop",
-     "label": "Tre Jones Under 0.5 Triples",
-     "player": "Tre Jones",
+     "label": "Nic Claxton Over 8.5 Puntos",
+     "player": "Nic Claxton",
      "team": "CHI",
-     "line": 0.5,
-     "odds": -163,
-     "dec": 1.612,
+     "line": 8.5,
+     "odds": -119,
+     "dec": 1.844,
      "odds_assumed": false,
-     "p": 0.596,
-     "implied": 0.62,
-     "edge": -0.025,
-     "ev": -0.04,
+     "p": 0.521,
+     "implied": 0.542,
+     "edge": -0.021,
+     "ev": -0.039,
      "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -155,
-     "dec_ref": 1.645,
-     "p_model": 0.659,
-     "p_mkt": 0.574,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.578,
+     "p_mkt": 0.502,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       5,
        10
       ],
       "h2h": [
        1,
-       2
+       1
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 26,
-       "value": 4.2,
-       "lg": 3.7,
+       "pos": "PF",
+       "rank": 16,
+       "value": 23.3,
+       "lg": 23.1,
        "n": 30
       }
      },
-     "mean": 0.4,
+     "mean": 10.7,
      "open": [
-      0.5,
-      1.612
+      8.5,
+      1.844
      ]
     },
     {
      "kind": "prop",
-     "label": "Buddy Hield Over 2.5 Triples",
-     "player": "Buddy Hield",
-     "team": "CHI",
-     "line": 2.5,
-     "odds": -156,
-     "dec": 1.642,
+     "label": "Pascal Siakam Under 3.5 Asistencias",
+     "player": "Pascal Siakam",
+     "team": "IND",
+     "line": 3.5,
+     "odds": 111,
+     "dec": 2.114,
      "odds_assumed": false,
-     "p": 0.584,
-     "implied": 0.609,
-     "edge": -0.025,
+     "p": 0.453,
+     "implied": 0.473,
+     "edge": -0.02,
      "ev": -0.041,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.644,
-     "p_mkt": 0.564,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 120,
+     "dec_ref": 2.2,
+     "p_model": 0.5,
+     "p_mkt": 0.438,
      "cand": false,
      "hr": {
       "l10": [
@@ -228777,21 +228652,21 @@
        10
       ],
       "h2h": [
-       0,
-       2
+       1,
+       4
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 3.8,
-       "lg": 3.4,
+       "pos": "PF",
+       "rank": 28,
+       "value": 5.8,
+       "lg": 4.7,
        "n": 30
       }
      },
      "mean": 3.8,
      "open": [
-      2.5,
-      1.642
+      3.5,
+      2.114
      ]
     },
     {
@@ -228827,54 +228702,10 @@
     },
     {
      "kind": "prop",
-     "label": "Pascal Siakam Under 3.5 Asistencias",
-     "player": "Pascal Siakam",
-     "team": "IND",
-     "line": 3.5,
-     "odds": 111,
-     "dec": 2.114,
-     "odds_assumed": false,
-     "p": 0.452,
-     "implied": 0.473,
-     "edge": -0.021,
-     "ev": -0.045,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 120,
-     "dec_ref": 2.2,
-     "p_model": 0.494,
-     "p_mkt": 0.438,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       4
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 28,
-       "value": 5.8,
-       "lg": 4.7,
-       "n": 30
-      }
-     },
-     "mean": 3.9,
-     "open": [
-      3.5,
-      2.114
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matas Buzelis Over 1.5 Asistencias",
-     "player": "Matas Buzelis",
+     "label": "Tre Jones Under 0.5 Triples",
+     "player": "Tre Jones",
      "team": "CHI",
-     "line": 1.5,
+     "line": 0.5,
      "odds": -163,
      "dec": 1.612,
      "odds_assumed": false,
@@ -228883,70 +228714,192 @@
      "edge": -0.029,
      "ev": -0.046,
      "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
-     "p_model": 0.644,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -155,
+     "dec_ref": 1.645,
+     "p_model": 0.643,
      "p_mkt": 0.574,
      "cand": false,
-     "err": {
-      "r": "B",
-      "why": "promedia 1.8 asistencias (28 min) y la línea es 1.5; la casa paga 1.61 (57% sin margen)",
-      "p": 0.694,
-      "ev": 0.119,
-      "hit": 0.643,
-      "casa": 0.521,
-      "n": 115
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 26,
+       "value": 4.2,
+       "lg": 3.7,
+       "n": 30
+      }
      },
+     "mean": 0.5,
+     "open": [
+      0.5,
+      1.612
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Nic Claxton Under 5.5 Rebotes",
+     "player": "Nic Claxton",
+     "team": "CHI",
+     "line": 5.5,
+     "odds": -108,
+     "dec": 1.922,
+     "odds_assumed": false,
+     "p": 0.494,
+     "implied": 0.52,
+     "edge": -0.026,
+     "ev": -0.051,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.531,
+     "p_mkt": 0.482,
+     "cand": false,
      "hr": {
       "l10": [
        6,
        10
       ],
       "h2h": [
-       3,
-       4
+       0,
+       1
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 3,
-       "value": 3.8,
-       "lg": 4.5,
+       "pos": "PF",
+       "rank": 24,
+       "value": 10.9,
+       "lg": 10.1,
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 5.7,
      "open": [
-      1.5,
-      1.612
-     ],
-     "err_pick": true
+      5.5,
+      1.922
+     ]
     },
     {
      "kind": "prop",
-     "label": "Matas Buzelis Under 2.5 Triples",
-     "player": "Matas Buzelis",
+     "label": "Buddy Hield Over 2.5 Triples",
+     "player": "Buddy Hield",
      "team": "CHI",
      "line": 2.5,
-     "odds": -135,
-     "dec": 1.741,
+     "odds": -156,
+     "dec": 1.642,
      "odds_assumed": false,
-     "p": 0.545,
-     "implied": 0.574,
-     "edge": -0.029,
+     "p": 0.578,
+     "implied": 0.609,
+     "edge": -0.031,
      "ev": -0.051,
      "value": false,
      "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -123,
-     "dec_ref": 1.813,
-     "p_model": 0.585,
-     "p_mkt": 0.532,
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.619,
+     "p_mkt": 0.564,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 26,
+       "value": 4.2,
+       "lg": 3.7,
+       "n": 30
+      }
+     },
+     "mean": 3.6,
+     "open": [
+      2.5,
+      1.642
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Isaac Okoro Over 1.5 Triples",
+     "player": "Isaac Okoro",
+     "team": "CHI",
+     "line": 1.5,
+     "odds": 117,
+     "dec": 2.168,
+     "odds_assumed": false,
+     "p": 0.438,
+     "implied": 0.461,
+     "edge": -0.023,
+     "ev": -0.051,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 130,
+     "dec_ref": 2.3,
+     "p_model": 0.47,
+     "p_mkt": 0.427,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 24,
+       "value": 3.8,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "open": [
+      1.5,
+      2.168
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Matas Buzelis Over 18.5 Puntos",
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "line": 18.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.506,
+     "implied": 0.538,
+     "edge": -0.031,
+     "ev": -0.058,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.532,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
        10
       ],
       "h2h": [
@@ -228955,60 +228908,16 @@
       ],
       "dvp": {
        "pos": "SF",
-       "rank": 13,
-       "value": 2.6,
-       "lg": 2.7,
+       "rank": 21,
+       "value": 21.6,
+       "lg": 20.3,
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 20.8,
      "open": [
-      2.5,
-      1.741
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jalen Smith Under 2.5 Triples",
-     "player": "Jalen Smith",
-     "team": "CHI",
-     "line": 2.5,
-     "odds": -204,
-     "dec": 1.491,
-     "odds_assumed": false,
-     "p": 0.632,
-     "implied": 0.671,
-     "edge": -0.039,
-     "ev": -0.058,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -180,
-     "dec_ref": 1.556,
-     "p_model": 0.632,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 15,
-       "value": 1.2,
-       "lg": 1.3,
-       "n": 30
-      }
-     },
-     "mean": 2.2,
-     "open": [
-      2.5,
-      1.491
+      18.5,
+      1.86
      ]
     },
     {
@@ -229020,16 +228929,16 @@
      "odds": 110,
      "dec": 2.096,
      "odds_assumed": false,
-     "p": 0.448,
+     "p": 0.449,
      "implied": 0.477,
-     "edge": -0.029,
-     "ev": -0.06,
+     "edge": -0.028,
+     "ev": -0.059,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 120,
      "dec_ref": 2.2,
-     "p_model": 0.468,
+     "p_model": 0.471,
      "p_mkt": 0.442,
      "cand": false,
      "hr": {
@@ -229057,6 +228966,94 @@
     },
     {
      "kind": "prop",
+     "label": "Matas Buzelis Under 2.5 Triples",
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "line": 2.5,
+     "odds": -135,
+     "dec": 1.741,
+     "odds_assumed": false,
+     "p": 0.538,
+     "implied": 0.574,
+     "edge": -0.036,
+     "ev": -0.063,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -123,
+     "dec_ref": 1.813,
+     "p_model": 0.557,
+     "p_mkt": 0.532,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 13,
+       "value": 2.6,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 2.5,
+     "open": [
+      2.5,
+      1.741
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jalen Smith Under 15.5 Puntos",
+     "player": "Jalen Smith",
+     "team": "CHI",
+     "line": 15.5,
+     "odds": -114,
+     "dec": 1.873,
+     "odds_assumed": false,
+     "p": 0.5,
+     "implied": 0.534,
+     "edge": -0.034,
+     "ev": -0.064,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -102,
+     "dec_ref": 1.98,
+     "p_model": 0.517,
+     "p_mkt": 0.494,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 17,
+       "value": 22.2,
+       "lg": 21.9,
+       "n": 30
+      }
+     },
+     "mean": 16.5,
+     "open": [
+      15.5,
+      1.873
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Pascal Siakam Under 1.5 Triples",
      "player": "Pascal Siakam",
      "team": "IND",
@@ -229067,13 +229064,13 @@
      "p": 0.479,
      "implied": 0.514,
      "edge": -0.035,
-     "ev": -0.068,
+     "ev": -0.067,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 102,
      "dec_ref": 2.02,
-     "p_model": 0.488,
+     "p_model": 0.49,
      "p_mkt": 0.476,
      "cand": false,
      "hr": {
@@ -229097,226 +229094,6 @@
      "open": [
       1.5,
       1.946
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Isaac Okoro Over 1.5 Triples",
-     "player": "Isaac Okoro",
-     "team": "CHI",
-     "line": 1.5,
-     "odds": 117,
-     "dec": 2.168,
-     "odds_assumed": false,
-     "p": 0.43,
-     "implied": 0.461,
-     "edge": -0.031,
-     "ev": -0.068,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 130,
-     "dec_ref": 2.3,
-     "p_model": 0.438,
-     "p_mkt": 0.427,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.6,
-     "open": [
-      1.5,
-      2.168
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jalen Smith Over 7.5 Rebotes",
-     "player": "Jalen Smith",
-     "team": "CHI",
-     "line": 7.5,
-     "odds": -139,
-     "dec": 1.717,
-     "odds_assumed": false,
-     "p": 0.542,
-     "implied": 0.582,
-     "edge": -0.04,
-     "ev": -0.069,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.552,
-     "p_mkt": 0.539,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 25,
-       "value": 16.2,
-       "lg": 14.6,
-       "n": 30
-      }
-     },
-     "mean": 8.7,
-     "open": [
-      7.5,
-      1.717
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matas Buzelis Under 18.5 Puntos",
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "line": 18.5,
-     "odds": -118,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.505,
-     "implied": 0.542,
-     "edge": -0.037,
-     "ev": -0.069,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.513,
-     "p_mkt": 0.502,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 21,
-       "value": 21.6,
-       "lg": 20.3,
-       "n": 30
-      }
-     },
-     "mean": 19.7,
-     "open": [
-      18.5,
-      1.844
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matas Buzelis Over 18.5 Puntos",
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "line": 18.5,
-     "odds": -116,
-     "dec": 1.86,
-     "odds_assumed": false,
-     "p": 0.495,
-     "implied": 0.538,
-     "edge": -0.043,
-     "ev": -0.079,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.487,
-     "p_mkt": 0.498,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 21,
-       "value": 21.6,
-       "lg": 20.3,
-       "n": 30
-      }
-     },
-     "mean": 19.7,
-     "open": [
-      18.5,
-      1.86
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Isaac Okoro Under 1.5 Triples",
-     "player": "Isaac Okoro",
-     "team": "CHI",
-     "line": 1.5,
-     "odds": -162,
-     "dec": 1.616,
-     "odds_assumed": false,
-     "p": 0.57,
-     "implied": 0.619,
-     "edge": -0.049,
-     "ev": -0.079,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.562,
-     "p_mkt": 0.573,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.6,
-     "open": [
-      1.5,
-      1.616
      ]
     },
     {
@@ -229361,14 +229138,14 @@
      "odds_assumed": false,
      "p": 0.521,
      "implied": 0.566,
-     "edge": -0.045,
+     "edge": -0.046,
      "ev": -0.08,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.512,
+     "p_model": 0.51,
      "p_mkt": 0.524,
      "cand": false,
      "hr": {
@@ -229396,28 +229173,28 @@
     },
     {
      "kind": "prop",
-     "label": "Jalen Smith Under 7.5 Rebotes",
+     "label": "Jalen Smith Over 15.5 Puntos",
      "player": "Jalen Smith",
      "team": "CHI",
-     "line": 7.5,
-     "odds": 101,
-     "dec": 2.009,
+     "line": 15.5,
+     "odds": -120,
+     "dec": 1.831,
      "odds_assumed": false,
-     "p": 0.458,
-     "implied": 0.498,
-     "edge": -0.04,
-     "ev": -0.081,
+     "p": 0.5,
+     "implied": 0.546,
+     "edge": -0.046,
+     "ev": -0.084,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 107,
-     "dec_ref": 2.07,
-     "p_model": 0.448,
-     "p_mkt": 0.461,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -107,
+     "dec_ref": 1.935,
+     "p_model": 0.483,
+     "p_mkt": 0.506,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       4,
        10
       ],
       "h2h": [
@@ -229426,60 +229203,60 @@
       ],
       "dvp": {
        "pos": "C",
-       "rank": 25,
-       "value": 16.2,
-       "lg": 14.6,
+       "rank": 17,
+       "value": 22.2,
+       "lg": 21.9,
        "n": 30
       }
      },
-     "mean": 8.7,
+     "mean": 16.5,
      "open": [
-      7.5,
-      2.009
+      15.5,
+      1.831
      ]
     },
     {
      "kind": "prop",
-     "label": "Josh Giddey Over 6.5 Rebotes",
-     "player": "Josh Giddey",
+     "label": "Matas Buzelis Over 2.5 Triples",
+     "player": "Matas Buzelis",
      "team": "CHI",
-     "line": 6.5,
-     "odds": -156,
-     "dec": 1.643,
+     "line": 2.5,
+     "odds": -102,
+     "dec": 1.978,
      "odds_assumed": false,
-     "p": 0.559,
-     "implied": 0.609,
-     "edge": -0.05,
-     "ev": -0.082,
+     "p": 0.462,
+     "implied": 0.506,
+     "edge": -0.044,
+     "ev": -0.086,
      "value": false,
-     "stat": "reb",
+     "stat": "fg3m",
      "side": "over",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.559,
-     "p_mkt": null,
+     "odds_ref": 106,
+     "dec_ref": 2.06,
+     "p_model": 0.443,
+     "p_mkt": 0.468,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       7,
        10
       ],
       "h2h": [
        2,
-       3
+       4
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 28,
-       "value": 6.8,
-       "lg": 5.6,
+       "pos": "SF",
+       "rank": 13,
+       "value": 2.6,
+       "lg": 2.7,
        "n": 30
       }
      },
-     "mean": 7.5,
+     "mean": 2.5,
      "open": [
-      6.5,
-      1.643
+      2.5,
+      1.978
      ]
     },
     {
@@ -229491,16 +229268,16 @@
      "odds": -152,
      "dec": 1.659,
      "odds_assumed": false,
-     "p": 0.552,
+     "p": 0.551,
      "implied": 0.603,
-     "edge": -0.051,
-     "ev": -0.085,
+     "edge": -0.052,
+     "ev": -0.086,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -135,
      "dec_ref": 1.741,
-     "p_model": 0.532,
+     "p_model": 0.529,
      "p_mkt": 0.558,
      "cand": false,
      "err": {
@@ -229538,24 +229315,68 @@
     },
     {
      "kind": "prop",
-     "label": "Jalen Smith Over 1.5 Triples",
-     "player": "Jalen Smith",
+     "label": "Matas Buzelis Under 18.5 Puntos",
+     "player": "Matas Buzelis",
+     "team": "CHI",
+     "line": 18.5,
+     "odds": -118,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.494,
+     "implied": 0.542,
+     "edge": -0.049,
+     "ev": -0.09,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.468,
+     "p_mkt": 0.502,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 21,
+       "value": 21.6,
+       "lg": 20.3,
+       "n": 30
+      }
+     },
+     "mean": 20.8,
+     "open": [
+      18.5,
+      1.844
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Isaac Okoro Under 1.5 Triples",
+     "player": "Isaac Okoro",
      "team": "CHI",
      "line": 1.5,
-     "odds": -186,
-     "dec": 1.539,
+     "odds": -162,
+     "dec": 1.616,
      "odds_assumed": false,
-     "p": 0.588,
-     "implied": 0.65,
-     "edge": -0.062,
-     "ev": -0.095,
+     "p": 0.562,
+     "implied": 0.619,
+     "edge": -0.057,
+     "ev": -0.091,
      "value": false,
      "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -165,
-     "dec_ref": 1.606,
-     "p_model": 0.588,
-     "p_mkt": null,
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.53,
+     "p_mkt": 0.573,
      "cand": false,
      "hr": {
       "l10": [
@@ -229564,20 +229385,64 @@
       ],
       "h2h": [
        1,
-       1
+       2
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 15,
-       "value": 1.2,
-       "lg": 1.3,
+       "pos": "SG",
+       "rank": 24,
+       "value": 3.8,
+       "lg": 3.4,
        "n": 30
       }
      },
-     "mean": 2.2,
+     "mean": 1.7,
      "open": [
       1.5,
-      1.539
+      1.616
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Nic Claxton Over 5.5 Rebotes",
+     "player": "Nic Claxton",
+     "team": "CHI",
+     "line": 5.5,
+     "odds": -127,
+     "dec": 1.786,
+     "odds_assumed": false,
+     "p": 0.506,
+     "implied": 0.56,
+     "edge": -0.054,
+     "ev": -0.096,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -114,
+     "dec_ref": 1.877,
+     "p_model": 0.469,
+     "p_mkt": 0.518,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 24,
+       "value": 10.9,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.7,
+     "open": [
+      5.5,
+      1.786
      ]
     },
     {
@@ -229589,16 +229454,16 @@
      "odds": -154,
      "dec": 1.647,
      "odds_assumed": false,
-     "p": 0.548,
+     "p": 0.547,
      "implied": 0.607,
-     "edge": -0.059,
-     "ev": -0.097,
+     "edge": -0.061,
+     "ev": -0.1,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.506,
+     "p_model": 0.5,
      "p_mkt": 0.562,
      "cand": false,
      "hr": {
@@ -229618,7 +229483,7 @@
        "n": 30
       }
      },
-     "mean": 3.9,
+     "mean": 3.8,
      "open": [
       3.5,
       1.647
@@ -229626,46 +229491,46 @@
     },
     {
      "kind": "prop",
-     "label": "Matas Buzelis Over 2.5 Triples",
-     "player": "Matas Buzelis",
+     "label": "Buddy Hield Under 2.5 Triples",
+     "player": "Buddy Hield",
      "team": "CHI",
      "line": 2.5,
-     "odds": -102,
-     "dec": 1.978,
+     "odds": 112,
+     "dec": 2.123,
      "odds_assumed": false,
-     "p": 0.455,
-     "implied": 0.506,
-     "edge": -0.051,
-     "ev": -0.1,
+     "p": 0.422,
+     "implied": 0.471,
+     "edge": -0.049,
+     "ev": -0.103,
      "value": false,
      "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 106,
-     "dec_ref": 2.06,
-     "p_model": 0.415,
-     "p_mkt": 0.468,
+     "side": "under",
+     "odds_ref": 125,
+     "dec_ref": 2.25,
+     "p_model": 0.381,
+     "p_mkt": 0.436,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       4,
        10
       ],
       "h2h": [
        2,
-       4
+       2
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 13,
-       "value": 2.6,
-       "lg": 2.7,
+       "pos": "PG",
+       "rank": 26,
+       "value": 4.2,
+       "lg": 3.7,
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 3.6,
      "open": [
       2.5,
-      1.978
+      2.123
      ]
     },
     {
@@ -229677,16 +229542,16 @@
      "odds": -138,
      "dec": 1.727,
      "odds_assumed": false,
-     "p": 0.517,
+     "p": 0.518,
      "implied": 0.579,
-     "edge": -0.062,
-     "ev": -0.107,
+     "edge": -0.061,
+     "ev": -0.106,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.46,
+     "p_model": 0.462,
      "p_mkt": 0.536,
      "cand": false,
      "hr": {
@@ -229714,24 +229579,24 @@
     },
     {
      "kind": "prop",
-     "label": "Josh Giddey Under 7.5 Rebotes",
-     "player": "Josh Giddey",
+     "label": "Nic Claxton Under 8.5 Puntos",
+     "player": "Nic Claxton",
      "team": "CHI",
-     "line": 7.5,
-     "odds": -156,
-     "dec": 1.643,
+     "line": 8.5,
+     "odds": -116,
+     "dec": 1.86,
      "odds_assumed": false,
-     "p": 0.543,
-     "implied": 0.609,
-     "edge": -0.066,
-     "ev": -0.108,
+     "p": 0.479,
+     "implied": 0.538,
+     "edge": -0.059,
+     "ev": -0.109,
      "value": false,
-     "stat": "reb",
+     "stat": "pts",
      "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.543,
-     "p_mkt": null,
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.422,
+     "p_mkt": 0.498,
      "cand": false,
      "hr": {
       "l10": [
@@ -229739,21 +229604,65 @@
        10
       ],
       "h2h": [
-       2,
-       3
+       0,
+       1
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 28,
-       "value": 6.8,
-       "lg": 5.6,
+       "pos": "PF",
+       "rank": 16,
+       "value": 23.3,
+       "lg": 23.1,
        "n": 30
       }
      },
-     "mean": 7.5,
+     "mean": 10.7,
      "open": [
-      7.5,
-      1.643
+      8.5,
+      1.86
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Tre Jones Over 0.5 Triples",
+     "player": "Tre Jones",
+     "team": "CHI",
+     "line": 0.5,
+     "odds": 118,
+     "dec": 2.176,
+     "odds_assumed": false,
+     "p": 0.408,
+     "implied": 0.46,
+     "edge": -0.051,
+     "ev": -0.111,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 122,
+     "dec_ref": 2.22,
+     "p_model": 0.357,
+     "p_mkt": 0.426,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 26,
+       "value": 4.2,
+       "lg": 3.7,
+       "n": 30
+      }
+     },
+     "mean": 0.5,
+     "open": [
+      0.5,
+      2.176
      ]
     },
     {
@@ -229765,16 +229674,16 @@
      "odds": -128,
      "dec": 1.783,
      "odds_assumed": false,
-     "p": 0.499,
+     "p": 0.498,
      "implied": 0.561,
-     "edge": -0.062,
-     "ev": -0.11,
+     "edge": -0.063,
+     "ev": -0.112,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.438,
+     "p_model": 0.435,
      "p_mkt": 0.519,
      "cand": false,
      "hr": {
@@ -229802,50 +229711,6 @@
     },
     {
      "kind": "prop",
-     "label": "Matas Buzelis Under 1.5 Asistencias",
-     "player": "Matas Buzelis",
-     "team": "CHI",
-     "line": 1.5,
-     "odds": 118,
-     "dec": 2.176,
-     "odds_assumed": false,
-     "p": 0.408,
-     "implied": 0.46,
-     "edge": -0.051,
-     "ev": -0.112,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 125,
-     "dec_ref": 2.25,
-     "p_model": 0.356,
-     "p_mkt": 0.426,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       4
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 3,
-       "value": 3.8,
-       "lg": 4.5,
-       "n": 30
-      }
-     },
-     "mean": 2.4,
-     "open": [
-      1.5,
-      2.176
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Aaron Nesmith Over 1.5 Triples",
      "player": "Aaron Nesmith",
      "team": "IND",
@@ -229862,7 +229727,7 @@
      "side": "over",
      "odds_ref": -150,
      "dec_ref": 1.667,
-     "p_model": 0.478,
+     "p_model": 0.476,
      "p_mkt": 0.57,
      "cand": false,
      "hr": {
@@ -229921,24 +229786,24 @@
     },
     {
      "kind": "prop",
-     "label": "Buddy Hield Under 2.5 Triples",
-     "player": "Buddy Hield",
+     "label": "Matas Buzelis Under 1.5 Asistencias",
+     "player": "Matas Buzelis",
      "team": "CHI",
-     "line": 2.5,
-     "odds": 112,
-     "dec": 2.123,
+     "line": 1.5,
+     "odds": 118,
+     "dec": 2.176,
      "odds_assumed": false,
-     "p": 0.416,
-     "implied": 0.471,
-     "edge": -0.055,
-     "ev": -0.117,
+     "p": 0.401,
+     "implied": 0.46,
+     "edge": -0.058,
+     "ev": -0.127,
      "value": false,
-     "stat": "fg3m",
+     "stat": "ast",
      "side": "under",
      "odds_ref": 125,
      "dec_ref": 2.25,
-     "p_model": 0.356,
-     "p_mkt": 0.436,
+     "p_model": 0.329,
+     "p_mkt": 0.426,
      "cand": false,
      "hr": {
       "l10": [
@@ -229946,131 +229811,43 @@
        10
       ],
       "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 3.8,
-     "open": [
-      2.5,
-      2.123
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Tre Jones Over 0.5 Triples",
-     "player": "Tre Jones",
-     "team": "CHI",
-     "line": 0.5,
-     "odds": 118,
-     "dec": 2.176,
-     "odds_assumed": false,
-     "p": 0.404,
-     "implied": 0.46,
-     "edge": -0.055,
-     "ev": -0.12,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 122,
-     "dec_ref": 2.22,
-     "p_model": 0.341,
-     "p_mkt": 0.426,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
        1,
-       2
+       4
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 26,
-       "value": 4.2,
-       "lg": 3.7,
+       "pos": "SF",
+       "rank": 3,
+       "value": 3.8,
+       "lg": 4.5,
        "n": 30
       }
      },
-     "mean": 0.4,
+     "mean": 2.5,
      "open": [
-      0.5,
+      1.5,
       2.176
      ]
     },
     {
      "kind": "prop",
-     "label": "Jalen Smith Over 15.5 Puntos",
-     "player": "Jalen Smith",
+     "label": "Isaac Okoro Over 11.5 Puntos",
+     "player": "Isaac Okoro",
      "team": "CHI",
-     "line": 15.5,
-     "odds": -120,
-     "dec": 1.831,
+     "line": 11.5,
+     "odds": -117,
+     "dec": 1.856,
      "odds_assumed": false,
-     "p": 0.475,
-     "implied": 0.546,
-     "edge": -0.071,
+     "p": 0.469,
+     "implied": 0.539,
+     "edge": -0.07,
      "ev": -0.13,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -107,
-     "dec_ref": 1.935,
-     "p_model": 0.383,
-     "p_mkt": 0.506,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 17,
-       "value": 22.2,
-       "lg": 21.9,
-       "n": 30
-      }
-     },
-     "mean": 14.4,
-     "open": [
-      15.5,
-      1.831
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Nic Claxton Over 8.5 Puntos",
-     "player": "Nic Claxton",
-     "team": "CHI",
-     "line": 8.5,
-     "odds": -119,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.469,
-     "implied": 0.542,
-     "edge": -0.073,
-     "ev": -0.135,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.37,
-     "p_mkt": 0.502,
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.379,
+     "p_mkt": 0.499,
      "cand": false,
      "hr": {
       "l10": [
@@ -230079,64 +229856,64 @@
       ],
       "h2h": [
        1,
-       1
+       2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 16,
-       "value": 23.3,
-       "lg": 23.1,
+       "pos": "SG",
+       "rank": 20,
+       "value": 24.7,
+       "lg": 24.0,
        "n": 30
       }
      },
-     "mean": 7.8,
+     "mean": 10.6,
      "open": [
-      8.5,
-      1.844
+      11.5,
+      1.856
      ]
     },
     {
      "kind": "prop",
-     "label": "Josh Giddey Over 1.5 Triples",
-     "player": "Josh Giddey",
+     "label": "Jalen Smith Under 7.5 Rebotes",
+     "player": "Jalen Smith",
      "team": "CHI",
-     "line": 1.5,
-     "odds": 109,
-     "dec": 2.087,
+     "line": 7.5,
+     "odds": 101,
+     "dec": 2.009,
      "odds_assumed": false,
-     "p": 0.414,
-     "implied": 0.479,
+     "p": 0.433,
+     "implied": 0.498,
      "edge": -0.065,
-     "ev": -0.136,
+     "ev": -0.131,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 115,
-     "dec_ref": 2.15,
-     "p_model": 0.326,
-     "p_mkt": 0.444,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 107,
+     "dec_ref": 2.07,
+     "p_model": 0.348,
+     "p_mkt": 0.461,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       6,
        10
       ],
       "h2h": [
-       1,
-       3
+       0,
+       1
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 26,
-       "value": 4.2,
-       "lg": 3.7,
+       "pos": "C",
+       "rank": 25,
+       "value": 16.2,
+       "lg": 14.6,
        "n": 30
       }
      },
-     "mean": 1.2,
+     "mean": 9.9,
      "open": [
-      1.5,
-      2.087
+      7.5,
+      2.009
      ]
     },
     {
@@ -230148,16 +229925,16 @@
      "odds": -119,
      "dec": 1.844,
      "odds_assumed": false,
-     "p": 0.464,
+     "p": 0.467,
      "implied": 0.542,
-     "edge": -0.078,
-     "ev": -0.144,
+     "edge": -0.075,
+     "ev": -0.138,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -107,
      "dec_ref": 1.935,
-     "p_model": 0.35,
+     "p_model": 0.363,
      "p_mkt": 0.502,
      "cand": false,
      "hr": {
@@ -230170,17 +229947,61 @@
        2
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 11,
-       "value": 6.6,
-       "lg": 6.8,
+       "pos": "PG",
+       "rank": 28,
+       "value": 6.8,
+       "lg": 5.6,
        "n": 30
       }
      },
-     "mean": 5.0,
+     "mean": 4.8,
      "open": [
       3.5,
       1.844
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Tre Jones Over 4.5 Asistencias",
+     "player": "Tre Jones",
+     "team": "CHI",
+     "line": 4.5,
+     "odds": -123,
+     "dec": 1.812,
+     "odds_assumed": false,
+     "p": 0.471,
+     "implied": 0.552,
+     "edge": -0.081,
+     "ev": -0.147,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -104,
+     "dec_ref": 1.962,
+     "p_model": 0.35,
+     "p_mkt": 0.511,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 24,
+       "value": 8.6,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 3.9,
+     "open": [
+      4.5,
+      1.812
      ]
     },
     {
@@ -230229,134 +230050,46 @@
     },
     {
      "kind": "prop",
-     "label": "Isaac Okoro Over 11.5 Puntos",
-     "player": "Isaac Okoro",
+     "label": "Jalen Smith Under 2.5 Triples",
+     "player": "Jalen Smith",
      "team": "CHI",
-     "line": 11.5,
-     "odds": -117,
-     "dec": 1.856,
+     "line": 2.5,
+     "odds": -204,
+     "dec": 1.491,
      "odds_assumed": false,
-     "p": 0.456,
-     "implied": 0.539,
-     "edge": -0.083,
-     "ev": -0.154,
+     "p": 0.569,
+     "implied": 0.671,
+     "edge": -0.102,
+     "ev": -0.152,
      "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.327,
-     "p_mkt": 0.499,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -180,
+     "dec_ref": 1.556,
+     "p_model": 0.569,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 24.7,
-       "lg": 24.0,
-       "n": 30
-      }
-     },
-     "mean": 9.8,
-     "open": [
-      11.5,
-      1.856
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Tre Jones Over 4.5 Asistencias",
-     "player": "Tre Jones",
-     "team": "CHI",
-     "line": 4.5,
-     "odds": -123,
-     "dec": 1.812,
-     "odds_assumed": false,
-     "p": 0.461,
-     "implied": 0.552,
-     "edge": -0.091,
-     "ev": -0.164,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.312,
-     "p_mkt": 0.511,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
+       7,
        10
       ],
       "h2h": [
        0,
-       2
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 24,
-       "value": 8.6,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 3.6,
-     "open": [
-      4.5,
-      1.812
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Nic Claxton Over 5.5 Rebotes",
-     "player": "Nic Claxton",
-     "team": "CHI",
-     "line": 5.5,
-     "odds": -127,
-     "dec": 1.786,
-     "odds_assumed": false,
-     "p": 0.463,
-     "implied": 0.56,
-     "edge": -0.097,
-     "ev": -0.174,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.295,
-     "p_mkt": 0.518,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
        1
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 24,
-       "value": 10.9,
-       "lg": 10.1,
+       "pos": "C",
+       "rank": 15,
+       "value": 1.2,
+       "lg": 1.3,
        "n": 30
       }
      },
-     "mean": 4.3,
+     "mean": 2.5,
      "open": [
-      5.5,
-      1.786
+      2.5,
+      1.491
      ]
     },
     {
@@ -230368,16 +230101,16 @@
      "odds": -121,
      "dec": 1.828,
      "odds_assumed": false,
-     "p": 0.44,
+     "p": 0.431,
      "implied": 0.547,
-     "edge": -0.107,
-     "ev": -0.195,
+     "edge": -0.116,
+     "ev": -0.211,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -111,
      "dec_ref": 1.901,
-     "p_model": 0.242,
+     "p_model": 0.206,
      "p_mkt": 0.507,
      "cand": false,
      "hr": {
@@ -230397,7 +230130,7 @@
        "n": 30
       }
      },
-     "mean": 8.8,
+     "mean": 9.3,
      "open": [
       5.5,
       1.828
@@ -230412,16 +230145,16 @@
      "odds": -144,
      "dec": 1.695,
      "odds_assumed": false,
-     "p": 0.452,
+     "p": 0.448,
      "implied": 0.59,
-     "edge": -0.138,
-     "ev": -0.234,
+     "edge": -0.142,
+     "ev": -0.241,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -130,
      "dec_ref": 1.769,
-     "p_model": 0.452,
+     "p_model": 0.448,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -230449,50 +230182,6 @@
     },
     {
      "kind": "prop",
-     "label": "Ivica Zubac Over 9.5 Rebotes",
-     "player": "Ivica Zubac",
-     "team": "IND",
-     "line": 9.5,
-     "odds": -150,
-     "dec": 1.668,
-     "odds_assumed": false,
-     "p": 0.419,
-     "implied": 0.599,
-     "edge": -0.181,
-     "ev": -0.301,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.419,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 9,
-       "value": 13.8,
-       "lg": 14.6,
-       "n": 30
-      }
-     },
-     "mean": 9.1,
-     "open": [
-      9.5,
-      1.668
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kelly Oubre Jr. Over 3.5 Rebotes",
      "player": "Kelly Oubre Jr.",
      "team": "IND",
@@ -230500,16 +230189,16 @@
      "odds": -186,
      "dec": 1.539,
      "odds_assumed": false,
-     "p": 0.453,
+     "p": 0.457,
      "implied": 0.65,
-     "edge": -0.197,
-     "ev": -0.303,
+     "edge": -0.193,
+     "ev": -0.297,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -165,
      "dec_ref": 1.606,
-     "p_model": 0.453,
+     "p_model": 0.457,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -230537,50 +230226,6 @@
     },
     {
      "kind": "prop",
-     "label": "Josh Giddey Over 8.5 Asistencias",
-     "player": "Josh Giddey",
-     "team": "CHI",
-     "line": 8.5,
-     "odds": -153,
-     "dec": 1.653,
-     "odds_assumed": false,
-     "p": 0.419,
-     "implied": 0.605,
-     "edge": -0.186,
-     "ev": -0.307,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -138,
-     "dec_ref": 1.725,
-     "p_model": 0.419,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 24,
-       "value": 8.6,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 8.1,
-     "open": [
-      8.5,
-      1.653
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Isaac Okoro Over 2.5 Rebotes",
      "player": "Isaac Okoro",
      "team": "CHI",
@@ -230588,16 +230233,16 @@
      "odds": -186,
      "dec": 1.539,
      "odds_assumed": false,
-     "p": 0.41,
+     "p": 0.457,
      "implied": 0.65,
-     "edge": -0.24,
-     "ev": -0.369,
+     "edge": -0.193,
+     "ev": -0.297,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -165,
      "dec_ref": 1.606,
-     "p_model": 0.41,
+     "p_model": 0.457,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -230617,10 +230262,54 @@
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 2.6,
      "open": [
       2.5,
       1.539
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ivica Zubac Over 9.5 Rebotes",
+     "player": "Ivica Zubac",
+     "team": "IND",
+     "line": 9.5,
+     "odds": -150,
+     "dec": 1.668,
+     "odds_assumed": false,
+     "p": 0.421,
+     "implied": 0.599,
+     "edge": -0.179,
+     "ev": -0.298,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.421,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 9,
+       "value": 13.8,
+       "lg": 14.6,
+       "n": 30
+      }
+     },
+     "mean": 9.2,
+     "open": [
+      9.5,
+      1.668
      ]
     }
    ],
@@ -230630,41 +230319,41 @@
       "Andrew Nembhard": [
        [
         "Pascal Siakam",
-        3.6,
+        3.5,
         4.3
+       ],
+       [
+        "Aaron Nesmith",
+        1.7,
+        4.1
        ],
        [
         "Ivica Zubac",
         1.7,
         3.7
-       ],
-       [
-        "Kelly Oubre Jr.",
-        1.7,
-        3.5
        ]
       ],
       "Pascal Siakam": [
        [
         "Andrew Nembhard",
-        3.5,
+        3.4,
         4.0
-       ],
-       [
-        "Ivica Zubac",
-        2.7,
-        3.5
        ],
        [
         "Aaron Nesmith",
         2.6,
-        4.0
+        3.9
+       ],
+       [
+        "Ivica Zubac",
+        2.6,
+        3.5
        ]
       ],
       "Aaron Nesmith": [
        [
         "Pascal Siakam",
-        2.6,
+        2.4,
         3.7
        ],
        [
@@ -230674,14 +230363,14 @@
        ],
        [
         "Ivica Zubac",
-        1.2,
-        3.2
+        1.3,
+        3.1
        ]
       ],
       "Ivica Zubac": [
        [
         "Pascal Siakam",
-        2.5,
+        2.3,
         3.2
        ],
        [
@@ -230690,15 +230379,15 @@
         3.2
        ],
        [
-        "Kelly Oubre Jr.",
+        "Aaron Nesmith",
         1.1,
-        2.5
+        3.0
        ]
       ],
       "Kelly Oubre Jr.": [
        [
         "Pascal Siakam",
-        2.4,
+        2.2,
         3.0
        ],
        [
@@ -230707,9 +230396,9 @@
         3.0
        ],
        [
-        "Ivica Zubac",
+        "Aaron Nesmith",
         1.1,
-        2.5
+        2.8
        ]
       ]
      },
@@ -230741,104 +230430,104 @@
      "model": {
       "Matas Buzelis": [
        [
+        "Tre Jones",
+        3.3,
+        4.4
+       ],
+       [
         "Buddy Hield",
         3.2,
-        4.5
+        4.7
        ],
        [
         "Jalen Smith",
-        2.9,
-        4.1
-       ],
-       [
-        "Tre Jones",
-        2.9,
-        3.9
+        3.1,
+        4.7
        ]
       ],
       "Buddy Hield": [
        [
-        "Matas Buzelis",
-        2.9,
-        3.6
-       ],
-       [
         "Tre Jones",
         2.9,
-        3.5
-       ],
-       [
-        "Jalen Smith",
-        2.8,
         3.7
-       ]
-      ],
-      "Josh Giddey": [
+       ],
        [
-        "Buddy Hield",
-        1.2,
-        2.1
+        "Jalen Smith",
+        2.7,
+        4.0
        ],
        [
         "Matas Buzelis",
-        1.1,
-        2.0
-       ],
-       [
-        "Jalen Smith",
-        1.0,
-        1.8
-       ]
-      ],
-      "Isaac Okoro": [
-       [
-        "Buddy Hield",
-        1.6,
-        3.5
-       ],
-       [
-        "Jalen Smith",
-        1.5,
-        3.1
-       ],
-       [
-        "Tre Jones",
-        1.5,
-        3.0
+        2.6,
+        3.4
        ]
       ],
       "Jalen Smith": [
        [
         "Buddy Hield",
-        2.2,
-        3.1
+        2.3,
+        3.4
        ],
        [
         "Matas Buzelis",
-        2.0,
-        2.7
+        2.2,
+        3.0
        ],
        [
         "Tre Jones",
-        1.8,
-        2.5
+        2.2,
+        3.1
+       ]
+      ],
+      "Isaac Okoro": [
+       [
+        "Tre Jones",
+        1.9,
+        3.4
+       ],
+       [
+        "Jalen Smith",
+        1.7,
+        3.7
+       ],
+       [
+        "Buddy Hield",
+        1.7,
+        3.7
        ]
       ],
       "Tre Jones": [
        [
-        "Buddy Hield",
-        2.6,
-        2.9
+        "Matas Buzelis",
+        2.5,
+        2.7
        ],
        [
-        "Matas Buzelis",
-        2.3,
-        2.6
+        "Buddy Hield",
+        2.5,
+        3.1
        ],
        [
         "Jalen Smith",
-        2.0,
-        2.6
+        2.3,
+        3.0
+       ]
+      ],
+      "Nic Claxton": [
+       [
+        "Jalen Smith",
+        1.7,
+        3.1
+       ],
+       [
+        "Tre Jones",
+        1.7,
+        2.8
+       ],
+       [
+        "Buddy Hield",
+        1.7,
+        3.1
        ]
       ]
      },
@@ -230886,10 +230575,6 @@
      },
      "doubt": [
       [
-       "Josh Giddey",
-       0.5
-      ],
-      [
        "Jalen Smith",
        0.9
       ]
@@ -230897,8 +230582,24 @@
      "planb": {
       "Matas Buzelis": {
        "p_play": 1.0,
-       "min": 33.7,
+       "min": 35.4,
        "picks": [
+        {
+         "kind": "prop",
+         "label": "Nic Claxton Over 8.5 Puntos",
+         "player": "Nic Claxton",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.844,
+         "p": 0.602,
+         "base_p": 0.521,
+         "ev": 0.11,
+         "if_out": "Matas Buzelis",
+         "mean": 12.9,
+         "mean0": 10.7
+        },
         {
          "kind": "prop",
          "label": "Buddy Hield Over 3.5 Rebotes",
@@ -230908,12 +230609,12 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.86,
-         "p": 0.592,
-         "base_p": 0.536,
-         "ev": 0.1,
+         "p": 0.594,
+         "base_p": 0.533,
+         "ev": 0.104,
          "if_out": "Matas Buzelis",
-         "mean": 5.7,
-         "mean0": 5.0
+         "mean": 5.5,
+         "mean0": 4.8
         },
         {
          "kind": "prop",
@@ -230924,12 +230625,12 @@
          "side": "over",
          "line": 7.5,
          "dec": 1.717,
-         "p": 0.624,
-         "base_p": 0.542,
-         "ev": 0.071,
+         "p": 0.64,
+         "base_p": 0.567,
+         "ev": 0.1,
          "if_out": "Matas Buzelis",
-         "mean": 10.1,
-         "mean0": 8.7
+         "mean": 11.5,
+         "mean0": 9.9
         },
         {
          "kind": "prop",
@@ -230940,50 +230641,50 @@
          "side": "over",
          "line": 15.5,
          "dec": 1.831,
-         "p": 0.571,
-         "base_p": 0.475,
-         "ev": 0.046,
+         "p": 0.598,
+         "base_p": 0.5,
+         "ev": 0.094,
          "if_out": "Matas Buzelis",
-         "mean": 17.3,
-         "mean0": 14.4
-        },
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 2.5 Triples",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.642,
-         "p": 0.633,
-         "base_p": 0.584,
-         "ev": 0.039,
-         "if_out": "Matas Buzelis",
-         "mean": 4.3,
-         "mean0": 3.8
+         "mean": 19.6,
+         "mean0": 16.5
         }
        ]
       },
       "Buddy Hield": {
        "p_play": 1.0,
-       "min": 33.1,
+       "min": 30.9,
        "picks": [
         {
          "kind": "prop",
-         "label": "Matas Buzelis Over 5.5 Rebotes",
-         "player": "Matas Buzelis",
+         "label": "Nic Claxton Over 8.5 Puntos",
+         "player": "Nic Claxton",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.844,
+         "p": 0.594,
+         "base_p": 0.521,
+         "ev": 0.095,
+         "if_out": "Buddy Hield",
+         "mean": 12.6,
+         "mean0": 10.7
+        },
+        {
+         "kind": "prop",
+         "label": "Jalen Smith Over 7.5 Rebotes",
+         "player": "Jalen Smith",
          "team": "CHI",
          "stat": "reb",
          "side": "over",
-         "line": 5.5,
-         "dec": 1.877,
-         "p": 0.602,
-         "base_p": 0.56,
-         "ev": 0.13,
+         "line": 7.5,
+         "dec": 1.717,
+         "p": 0.631,
+         "base_p": 0.567,
+         "ev": 0.083,
          "if_out": "Buddy Hield",
-         "mean": 9.7,
-         "mean0": 8.8
+         "mean": 11.2,
+         "mean0": 9.9
         },
         {
          "kind": "prop",
@@ -230994,12 +230695,228 @@
          "side": "over",
          "line": 18.5,
          "dec": 1.86,
-         "p": 0.579,
-         "base_p": 0.495,
-         "ev": 0.077,
+         "p": 0.577,
+         "base_p": 0.506,
+         "ev": 0.072,
          "if_out": "Buddy Hield",
-         "mean": 22.6,
-         "mean0": 19.7
+         "mean": 23.4,
+         "mean0": 20.8
+        },
+        {
+         "kind": "prop",
+         "label": "Jalen Smith Over 15.5 Puntos",
+         "player": "Jalen Smith",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 15.5,
+         "dec": 1.831,
+         "p": 0.581,
+         "base_p": 0.5,
+         "ev": 0.064,
+         "if_out": "Buddy Hield",
+         "mean": 19.2,
+         "mean0": 16.5
+        }
+       ]
+      },
+      "Jalen Smith": {
+       "p_play": 0.9,
+       "min": 28.8,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Buddy Hield Over 3.5 Rebotes",
+         "player": "Buddy Hield",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.86,
+         "p": 0.58,
+         "base_p": 0.533,
+         "ev": 0.078,
+         "if_out": "Jalen Smith",
+         "mean": 5.3,
+         "mean0": 4.8
+        },
+        {
+         "kind": "prop",
+         "label": "Nic Claxton Over 8.5 Puntos",
+         "player": "Nic Claxton",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.844,
+         "p": 0.581,
+         "base_p": 0.521,
+         "ev": 0.071,
+         "if_out": "Jalen Smith",
+         "mean": 12.2,
+         "mean0": 10.7
+        },
+        {
+         "kind": "prop",
+         "label": "Matas Buzelis Over 18.5 Puntos",
+         "player": "Matas Buzelis",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 18.5,
+         "dec": 1.86,
+         "p": 0.565,
+         "base_p": 0.506,
+         "ev": 0.051,
+         "if_out": "Jalen Smith",
+         "mean": 23.0,
+         "mean0": 20.8
+        }
+       ]
+      },
+      "Isaac Okoro": {
+       "p_play": 1.0,
+       "min": 28.6,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Buddy Hield Over 3.5 Rebotes",
+         "player": "Buddy Hield",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.86,
+         "p": 0.583,
+         "base_p": 0.533,
+         "ev": 0.085,
+         "if_out": "Isaac Okoro",
+         "mean": 5.4,
+         "mean0": 4.8
+        },
+        {
+         "kind": "prop",
+         "label": "Jalen Smith Over 7.5 Rebotes",
+         "player": "Jalen Smith",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 7.5,
+         "dec": 1.717,
+         "p": 0.627,
+         "base_p": 0.567,
+         "ev": 0.077,
+         "if_out": "Isaac Okoro",
+         "mean": 11.1,
+         "mean0": 9.9
+        },
+        {
+         "kind": "prop",
+         "label": "Nic Claxton Over 8.5 Puntos",
+         "player": "Nic Claxton",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.844,
+         "p": 0.57,
+         "base_p": 0.521,
+         "ev": 0.051,
+         "if_out": "Isaac Okoro",
+         "mean": 11.9,
+         "mean0": 10.7
+        }
+       ]
+      },
+      "Tre Jones": {
+       "p_play": 1.0,
+       "min": 25.4,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Nic Claxton Over 8.5 Puntos",
+         "player": "Nic Claxton",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.844,
+         "p": 0.584,
+         "base_p": 0.521,
+         "ev": 0.077,
+         "if_out": "Tre Jones",
+         "mean": 12.3,
+         "mean0": 10.7
+        },
+        {
+         "kind": "prop",
+         "label": "Buddy Hield Over 3.5 Rebotes",
+         "player": "Buddy Hield",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.86,
+         "p": 0.575,
+         "base_p": 0.533,
+         "ev": 0.069,
+         "if_out": "Tre Jones",
+         "mean": 5.3,
+         "mean0": 4.8
+        },
+        {
+         "kind": "prop",
+         "label": "Matas Buzelis Over 18.5 Puntos",
+         "player": "Matas Buzelis",
+         "team": "CHI",
+         "stat": "pts",
+         "side": "over",
+         "line": 18.5,
+         "dec": 1.86,
+         "p": 0.572,
+         "base_p": 0.506,
+         "ev": 0.064,
+         "if_out": "Tre Jones",
+         "mean": 23.3,
+         "mean0": 20.8
+        },
+        {
+         "kind": "prop",
+         "label": "Jalen Smith Over 7.5 Rebotes",
+         "player": "Jalen Smith",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 7.5,
+         "dec": 1.717,
+         "p": 0.617,
+         "base_p": 0.567,
+         "ev": 0.06,
+         "if_out": "Tre Jones",
+         "mean": 10.9,
+         "mean0": 9.9
+        }
+       ]
+      },
+      "Nic Claxton": {
+       "p_play": 1.0,
+       "min": 24.1,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Buddy Hield Over 3.5 Rebotes",
+         "player": "Buddy Hield",
+         "team": "CHI",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.86,
+         "p": 0.575,
+         "base_p": 0.533,
+         "ev": 0.069,
+         "if_out": "Nic Claxton",
+         "mean": 5.3,
+         "mean0": 4.8
         },
         {
          "kind": "prop",
@@ -231011,87 +230928,11 @@
          "line": 7.5,
          "dec": 1.717,
          "p": 0.616,
-         "base_p": 0.542,
+         "base_p": 0.567,
          "ev": 0.057,
-         "if_out": "Buddy Hield",
-         "mean": 10.0,
-         "mean0": 8.7
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 15.5 Puntos",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.57,
-         "base_p": 0.475,
-         "ev": 0.043,
-         "if_out": "Buddy Hield",
-         "mean": 17.2,
-         "mean0": 14.4
-        }
-       ]
-      },
-      "Isaac Okoro": {
-       "p_play": 1.0,
-       "min": 26.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.577,
-         "base_p": 0.536,
-         "ev": 0.072,
-         "if_out": "Isaac Okoro",
-         "mean": 5.5,
-         "mean0": 5.0
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.604,
-         "base_p": 0.542,
-         "ev": 0.037,
-         "if_out": "Isaac Okoro",
-         "mean": 9.8,
-         "mean0": 8.7
-        }
-       ]
-      },
-      "Tre Jones": {
-       "p_play": 1.0,
-       "min": 23.8,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Matas Buzelis Over 18.5 Puntos",
-         "player": "Matas Buzelis",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.86,
-         "p": 0.56,
-         "base_p": 0.495,
-         "ev": 0.042,
-         "if_out": "Tre Jones",
-         "mean": 22.0,
-         "mean0": 19.7
+         "if_out": "Nic Claxton",
+         "mean": 10.9,
+         "mean0": 9.9
         }
        ]
       }
