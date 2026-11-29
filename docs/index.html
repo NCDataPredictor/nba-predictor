@@ -2477,7 +2477,7 @@ function ceilSection(scope = "reg") {
   return `<section class="section" id="techo">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Techo alto del día</h2>
-    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest las mejores de cada día pasaron casi la mitad de las veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
+    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
     ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
     ${past.length ? `<p class="muted ceil-rec">Jornadas anteriores: pasaron <b>${w} de ${past.length}</b> líneas de techo de esta sección (${pct(w / past.length, 0)}).</p>` : ""}
   </section>`;

@@ -1062,7 +1062,7 @@ def ladder_dream(rs):
 # logit como la mezcla con la casa movió la línea principal (igual que `ladders`) y encogida con CEIL_SHRINK: en el
 # backtest del 22 al 28-nov (45 partidos) la cola alta del modelo salía inflada (decía 29% y pasaba 20%; en puntos
 # 29% → 16%), pero ordenaba bien: con la misma frecuencia en Últ.10, las que el modelo veía altas pasaban 4 veces más.
-# Las 5 mejores de cada día (prob. corregida) acertaron 14 de 30. Cuota ≈ = la de la casa estimada con su línea
+# Las 5 mejores de cada día con las reglas finales (triples +2, CEIL_SHRINK) acertaron 12 de 30 (las 8: 15 de 46). Cuota ≈ = la de la casa estimada con su línea
 # principal y el margen de una casa colombiana; cuota mínima = la que hace falta para que tenga valor.
 CEIL_STATS = ("pts", "reb", "ast", "fg3m")
 CEIL_STEP = {"pts": 4, "reb": 2, "ast": 2, "fg3m": 2}
