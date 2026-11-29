@@ -1071,6 +1071,7 @@ CEIL_P = (0.18, 0.5)   # prob. corregida de cada escalón que se muestra
 CEIL_MIN = 20          # minutos proyectados mínimos
 CEIL_RUNGS = 3         # escalones por jugador y estadística
 CEIL_TOP = 8           # "Techo alto del día" en la portada (1 por jugador, los más probables)
+CEIL_OPP_OUT = {"reb": 7.0, "ast": 5.0}  # aviso "el rival juega sin X" si X promedia esto o más en la temporada
 CEIL_TOP_STAT = 3      # como mucho 3 de la misma estadística, para que no salgan solo triples
 
 
@@ -1086,6 +1087,7 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
     pp = {p["name"]: p for p in r["summary"]["players"]}
     rot = {x["name"]: x for t in (r.get("rotation") or {}).values() for x in t}
     logs = player_logs(g["date"])
+    absent = list(g.get("out") or []) + [p["name"] for p in r["summary"]["players"] if p.get("p_play", 1) < 0.6]
     main = {}
     for b in r["bets"]:
         if b["kind"] == "prop" and not b.get("alt") and b.get("stat") in CEIL_STATS and b.get("line") is not None:
@@ -1132,7 +1134,16 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
         l10 = [h["line"][st] for h in hist if st in h["line"]][:HR_N]
         h2h = [h["line"][st] for h in hist if st in h["line"] and rival in h["pair"] and (h["team"] or team) != rival][:5]
         R = rot.get(pl, {})
-        out.append(dict(player=pl, team=team, pos=P.get("pos"), stat=st, line=b["line"], mean=round(float(x.mean()), 1),
+        oo = []  # 29-nov: el rival juega sin su reboteador / pasador (de los OUT y los muy dudosos)
+        if st in CEIL_OPP_OUT:
+            for nm in absent:
+                rows_o = [h for h in logs.get(norm(nm), {}).values() if h["cur"] and st in h["line"]]
+                tm = next((h["team"] for h in sorted(rows_o, key=lambda h: h["date"], reverse=True) if h["team"]), None)
+                if tm == rival and len(rows_o) >= 3:
+                    av = float(np.mean([h["line"][st] for h in rows_o]))
+                    if av >= CEIL_OPP_OUT[st]:
+                        oo.append([nm, round(av, 1)])
+        out.append(dict(player=pl, team=team, opp_out=oo, pos=P.get("pos"), stat=st, line=b["line"], mean=round(float(x.mean()), 1),
                         min=(mins or {}).get(pl, P["min"]), mpg=R.get("mpg"), l10=l10, h2h=h2h, dvp=(b.get("hr") or {}).get("dvp"),
                         rungs=rungs))
     out.sort(key=lambda c: -c["rungs"][0]["p"])
@@ -1220,7 +1231,7 @@ def ceil_top(rs):
     for r in rs:
         for c in r.get("ceil") or []:
             l = dict(ceil_leg(r, c, c["rungs"][0]), dec_min=c["rungs"][0]["dec_min"], l10=c["l10"], h2h=c["h2h"],
-                     dvp=c["dvp"], min=c["min"], mpg=c["mpg"], tip_et=r["game"].get("tip_et"))
+                     dvp=c["dvp"], min=c["min"], mpg=c["mpg"], opp_out=c.get("opp_out"), tip_et=r["game"].get("tip_et"))
             if "actual" in c:
                 l["actual"] = c.get("actual")
                 l["result"] = None if c.get("actual") is None else "won" if c["actual"] >= rung_k(l) else "lost"

@@ -2449,7 +2449,9 @@ function ceilWhy(c, k, g, note) {
   const H = c.h2h || [];
   if (H.length) { const n = H.filter(v => v >= k).length; out.push(`Vs ${esc(rival)}: ${n} de ${H.length} con ${k}+ · ${H.join(" · ")}`); }
   if (c.dvp && c.dvp.rank) out.push(`${esc(rival)} es ${c.dvp.rank}.º de ${c.dvp.n} en ${lbl} que concede a los ${esc(c.dvp.pos)} (${c.dvp.value} por partido; liga ${c.dvp.lg})${c.dvp.rank >= 21 ? " · <b>de los que más conceden</b>" : c.dvp.rank <= 10 ? " · ojo, de los que menos conceden" : ""}`);
+  if ((c.opp_out || []).length) out.push(`<b>${esc(rival)} juega sin ${c.opp_out.map(([n, v]) => `${esc(n)} (${v} ${lbl} por partido)`).join(" ni ")}</b>`);
   if (c.mpg && c.min - c.mpg >= 2) out.push(`Más minutos de lo normal: <b>${c.min.toFixed(0)}</b> proyectados (promedia ${c.mpg.toFixed(0)})`);
+  else if (c.mpg && c.mpg - c.min >= 2) out.push(`El modelo le da <b>menos minutos que su promedio</b> (${c.min.toFixed(0)} vs ${c.mpg.toFixed(0)}): si juega lo de siempre, el techo es más alcanzable`);
   if (note) out.push(`Contexto: ${esc(note)}`);
   return out;
 }
