@@ -8,14 +8,14 @@
   "neutral": false,
   "notes": [
    "CLE: Mobley sin nota del día (ESPN Out con regreso 29-nov, CBS fuera hasta al menos el 29-nov) → gtd 0.3",
-   "MIA: sin lesionados"
+   "MIA: sin lesionados",
+   "14:50 ET: Mobley OUT confirmado (Yahoo/Sportswire, ruled out vs MIA)"
   ],
   "out": [
-   "Nae'Qwan Tomlin"
+   "Nae'Qwan Tomlin",
+   "Evan Mobley"
   ],
-  "gtd": {
-   "Evan Mobley": 0.3
-  },
+  "gtd": {},
   "reserves": {
    "MIA": [
     {
@@ -71,7 +71,7 @@
    },
    "context": {
     "b2b": false,
-    "roster_note": "Evan Mobley (16.9 ppg) probablemente OUT (ESPN Out, regreso estimado 29-nov)"
+    "roster_note": "Evan Mobley (16.9 ppg) OUT confirmado"
    }
   },
   "MIA": {
@@ -107,7 +107,7 @@
    "name": "James Harden",
    "pos": "PG",
    "starter": true,
-   "min": 25.2,
+   "min": 27.9,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -149,7 +149,7 @@
    "name": "Donovan Mitchell",
    "pos": "SG",
    "starter": true,
-   "min": 24.9,
+   "min": 27.5,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -184,56 +184,14 @@
     "ftm": 5.31,
     "fta": 6.14
    },
-   "slot": "SG"
-  },
-  {
-   "team": "CLE",
-   "name": "Evan Mobley",
-   "pos": "PF",
-   "starter": true,
-   "min": 23.3,
-   "g_cur": 12,
-   "p_play": 0.3,
-   "cur": {
-    "min": 32.0,
-    "pts": 16.9,
-    "reb": 7.3,
-    "ast": 3.6,
-    "fg3m": 1.9,
-    "fgm": 6.3,
-    "fga": 11.4,
-    "fg3a": 4.0,
-    "stl": 0.6,
-    "blk": 1.1,
-    "tov": 1.5,
-    "pf": 1.8,
-    "ftm": 2.3,
-    "fta": 3.8
-   },
-   "prior": {
-    "min": 32.0,
-    "pts": 18.15,
-    "reb": 9.02,
-    "ast": 3.6,
-    "fg3m": 0.95,
-    "fgm": 7.22,
-    "fga": 13.22,
-    "fg3a": 3.22,
-    "stl": 0.74,
-    "blk": 1.74,
-    "tov": 1.88,
-    "pf": 2.45,
-    "ftm": 2.77,
-    "fta": 4.57
-   },
-   "slot": "PF"
+   "slot": "SF"
   },
   {
    "team": "CLE",
    "name": "Peyton Watson",
    "pos": "SF",
    "starter": true,
-   "min": 20.8,
+   "min": 23.1,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -268,14 +226,14 @@
     "ftm": 2.56,
     "fta": 3.5
    },
-   "slot": "SF"
+   "slot": "PF"
   },
   {
    "team": "CLE",
    "name": "Jarrett Allen",
    "pos": "C",
    "starter": true,
-   "min": 20.5,
+   "min": 22.7,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -317,7 +275,7 @@
    "name": "Sam Merrill",
    "pos": "SG",
    "starter": false,
-   "min": 17.8,
+   "min": 19.7,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -358,7 +316,7 @@
    "name": "Jaylon Tyson",
    "pos": "SF",
    "starter": false,
-   "min": 16.9,
+   "min": 18.7,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -399,7 +357,7 @@
    "name": "Meleek Thomas",
    "pos": "SG",
    "starter": false,
-   "min": 16.8,
+   "min": 18.6,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -439,8 +397,8 @@
    "team": "CLE",
    "name": "Tyrese Proctor",
    "pos": "PG",
-   "starter": false,
-   "min": 14.7,
+   "starter": true,
+   "min": 16.3,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -474,14 +432,15 @@
     "pf": 1.18,
     "ftm": 0.8,
     "fta": 0.9
-   }
+   },
+   "slot": "SG"
   },
   {
    "team": "CLE",
    "name": "Mario Hezonja",
    "pos": "PF",
    "starter": false,
-   "min": 13.6,
+   "min": 15.1,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -522,7 +481,7 @@
    "name": "Thomas Bryant",
    "pos": "C",
    "starter": false,
-   "min": 10.6,
+   "min": 11.7,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -563,7 +522,7 @@
    "name": "Riley Minix",
    "pos": "SF",
    "starter": false,
-   "min": 10.1,
+   "min": 11.1,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -604,7 +563,7 @@
    "name": "Norchad Omier",
    "pos": "PF",
    "starter": false,
-   "min": 9.0,
+   "min": 9.9,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -645,7 +604,7 @@
    "name": "Craig Porter Jr.",
    "pos": "PG",
    "starter": false,
-   "min": 8.6,
+   "min": 9.5,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -686,7 +645,7 @@
    "name": "Tristan Enaruna",
    "pos": "SF",
    "starter": false,
-   "min": 7.3,
+   "min": 8.1,
    "g_cur": 3,
    "p_play": 1.0,
    "cur": {
