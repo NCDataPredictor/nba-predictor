@@ -1074,7 +1074,7 @@ CEIL_TOP = 8           # "Techo alto del día" en la portada (1 por jugador, los
 CEIL_TOP_STAT = 3      # como mucho 3 de la misma estadística, para que no salgan solo triples
 
 
-def ceilings(r, smp):
+def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
     """Escalones de techo alto de un partido (ver arriba), por jugador y estadística, con los motivos."""
     import math
     from evaluate import norm
@@ -1114,15 +1114,15 @@ def ceilings(r, smp):
                 continue
             q = sg(lg(raw) + sb)
             p = q * CEIL_SHRINK[st]
-            if p > CEIL_P[1]:
+            if p > p_rng[1]:
                 continue
-            if p < CEIL_P[0]:
+            if p < p_rng[0]:
                 break
             qm = sg(lg(raw) + sm) * CEIL_SHRINK[st]
             dec = 1 / min(qm * CO_OVERROUND, 0.995)
             rungs.append(dict(k=k, p=round(p, 3), p_model=round(q, 3), dec=round(dec, 2), dec_min=round((1 + VALUE_EV) / p, 2),
                               ev=round(p * dec - 1, 3)))
-            if len(rungs) >= CEIL_RUNGS:
+            if len(rungs) >= n_rungs:
                 break
         if not rungs:
             continue
@@ -1133,16 +1133,75 @@ def ceilings(r, smp):
         h2h = [h["line"][st] for h in hist if st in h["line"] and rival in h["pair"] and (h["team"] or team) != rival][:5]
         R = rot.get(pl, {})
         out.append(dict(player=pl, team=team, pos=P.get("pos"), stat=st, line=b["line"], mean=round(float(x.mean()), 1),
-                        min=P["min"], mpg=R.get("mpg"), l10=l10, h2h=h2h, dvp=(b.get("hr") or {}).get("dvp"),
+                        min=(mins or {}).get(pl, P["min"]), mpg=R.get("mpg"), l10=l10, h2h=h2h, dvp=(b.get("hr") or {}).get("dvp"),
                         rungs=rungs))
     out.sort(key=lambda c: -c["rungs"][0]["p"])
+    return out
+
+
+# Techo "si el dudoso no juega" (pedido de Nicolas, 29-nov, tras revisar sus Bet Builders ganadores del 25-nov: Embiid
+# y Kalkbrenner venían en duda, no jugaron y Bam, LeBron, Diabaté y Giddey se fueron por encima): para cada jugador en
+# duda con minutos importantes se repite la simulación sin él (misma semilla y n, como en "Si no juega…") y se sacan las
+# líneas de techo de los demás, de su equipo y del rival, que suben respecto a la simulación publicada. No cambia picks.
+CEIL_OUT_MIN = 15      # minutos proyectados mínimos del dudoso
+CEIL_OUT_P = 0.85      # "dudoso" = prob. de jugar menor que esto (en duda / cuestionable)
+CEIL_OUT_GAIN = 0.04   # subida mínima de la prob. corregida del escalón frente a la publicada
+CEIL_OUT_N = 6         # líneas por dudoso
+CEIL_OUT_ON = False    # 29-nov: apagado (hoy solo movía 1 línea); falta la parte web. Ver nba-techo-alto en memoria
+
+
+def ceil_out(cfg, r):
+    import copy
+    from model import simulate
+    g = r["game"]
+    S = {p["name"]: p for p in r["summary"]["players"]}
+    smp0 = read_sample(r["id"])
+    if not smp0:
+        return []
+    base = {(c["player"], c["stat"], x["k"]): x["p"] for c in ceilings(r, smp0, (0.0, 1.0), 99) for x in c["rungs"]}
+    out = []
+    for p in cfg["players"]:
+        sp = S.get(p["name"])
+        if not sp or p.get("p_play", 1.0) >= CEIL_OUT_P or p.get("p_play", 1.0) <= 0 or sp["min"] < CEIL_OUT_MIN:
+            continue
+        c = copy.deepcopy(cfg)
+        for q in c["players"]:
+            if q["name"] == p["name"]:
+                q["p_play"] = 0.0
+        t = p["team"]
+        bench = [x["pts"]["mean"] / x["min"] for x in r["summary"]["players"] if x["team"] == t and x["min"] > 0
+                 and not next((q for q in cfg["players"] if q["name"] == x["name"]), {}).get("starter")]
+        repl = float(np.median(bench)) if bench else 0.35
+        lost = 0.3 * max(sp["pts"]["mean"] - repl * sp["min"], 0)  # = without.LOST_SHARE
+        c["teams"][t]["adj"]["o"] = c["teams"][t]["adj"].get("o", 0) - lost * 100 / r["summary"]["pace"]
+        sw = simulate(c, r["sims"], 7)
+        smp = {}
+        for nm, d in sw["players"].items():
+            smp[f"{nm}|on"] = np.asarray(d["draws"]["min"]) > 0
+            for st in CEIL_STATS:
+                if st in d["draws"]:
+                    smp[f"{nm}|{st}"] = np.asarray(d["draws"][st], float)
+        mins = {nm: round(float(np.asarray(d["draws"]["min"])[np.asarray(d["draws"]["min"]) > 0].mean()), 1)
+                for nm, d in sw["players"].items() if (np.asarray(d["draws"]["min"]) > 0).any()}
+        rows = []
+        for cc in ceilings(r, smp, mins=mins):
+            if cc["player"] == p["name"]:
+                continue
+            up = [dict(x, base=base.get((cc["player"], cc["stat"], x["k"]), 0.0)) for x in cc["rungs"]]
+            up = [x for x in up if x["p"] - x["base"] >= CEIL_OUT_GAIN]
+            if up:
+                rows.append(dict(cc, rungs=up, min_base=S.get(cc["player"], {}).get("min")))
+        rows.sort(key=lambda c: -(c["rungs"][0]["p"] - c["rungs"][0]["base"]))
+        if rows:
+            out.append(dict(name=p["name"], team=t, pos=p.get("pos"), p_play=p.get("p_play"), min=sp["min"],
+                            rows=rows[:CEIL_OUT_N]))
     return out
 
 
 def ceil_settle(r, res):
     """Lo que hizo cada jugador del techo alto de un partido ya jugado."""
     from evaluate import actual_line
-    for c in r.get("ceil") or []:
+    for c in (r.get("ceil") or []) + [x for o in r.get("ceil_out") or [] for x in o["rows"]]:
         al = actual_line(res["players"], c["player"])
         c["actual"] = al.get(c["stat"]) if al and al["min"] > 0 else None
 
@@ -2022,6 +2081,8 @@ def main():
             ceil_settle(r, res)
         elif os.path.exists(sample_path(gid)):
             r["ceil"] = ceilings(r, read_sample(gid))  # techo alto (29-nov): solo lee la muestra
+            if CEIL_OUT_ON and ("--ceil-only" in argv or not any(f in argv for f in ("--hr-only", "--ladder-only"))):
+                r["ceil_out"] = ceil_out(load_game(p, r["used_db"]), r)  # techo si el dudoso no juega
         add_means(r)
         flags = player_flags(date, p)
         apply_flags(r, flags)
