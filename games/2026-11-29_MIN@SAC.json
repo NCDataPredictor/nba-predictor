@@ -8,7 +8,7 @@
   "neutral": false,
   "notes": [
    "MIN: Gobert (pie) cuestionable",
-   "SAC: LaVine (rodilla) cuestionable"
+   "SAC: LaVine (rodilla) OUT (RotoWire 29-nov)"
   ],
   "out": [
    "LaMelo Ball",
@@ -16,11 +16,11 @@
    "Jaylen Clark",
    "Anthony Edwards",
    "Maxime Raynaud",
-   "Ben Simmons"
+   "Ben Simmons",
+   "Zach LaVine"
   ],
   "gtd": {
-   "Rudy Gobert": 0.5,
-   "Zach LaVine": 0.5
+   "Rudy Gobert": 0.5
   },
   "reserves": {
    "MIN": [
@@ -144,7 +144,7 @@
    "name": "Darius Acuff Jr.",
    "pos": "PG",
    "starter": true,
-   "min": 30.2,
+   "min": 34.0,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -186,7 +186,7 @@
    "name": "De'Andre Hunter",
    "pos": "SF",
    "starter": true,
-   "min": 28.2,
+   "min": 31.8,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -221,14 +221,14 @@
     "ftm": 2.76,
     "fta": 3.18
    },
-   "slot": "SF"
+   "slot": "SG"
   },
   {
    "team": "SAC",
    "name": "Domantas Sabonis",
    "pos": "C",
    "starter": true,
-   "min": 27.6,
+   "min": 31.2,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -267,52 +267,10 @@
   },
   {
    "team": "SAC",
-   "name": "Zach LaVine",
-   "pos": "SG",
-   "starter": true,
-   "min": 27.2,
-   "g_cur": 16,
-   "p_play": 0.5,
-   "cur": {
-    "min": 33.0,
-    "pts": 20.3,
-    "reb": 3.8,
-    "ast": 2.6,
-    "fg3m": 2.6,
-    "fgm": 7.0,
-    "fga": 14.1,
-    "fg3a": 6.7,
-    "stl": 1.0,
-    "blk": 0.5,
-    "tov": 2.6,
-    "pf": 1.9,
-    "ftm": 3.7,
-    "fta": 4.4
-   },
-   "prior": {
-    "min": 31.4,
-    "pts": 19.18,
-    "reb": 2.77,
-    "ast": 2.28,
-    "fg3m": 2.54,
-    "fgm": 6.72,
-    "fga": 14.03,
-    "fg3a": 6.51,
-    "stl": 0.72,
-    "blk": 0.26,
-    "tov": 1.9,
-    "pf": 2.08,
-    "ftm": 3.21,
-    "fta": 3.64
-   },
-   "slot": "SG"
-  },
-  {
-   "team": "SAC",
    "name": "Keegan Murray",
    "pos": "PF",
    "starter": true,
-   "min": 26.5,
+   "min": 29.8,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -347,14 +305,14 @@
     "ftm": 1.65,
     "fta": 2.13
    },
-   "slot": "PF"
+   "slot": "SF"
   },
   {
    "team": "SAC",
    "name": "Precious Achiuwa",
    "pos": "C",
-   "starter": false,
-   "min": 19.0,
+   "starter": true,
+   "min": 21.5,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -388,14 +346,15 @@
     "pf": 1.68,
     "ftm": 1.05,
     "fta": 1.9
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "SAC",
    "name": "Leaky Black",
    "pos": "SF",
    "starter": false,
-   "min": 14.5,
+   "min": 16.4,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -436,7 +395,7 @@
    "name": "Emanuel Sharp",
    "pos": "SG",
    "starter": false,
-   "min": 13.9,
+   "min": 15.7,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -477,7 +436,7 @@
    "name": "Malik Monk",
    "pos": "SG",
    "starter": false,
-   "min": 13.3,
+   "min": 15.0,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -518,7 +477,7 @@
    "name": "Jonathan Mogbo",
    "pos": "PF",
    "starter": false,
-   "min": 11.9,
+   "min": 13.4,
    "g_cur": 5,
    "p_play": 1.0,
    "cur": {
@@ -559,7 +518,7 @@
    "name": "Dylan Cardwell",
    "pos": "C",
    "starter": false,
-   "min": 11.6,
+   "min": 13.1,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -600,7 +559,7 @@
    "name": "Daeqwon Plowden",
    "pos": "SG",
    "starter": false,
-   "min": 8.2,
+   "min": 9.2,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
@@ -641,7 +600,7 @@
    "name": "Alex Karaban",
    "pos": "SF",
    "starter": false,
-   "min": 7.9,
+   "min": 8.9,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -1169,19 +1128,6 @@
     2.5,
     -105,
     -112
-   ]
-  },
-  "Zach LaVine": {
-   "fg3m": [
-    1.5,
-    -190,
-    -185,
-    2.5
-   ],
-   "pts": [
-    16.5,
-    -102,
-    -113
    ]
   }
  },
