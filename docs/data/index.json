@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T01:02+00:00",
+ "generated": "2026-11-29T08:13+00:00",
  "value_ev": 0.03,
  "min_p": 0.5,
  "model": "1.7.1",
  "mkt_w": 0.25,
  "max_daily": 15,
- "last_stage": "pregame",
+ "last_stage": "results",
  "updates": {
   "2026-11-14": {
    "morning": "2026-11-14T16:36+00:00",
@@ -73,7 +73,8 @@
   },
   "2026-11-28": {
    "morning": "2026-11-28T16:26+00:00",
-   "pregame": "2026-11-29T01:02+00:00"
+   "pregame": "2026-11-29T01:02+00:00",
+   "results": "2026-11-29T08:13+00:00"
   }
  },
  "history": [
@@ -572,6 +573,22 @@
    "sgp_lost": 3,
    "cross_won": 1,
    "cross_lost": 0
+  },
+  {
+   "date": "2026-11-28",
+   "model": "1.7.1",
+   "games": 5,
+   "winners_ok": 3,
+   "clv_beat": 0,
+   "clv_same": 6,
+   "clv_lost": 0,
+   "picks_won": 3,
+   "picks_lost": 3,
+   "units": -0.24,
+   "sgp_won": 0,
+   "sgp_lost": 2,
+   "cross_won": 0,
+   "cross_lost": 1
   }
  ],
  "versions": [
@@ -719,20 +736,20 @@
    "model": "1.7.1",
    "desc": "minutos según qué compañeros clave juegan hoy (cambio de rol por bajas)",
    "first": "2026-11-27",
-   "last": "2026-11-27",
-   "days": 1,
-   "games": 11,
-   "winners_ok": 6,
-   "picks_won": 5,
-   "picks_lost": 5,
-   "units": -0.56,
-   "roi": -0.056,
+   "last": "2026-11-28",
+   "days": 2,
+   "games": 16,
+   "winners_ok": 9,
+   "picks_won": 8,
+   "picks_lost": 8,
+   "units": -0.8,
+   "roi": -0.05,
    "sgp_won": 1,
-   "sgp_lost": 3,
+   "sgp_lost": 5,
    "cross_won": 1,
-   "cross_lost": 0,
+   "cross_lost": 1,
    "clv_beat": 2,
-   "clv_same": 8,
+   "clv_same": 14,
    "clv_lost": 0
   }
  ],
@@ -2349,7 +2366,9 @@
       "dec": 1.659,
       "ev": 0.077,
       "gid": "2026-11-28-BKN-at-CHA",
-      "game": "BKN @ CHA"
+      "game": "BKN @ CHA",
+      "result": "lost",
+      "actual": 5
      },
      {
       "kind": "prop",
@@ -2363,7 +2382,9 @@
       "dec": 1.877,
       "ev": 0.05,
       "gid": "2026-11-28-IND-at-CHI",
-      "game": "IND @ CHI"
+      "game": "IND @ CHI",
+      "result": "won",
+      "actual": 7
      }
     ],
     "n": 2,
@@ -2374,7 +2395,7 @@
     "fair": 2.75,
     "ev": 0.132,
     "type": "cross",
-    "result": null
+    "result": "lost"
    }
   ]
  },
@@ -14360,7 +14381,9 @@
        "key": "Day'Ron Sharpe|reb|under|7.5"
       }
      ],
-     "key": "Brandon Miller|reb|under|4.5"
+     "key": "Brandon Miller|reb|under|4.5",
+     "result": "won",
+     "actual": 1
     },
     {
      "kind": "prop",
@@ -14447,7 +14470,9 @@
        "key": "Buddy Hield|reb|over|3.5"
       }
      ],
-     "key": "Michael Porter Jr.|fg3m|over|2.5"
+     "key": "Michael Porter Jr.|fg3m|over|2.5",
+     "result": "won",
+     "actual": 4
     },
     {
      "kind": "prop",
@@ -14533,7 +14558,9 @@
        "key": "Buddy Hield|reb|over|3.5"
       }
      ],
-     "key": "Matas Buzelis|reb|over|5.5"
+     "key": "Matas Buzelis|reb|over|5.5",
+     "result": "won",
+     "actual": 7
     },
     {
      "kind": "prop",
@@ -14619,7 +14646,9 @@
        "key": "Buddy Hield|reb|over|3.5"
       }
      ],
-     "key": "Shai Gilgeous-Alexander|ast|over|5.5"
+     "key": "Shai Gilgeous-Alexander|ast|over|5.5",
+     "result": "won",
+     "actual": 8
     },
     {
      "kind": "prop",
@@ -14781,7 +14810,9 @@
        "key": "Tre Jones|ast|under|4.5"
       }
      ],
-     "key": "Desmond Bane|reb|under|3.5"
+     "key": "Desmond Bane|reb|under|3.5",
+     "result": "won",
+     "actual": 3
     },
     {
      "kind": "prop",
@@ -14943,7 +14974,9 @@
        "key": "Tre Jones|ast|under|4.5"
       }
      ],
-     "key": "Jalen Suggs|fg3m|under|1.5"
+     "key": "Jalen Suggs|fg3m|under|1.5",
+     "result": "lost",
+     "actual": 2
     }
    ],
    "n": 6,
@@ -14960,8 +14993,8 @@
     "leg_p": 0.52,
     "step": 1
    },
-   "result": null,
-   "units": null
+   "result": "lost",
+   "units": -1.0
   }
  },
  "dream_ladder": {
@@ -218731,7 +218764,8 @@
      "open": [
       3.5,
       1.996
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -218777,7 +218811,8 @@
      "open": [
       7.5,
       1.62
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -218822,7 +218857,8 @@
      "open": [
       1.5,
       1.956
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "value_bets": [
@@ -218869,7 +218905,8 @@
      "open": [
       3.5,
       1.996
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -218914,7 +218951,8 @@
      "open": [
       1.5,
       1.956
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "parlays": [],
@@ -218943,7 +218981,8 @@
        4
       ]
      },
-     "mean": 3.8
+     "mean": 3.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -218969,7 +219008,8 @@
        4
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -218995,7 +219035,8 @@
        4
       ]
      },
-     "mean": 4.2
+     "mean": 4.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219021,7 +219062,8 @@
        4
       ]
      },
-     "mean": 4.6
+     "mean": 4.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219047,7 +219089,8 @@
        6
       ]
      },
-     "mean": 5.6
+     "mean": 5.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219073,7 +219116,8 @@
        4
       ]
      },
-     "mean": 3.5
+     "mean": 3.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219099,7 +219143,8 @@
        4
       ]
      },
-     "mean": 5.2
+     "mean": 5.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219125,7 +219170,8 @@
        3
       ]
      },
-     "mean": 7.3
+     "mean": 7.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219151,7 +219197,8 @@
        6
       ]
      },
-     "mean": 11.7
+     "mean": 11.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219177,7 +219224,8 @@
        3
       ]
      },
-     "mean": 3.6
+     "mean": 3.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219203,7 +219251,8 @@
        3
       ]
      },
-     "mean": 8.8
+     "mean": 8.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219229,7 +219278,8 @@
        4
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219255,7 +219305,8 @@
        4
       ]
      },
-     "mean": 11.3
+     "mean": 11.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219280,7 +219331,8 @@
        0,
        2
       ]
-     }
+     },
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -219305,7 +219357,8 @@
        0,
        3
       ]
-     }
+     },
+     "result": "lost"
     }
    ],
    "err_bets": [
@@ -219361,7 +219414,8 @@
       0.5,
       1.725
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -219415,7 +219469,8 @@
       0.5,
       1.712
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     }
    ],
    "all_bets": [
@@ -219461,7 +219516,8 @@
      "open": [
       3.5,
       1.996
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219506,7 +219562,8 @@
      "open": [
       7.5,
       1.62
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219550,7 +219607,8 @@
      "open": [
       1.5,
       1.956
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "total",
@@ -219581,7 +219639,8 @@
      "open": [
       220.5,
       1.952
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219625,7 +219684,8 @@
      "open": [
       3.5,
       2.085
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219669,7 +219729,8 @@
      "open": [
       2.5,
       2.093
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219713,7 +219774,8 @@
      "open": [
       3.5,
       1.784
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219757,7 +219819,8 @@
      "open": [
       0.5,
       1.417
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219801,7 +219864,8 @@
      "open": [
       4.5,
       1.92
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -219846,6 +219910,7 @@
       1.5,
       1.414
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -219880,7 +219945,8 @@
      "open": [
       null,
       2.4
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219924,7 +219990,8 @@
      "open": [
       4.5,
       1.766
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -219968,7 +220035,8 @@
      "open": [
       3.5,
       1.783
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220012,7 +220080,8 @@
      "open": [
       7.5,
       1.695
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220056,7 +220125,8 @@
      "open": [
       1.5,
       1.643
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220101,6 +220171,7 @@
       3.5,
       1.987
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -220135,7 +220206,8 @@
      "open": [
       3.5,
       1.917
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -220189,7 +220261,8 @@
       0.5,
       1.725
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -220233,7 +220306,8 @@
      "open": [
       10.5,
       1.709
-     ]
+     ],
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -220278,6 +220352,7 @@
       7.5,
       1.682
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -220325,7 +220400,8 @@
      "open": [
       4.5,
       1.761
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -220369,7 +220445,8 @@
      "open": [
       1.5,
       1.606
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220423,7 +220500,8 @@
       0.5,
       1.712
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220467,7 +220545,8 @@
      "open": [
       0.5,
       1.526
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "ml",
@@ -220498,7 +220577,8 @@
      "open": [
       null,
       1.599
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220542,7 +220622,8 @@
      "open": [
       4.5,
       1.628
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220586,7 +220667,8 @@
      "open": [
       3.5,
       1.856
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "spread",
@@ -220617,7 +220699,8 @@
      "open": [
       -3.5,
       1.901
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220661,7 +220744,8 @@
      "open": [
       1.5,
       1.871
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -220705,7 +220789,8 @@
      "open": [
       6.5,
       1.937
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220749,7 +220834,8 @@
      "open": [
       1.5,
       1.407
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220793,7 +220879,8 @@
      "open": [
       2.5,
       1.987
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220837,7 +220924,8 @@
      "open": [
       8.5,
       1.994
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -220881,7 +220969,8 @@
      "open": [
       2.5,
       1.462
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -220925,7 +221014,8 @@
      "open": [
       6.5,
       1.61
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -220969,7 +221059,8 @@
      "open": [
       8.5,
       1.728
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221013,7 +221104,8 @@
      "open": [
       2.5,
       1.734
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221057,7 +221149,8 @@
      "open": [
       6.5,
       1.774
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221101,7 +221194,8 @@
      "open": [
       1.5,
       1.833
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221145,7 +221239,8 @@
      "open": [
       1.5,
       2.71
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221189,7 +221284,8 @@
      "open": [
       3.5,
       1.848
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -221220,7 +221316,8 @@
      "open": [
       220.5,
       1.87
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221264,7 +221361,8 @@
      "open": [
       4.5,
       2.148
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221308,7 +221406,8 @@
      "open": [
       0.5,
       2.016
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221352,7 +221451,8 @@
      "open": [
       0.5,
       2.354
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221396,7 +221496,8 @@
      "open": [
       4.5,
       1.953
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221440,7 +221541,8 @@
      "open": [
       10.5,
       2.021
-     ]
+     ],
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -221485,6 +221587,7 @@
       7.5,
       2.06
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -221532,7 +221635,8 @@
      "open": [
       1.5,
       2.186
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221576,7 +221680,8 @@
      "open": [
       0.5,
       1.998
-     ]
+     ],
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -221621,6 +221726,7 @@
       3.5,
       1.734
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -221668,7 +221774,8 @@
      "open": [
       6.5,
       1.643
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221712,7 +221819,8 @@
      "open": [
       2.5,
       1.661
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221756,7 +221864,8 @@
      "open": [
       4.5,
       1.946
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -221800,7 +221909,8 @@
      "open": [
       4.5,
       1.788
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221844,7 +221954,8 @@
      "open": [
       3.5,
       1.926
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221888,7 +221999,8 @@
      "open": [
       5.5,
       1.598
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221932,7 +222044,8 @@
      "open": [
       3.5,
       1.666
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -221976,7 +222089,8 @@
      "open": [
       3.5,
       1.925
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -222020,7 +222134,8 @@
      "open": [
       1.5,
       1.758
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -222065,6 +222180,7 @@
       1.5,
       2.682
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 15 partidos esta temporada"
@@ -222112,7 +222228,8 @@
      "open": [
       3.5,
       1.727
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -222156,7 +222273,8 @@
      "open": [
       0.5,
       2.67
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -222200,764 +222318,24 @@
      "open": [
       8.5,
       1.725
-     ]
+     ],
+     "result": "won"
     }
    ],
-   "wo": {
-    "ORL": {
-     "model": {
-      "Franz Wagner": [
-       [
-        "Desmond Bane",
-        4.5,
-        4.7
-       ],
-       [
-        "Tristan da Silva",
-        3.9,
-        5.3
-       ],
-       [
-        "Jalen Suggs",
-        3.5,
-        4.8
-       ]
-      ],
-      "Desmond Bane": [
-       [
-        "Franz Wagner",
-        3.7,
-        3.5
-       ],
-       [
-        "Tristan da Silva",
-        2.9,
-        4.8
-       ],
-       [
-        "Jalen Suggs",
-        2.6,
-        4.3
-       ]
-      ],
-      "Tristan da Silva": [
-       [
-        "Franz Wagner",
-        2.8,
-        3.2
-       ],
-       [
-        "Desmond Bane",
-        2.7,
-        3.9
-       ],
-       [
-        "Jalen Suggs",
-        2.0,
-        3.8
-       ]
-      ],
-      "Wendell Carter Jr.": [
-       [
-        "Desmond Bane",
-        2.1,
-        4.0
-       ],
-       [
-        "Franz Wagner",
-        2.0,
-        3.2
-       ],
-       [
-        "Tristan da Silva",
-        1.8,
-        4.4
-       ]
-      ],
-      "Jalen Suggs": [
-       [
-        "Franz Wagner",
-        2.3,
-        2.9
-       ],
-       [
-        "Desmond Bane",
-        2.2,
-        3.5
-       ],
-       [
-        "Tristan da Silva",
-        1.9,
-        3.8
-       ]
-      ]
-     },
-     "real": {
-      "Colin Castleton": [
-       [
-        "Franz Wagner",
-        2.8,
-        11,
-        3
-       ],
-       [
-        "Desmond Bane",
-        2.4,
-        10,
-        3
-       ],
-       [
-        "Nikola Vučević",
-        2.2,
-        8,
-        3
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Franz Wagner": {
-       "p_play": 1.0,
-       "min": 36.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Desmond Bane Over 3.5 Asistencias",
-         "player": "Desmond Bane",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 3.5,
-         "dec": 2.085,
-         "p": 0.542,
-         "base_p": 0.481,
-         "ev": 0.13,
-         "if_out": "Franz Wagner",
-         "mean": 5.0,
-         "mean0": 4.4
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Suggs Over 4.5 Asistencias",
-         "player": "Jalen Suggs",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.92,
-         "p": 0.587,
-         "base_p": 0.514,
-         "ev": 0.127,
-         "if_out": "Franz Wagner",
-         "mean": 6.8,
-         "mean0": 5.7
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 3.5 Rebotes",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.783,
-         "p": 0.614,
-         "base_p": 0.549,
-         "ev": 0.095,
-         "if_out": "Franz Wagner",
-         "mean": 5.6,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 2.5 Triples",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.987,
-         "p": 0.536,
-         "base_p": 0.469,
-         "ev": 0.066,
-         "if_out": "Franz Wagner",
-         "mean": 3.2,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Desmond Bane": {
-       "p_play": 1.0,
-       "min": 33.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jalen Suggs Over 4.5 Asistencias",
-         "player": "Jalen Suggs",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.92,
-         "p": 0.585,
-         "base_p": 0.514,
-         "ev": 0.122,
-         "if_out": "Desmond Bane",
-         "mean": 6.7,
-         "mean0": 5.7
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 3.5 Rebotes",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.783,
-         "p": 0.611,
-         "base_p": 0.549,
-         "ev": 0.09,
-         "if_out": "Desmond Bane",
-         "mean": 5.5,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 2.5 Triples",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.987,
-         "p": 0.53,
-         "base_p": 0.469,
-         "ev": 0.053,
-         "if_out": "Desmond Bane",
-         "mean": 3.2,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Tristan da Silva": {
-       "p_play": 1.0,
-       "min": 32.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Desmond Bane Over 3.5 Asistencias",
-         "player": "Desmond Bane",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 3.5,
-         "dec": 2.085,
-         "p": 0.534,
-         "base_p": 0.481,
-         "ev": 0.112,
-         "if_out": "Tristan da Silva",
-         "mean": 4.9,
-         "mean0": 4.4
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Suggs Over 4.5 Asistencias",
-         "player": "Jalen Suggs",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.92,
-         "p": 0.576,
-         "base_p": 0.514,
-         "ev": 0.106,
-         "if_out": "Tristan da Silva",
-         "mean": 6.6,
-         "mean0": 5.7
-        }
-       ]
-      },
-      "Wendell Carter Jr.": {
-       "p_play": 1.0,
-       "min": 30.7,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Desmond Bane Over 3.5 Asistencias",
-         "player": "Desmond Bane",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 3.5,
-         "dec": 2.085,
-         "p": 0.535,
-         "base_p": 0.481,
-         "ev": 0.115,
-         "if_out": "Wendell Carter Jr.",
-         "mean": 4.9,
-         "mean0": 4.4
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Suggs Over 4.5 Asistencias",
-         "player": "Jalen Suggs",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.92,
-         "p": 0.578,
-         "base_p": 0.514,
-         "ev": 0.109,
-         "if_out": "Wendell Carter Jr.",
-         "mean": 6.6,
-         "mean0": 5.7
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 3.5 Rebotes",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.783,
-         "p": 0.605,
-         "base_p": 0.549,
-         "ev": 0.079,
-         "if_out": "Wendell Carter Jr.",
-         "mean": 5.5,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 2.5 Triples",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.987,
-         "p": 0.524,
-         "base_p": 0.469,
-         "ev": 0.042,
-         "if_out": "Wendell Carter Jr.",
-         "mean": 3.2,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Jalen Suggs": {
-       "p_play": 1.0,
-       "min": 26.7,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Desmond Bane Over 3.5 Asistencias",
-         "player": "Desmond Bane",
-         "team": "ORL",
-         "stat": "ast",
-         "side": "over",
-         "line": 3.5,
-         "dec": 2.085,
-         "p": 0.53,
-         "base_p": 0.481,
-         "ev": 0.106,
-         "if_out": "Jalen Suggs",
-         "mean": 4.9,
-         "mean0": 4.4
-        },
-        {
-         "kind": "prop",
-         "label": "Tristan da Silva Over 3.5 Rebotes",
-         "player": "Tristan da Silva",
-         "team": "ORL",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.783,
-         "p": 0.596,
-         "base_p": 0.549,
-         "ev": 0.063,
-         "if_out": "Jalen Suggs",
-         "mean": 5.4,
-         "mean0": 4.8
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "ORL": 116,
+     "WAS": 91
     },
-    "WAS": {
-     "model": {
-      "AJ Dybantsa": [
-       [
-        "Anthony Davis",
-        3.3,
-        4.3
-       ],
-       [
-        "Kyshawn George",
-        2.7,
-        4.3
-       ],
-       [
-        "Trae Young",
-        2.3,
-        4.6
-       ]
-      ],
-      "Anthony Davis": [
-       [
-        "Kyshawn George",
-        4.1,
-        4.1
-       ],
-       [
-        "Trae Young",
-        3.5,
-        4.5
-       ],
-       [
-        "AJ Dybantsa",
-        3.4,
-        4.1
-       ]
-      ],
-      "Kyshawn George": [
-       [
-        "Anthony Davis",
-        4.0,
-        4.2
-       ],
-       [
-        "Trae Young",
-        2.6,
-        4.5
-       ],
-       [
-        "AJ Dybantsa",
-        2.5,
-        4.2
-       ]
-      ],
-      "Trae Young": [
-       [
-        "Anthony Davis",
-        3.0,
-        3.8
-       ],
-       [
-        "Kyshawn George",
-        2.4,
-        3.8
-       ],
-       [
-        "AJ Dybantsa",
-        2.0,
-        3.8
-       ]
-      ],
-      "Bilal Coulibaly": [
-       [
-        "Anthony Davis",
-        1.9,
-        3.0
-       ],
-       [
-        "Kyshawn George",
-        1.5,
-        3.0
-       ],
-       [
-        "Trae Young",
-        1.3,
-        3.1
-       ]
-      ],
-      "Alex Sarr": [
-       [
-        "Anthony Davis",
-        2.4,
-        3.2
-       ],
-       [
-        "Kyshawn George",
-        1.9,
-        3.2
-       ],
-       [
-        "Trae Young",
-        1.6,
-        3.3
-       ]
-      ]
-     },
-     "real": {},
-     "doubt": [],
-     "planb": {
-      "AJ Dybantsa": {
-       "p_play": 1.0,
-       "min": 34.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Trae Young Over 8.5 Asistencias",
-         "player": "Trae Young",
-         "team": "WAS",
-         "stat": "ast",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.994,
-         "p": 0.556,
-         "base_p": 0.466,
-         "ev": 0.109,
-         "if_out": "AJ Dybantsa",
-         "mean": 10.1,
-         "mean0": 8.7
-        },
-        {
-         "kind": "prop",
-         "label": "Kyshawn George Over 2.5 Triples",
-         "player": "Kyshawn George",
-         "team": "WAS",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 2.093,
-         "p": 0.527,
-         "base_p": 0.475,
-         "ev": 0.102,
-         "if_out": "AJ Dybantsa",
-         "mean": 3.7,
-         "mean0": 3.2
-        },
-        {
-         "kind": "prop",
-         "label": "Anthony Davis Over 10.5 Rebotes",
-         "player": "Anthony Davis",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 10.5,
-         "dec": 2.021,
-         "p": 0.519,
-         "base_p": 0.439,
-         "ev": 0.049,
-         "if_out": "AJ Dybantsa",
-         "mean": 10.8,
-         "mean0": 9.6
-        },
-        {
-         "kind": "prop",
-         "label": "Bilal Coulibaly Over 3.5 Rebotes",
-         "player": "Bilal Coulibaly",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.848,
-         "p": 0.564,
-         "base_p": 0.49,
-         "ev": 0.043,
-         "if_out": "AJ Dybantsa",
-         "mean": 4.3,
-         "mean0": 3.6
-        }
-       ]
-      },
-      "Anthony Davis": {
-       "p_play": 1.0,
-       "min": 34.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Trae Young Over 8.5 Asistencias",
-         "player": "Trae Young",
-         "team": "WAS",
-         "stat": "ast",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.994,
-         "p": 0.555,
-         "base_p": 0.466,
-         "ev": 0.107,
-         "if_out": "Anthony Davis",
-         "mean": 10.0,
-         "mean0": 8.7
-        },
-        {
-         "kind": "prop",
-         "label": "Kyshawn George Over 2.5 Triples",
-         "player": "Kyshawn George",
-         "team": "WAS",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 2.093,
-         "p": 0.525,
-         "base_p": 0.475,
-         "ev": 0.099,
-         "if_out": "Anthony Davis",
-         "mean": 3.6,
-         "mean0": 3.2
-        },
-        {
-         "kind": "prop",
-         "label": "Bilal Coulibaly Over 3.5 Rebotes",
-         "player": "Bilal Coulibaly",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.848,
-         "p": 0.562,
-         "base_p": 0.49,
-         "ev": 0.039,
-         "if_out": "Anthony Davis",
-         "mean": 4.3,
-         "mean0": 3.6
-        }
-       ]
-      },
-      "Kyshawn George": {
-       "p_play": 1.0,
-       "min": 34.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Trae Young Over 8.5 Asistencias",
-         "player": "Trae Young",
-         "team": "WAS",
-         "stat": "ast",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.994,
-         "p": 0.553,
-         "base_p": 0.466,
-         "ev": 0.103,
-         "if_out": "Kyshawn George",
-         "mean": 10.0,
-         "mean0": 8.7
-        },
-        {
-         "kind": "prop",
-         "label": "Anthony Davis Over 10.5 Rebotes",
-         "player": "Anthony Davis",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 10.5,
-         "dec": 2.021,
-         "p": 0.515,
-         "base_p": 0.439,
-         "ev": 0.04,
-         "if_out": "Kyshawn George",
-         "mean": 10.8,
-         "mean0": 9.6
-        },
-        {
-         "kind": "prop",
-         "label": "Bilal Coulibaly Over 3.5 Rebotes",
-         "player": "Bilal Coulibaly",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.848,
-         "p": 0.561,
-         "base_p": 0.49,
-         "ev": 0.037,
-         "if_out": "Kyshawn George",
-         "mean": 4.2,
-         "mean0": 3.6
-        },
-        {
-         "kind": "prop",
-         "label": "AJ Dybantsa Over 7.5 Rebotes",
-         "player": "AJ Dybantsa",
-         "team": "WAS",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 2.06,
-         "p": 0.503,
-         "base_p": 0.431,
-         "ev": 0.036,
-         "if_out": "Kyshawn George",
-         "mean": 7.6,
-         "mean0": 6.8
-        }
-       ]
-      },
-      "Trae Young": {
-       "p_play": 1.0,
-       "min": 30.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kyshawn George Over 2.5 Triples",
-         "player": "Kyshawn George",
-         "team": "WAS",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 2.093,
-         "p": 0.521,
-         "base_p": 0.475,
-         "ev": 0.09,
-         "if_out": "Trae Young",
-         "mean": 3.6,
-         "mean0": 3.2
-        }
-       ]
-      },
-      "Bilal Coulibaly": {
-       "p_play": 1.0,
-       "min": 25.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Trae Young Over 8.5 Asistencias",
-         "player": "Trae Young",
-         "team": "WAS",
-         "stat": "ast",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.994,
-         "p": 0.528,
-         "base_p": 0.466,
-         "ev": 0.053,
-         "if_out": "Bilal Coulibaly",
-         "mean": 9.6,
-         "mean0": 8.7
-        }
-       ]
-      },
-      "Alex Sarr": {
-       "p_play": 1.0,
-       "min": 25.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Trae Young Over 8.5 Asistencias",
-         "player": "Trae Young",
-         "team": "WAS",
-         "stat": "ast",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.994,
-         "p": 0.532,
-         "base_p": 0.466,
-         "ev": 0.061,
-         "if_out": "Alex Sarr",
-         "mean": 9.7,
-         "mean0": 8.7
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "ORL",
+    "winner_ok": true,
+    "picks_won": 1,
+    "picks_lost": 1,
+    "units": -0.0,
+    "err_won": 1,
+    "err_lost": 0,
+    "err_units": 0.71
    }
   },
   {
@@ -223029,7 +222407,8 @@
      "open": [
       10.5,
       1.725
-     ]
+     ],
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -223075,7 +222454,8 @@
      "open": [
       6.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223121,7 +222501,8 @@
      "open": [
       3.5,
       1.557
-     ]
+     ],
+     "result": "won"
     }
    ],
    "value_bets": [
@@ -223168,7 +222549,8 @@
      "open": [
       4.5,
       1.875
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223213,7 +222595,8 @@
      "open": [
       2.5,
       1.659
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223258,7 +222641,8 @@
      "open": [
       7.5,
       1.819
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "parlays": [
@@ -223276,7 +222660,9 @@
        "dec": 1.659,
        "ev": 0.077,
        "gid": "2026-11-28-BKN-at-CHA",
-       "game": "BKN @ CHA"
+       "game": "BKN @ CHA",
+       "result": "lost",
+       "actual": 5
       },
       {
        "kind": "prop",
@@ -223290,7 +222676,9 @@
        "dec": 1.603,
        "ev": 0.018,
        "gid": "2026-11-28-BKN-at-CHA",
-       "game": "BKN @ CHA"
+       "game": "BKN @ CHA",
+       "result": "lost",
+       "actual": 4
       }
      ],
      "n": 2,
@@ -223300,7 +222688,8 @@
      "dec": 2.66,
      "fair": 2.42,
      "ev": 0.097,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "lost"
     },
     {
      "legs": [
@@ -223316,7 +222705,9 @@
        "dec": 1.606,
        "ev": 0.005,
        "gid": "2026-11-28-BKN-at-CHA",
-       "game": "BKN @ CHA"
+       "game": "BKN @ CHA",
+       "result": "won",
+       "actual": 4
       },
       {
        "kind": "prop",
@@ -223330,7 +222721,9 @@
        "dec": 1.693,
        "ev": 0.006,
        "gid": "2026-11-28-BKN-at-CHA",
-       "game": "BKN @ CHA"
+       "game": "BKN @ CHA",
+       "result": "won",
+       "actual": 0
       },
       {
        "kind": "prop",
@@ -223344,7 +222737,9 @@
        "dec": 1.819,
        "ev": 0.045,
        "gid": "2026-11-28-BKN-at-CHA",
-       "game": "BKN @ CHA"
+       "game": "BKN @ CHA",
+       "result": "lost",
+       "actual": 12
       }
      ],
      "n": 3,
@@ -223354,7 +222749,8 @@
      "dec": 4.95,
      "fair": 4.69,
      "ev": 0.055,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "lost"
     }
    ],
    "model_picks": [
@@ -223382,7 +222778,8 @@
        4
       ]
      },
-     "mean": 8.2
+     "mean": 8.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223408,7 +222805,8 @@
        4
       ]
      },
-     "mean": 18.3
+     "mean": 18.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223434,7 +222832,8 @@
        4
       ]
      },
-     "mean": 4.8
+     "mean": 4.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223460,7 +222859,8 @@
        4
       ]
      },
-     "mean": 5.8
+     "mean": 5.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223486,7 +222886,8 @@
        4
       ]
      },
-     "mean": 11.1
+     "mean": 11.1,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -223512,7 +222913,8 @@
        4
       ]
      },
-     "mean": 17.1
+     "mean": 17.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223538,7 +222940,8 @@
        4
       ]
      },
-     "mean": 9.2
+     "mean": 9.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223564,7 +222967,8 @@
        4
       ]
      },
-     "mean": 7.1
+     "mean": 7.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223590,7 +222994,8 @@
        4
       ]
      },
-     "mean": 10.2
+     "mean": 10.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223616,7 +223021,8 @@
        4
       ]
      },
-     "mean": 2.5
+     "mean": 2.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223642,7 +223048,8 @@
        4
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223668,7 +223075,8 @@
        4
       ]
      },
-     "mean": 3.9
+     "mean": 3.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223694,7 +223102,8 @@
        4
       ]
      },
-     "mean": 5.5
+     "mean": 5.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223720,7 +223129,8 @@
        4
       ]
      },
-     "mean": 8.9
+     "mean": 8.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223746,7 +223156,8 @@
        4
       ]
      },
-     "mean": 4.4
+     "mean": 4.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223772,7 +223183,8 @@
        3
       ]
      },
-     "mean": 2.0
+     "mean": 2.0,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223798,7 +223210,8 @@
        4
       ]
      },
-     "mean": 7.5
+     "mean": 7.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -223824,7 +223237,8 @@
        2
       ]
      },
-     "mean": 4.1
+     "mean": 4.1,
+     "result": "won"
     }
    ],
    "err_bets": [
@@ -223880,7 +223294,8 @@
       0.5,
       1.397
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     }
    ],
    "all_bets": [
@@ -223927,7 +223342,8 @@
      "open": [
       10.5,
       1.725
-     ]
+     ],
+     "result": "push"
     },
     {
      "kind": "prop",
@@ -223972,7 +223388,8 @@
      "open": [
       6.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224017,7 +223434,8 @@
      "open": [
       3.5,
       1.557
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224062,7 +223480,8 @@
      "open": [
       4.5,
       1.61
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -224094,7 +223513,8 @@
      "open": [
       -5.5,
       1.87
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224138,7 +223558,8 @@
      "open": [
       4.5,
       1.875
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224183,7 +223604,8 @@
      "open": [
       0.5,
       2.746
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224227,7 +223649,8 @@
      "open": [
       2.5,
       1.659
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224271,7 +223694,8 @@
      "open": [
       7.5,
       1.819
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224315,7 +223739,8 @@
      "open": [
       3.5,
       1.603
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224359,7 +223784,8 @@
      "open": [
       3.5,
       1.693
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224403,7 +223829,8 @@
      "open": [
       4.5,
       1.606
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -224434,7 +223861,8 @@
      "open": [
       213.5,
       1.909
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224478,7 +223906,8 @@
      "open": [
       2.5,
       1.881
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224522,7 +223951,8 @@
      "open": [
       1.5,
       2.574
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224566,7 +223996,8 @@
      "open": [
       2.5,
       1.98
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -224597,7 +224028,8 @@
      "open": [
       null,
       1.42
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224641,7 +224073,8 @@
      "open": [
       3.5,
       1.97
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224685,7 +224118,8 @@
      "open": [
       3.5,
       1.688
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224729,7 +224163,8 @@
      "open": [
       8.5,
       1.739
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224773,7 +224208,8 @@
      "open": [
       4.5,
       2.096
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224817,7 +224253,8 @@
      "open": [
       1.5,
       2.168
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224861,7 +224298,8 @@
      "open": [
       3.5,
       1.712
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224905,7 +224343,8 @@
      "open": [
       2.5,
       1.704
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -224949,7 +224388,8 @@
      "open": [
       1.5,
       1.737
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -224993,7 +224433,8 @@
      "open": [
       0.5,
       1.331
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225037,7 +224478,8 @@
      "open": [
       6.5,
       1.962
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225081,7 +224523,8 @@
      "open": [
       4.5,
       1.936
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -225112,7 +224555,8 @@
      "open": [
       null,
       2.97
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225156,7 +224600,8 @@
      "open": [
       4.5,
       1.775
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225200,7 +224645,8 @@
      "open": [
       6.5,
       1.754
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225244,7 +224690,8 @@
      "open": [
       1.5,
       1.983
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225288,7 +224735,8 @@
      "open": [
       0.5,
       3.041
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225332,7 +224780,8 @@
      "open": [
       1.5,
       1.616
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225376,7 +224825,8 @@
      "open": [
       2.5,
       2.028
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225420,7 +224870,8 @@
      "open": [
       4.5,
       1.659
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -225451,7 +224902,8 @@
      "open": [
       213.5,
       1.909
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225495,7 +224947,8 @@
      "open": [
       3.5,
       2.016
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225539,7 +224992,8 @@
      "open": [
       3.5,
       1.747
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225583,7 +225037,8 @@
      "open": [
       8.5,
       1.98
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225627,7 +225082,8 @@
      "open": [
       1.5,
       1.446
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225671,7 +225127,8 @@
      "open": [
       3.5,
       2.051
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225715,7 +225172,8 @@
      "open": [
       2.5,
       1.739
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225759,7 +225217,8 @@
      "open": [
       2.5,
       1.824
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225813,7 +225272,8 @@
       0.5,
       1.397
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225857,7 +225317,8 @@
      "open": [
       3.5,
       2.044
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225901,7 +225362,8 @@
      "open": [
       4.5,
       2.186
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -225945,7 +225407,8 @@
      "open": [
       7.5,
       1.886
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -225989,7 +225452,8 @@
      "open": [
       3.5,
       2.192
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -226020,7 +225484,8 @@
      "open": [
       5.5,
       1.952
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -226064,7 +225529,8 @@
      "open": [
       4.5,
       1.83
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -226108,7 +225574,8 @@
      "open": [
       2.5,
       2.096
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -226152,7 +225619,8 @@
      "open": [
       3.5,
       1.576
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -226196,7 +225664,8 @@
      "open": [
       5.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -226240,7 +225709,8 @@
      "open": [
       2.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -226284,554 +225754,24 @@
      "open": [
       9.5,
       1.695
-     ]
+     ],
+     "result": "push"
     }
    ],
-   "wo": {
-    "BKN": {
-     "model": {
-      "Michael Porter Jr.": [
-       [
-        "Julius Randle",
-        3.2,
-        4.1
-       ],
-       [
-        "Mikel Brown Jr.",
-        2.8,
-        4.2
-       ],
-       [
-        "Nolan Traore",
-        1.9,
-        3.3
-       ]
-      ],
-      "Julius Randle": [
-       [
-        "Michael Porter Jr.",
-        3.2,
-        4.1
-       ],
-       [
-        "Mikel Brown Jr.",
-        2.7,
-        4.2
-       ],
-       [
-        "Egor Dëmin",
-        1.8,
-        3.6
-       ]
-      ],
-      "Mikel Brown Jr.": [
-       [
-        "Michael Porter Jr.",
-        2.1,
-        2.7
-       ],
-       [
-        "Julius Randle",
-        2.0,
-        2.7
-       ],
-       [
-        "Nolan Traore",
-        1.1,
-        2.0
-       ]
-      ],
-      "Egor Dëmin": [
-       [
-        "Michael Porter Jr.",
-        1.5,
-        2.9
-       ],
-       [
-        "Julius Randle",
-        1.4,
-        2.9
-       ],
-       [
-        "Mikel Brown Jr.",
-        1.2,
-        2.5
-       ]
-      ],
-      "Noah Clowney": [
-       [
-        "Julius Randle",
-        1.1,
-        2.6
-       ],
-       [
-        "Michael Porter Jr.",
-        1.1,
-        2.7
-       ],
-       [
-        "Mikel Brown Jr.",
-        0.9,
-        2.2
-       ]
-      ],
-      "Day'Ron Sharpe": [
-       [
-        "Julius Randle",
-        1.2,
-        2.8
-       ],
-       [
-        "Michael Porter Jr.",
-        1.2,
-        2.8
-       ],
-       [
-        "Mikel Brown Jr.",
-        1.0,
-        2.4
-       ]
-      ],
-      "Danny Wolf": [
-       [
-        "Julius Randle",
-        1.3,
-        2.5
-       ],
-       [
-        "Michael Porter Jr.",
-        1.3,
-        2.5
-       ],
-       [
-        "Mikel Brown Jr.",
-        1.1,
-        2.1
-       ]
-      ]
-     },
-     "real": {
-      "Nolan Traoré": [
-       [
-        "Noah Clowney",
-        7.6,
-        4,
-        11
-       ],
-       [
-        "Egor Dëmin",
-        3.5,
-        4,
-        5
-       ],
-       [
-        "Keon Ellis",
-        3.2,
-        4,
-        10
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Michael Porter Jr.": {
-       "p_play": 1.0,
-       "min": 33.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 4.5 Rebotes",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.096,
-         "p": 0.535,
-         "base_p": 0.456,
-         "ev": 0.121,
-         "if_out": "Michael Porter Jr.",
-         "mean": 5.9,
-         "mean0": 5.0
-        },
-        {
-         "kind": "prop",
-         "label": "Julius Randle Over 4.5 Asistencias",
-         "player": "Julius Randle",
-         "team": "BKN",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.936,
-         "p": 0.54,
-         "base_p": 0.479,
-         "ev": 0.046,
-         "if_out": "Michael Porter Jr.",
-         "mean": 5.3,
-         "mean0": 4.7
-        },
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 1.5 Asistencias",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "ast",
-         "side": "over",
-         "line": 1.5,
-         "dec": 1.737,
-         "p": 0.596,
-         "base_p": 0.541,
-         "ev": 0.035,
-         "if_out": "Michael Porter Jr.",
-         "mean": 2.4,
-         "mean0": 2.1
-        }
-       ]
-      },
-      "Julius Randle": {
-       "p_play": 1.0,
-       "min": 33.3,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 4.5 Rebotes",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.096,
-         "p": 0.532,
-         "base_p": 0.456,
-         "ev": 0.116,
-         "if_out": "Julius Randle",
-         "mean": 5.9,
-         "mean0": 5.0
-        },
-        {
-         "kind": "prop",
-         "label": "Michael Porter Jr. Over 2.5 Triples",
-         "player": "Michael Porter Jr.",
-         "team": "BKN",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.881,
-         "p": 0.575,
-         "base_p": 0.533,
-         "ev": 0.082,
-         "if_out": "Julius Randle",
-         "mean": 4.2,
-         "mean0": 3.8
-        },
-        {
-         "kind": "prop",
-         "label": "Michael Porter Jr. Over 6.5 Rebotes",
-         "player": "Michael Porter Jr.",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.962,
-         "p": 0.541,
-         "base_p": 0.474,
-         "ev": 0.062,
-         "if_out": "Julius Randle",
-         "mean": 7.5,
-         "mean0": 6.7
-        },
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 1.5 Asistencias",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "ast",
-         "side": "over",
-         "line": 1.5,
-         "dec": 1.737,
-         "p": 0.596,
-         "base_p": 0.541,
-         "ev": 0.035,
-         "if_out": "Julius Randle",
-         "mean": 2.4,
-         "mean0": 2.1
-        }
-       ]
-      },
-      "Mikel Brown Jr.": {
-       "p_play": 1.0,
-       "min": 23.3,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 4.5 Rebotes",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.096,
-         "p": 0.506,
-         "base_p": 0.456,
-         "ev": 0.061,
-         "if_out": "Mikel Brown Jr.",
-         "mean": 5.5,
-         "mean0": 5.0
-        }
-       ]
-      },
-      "Egor Dëmin": {
-       "p_play": 1.0,
-       "min": 22.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 4.5 Rebotes",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.096,
-         "p": 0.506,
-         "base_p": 0.456,
-         "ev": 0.061,
-         "if_out": "Egor Dëmin",
-         "mean": 5.5,
-         "mean0": 5.0
-        }
-       ]
-      },
-      "Day'Ron Sharpe": {
-       "p_play": 1.0,
-       "min": 21.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Danny Wolf Over 4.5 Rebotes",
-         "player": "Danny Wolf",
-         "team": "BKN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.096,
-         "p": 0.503,
-         "base_p": 0.456,
-         "ev": 0.055,
-         "if_out": "Day'Ron Sharpe",
-         "mean": 5.5,
-         "mean0": 5.0
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "BKN": 118,
+     "CHA": 116
     },
-    "CHA": {
-     "model": {
-      "Naz Reid": [
-       [
-        "Brandon Miller",
-        4.3,
-        4.2
-       ],
-       [
-        "Grayson Allen",
-        2.9,
-        3.6
-       ],
-       [
-        "Coby White",
-        2.1,
-        2.8
-       ]
-      ],
-      "Brandon Miller": [
-       [
-        "Naz Reid",
-        3.8,
-        3.7
-       ],
-       [
-        "Grayson Allen",
-        2.7,
-        2.9
-       ],
-       [
-        "Moussa Diabaté",
-        2.0,
-        3.4
-       ]
-      ],
-      "Moussa Diabaté": [
-       [
-        "Brandon Miller",
-        1.9,
-        3.2
-       ],
-       [
-        "Naz Reid",
-        1.7,
-        3.4
-       ],
-       [
-        "Grayson Allen",
-        1.3,
-        3.0
-       ]
-      ],
-      "Grayson Allen": [
-       [
-        "Naz Reid",
-        2.6,
-        2.8
-       ],
-       [
-        "Brandon Miller",
-        2.6,
-        2.5
-       ],
-       [
-        "Coby White",
-        1.4,
-        1.6
-       ]
-      ],
-      "Sion James": [
-       [
-        "Brandon Miller",
-        0.8,
-        3.0
-       ],
-       [
-        "Naz Reid",
-        0.6,
-        3.2
-       ],
-       [
-        "Grayson Allen",
-        0.5,
-        2.8
-       ]
-      ],
-      "Ryan Kalkbrenner": [
-       [
-        "Brandon Miller",
-        0.9,
-        1.6
-       ],
-       [
-        "Naz Reid",
-        0.8,
-        1.8
-       ],
-       [
-        "Grayson Allen",
-        0.6,
-        1.5
-       ]
-      ]
-     },
-     "real": {
-      "Dennis Schröder": [
-       [
-        "Coby White",
-        9.6,
-        8,
-        2
-       ],
-       [
-        "Christian Anderson",
-        7.6,
-        8,
-        5
-       ],
-       [
-        "Naz Reid",
-        3.3,
-        8,
-        6
-       ]
-      ]
-     },
-     "doubt": [
-      [
-       "Grayson Allen",
-       0.9
-      ],
-      [
-       "Ryan Kalkbrenner",
-       0.9
-      ]
-     ],
-     "planb": {
-      "Naz Reid": {
-       "p_play": 1.0,
-       "min": 32.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Grayson Allen Over 2.5 Triples",
-         "player": "Grayson Allen",
-         "team": "CHA",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.98,
-         "p": 0.551,
-         "base_p": 0.5,
-         "ev": 0.091,
-         "if_out": "Naz Reid",
-         "mean": 4.0,
-         "mean0": 3.5
-        }
-       ]
-      },
-      "Brandon Miller": {
-       "p_play": 1.0,
-       "min": 27.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Grayson Allen Over 2.5 Triples",
-         "player": "Grayson Allen",
-         "team": "CHA",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.98,
-         "p": 0.541,
-         "base_p": 0.5,
-         "ev": 0.072,
-         "if_out": "Brandon Miller",
-         "mean": 3.9,
-         "mean0": 3.5
-        }
-       ]
-      },
-      "Moussa Diabaté": {
-       "p_play": 1.0,
-       "min": 25.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Grayson Allen Over 2.5 Triples",
-         "player": "Grayson Allen",
-         "team": "CHA",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.98,
-         "p": 0.544,
-         "base_p": 0.5,
-         "ev": 0.076,
-         "if_out": "Moussa Diabaté",
-         "mean": 3.9,
-         "mean0": 3.5
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "BKN",
+    "winner_ok": false,
+    "picks_won": 1,
+    "picks_lost": 2,
+    "units": -1.12,
+    "err_won": 0,
+    "err_lost": 1,
+    "err_units": -1
    }
   },
   {
@@ -226903,7 +225843,8 @@
      "open": [
       3.5,
       1.506
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -226949,7 +225890,8 @@
      "open": [
       10.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -226995,7 +225937,8 @@
      "open": [
       4.5,
       1.598
-     ]
+     ],
+     "result": "won"
     }
    ],
    "value_bets": [
@@ -227042,7 +225985,8 @@
      "open": [
       5.5,
       1.877
-     ]
+     ],
+     "result": "won"
     }
    ],
    "parlays": [],
@@ -227071,7 +226015,8 @@
        4
       ]
      },
-     "mean": 14.5
+     "mean": 14.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227097,7 +226042,8 @@
        4
       ]
      },
-     "mean": 7.0
+     "mean": 7.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227123,7 +226069,8 @@
        4
       ]
      },
-     "mean": 13.9
+     "mean": 13.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227149,7 +226096,8 @@
        4
       ]
      },
-     "mean": 19.0
+     "mean": 19.0,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227175,7 +226123,8 @@
        4
       ]
      },
-     "mean": 7.2
+     "mean": 7.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227201,7 +226150,8 @@
        2
       ]
      },
-     "mean": 13.3
+     "mean": 13.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227227,7 +226177,8 @@
        1
       ]
      },
-     "mean": 10.9
+     "mean": 10.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227253,7 +226204,8 @@
        4
       ]
      },
-     "mean": 3.1
+     "mean": 3.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227279,7 +226231,8 @@
        2
       ]
      },
-     "mean": 6.8
+     "mean": 6.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227305,7 +226258,8 @@
        4
       ]
      },
-     "mean": 8.2
+     "mean": 8.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227331,7 +226285,8 @@
        2
       ]
      },
-     "mean": 8.7
+     "mean": 8.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227357,7 +226312,8 @@
        1
       ]
      },
-     "mean": 3.5
+     "mean": 3.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227383,7 +226339,8 @@
        2
       ]
      },
-     "mean": 4.3
+     "mean": 4.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227409,7 +226366,8 @@
        4
       ]
      },
-     "mean": 10.1
+     "mean": 10.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227435,7 +226393,8 @@
        1
       ]
      },
-     "mean": 7.4
+     "mean": 7.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227461,7 +226420,8 @@
        1
       ]
      },
-     "mean": 1.9
+     "mean": 1.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227487,7 +226447,8 @@
        1
       ]
      },
-     "mean": 4.3
+     "mean": 4.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227513,7 +226474,8 @@
        1
       ]
      },
-     "mean": 4.3
+     "mean": 4.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227546,7 +226508,8 @@
        "n": 30
       }
      },
-     "mean": 2.0
+     "mean": 2.0,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227572,7 +226535,8 @@
        4
       ]
      },
-     "mean": 5.0
+     "mean": 5.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227598,7 +226562,8 @@
        4
       ]
      },
-     "mean": 7.3
+     "mean": 7.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227623,7 +226588,8 @@
        1,
        1
       ]
-     }
+     },
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227648,7 +226614,8 @@
        1,
        4
       ]
-     }
+     },
+     "result": "lost"
     }
    ],
    "err_bets": [
@@ -227704,7 +226671,8 @@
       1.5,
       1.612
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227758,7 +226726,8 @@
       1.5,
       1.659
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     }
    ],
    "all_bets": [
@@ -227805,7 +226774,8 @@
      "open": [
       3.5,
       1.506
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227850,7 +226820,8 @@
      "open": [
       10.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -227895,7 +226866,8 @@
      "open": [
       4.5,
       1.598
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -227939,7 +226911,8 @@
      "open": [
       5.5,
       1.877
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -227970,7 +226943,8 @@
      "open": [
       2.5,
       1.952
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228014,7 +226988,8 @@
      "open": [
       4.5,
       1.893
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228058,7 +227033,8 @@
      "open": [
       1.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228102,7 +227078,8 @@
      "open": [
       3.5,
       1.86
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -228133,7 +227110,8 @@
      "open": [
       234.5,
       1.909
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228177,7 +227155,8 @@
      "open": [
       1.5,
       1.764
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228221,7 +227200,8 @@
      "open": [
       11.5,
       1.848
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228265,7 +227245,8 @@
      "open": [
       8.5,
       1.643
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -228296,7 +227277,8 @@
      "open": [
       null,
       2.2
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228340,7 +227322,8 @@
      "open": [
       7.5,
       1.717
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228394,7 +227377,8 @@
       1.5,
       1.612
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228438,7 +227422,8 @@
      "open": [
       8.5,
       1.844
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -228469,7 +227454,8 @@
      "open": [
       null,
       1.704
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228513,7 +227499,8 @@
      "open": [
       1.5,
       2.168
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228557,7 +227544,8 @@
      "open": [
       0.5,
       1.612
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228601,7 +227589,8 @@
      "open": [
       1.5,
       2.153
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228645,7 +227634,8 @@
      "open": [
       2.5,
       1.642
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228689,7 +227679,8 @@
      "open": [
       5.5,
       1.922
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228733,7 +227724,8 @@
      "open": [
       6.5,
       1.926
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228777,7 +227769,8 @@
      "open": [
       18.5,
       1.86
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228821,7 +227814,8 @@
      "open": [
       3.5,
       2.114
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228865,7 +227859,8 @@
      "open": [
       2.5,
       1.741
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228909,7 +227904,8 @@
      "open": [
       15.5,
       1.873
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -228953,7 +227949,8 @@
      "open": [
       3.5,
       1.996
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -228997,7 +227994,8 @@
      "open": [
       1.5,
       1.766
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229051,7 +228049,8 @@
       1.5,
       1.659
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229095,7 +228094,8 @@
      "open": [
       1.5,
       2.096
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -229126,7 +228126,8 @@
      "open": [
       234.5,
       1.909
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229170,7 +228171,8 @@
      "open": [
       1.5,
       1.946
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229214,7 +228216,8 @@
      "open": [
       3.5,
       1.727
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229258,7 +228261,8 @@
      "open": [
       15.5,
       1.831
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229302,7 +228306,8 @@
      "open": [
       3.5,
       1.647
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229346,7 +228351,8 @@
      "open": [
       2.5,
       1.978
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229390,7 +228396,8 @@
      "open": [
       6.5,
       1.783
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229434,7 +228441,8 @@
      "open": [
       18.5,
       1.844
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229478,7 +228486,8 @@
      "open": [
       1.5,
       1.624
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229522,7 +228531,8 @@
      "open": [
       1.5,
       1.616
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229566,7 +228576,8 @@
      "open": [
       5.5,
       1.786
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229610,7 +228621,8 @@
      "open": [
       2.5,
       2.123
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229654,7 +228666,8 @@
      "open": [
       8.5,
       1.86
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229698,7 +228711,8 @@
      "open": [
       0.5,
       2.176
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "spread",
@@ -229729,7 +228743,8 @@
      "open": [
       -2.5,
       1.87
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229773,7 +228788,8 @@
      "open": [
       1.5,
       2.176
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229817,7 +228833,8 @@
      "open": [
       11.5,
       1.856
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229861,7 +228878,8 @@
      "open": [
       7.5,
       2.009
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229905,7 +228923,8 @@
      "open": [
       3.5,
       1.844
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -229949,7 +228968,8 @@
      "open": [
       1.5,
       1.949
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -229993,7 +229013,8 @@
      "open": [
       7.5,
       1.695
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -230037,7 +229058,8 @@
      "open": [
       2.5,
       1.491
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -230081,7 +229103,8 @@
      "open": [
       4.5,
       1.812
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -230125,7 +229148,8 @@
      "open": [
       5.5,
       1.828
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -230169,7 +229193,8 @@
      "open": [
       9.5,
       1.668
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -230213,7 +229238,8 @@
      "open": [
       3.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -230257,696 +229283,24 @@
      "open": [
       2.5,
       1.539
-     ]
+     ],
+     "result": "lost"
     }
    ],
-   "wo": {
-    "IND": {
-     "model": {
-      "Andrew Nembhard": [
-       [
-        "Pascal Siakam",
-        3.8,
-        4.5
-       ],
-       [
-        "Aaron Nesmith",
-        1.9,
-        4.6
-       ],
-       [
-        "Ivica Zubac",
-        1.9,
-        4.2
-       ]
-      ],
-      "Pascal Siakam": [
-       [
-        "Andrew Nembhard",
-        3.7,
-        4.0
-       ],
-       [
-        "Aaron Nesmith",
-        3.0,
-        4.3
-       ],
-       [
-        "Ivica Zubac",
-        3.0,
-        3.9
-       ]
-      ],
-      "Aaron Nesmith": [
-       [
-        "Pascal Siakam",
-        2.8,
-        4.0
-       ],
-       [
-        "Andrew Nembhard",
-        1.5,
-        3.8
-       ],
-       [
-        "Ivica Zubac",
-        1.4,
-        3.6
-       ]
-      ],
-      "Ivica Zubac": [
-       [
-        "Pascal Siakam",
-        2.6,
-        3.3
-       ],
-       [
-        "Andrew Nembhard",
-        1.5,
-        3.2
-       ],
-       [
-        "Aaron Nesmith",
-        1.2,
-        3.3
-       ]
-      ],
-      "Kelly Oubre Jr.": [
-       [
-        "Pascal Siakam",
-        2.5,
-        3.1
-       ],
-       [
-        "Andrew Nembhard",
-        1.4,
-        3.0
-       ],
-       [
-        "Aaron Nesmith",
-        1.2,
-        3.1
-       ]
-      ]
-     },
-     "real": {
-      "T.J. McConnell": [
-       [
-        "Kobe Brown",
-        6.4,
-        5,
-        2
-       ],
-       [
-        "Andrew Nembhard",
-        6.2,
-        7,
-        5
-       ],
-       [
-        "Jay Huff",
-        3.8,
-        8,
-        6
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Andrew Nembhard": {
-       "p_play": 1.0,
-       "min": 34.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Aaron Nesmith Over 3.5 Rebotes",
-         "player": "Aaron Nesmith",
-         "team": "IND",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.727,
-         "p": 0.602,
-         "base_p": 0.532,
-         "ev": 0.039,
-         "if_out": "Andrew Nembhard",
-         "mean": 4.6,
-         "mean0": 4.0
-        },
-        {
-         "kind": "prop",
-         "label": "Pascal Siakam Over 6.5 Rebotes",
-         "player": "Pascal Siakam",
-         "team": "IND",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.783,
-         "p": 0.582,
-         "base_p": 0.51,
-         "ev": 0.038,
-         "if_out": "Andrew Nembhard",
-         "mean": 7.7,
-         "mean0": 6.8
-        }
-       ]
-      },
-      "Aaron Nesmith": {
-       "p_play": 1.0,
-       "min": 30.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Pascal Siakam Over 6.5 Rebotes",
-         "player": "Pascal Siakam",
-         "team": "IND",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.783,
-         "p": 0.579,
-         "base_p": 0.51,
-         "ev": 0.032,
-         "if_out": "Aaron Nesmith",
-         "mean": 7.6,
-         "mean0": 6.8
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "IND": 107,
+     "CHI": 108
     },
-    "CHI": {
-     "model": {
-      "Matas Buzelis": [
-       [
-        "Tre Jones",
-        3.3,
-        4.4
-       ],
-       [
-        "Buddy Hield",
-        3.2,
-        4.7
-       ],
-       [
-        "Jalen Smith",
-        3.1,
-        4.7
-       ]
-      ],
-      "Buddy Hield": [
-       [
-        "Tre Jones",
-        2.8,
-        3.7
-       ],
-       [
-        "Jalen Smith",
-        2.7,
-        4.0
-       ],
-       [
-        "Matas Buzelis",
-        2.6,
-        3.4
-       ]
-      ],
-      "Jalen Smith": [
-       [
-        "Matas Buzelis",
-        2.3,
-        3.0
-       ],
-       [
-        "Tre Jones",
-        2.3,
-        3.1
-       ],
-       [
-        "Buddy Hield",
-        2.3,
-        3.4
-       ]
-      ],
-      "Isaac Okoro": [
-       [
-        "Jalen Smith",
-        1.7,
-        3.7
-       ],
-       [
-        "Tre Jones",
-        1.7,
-        3.4
-       ],
-       [
-        "Buddy Hield",
-        1.7,
-        3.7
-       ]
-      ],
-      "Tre Jones": [
-       [
-        "Buddy Hield",
-        2.5,
-        3.1
-       ],
-       [
-        "Matas Buzelis",
-        2.4,
-        2.7
-       ],
-       [
-        "Jalen Smith",
-        2.3,
-        3.0
-       ]
-      ],
-      "Nic Claxton": [
-       [
-        "Tre Jones",
-        1.7,
-        2.8
-       ],
-       [
-        "Buddy Hield",
-        1.7,
-        3.1
-       ],
-       [
-        "Matas Buzelis",
-        1.6,
-        2.7
-       ]
-      ]
-     },
-     "real": {
-      "Norman Powell": [
-       [
-        "Buddy Hield",
-        11.4,
-        3,
-        10
-       ],
-       [
-        "Jordan Hawkins",
-        8.6,
-        5,
-        5
-       ],
-       [
-        "Jalen Smith",
-        7.8,
-        4,
-        8
-       ]
-      ],
-      "Caleb Wilson": [
-       [
-        "Buddy Hield",
-        10.3,
-        8,
-        5
-       ],
-       [
-        "Isaac Okoro",
-        6.3,
-        8,
-        7
-       ],
-       [
-        "Matas Buzelis",
-        5.3,
-        8,
-        7
-       ]
-      ]
-     },
-     "doubt": [
-      [
-       "Jalen Smith",
-       0.9
-      ]
-     ],
-     "planb": {
-      "Matas Buzelis": {
-       "p_play": 1.0,
-       "min": 35.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Nic Claxton Over 8.5 Puntos",
-         "player": "Nic Claxton",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.844,
-         "p": 0.604,
-         "base_p": 0.521,
-         "ev": 0.113,
-         "if_out": "Matas Buzelis",
-         "mean": 12.9,
-         "mean0": 10.7
-        },
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.595,
-         "base_p": 0.532,
-         "ev": 0.107,
-         "if_out": "Matas Buzelis",
-         "mean": 5.5,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.643,
-         "base_p": 0.567,
-         "ev": 0.104,
-         "if_out": "Matas Buzelis",
-         "mean": 11.5,
-         "mean0": 9.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 15.5 Puntos",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.596,
-         "base_p": 0.501,
-         "ev": 0.092,
-         "if_out": "Matas Buzelis",
-         "mean": 19.7,
-         "mean0": 16.6
-        }
-       ]
-      },
-      "Buddy Hield": {
-       "p_play": 1.0,
-       "min": 30.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Nic Claxton Over 8.5 Puntos",
-         "player": "Nic Claxton",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.844,
-         "p": 0.595,
-         "base_p": 0.521,
-         "ev": 0.096,
-         "if_out": "Buddy Hield",
-         "mean": 12.6,
-         "mean0": 10.7
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.63,
-         "base_p": 0.567,
-         "ev": 0.082,
-         "if_out": "Buddy Hield",
-         "mean": 11.2,
-         "mean0": 9.8
-        },
-        {
-         "kind": "prop",
-         "label": "Matas Buzelis Over 18.5 Puntos",
-         "player": "Matas Buzelis",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.86,
-         "p": 0.578,
-         "base_p": 0.507,
-         "ev": 0.076,
-         "if_out": "Buddy Hield",
-         "mean": 23.4,
-         "mean0": 20.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 15.5 Puntos",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.586,
-         "base_p": 0.501,
-         "ev": 0.073,
-         "if_out": "Buddy Hield",
-         "mean": 19.3,
-         "mean0": 16.6
-        }
-       ]
-      },
-      "Jalen Smith": {
-       "p_play": 0.9,
-       "min": 28.8,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.579,
-         "base_p": 0.532,
-         "ev": 0.076,
-         "if_out": "Jalen Smith",
-         "mean": 5.3,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Nic Claxton Over 8.5 Puntos",
-         "player": "Nic Claxton",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.844,
-         "p": 0.583,
-         "base_p": 0.521,
-         "ev": 0.074,
-         "if_out": "Jalen Smith",
-         "mean": 12.3,
-         "mean0": 10.7
-        },
-        {
-         "kind": "prop",
-         "label": "Matas Buzelis Over 18.5 Puntos",
-         "player": "Matas Buzelis",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.86,
-         "p": 0.569,
-         "base_p": 0.507,
-         "ev": 0.057,
-         "if_out": "Jalen Smith",
-         "mean": 23.1,
-         "mean0": 20.8
-        }
-       ]
-      },
-      "Isaac Okoro": {
-       "p_play": 1.0,
-       "min": 28.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.585,
-         "base_p": 0.532,
-         "ev": 0.087,
-         "if_out": "Isaac Okoro",
-         "mean": 5.4,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.626,
-         "base_p": 0.567,
-         "ev": 0.075,
-         "if_out": "Isaac Okoro",
-         "mean": 11.1,
-         "mean0": 9.8
-        },
-        {
-         "kind": "prop",
-         "label": "Nic Claxton Over 8.5 Puntos",
-         "player": "Nic Claxton",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.844,
-         "p": 0.567,
-         "base_p": 0.521,
-         "ev": 0.045,
-         "if_out": "Isaac Okoro",
-         "mean": 11.9,
-         "mean0": 10.7
-        }
-       ]
-      },
-      "Tre Jones": {
-       "p_play": 1.0,
-       "min": 25.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Nic Claxton Over 8.5 Puntos",
-         "player": "Nic Claxton",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 8.5,
-         "dec": 1.844,
-         "p": 0.584,
-         "base_p": 0.521,
-         "ev": 0.077,
-         "if_out": "Tre Jones",
-         "mean": 12.3,
-         "mean0": 10.7
-        },
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.575,
-         "base_p": 0.532,
-         "ev": 0.069,
-         "if_out": "Tre Jones",
-         "mean": 5.3,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Matas Buzelis Over 18.5 Puntos",
-         "player": "Matas Buzelis",
-         "team": "CHI",
-         "stat": "pts",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.86,
-         "p": 0.572,
-         "base_p": 0.507,
-         "ev": 0.064,
-         "if_out": "Tre Jones",
-         "mean": 23.2,
-         "mean0": 20.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.615,
-         "base_p": 0.567,
-         "ev": 0.056,
-         "if_out": "Tre Jones",
-         "mean": 10.8,
-         "mean0": 9.8
-        }
-       ]
-      },
-      "Nic Claxton": {
-       "p_play": 1.0,
-       "min": 24.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Buddy Hield Over 3.5 Rebotes",
-         "player": "Buddy Hield",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.86,
-         "p": 0.575,
-         "base_p": 0.532,
-         "ev": 0.069,
-         "if_out": "Nic Claxton",
-         "mean": 5.3,
-         "mean0": 4.8
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Smith Over 7.5 Rebotes",
-         "player": "Jalen Smith",
-         "team": "CHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.717,
-         "p": 0.618,
-         "base_p": 0.567,
-         "ev": 0.061,
-         "if_out": "Nic Claxton",
-         "mean": 10.9,
-         "mean0": 9.8
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "CHI",
+    "winner_ok": true,
+    "picks_won": 1,
+    "picks_lost": 0,
+    "units": 0.88,
+    "err_won": 0,
+    "err_lost": 2,
+    "err_units": -2
    }
   },
   {
@@ -231018,7 +229372,8 @@
      "open": [
       3.5,
       1.565
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231064,7 +229419,8 @@
      "open": [
       3.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231110,7 +229466,8 @@
      "open": [
       4.5,
       1.62
-     ]
+     ],
+     "result": "won"
     }
    ],
    "value_bets": [],
@@ -231140,7 +229497,8 @@
        0
       ]
      },
-     "mean": 9.8
+     "mean": 9.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231166,7 +229524,8 @@
        0
       ]
      },
-     "mean": 13.7
+     "mean": 13.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231192,7 +229551,8 @@
        1
       ]
      },
-     "mean": 19.9
+     "mean": 19.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231218,7 +229578,8 @@
        2
       ]
      },
-     "mean": 12.8
+     "mean": 12.8,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231244,7 +229605,8 @@
        0
       ]
      },
-     "mean": 4.7
+     "mean": 4.7,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231270,7 +229632,8 @@
        0
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231296,7 +229659,8 @@
        2
       ]
      },
-     "mean": 6.1
+     "mean": 6.1,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231322,7 +229686,8 @@
        0
       ]
      },
-     "mean": 3.3
+     "mean": 3.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231348,7 +229713,8 @@
        0
       ]
      },
-     "mean": 5.7
+     "mean": 5.7,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231374,7 +229740,8 @@
        2
       ]
      },
-     "mean": 8.5
+     "mean": 8.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231400,7 +229767,8 @@
        0
       ]
      },
-     "mean": 3.2
+     "mean": 3.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231426,7 +229794,8 @@
        1
       ]
      },
-     "mean": 26.5
+     "mean": 26.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231452,7 +229821,8 @@
        0
       ]
      },
-     "mean": 10.9
+     "mean": 10.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231478,7 +229848,8 @@
        1
       ]
      },
-     "mean": 14.2
+     "mean": 14.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231504,7 +229875,8 @@
        0
       ]
      },
-     "mean": 4.6
+     "mean": 4.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231530,7 +229902,8 @@
        1
       ]
      },
-     "mean": 3.1
+     "mean": 3.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231556,7 +229929,8 @@
        2
       ]
      },
-     "mean": 4.9
+     "mean": 4.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231582,7 +229956,8 @@
        0
       ]
      },
-     "mean": 6.5
+     "mean": 6.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231608,7 +229983,8 @@
        0
       ]
      },
-     "mean": 7.9
+     "mean": 7.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231634,7 +230010,8 @@
        1
       ]
      },
-     "mean": 11.7
+     "mean": 11.7,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -231660,7 +230037,8 @@
        1
       ]
      },
-     "mean": 14.0
+     "mean": 14.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231686,7 +230064,8 @@
        1
       ]
      },
-     "mean": 6.4
+     "mean": 6.4,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231712,7 +230091,8 @@
        2
       ]
      },
-     "mean": 4.3
+     "mean": 4.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231738,7 +230118,8 @@
        0
       ]
      },
-     "mean": 4.6
+     "mean": 4.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231764,7 +230145,8 @@
        1
       ]
      },
-     "mean": 1.9
+     "mean": 1.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231789,7 +230171,8 @@
        0,
        2
       ]
-     }
+     },
+     "result": "won"
     }
    ],
    "err_bets": [],
@@ -231837,7 +230220,8 @@
      "open": [
       3.5,
       1.565
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231882,7 +230266,8 @@
      "open": [
       3.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -231927,7 +230312,8 @@
      "open": [
       4.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -231959,7 +230345,8 @@
      "open": [
       -11.5,
       1.909
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232003,7 +230390,8 @@
      "open": [
       5.5,
       1.72
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232047,7 +230435,8 @@
      "open": [
       5.5,
       1.936
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232091,7 +230480,8 @@
      "open": [
       4.5,
       2.069
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232135,7 +230525,8 @@
      "open": [
       1.5,
       1.979
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -232166,7 +230557,8 @@
      "open": [
       228.5,
       1.909
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -232197,7 +230589,8 @@
      "open": [
       null,
       1.178
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232241,7 +230634,8 @@
      "open": [
       3.5,
       2.058
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232285,7 +230679,8 @@
      "open": [
       1.5,
       1.864
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232329,7 +230724,8 @@
      "open": [
       1.5,
       2.096
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232373,7 +230769,8 @@
      "open": [
       2.5,
       1.875
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232417,7 +230814,8 @@
      "open": [
       5.5,
       2.141
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232461,7 +230859,8 @@
      "open": [
       11.5,
       1.86
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232505,7 +230904,8 @@
      "open": [
       1.5,
       1.438
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232549,7 +230949,8 @@
      "open": [
       1.5,
       2.505
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232594,6 +230995,7 @@
       1.5,
       1.636
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -232641,7 +231043,8 @@
      "open": [
       4.5,
       1.631
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -232672,7 +231075,8 @@
      "open": [
       228.5,
       1.909
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -232703,7 +231107,8 @@
      "open": [
       11.5,
       1.909
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232747,7 +231152,8 @@
      "open": [
       1.5,
       1.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232791,7 +231197,8 @@
      "open": [
       4.5,
       2.141
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232835,7 +231242,8 @@
      "open": [
       5.5,
       1.631
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -232880,6 +231288,7 @@
       1.5,
       2.133
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -232927,7 +231336,8 @@
      "open": [
       1.5,
       1.659
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -232971,7 +231381,8 @@
      "open": [
       11.5,
       1.844
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233015,7 +231426,8 @@
      "open": [
       2.5,
       1.83
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -233046,7 +231458,8 @@
      "open": [
       null,
       5.2
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233090,7 +231503,8 @@
      "open": [
       3.5,
       1.684
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233134,7 +231548,8 @@
      "open": [
       1.5,
       1.84
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233178,7 +231593,8 @@
      "open": [
       4.5,
       1.676
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233222,7 +231638,8 @@
      "open": [
       1.5,
       1.74
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -233266,7 +231683,8 @@
      "open": [
       2.5,
       1.539
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -233310,7 +231728,8 @@
      "open": [
       5.5,
       1.775
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -233354,7 +231773,8 @@
      "open": [
       3.5,
       1.598
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233398,7 +231818,8 @@
      "open": [
       5.5,
       2.006
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233442,7 +231863,8 @@
      "open": [
       4.5,
       1.58
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -233486,641 +231908,21 @@
      "open": [
       4.5,
       1.557
-     ]
+     ],
+     "result": "lost"
     }
    ],
-   "wo": {
-    "OKC": {
-     "model": {
-      "Shai Gilgeous-Alexander": [
-       [
-        "Ajay Mitchell",
-        7.3,
-        5.6
-       ],
-       [
-        "Jared McCain",
-        5.7,
-        5.5
-       ],
-       [
-        "Kenrich Williams",
-        4.3,
-        4.9
-       ]
-      ],
-      "Ajay Mitchell": [
-       [
-        "Shai Gilgeous-Alexander",
-        4.7,
-        3.4
-       ],
-       [
-        "Jared McCain",
-        2.6,
-        4.1
-       ],
-       [
-        "Kenrich Williams",
-        1.9,
-        3.6
-       ]
-      ],
-      "Jared McCain": [
-       [
-        "Shai Gilgeous-Alexander",
-        3.4,
-        3.2
-       ],
-       [
-        "Ajay Mitchell",
-        2.5,
-        4.0
-       ],
-       [
-        "Kenrich Williams",
-        1.4,
-        3.4
-       ]
-      ],
-      "Isaiah Hartenstein": [
-       [
-        "Shai Gilgeous-Alexander",
-        1.7,
-        2.9
-       ],
-       [
-        "Ajay Mitchell",
-        1.6,
-        3.5
-       ],
-       [
-        "Jared McCain",
-        1.3,
-        3.5
-       ]
-      ],
-      "Bennett Stirtz": [
-       [
-        "Shai Gilgeous-Alexander",
-        2.3,
-        2.4
-       ],
-       [
-        "Ajay Mitchell",
-        1.7,
-        2.8
-       ],
-       [
-        "Jared McCain",
-        1.4,
-        2.8
-       ]
-      ],
-      "Kenrich Williams": [
-       [
-        "Shai Gilgeous-Alexander",
-        2.4,
-        2.7
-       ],
-       [
-        "Ajay Mitchell",
-        1.8,
-        3.2
-       ],
-       [
-        "Jared McCain",
-        1.5,
-        3.2
-       ]
-      ],
-      "Alex Caruso": [
-       [
-        "Shai Gilgeous-Alexander",
-        1.9,
-        2.2
-       ],
-       [
-        "Ajay Mitchell",
-        1.3,
-        2.5
-       ],
-       [
-        "Jared McCain",
-        1.1,
-        2.4
-       ]
-      ]
-     },
-     "real": {
-      "Nikola Topić": [
-       [
-        "Bennett Stirtz",
-        7.3,
-        13,
-        3
-       ],
-       [
-        "Ajay Mitchell",
-        5.7,
-        12,
-        2
-       ]
-      ],
-      "Aday Mara": [
-       [
-        "Kenrich Williams",
-        6.8,
-        3,
-        13
-       ],
-       [
-        "Brooks Barnhizer",
-        6.1,
-        2,
-        7
-       ],
-       [
-        "Josh Dix",
-        4.2,
-        2,
-        7
-       ]
-      ],
-      "Jaylin Williams": [
-       [
-        "Jared McCain",
-        2.2,
-        10,
-        6
-       ],
-       [
-        "Shai Gilgeous-Alexander",
-        2.1,
-        9,
-        6
-       ],
-       [
-        "Kenrich Williams",
-        2.1,
-        10,
-        6
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Shai Gilgeous-Alexander": {
-       "p_play": 1.0,
-       "min": 36.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 5.5 Rebotes",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.141,
-         "p": 0.542,
-         "base_p": 0.449,
-         "ev": 0.16,
-         "if_out": "Shai Gilgeous-Alexander",
-         "mean": 7.1,
-         "mean0": 5.9
-        },
-        {
-         "kind": "prop",
-         "label": "Isaiah Hartenstein Over 11.5 Rebotes",
-         "player": "Isaiah Hartenstein",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.844,
-         "p": 0.6,
-         "base_p": 0.485,
-         "ev": 0.107,
-         "if_out": "Shai Gilgeous-Alexander",
-         "mean": 13.6,
-         "mean0": 11.2
-        },
-        {
-         "kind": "prop",
-         "label": "Isaiah Hartenstein Over 4.5 Asistencias",
-         "player": "Isaiah Hartenstein",
-         "team": "OKC",
-         "stat": "ast",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.141,
-         "p": 0.517,
-         "base_p": 0.424,
-         "ev": 0.107,
-         "if_out": "Shai Gilgeous-Alexander",
-         "mean": 5.0,
-         "mean0": 4.2
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 1.5 Triples",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 2.096,
-         "p": 0.525,
-         "base_p": 0.46,
-         "ev": 0.101,
-         "if_out": "Shai Gilgeous-Alexander",
-         "mean": 2.2,
-         "mean0": 1.9
-        }
-       ]
-      },
-      "Ajay Mitchell": {
-       "p_play": 1.0,
-       "min": 29.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 5.5 Rebotes",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.141,
-         "p": 0.522,
-         "base_p": 0.449,
-         "ev": 0.117,
-         "if_out": "Ajay Mitchell",
-         "mean": 6.8,
-         "mean0": 5.9
-        },
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 5.5 Asistencias",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "ast",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.936,
-         "p": 0.576,
-         "base_p": 0.528,
-         "ev": 0.115,
-         "if_out": "Ajay Mitchell",
-         "mean": 8.2,
-         "mean0": 7.5
-        },
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 4.5 Rebotes",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.069,
-         "p": 0.529,
-         "base_p": 0.481,
-         "ev": 0.095,
-         "if_out": "Ajay Mitchell",
-         "mean": 5.9,
-         "mean0": 5.4
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 1.5 Triples",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 2.096,
-         "p": 0.506,
-         "base_p": 0.46,
-         "ev": 0.06,
-         "if_out": "Ajay Mitchell",
-         "mean": 2.1,
-         "mean0": 1.9
-        }
-       ]
-      },
-      "Jared McCain": {
-       "p_play": 1.0,
-       "min": 28.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 5.5 Asistencias",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "ast",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.936,
-         "p": 0.572,
-         "base_p": 0.528,
-         "ev": 0.108,
-         "if_out": "Jared McCain",
-         "mean": 8.1,
-         "mean0": 7.5
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 5.5 Rebotes",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.141,
-         "p": 0.516,
-         "base_p": 0.449,
-         "ev": 0.104,
-         "if_out": "Jared McCain",
-         "mean": 6.8,
-         "mean0": 5.9
-        },
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 4.5 Rebotes",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 2.069,
-         "p": 0.524,
-         "base_p": 0.481,
-         "ev": 0.085,
-         "if_out": "Jared McCain",
-         "mean": 5.9,
-         "mean0": 5.4
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 1.5 Triples",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 2.096,
-         "p": 0.505,
-         "base_p": 0.46,
-         "ev": 0.058,
-         "if_out": "Jared McCain",
-         "mean": 2.1,
-         "mean0": 1.9
-        }
-       ]
-      },
-      "Isaiah Hartenstein": {
-       "p_play": 1.0,
-       "min": 25.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 5.5 Asistencias",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "ast",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.936,
-         "p": 0.569,
-         "base_p": 0.528,
-         "ev": 0.102,
-         "if_out": "Isaiah Hartenstein",
-         "mean": 8.1,
-         "mean0": 7.5
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 5.5 Rebotes",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.141,
-         "p": 0.511,
-         "base_p": 0.449,
-         "ev": 0.095,
-         "if_out": "Isaiah Hartenstein",
-         "mean": 6.7,
-         "mean0": 5.9
-        },
-        {
-         "kind": "prop",
-         "label": "Kenrich Williams Over 1.5 Triples",
-         "player": "Kenrich Williams",
-         "team": "OKC",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 2.096,
-         "p": 0.503,
-         "base_p": 0.46,
-         "ev": 0.055,
-         "if_out": "Isaiah Hartenstein",
-         "mean": 2.1,
-         "mean0": 1.9
-        }
-       ]
-      },
-      "Kenrich Williams": {
-       "p_play": 1.0,
-       "min": 23.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Shai Gilgeous-Alexander Over 5.5 Asistencias",
-         "player": "Shai Gilgeous-Alexander",
-         "team": "OKC",
-         "stat": "ast",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.936,
-         "p": 0.57,
-         "base_p": 0.528,
-         "ev": 0.104,
-         "if_out": "Kenrich Williams",
-         "mean": 8.0,
-         "mean0": 7.5
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "OKC": 111,
+     "MIL": 119
     },
-    "MIL": {
-     "model": {
-      "Myles Turner": [
-       [
-        "Kel'el Ware",
-        2.5,
-        5.6
-       ],
-       [
-        "Nate Ament",
-        2.1,
-        5.6
-       ],
-       [
-        "Ryan Rollins",
-        1.8,
-        4.5
-       ]
-      ],
-      "Brayden Burries": [
-       [
-        "Kel'el Ware",
-        3.4,
-        5.3
-       ],
-       [
-        "Nate Ament",
-        2.9,
-        5.2
-       ],
-       [
-        "Ryan Rollins",
-        2.6,
-        4.1
-       ]
-      ],
-      "Ryan Rollins": [
-       [
-        "Kel'el Ware",
-        2.9,
-        5.0
-       ],
-       [
-        "Brayden Burries",
-        2.5,
-        3.6
-       ],
-       [
-        "Nate Ament",
-        2.5,
-        4.9
-       ]
-      ],
-      "Kel'el Ware": [
-       [
-        "Brayden Burries",
-        2.7,
-        3.0
-       ],
-       [
-        "Nate Ament",
-        2.5,
-        4.0
-       ],
-       [
-        "Ryan Rollins",
-        2.4,
-        3.3
-       ]
-      ],
-      "Nate Ament": [
-       [
-        "Kel'el Ware",
-        2.6,
-        3.8
-       ],
-       [
-        "Brayden Burries",
-        2.3,
-        2.9
-       ],
-       [
-        "Ryan Rollins",
-        2.0,
-        3.2
-       ]
-      ],
-      "Pete Nance": [
-       [
-        "Kel'el Ware",
-        1.5,
-        3.0
-       ],
-       [
-        "Brayden Burries",
-        1.3,
-        2.4
-       ],
-       [
-        "Nate Ament",
-        1.2,
-        3.0
-       ]
-      ]
-     },
-     "real": {
-      "Kasparas Jakučionis": [
-       [
-        "Myles Turner",
-        3.0,
-        2,
-        13
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Myles Turner": {
-       "p_play": 1.0,
-       "min": 37.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Ryan Rollins Over 1.5 Triples",
-         "player": "Ryan Rollins",
-         "team": "MIL",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 1.979,
-         "p": 0.55,
-         "base_p": 0.503,
-         "ev": 0.089,
-         "if_out": "Myles Turner",
-         "mean": 2.6,
-         "mean0": 2.3
-        }
-       ]
-      },
-      "Brayden Burries": {
-       "p_play": 1.0,
-       "min": 34.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Ryan Rollins Over 1.5 Triples",
-         "player": "Ryan Rollins",
-         "team": "MIL",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 1.5,
-         "dec": 1.979,
-         "p": 0.545,
-         "base_p": 0.503,
-         "ev": 0.079,
-         "if_out": "Brayden Burries",
-         "mean": 2.5,
-         "mean0": 2.3
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "MIL",
+    "winner_ok": false,
+    "picks_won": 0,
+    "picks_lost": 0,
+    "units": 0
    }
   },
   {
@@ -234192,7 +231994,8 @@
      "open": [
       2.5,
       1.484
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234238,7 +232041,8 @@
      "open": [
       6.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234284,7 +232088,8 @@
      "open": [
       4.5,
       1.62
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "value_bets": [],
@@ -234314,7 +232119,8 @@
        1
       ]
      },
-     "mean": 18.3
+     "mean": 18.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234340,7 +232146,8 @@
        1
       ]
      },
-     "mean": 9.2
+     "mean": 9.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234366,7 +232173,8 @@
        2
       ]
      },
-     "mean": 9.2
+     "mean": 9.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234392,7 +232200,8 @@
        2
       ]
      },
-     "mean": 16.6
+     "mean": 16.6,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234418,7 +232227,8 @@
        1
       ]
      },
-     "mean": 5.1
+     "mean": 5.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234444,7 +232254,8 @@
        2
       ]
      },
-     "mean": 12.3
+     "mean": 12.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234470,7 +232281,8 @@
        2
       ]
      },
-     "mean": 9.3
+     "mean": 9.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234496,7 +232308,8 @@
        1
       ]
      },
-     "mean": 7.9
+     "mean": 7.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234522,7 +232335,8 @@
        2
       ]
      },
-     "mean": 11.2
+     "mean": 11.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234548,7 +232362,8 @@
        2
       ]
      },
-     "mean": 12.2
+     "mean": 12.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234574,7 +232389,8 @@
        2
       ]
      },
-     "mean": 11.5
+     "mean": 11.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234600,7 +232416,8 @@
        2
       ]
      },
-     "mean": 3.3
+     "mean": 3.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234626,7 +232443,8 @@
        2
       ]
      },
-     "mean": 2.1
+     "mean": 2.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234652,7 +232470,8 @@
        2
       ]
      },
-     "mean": 4.2
+     "mean": 4.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234678,7 +232497,8 @@
        2
       ]
      },
-     "mean": 6.7
+     "mean": 6.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234704,7 +232524,8 @@
        2
       ]
      },
-     "mean": 11.8
+     "mean": 11.8,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234730,7 +232551,8 @@
        2
       ]
      },
-     "mean": 6.3
+     "mean": 6.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234756,7 +232578,8 @@
        2
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234782,7 +232605,8 @@
        2
       ]
      },
-     "mean": 3.0
+     "mean": 3.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234808,7 +232632,8 @@
        2
       ]
      },
-     "mean": 14.4
+     "mean": 14.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234834,7 +232659,8 @@
        2
       ]
      },
-     "mean": 8.3
+     "mean": 8.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234860,7 +232686,8 @@
        2
       ]
      },
-     "mean": 6.5
+     "mean": 6.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234886,7 +232713,8 @@
        2
       ]
      },
-     "mean": 6.5
+     "mean": 6.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -234912,7 +232740,8 @@
        2
       ]
      },
-     "mean": 22.2
+     "mean": 22.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234938,7 +232767,8 @@
        2
       ]
      },
-     "mean": 1.9
+     "mean": 1.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234964,7 +232794,8 @@
        2
       ]
      },
-     "mean": 9.2
+     "mean": 9.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -234990,7 +232821,8 @@
        2
       ]
      },
-     "mean": 6.7
+     "mean": 6.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235015,7 +232847,8 @@
        0,
        2
       ]
-     }
+     },
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235040,7 +232873,8 @@
        0,
        2
       ]
-     }
+     },
+     "result": "lost"
     }
    ],
    "err_bets": [
@@ -235096,7 +232930,8 @@
       0.5,
       1.572
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235150,7 +232985,8 @@
       0.5,
       1.73
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235204,7 +233040,8 @@
       1.5,
       1.627
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     }
    ],
    "all_bets": [
@@ -235251,7 +233088,8 @@
      "open": [
       2.5,
       1.484
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235296,7 +233134,8 @@
      "open": [
       6.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235341,7 +233180,8 @@
      "open": [
       4.5,
       1.62
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235386,7 +233226,8 @@
      "open": [
       8.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235431,7 +233272,8 @@
      "open": [
       3.5,
       1.598
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235475,7 +233317,8 @@
      "open": [
       7.5,
       1.557
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235519,7 +233362,8 @@
      "open": [
       6.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235563,7 +233407,8 @@
      "open": [
       20.5,
       1.828
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "total",
@@ -235594,7 +233439,8 @@
      "open": [
       220.5,
       1.952
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235638,7 +233484,8 @@
      "open": [
       3.5,
       2.159
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235682,7 +233529,8 @@
      "open": [
       20.5,
       1.848
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235727,6 +233575,7 @@
       3.5,
       1.543
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -235774,7 +233623,8 @@
      "open": [
       1.5,
       1.795
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235818,7 +233668,8 @@
      "open": [
       2.5,
       1.679
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -235862,7 +233713,8 @@
      "open": [
       1.5,
       2.149
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -235893,7 +233745,8 @@
      "open": [
       null,
       4.94
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235937,7 +233790,8 @@
      "open": [
       2.5,
       2.088
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -235981,7 +233835,8 @@
      "open": [
       1.5,
       2.398
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "spread",
@@ -236012,7 +233867,8 @@
      "open": [
       12.5,
       1.877
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -236056,7 +233912,8 @@
      "open": [
       6.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236100,7 +233957,8 @@
      "open": [
       0.5,
       1.465
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236144,7 +234002,8 @@
      "open": [
       1.5,
       1.811
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "ml",
@@ -236175,7 +234034,8 @@
      "open": [
       null,
       1.193
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236219,7 +234079,8 @@
      "open": [
       6.5,
       1.91
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236263,7 +234124,8 @@
      "open": [
       1.5,
       1.712
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -236307,7 +234169,8 @@
      "open": [
       0.5,
       1.992
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236352,6 +234215,7 @@
       12.5,
       1.871
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -236399,7 +234263,8 @@
      "open": [
       1.5,
       1.737
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236443,7 +234308,8 @@
      "open": [
       13.5,
       1.864
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236487,7 +234353,8 @@
      "open": [
       1.5,
       1.628
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236531,7 +234398,8 @@
      "open": [
       9.5,
       1.728
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236575,7 +234443,8 @@
      "open": [
       6.5,
       2.028
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "spread",
@@ -236606,7 +234475,8 @@
      "open": [
       -12.5,
       1.943
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236650,7 +234520,8 @@
      "open": [
       1.5,
       2.252
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236694,7 +234565,8 @@
      "open": [
       0.5,
       1.209
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236738,7 +234610,8 @@
      "open": [
       5.5,
       1.871
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -236782,7 +234655,8 @@
      "open": [
       0.5,
       2.252
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -236826,7 +234700,8 @@
      "open": [
       3.5,
       2.017
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -236871,6 +234746,7 @@
       2.5,
       1.937
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -236918,7 +234794,8 @@
      "open": [
       4.5,
       2.04
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -236962,7 +234839,8 @@
      "open": [
       6.5,
       2.104
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237007,6 +234885,7 @@
       13.5,
       1.713
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -237055,6 +234934,7 @@
       4.5,
       1.615
      ],
+     "result": "lost",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -237102,7 +234982,8 @@
      "open": [
       1.5,
       1.933
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237146,7 +235027,8 @@
      "open": [
       1.5,
       2.595
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237190,7 +235072,8 @@
      "open": [
       1.5,
       1.44
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237234,7 +235117,8 @@
      "open": [
       15.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237278,7 +235162,8 @@
      "open": [
       1.5,
       1.777
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237332,7 +235217,8 @@
       0.5,
       1.572
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237376,7 +235262,8 @@
      "open": [
       4.5,
       1.696
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237420,7 +235307,8 @@
      "open": [
       6.5,
       1.654
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237464,7 +235352,8 @@
      "open": [
       3.5,
       1.712
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237509,6 +235398,7 @@
       2.5,
       1.774
      ],
+     "result": "lost",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -237556,7 +235446,8 @@
      "open": [
       16.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237600,7 +235491,8 @@
      "open": [
       5.5,
       1.834
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237644,7 +235536,8 @@
      "open": [
       1.5,
       1.572
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237688,7 +235581,8 @@
      "open": [
       6.5,
       1.704
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -237732,7 +235626,8 @@
      "open": [
       9.5,
       1.994
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237776,7 +235671,8 @@
      "open": [
       13.5,
       1.84
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237820,7 +235716,8 @@
      "open": [
       1.5,
       1.983
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237864,7 +235761,8 @@
      "open": [
       7.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237918,7 +235816,8 @@
       0.5,
       1.73
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -237962,7 +235861,8 @@
      "open": [
       1.5,
       2.148
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "total",
@@ -237993,7 +235893,8 @@
      "open": [
       220.5,
       1.87
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238038,6 +235939,7 @@
       2.5,
       1.668
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -238085,7 +235987,8 @@
      "open": [
       1.5,
       1.508
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238129,7 +236032,8 @@
      "open": [
       6.5,
       1.797
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238173,7 +236077,8 @@
      "open": [
       5.5,
       1.598
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238218,6 +236123,7 @@
       5.5,
       1.593
      ],
+     "result": "won",
      "flag": {
       "t": "lesion",
       "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 15 partidos esta temporada"
@@ -238265,7 +236171,8 @@
      "open": [
       2.5,
       1.664
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238309,7 +236216,8 @@
      "open": [
       1.5,
       2.016
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238363,7 +236271,8 @@
       1.5,
       1.627
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238407,7 +236316,8 @@
      "open": [
       0.5,
       3.957
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238451,7 +236361,8 @@
      "open": [
       1.5,
       1.894
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238495,7 +236406,8 @@
      "open": [
       3.5,
       1.621
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238539,7 +236451,8 @@
      "open": [
       1.5,
       1.913
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238583,7 +236496,8 @@
      "open": [
       2.5,
       2.064
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238627,7 +236541,8 @@
      "open": [
       0.5,
       2.517
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238671,7 +236586,8 @@
      "open": [
       20.5,
       1.856
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238715,7 +236631,8 @@
      "open": [
       2.5,
       1.546
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238759,7 +236676,8 @@
      "open": [
       9.5,
       1.719
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238803,7 +236721,8 @@
      "open": [
       20.5,
       1.876
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238847,7 +236766,8 @@
      "open": [
       6.5,
       1.668
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -238891,7 +236811,8 @@
      "open": [
       5.5,
       1.668
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238935,7 +236856,8 @@
      "open": [
       5.5,
       1.593
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -238979,809 +236901,24 @@
      "open": [
       3.5,
       1.62
-     ]
+     ],
+     "result": "lost"
     }
    ],
-   "wo": {
-    "PHI": {
-     "model": {
-      "Anfernee Simons": [
-       [
-        "Tyrese Maxey",
-        9.9,
-        2.8
-       ],
-       [
-        "Jabari Walker",
-        5.6,
-        5.5
-       ],
-       [
-        "VJ Edgecombe",
-        4.9,
-        2.3
-       ]
-      ],
-      "VJ Edgecombe": [
-       [
-        "Tyrese Maxey",
-        5.9,
-        2.8
-       ],
-       [
-        "Anfernee Simons",
-        5.1,
-        4.4
-       ],
-       [
-        "Jabari Walker",
-        4.4,
-        6.0
-       ]
-      ],
-      "Kentavious Caldwell-Pope": [
-       [
-        "Anfernee Simons",
-        3.4,
-        4.4
-       ],
-       [
-        "Tyrese Maxey",
-        3.3,
-        2.8
-       ],
-       [
-        "Jabari Walker",
-        3.3,
-        6.0
-       ]
-      ],
-      "Tyrese Maxey": [
-       [
-        "Anfernee Simons",
-        11.6,
-        5.1
-       ],
-       [
-        "Jabari Walker",
-        7.3,
-        5.6
-       ],
-       [
-        "VJ Edgecombe",
-        6.7,
-        2.0
-       ]
-      ],
-      "Jabari Walker": [
-       [
-        "Tyrese Maxey",
-        4.3,
-        2.2
-       ],
-       [
-        "Anfernee Simons",
-        3.7,
-        3.2
-       ],
-       [
-        "VJ Edgecombe",
-        2.0,
-        1.9
-       ]
-      ]
-     },
-     "real": {
-      "Jaylen Brown": [
-       [
-        "Anfernee Simons",
-        9.2,
-        4,
-        12
-       ],
-       [
-        "Kentavious Caldwell-Pope",
-        3.6,
-        4,
-        12
-       ],
-       [
-        "Tacko Fall",
-        3.0,
-        2,
-        3
-       ]
-      ],
-      "Joel Embiid": [
-       [
-        "Tyrese Maxey",
-        6.6,
-        4,
-        11
-       ],
-       [
-        "Jabari Walker",
-        3.4,
-        4,
-        9
-       ]
-      ],
-      "LeBron James": [
-       [
-        "Tyrese Maxey",
-        6.6,
-        3,
-        12
-       ],
-       [
-        "Jabari Walker",
-        4.4,
-        3,
-        10
-       ],
-       [
-        "Anfernee Simons",
-        3.5,
-        3,
-        13
-       ]
-      ],
-      "Dean Wade": [
-       [
-        "Anfernee Simons",
-        7.6,
-        3,
-        13
-       ],
-       [
-        "Kentavious Caldwell-Pope",
-        4.5,
-        3,
-        13
-       ],
-       [
-        "VJ Edgecombe",
-        3.0,
-        3,
-        13
-       ]
-      ],
-      "Dominick Barlow": [
-       [
-        "Tyrese Maxey",
-        4.9,
-        11,
-        4
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Anfernee Simons": {
-       "p_play": 1.0,
-       "min": 41.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Walker Over 6.5 Rebotes",
-         "player": "Jabari Walker",
-         "team": "PHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 2.028,
-         "p": 0.572,
-         "base_p": 0.465,
-         "ev": 0.159,
-         "if_out": "Anfernee Simons",
-         "mean": 8.5,
-         "mean0": 6.9
-        }
-       ]
-      },
-      "VJ Edgecombe": {
-       "p_play": 1.0,
-       "min": 39.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Walker Over 6.5 Rebotes",
-         "player": "Jabari Walker",
-         "team": "PHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 2.028,
-         "p": 0.582,
-         "base_p": 0.465,
-         "ev": 0.18,
-         "if_out": "VJ Edgecombe",
-         "mean": 8.6,
-         "mean0": 6.9
-        },
-        {
-         "kind": "prop",
-         "label": "Anfernee Simons Over 2.5 Triples",
-         "player": "Anfernee Simons",
-         "team": "PHI",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.679,
-         "p": 0.628,
-         "base_p": 0.587,
-         "ev": 0.055,
-         "if_out": "VJ Edgecombe",
-         "mean": 4.5,
-         "mean0": 4.1
-        }
-       ]
-      },
-      "Kentavious Caldwell-Pope": {
-       "p_play": 1.0,
-       "min": 39.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Walker Over 6.5 Rebotes",
-         "player": "Jabari Walker",
-         "team": "PHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 2.028,
-         "p": 0.585,
-         "base_p": 0.465,
-         "ev": 0.186,
-         "if_out": "Kentavious Caldwell-Pope",
-         "mean": 8.6,
-         "mean0": 6.9
-        },
-        {
-         "kind": "prop",
-         "label": "Anfernee Simons Over 2.5 Triples",
-         "player": "Anfernee Simons",
-         "team": "PHI",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.679,
-         "p": 0.628,
-         "base_p": 0.587,
-         "ev": 0.055,
-         "if_out": "Kentavious Caldwell-Pope",
-         "mean": 4.5,
-         "mean0": 4.1
-        }
-       ]
-      },
-      "Tyrese Maxey": {
-       "p_play": 1.0,
-       "min": 38.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Walker Over 6.5 Rebotes",
-         "player": "Jabari Walker",
-         "team": "PHI",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 2.028,
-         "p": 0.576,
-         "base_p": 0.465,
-         "ev": 0.168,
-         "if_out": "Tyrese Maxey",
-         "mean": 8.5,
-         "mean0": 6.9
-        },
-        {
-         "kind": "prop",
-         "label": "Anfernee Simons Over 2.5 Triples",
-         "player": "Anfernee Simons",
-         "team": "PHI",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.679,
-         "p": 0.634,
-         "base_p": 0.587,
-         "ev": 0.065,
-         "if_out": "Tyrese Maxey",
-         "mean": 4.6,
-         "mean0": 4.1
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "PHI": 93,
+     "HOU": 131
     },
-    "HOU": {
-     "model": {
-      "Kevin Durant": [
-       [
-        "Alperen Sengun",
-        4.3,
-        5.0
-       ],
-       [
-        "Jabari Smith Jr.",
-        3.9,
-        4.9
-       ],
-       [
-        "Fred VanVleet",
-        3.9,
-        5.2
-       ]
-      ],
-      "Amen Thompson": [
-       [
-        "Kevin Durant",
-        3.0,
-        3.7
-       ],
-       [
-        "Alperen Sengun",
-        2.5,
-        4.8
-       ],
-       [
-        "Jabari Smith Jr.",
-        2.4,
-        4.6
-       ]
-      ],
-      "Jabari Smith Jr.": [
-       [
-        "Kevin Durant",
-        2.9,
-        3.5
-       ],
-       [
-        "Alperen Sengun",
-        2.4,
-        4.4
-       ],
-       [
-        "Fred VanVleet",
-        2.2,
-        4.6
-       ]
-      ],
-      "Alperen Sengun": [
-       [
-        "Kevin Durant",
-        3.2,
-        3.5
-       ],
-       [
-        "Jabari Smith Jr.",
-        2.5,
-        4.3
-       ],
-       [
-        "Fred VanVleet",
-        2.4,
-        4.5
-       ]
-      ],
-      "Fred VanVleet": [
-       [
-        "Kevin Durant",
-        2.7,
-        3.2
-       ],
-       [
-        "Alperen Sengun",
-        2.1,
-        4.0
-       ],
-       [
-        "Jabari Smith Jr.",
-        2.0,
-        3.9
-       ]
-      ],
-      "Tari Eason": [
-       [
-        "Kevin Durant",
-        2.1,
-        2.4
-       ],
-       [
-        "Alperen Sengun",
-        1.7,
-        2.9
-       ],
-       [
-        "Jabari Smith Jr.",
-        1.5,
-        2.8
-       ]
-      ]
-     },
-     "real": {
-      "Steven Adams": [
-       [
-        "Marcus Smart",
-        4.8,
-        7,
-        4
-       ],
-       [
-        "Alperen Sengun",
-        3.7,
-        9,
-        5
-       ],
-       [
-        "Bruce Thornton",
-        2.2,
-        6,
-        2
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Kevin Durant": {
-       "p_play": 1.0,
-       "min": 36.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Smith Jr. Over 13.5 Puntos",
-         "player": "Jabari Smith Jr.",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 13.5,
-         "dec": 1.864,
-         "p": 0.626,
-         "base_p": 0.508,
-         "ev": 0.166,
-         "if_out": "Kevin Durant",
-         "mean": 19.3,
-         "mean0": 15.4
-        },
-        {
-         "kind": "prop",
-         "label": "Alperen Sengun Over 9.5 Rebotes",
-         "player": "Alperen Sengun",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 9.5,
-         "dec": 1.994,
-         "p": 0.548,
-         "base_p": 0.454,
-         "ev": 0.092,
-         "if_out": "Kevin Durant",
-         "mean": 10.5,
-         "mean0": 9.1
-        },
-        {
-         "kind": "prop",
-         "label": "Alperen Sengun Over 20.5 Puntos",
-         "player": "Alperen Sengun",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.876,
-         "p": 0.576,
-         "base_p": 0.442,
-         "ev": 0.08,
-         "if_out": "Kevin Durant",
-         "mean": 21.0,
-         "mean0": 16.7
-        },
-        {
-         "kind": "prop",
-         "label": "Fred VanVleet Over 2.5 Triples",
-         "player": "Fred VanVleet",
-         "team": "HOU",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.937,
-         "p": 0.546,
-         "base_p": 0.483,
-         "ev": 0.058,
-         "if_out": "Kevin Durant",
-         "mean": 3.3,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Amen Thompson": {
-       "p_play": 1.0,
-       "min": 35.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 20.5 Puntos",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.848,
-         "p": 0.6,
-         "base_p": 0.544,
-         "ev": 0.109,
-         "if_out": "Amen Thompson",
-         "mean": 30.6,
-         "mean0": 27.6
-        },
-        {
-         "kind": "prop",
-         "label": "Jabari Smith Jr. Over 13.5 Puntos",
-         "player": "Jabari Smith Jr.",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 13.5,
-         "dec": 1.864,
-         "p": 0.586,
-         "base_p": 0.508,
-         "ev": 0.092,
-         "if_out": "Amen Thompson",
-         "mean": 17.8,
-         "mean0": 15.4
-        },
-        {
-         "kind": "prop",
-         "label": "Alperen Sengun Over 9.5 Rebotes",
-         "player": "Alperen Sengun",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 9.5,
-         "dec": 1.994,
-         "p": 0.543,
-         "base_p": 0.454,
-         "ev": 0.083,
-         "if_out": "Amen Thompson",
-         "mean": 10.5,
-         "mean0": 9.1
-        },
-        {
-         "kind": "prop",
-         "label": "Fred VanVleet Over 2.5 Triples",
-         "player": "Fred VanVleet",
-         "team": "HOU",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.937,
-         "p": 0.545,
-         "base_p": 0.483,
-         "ev": 0.056,
-         "if_out": "Amen Thompson",
-         "mean": 3.3,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Jabari Smith Jr.": {
-       "p_play": 1.0,
-       "min": 32.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 20.5 Puntos",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.848,
-         "p": 0.597,
-         "base_p": 0.544,
-         "ev": 0.102,
-         "if_out": "Jabari Smith Jr.",
-         "mean": 30.5,
-         "mean0": 27.6
-        },
-        {
-         "kind": "prop",
-         "label": "Alperen Sengun Over 9.5 Rebotes",
-         "player": "Alperen Sengun",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 9.5,
-         "dec": 1.994,
-         "p": 0.538,
-         "base_p": 0.454,
-         "ev": 0.073,
-         "if_out": "Jabari Smith Jr.",
-         "mean": 10.4,
-         "mean0": 9.1
-        },
-        {
-         "kind": "prop",
-         "label": "Fred VanVleet Over 2.5 Triples",
-         "player": "Fred VanVleet",
-         "team": "HOU",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.937,
-         "p": 0.54,
-         "base_p": 0.483,
-         "ev": 0.046,
-         "if_out": "Jabari Smith Jr.",
-         "mean": 3.3,
-         "mean0": 2.8
-        },
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 5.5 Rebotes",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.871,
-         "p": 0.557,
-         "base_p": 0.502,
-         "ev": 0.043,
-         "if_out": "Jabari Smith Jr.",
-         "mean": 6.7,
-         "mean0": 6.0
-        }
-       ]
-      },
-      "Alperen Sengun": {
-       "p_play": 1.0,
-       "min": 32.4,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 20.5 Puntos",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.848,
-         "p": 0.603,
-         "base_p": 0.544,
-         "ev": 0.115,
-         "if_out": "Alperen Sengun",
-         "mean": 30.8,
-         "mean0": 27.6
-        },
-        {
-         "kind": "prop",
-         "label": "Jabari Smith Jr. Over 13.5 Puntos",
-         "player": "Jabari Smith Jr.",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 13.5,
-         "dec": 1.864,
-         "p": 0.59,
-         "base_p": 0.508,
-         "ev": 0.099,
-         "if_out": "Alperen Sengun",
-         "mean": 17.9,
-         "mean0": 15.4
-        },
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 5.5 Rebotes",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.871,
-         "p": 0.555,
-         "base_p": 0.502,
-         "ev": 0.039,
-         "if_out": "Alperen Sengun",
-         "mean": 6.6,
-         "mean0": 6.0
-        },
-        {
-         "kind": "prop",
-         "label": "Fred VanVleet Over 2.5 Triples",
-         "player": "Fred VanVleet",
-         "team": "HOU",
-         "stat": "fg3m",
-         "side": "over",
-         "line": 2.5,
-         "dec": 1.937,
-         "p": 0.535,
-         "base_p": 0.483,
-         "ev": 0.037,
-         "if_out": "Alperen Sengun",
-         "mean": 3.2,
-         "mean0": 2.8
-        }
-       ]
-      },
-      "Fred VanVleet": {
-       "p_play": 1.0,
-       "min": 29.8,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 20.5 Puntos",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.848,
-         "p": 0.594,
-         "base_p": 0.544,
-         "ev": 0.097,
-         "if_out": "Fred VanVleet",
-         "mean": 30.3,
-         "mean0": 27.6
-        },
-        {
-         "kind": "prop",
-         "label": "Jabari Smith Jr. Over 13.5 Puntos",
-         "player": "Jabari Smith Jr.",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 13.5,
-         "dec": 1.864,
-         "p": 0.574,
-         "base_p": 0.508,
-         "ev": 0.07,
-         "if_out": "Fred VanVleet",
-         "mean": 17.4,
-         "mean0": 15.4
-        },
-        {
-         "kind": "prop",
-         "label": "Alperen Sengun Over 9.5 Rebotes",
-         "player": "Alperen Sengun",
-         "team": "HOU",
-         "stat": "reb",
-         "side": "over",
-         "line": 9.5,
-         "dec": 1.994,
-         "p": 0.53,
-         "base_p": 0.454,
-         "ev": 0.056,
-         "if_out": "Fred VanVleet",
-         "mean": 10.3,
-         "mean0": 9.1
-        }
-       ]
-      },
-      "Tari Eason": {
-       "p_play": 1.0,
-       "min": 24.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jabari Smith Jr. Over 13.5 Puntos",
-         "player": "Jabari Smith Jr.",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 13.5,
-         "dec": 1.864,
-         "p": 0.56,
-         "base_p": 0.508,
-         "ev": 0.043,
-         "if_out": "Tari Eason",
-         "mean": 16.9,
-         "mean0": 15.4
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "HOU",
+    "winner_ok": true,
+    "picks_won": 0,
+    "picks_lost": 0,
+    "units": 0,
+    "err_won": 1,
+    "err_lost": 2,
+    "err_units": -1.37
    }
   }
  ]
