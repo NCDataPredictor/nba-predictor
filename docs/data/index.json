@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:50+00:00",
+ "generated": "2026-11-29T20:34+00:00",
  "value_ev": 0.03,
  "min_p": 0.5,
  "model": "1.7.1",
@@ -73,7 +73,7 @@
   },
   "2026-11-29": {
    "morning": "2026-11-29T16:35+00:00",
-   "pregame": "2026-11-29T19:50+00:00"
+   "pregame": "2026-11-29T20:34+00:00"
   }
  },
  "history": [
@@ -257495,17 +257495,17 @@
      "odds": -118,
      "dec": 1.846,
      "odds_assumed": false,
-     "p": 0.654,
+     "p": 0.652,
      "implied": 0.542,
-     "fair": -189,
-     "edge": 0.112,
-     "ev": 0.207,
+     "fair": -187,
+     "edge": 0.11,
+     "ev": 0.204,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -108,
      "dec_ref": 1.926,
-     "p_model": 0.654,
+     "p_model": 0.652,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -257572,7 +257572,7 @@
        "n": 30
       }
      },
-     "mean": 20.6,
+     "mean": 20.7,
      "open": [
       15.5,
       1.757
@@ -257587,17 +257587,17 @@
      "odds": -123,
      "dec": 1.814,
      "odds_assumed": false,
-     "p": 0.62,
+     "p": 0.621,
      "implied": 0.551,
-     "fair": -163,
-     "edge": 0.069,
-     "ev": 0.125,
+     "fair": -164,
+     "edge": 0.07,
+     "ev": 0.126,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.62,
+     "p_model": 0.621,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -257635,17 +257635,17 @@
      "odds": -131,
      "dec": 1.766,
      "odds_assumed": false,
-     "p": 0.584,
+     "p": 0.588,
      "implied": 0.566,
-     "fair": -140,
-     "edge": 0.017,
-     "ev": 0.031,
+     "fair": -143,
+     "edge": 0.022,
+     "ev": 0.038,
      "value": true,
      "stat": "reb",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.762,
+     "p_model": 0.779,
      "p_mkt": 0.524,
      "cand": true,
      "hr": {
@@ -257658,14 +257658,14 @@
        2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 6,
-       "value": 9.5,
-       "lg": 10.1,
+       "pos": "SF",
+       "rank": 15,
+       "value": 8.1,
+       "lg": 8.1,
        "n": 30
       }
      },
-     "mean": 7.2,
+     "mean": 7.5,
      "open": [
       4.5,
       1.766
@@ -257677,224 +257677,16 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "stat": "fga",
-     "side": "over",
-     "line": 18.5,
-     "p": 0.557,
-     "fair": 1.8,
-     "min_dec": 1.85,
-     "ref": 18.7,
-     "p_model": 0.689,
-     "label": "Darius Acuff Jr. Over 18.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 22.5
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "stat": "fg2m",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.556,
-     "fair": 1.8,
-     "min_dec": 1.85,
-     "ref": 4.9,
-     "p_model": 0.688,
-     "label": "Domantas Sabonis Over 4.5 Dobles anotados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 6.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "stat": "fg2a",
-     "side": "over",
-     "line": 7.5,
-     "p": 0.546,
-     "fair": 1.83,
-     "min_dec": 1.89,
-     "ref": 7.5,
-     "p_model": 0.653,
-     "label": "Domantas Sabonis Over 7.5 Dobles intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 9.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "stat": "fga",
-     "side": "over",
-     "line": 8.5,
-     "p": 0.545,
-     "fair": 1.83,
-     "min_dec": 1.89,
-     "ref": 8.4,
-     "p_model": 0.651,
-     "label": "Domantas Sabonis Over 8.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 10.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "stat": "fg2a",
-     "side": "over",
-     "line": 10.5,
-     "p": 0.543,
-     "fair": 1.84,
-     "min_dec": 1.9,
-     "ref": 10.9,
-     "p_model": 0.642,
-     "label": "Darius Acuff Jr. Over 10.5 Dobles intentados",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 13.4
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Keegan Murray",
-     "team": "SAC",
-     "stat": "fga",
-     "side": "over",
-     "line": 11.5,
-     "p": 0.539,
-     "fair": 1.86,
-     "min_dec": 1.91,
-     "ref": 11.6,
-     "p_model": 0.628,
-     "label": "Keegan Murray Over 11.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 13.4
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 7.5,
-     "p": 0.537,
-     "fair": 1.86,
-     "min_dec": 1.92,
-     "ref": 7.8,
-     "p_model": 0.623,
-     "label": "Darius Acuff Jr. Over 7.5 Triples intentados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 9.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Ayo Dosunmu",
-     "team": "MIN",
-     "stat": "fga",
-     "side": "over",
-     "line": 15.5,
-     "p": 0.535,
-     "fair": 1.87,
-     "min_dec": 1.92,
-     "ref": 16.0,
-     "p_model": 0.618,
-     "label": "Ayo Dosunmu Over 15.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ]
-     },
-     "mean": 17.7
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Domantas Sabonis",
      "team": "SAC",
      "stat": "fgm",
      "side": "over",
      "line": 5.5,
-     "p": 0.534,
-     "fair": 1.87,
-     "min_dec": 1.93,
-     "ref": 5.2,
-     "p_model": 0.614,
+     "p": 0.553,
+     "fair": 1.81,
+     "min_dec": 1.86,
+     "ref": 5.8,
+     "p_model": 0.675,
      "label": "Domantas Sabonis Over 5.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -257906,22 +257698,74 @@
        2
       ]
      },
-     "mean": 7.2
+     "mean": 7.8
     },
     {
      "kind": "prop",
      "model_only": true,
      "player": "Domantas Sabonis",
      "team": "SAC",
-     "stat": "pf",
+     "stat": "fg2m",
      "side": "over",
-     "line": 2.5,
-     "p": 0.6,
-     "fair": 1.67,
-     "min_dec": 1.72,
-     "ref": 2.9,
-     "p_model": 0.6,
-     "label": "Domantas Sabonis Over 2.5 Faltas",
+     "line": 5.5,
+     "p": 0.542,
+     "fair": 1.85,
+     "min_dec": 1.9,
+     "ref": 5.6,
+     "p_model": 0.639,
+     "label": "Domantas Sabonis Over 5.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 7.4
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Domantas Sabonis",
+     "team": "SAC",
+     "stat": "fga",
+     "side": "over",
+     "line": 9.5,
+     "p": 0.54,
+     "fair": 1.85,
+     "min_dec": 1.91,
+     "ref": 9.5,
+     "p_model": 0.633,
+     "label": "Domantas Sabonis Over 9.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 11.6
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Domantas Sabonis",
+     "team": "SAC",
+     "stat": "fg2a",
+     "side": "over",
+     "line": 8.5,
+     "p": 0.539,
+     "fair": 1.86,
+     "min_dec": 1.91,
+     "ref": 8.5,
+     "p_model": 0.63,
+     "label": "Domantas Sabonis Over 8.5 Dobles intentados",
      "hr": {
       "l10": [
        6,
@@ -257932,7 +257776,33 @@
        2
       ]
      },
-     "mean": 3.1
+     "mean": 10.5
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "stat": "fga",
+     "side": "over",
+     "line": 15.5,
+     "p": 0.535,
+     "fair": 1.87,
+     "min_dec": 1.93,
+     "ref": 16.0,
+     "p_model": 0.616,
+     "label": "Ayo Dosunmu Over 15.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       0,
+       1
+      ]
+     },
+     "mean": 17.6
     },
     {
      "kind": "prop",
@@ -257942,11 +257812,11 @@
      "stat": "fga",
      "side": "over",
      "line": 13.5,
-     "p": 0.53,
-     "fair": 1.89,
+     "p": 0.531,
+     "fair": 1.88,
      "min_dec": 1.94,
      "ref": 13.3,
-     "p_model": 0.599,
+     "p_model": 0.602,
      "label": "Jonathan Kuminga Over 13.5 Tiros de campo intentados",
      "hr": {
       "l10": [
@@ -257965,26 +257835,25 @@
      "model_only": true,
      "player": "Domantas Sabonis",
      "team": "SAC",
-     "stat": "ftm",
+     "stat": "dd",
      "side": "over",
-     "line": 2.5,
-     "p": 0.528,
-     "fair": 1.89,
-     "min_dec": 1.95,
-     "ref": 2.7,
-     "p_model": 0.594,
-     "label": "Domantas Sabonis Over 2.5 Tiros libres anotados",
+     "line": 0.5,
+     "p": 0.591,
+     "fair": 1.69,
+     "min_dec": 1.74,
+     "ref": null,
+     "p_model": 0.591,
+     "label": "Domantas Sabonis Doble-doble: Sí",
      "hr": {
       "l10": [
-       5,
+       8,
        10
       ],
       "h2h": [
        2,
        2
       ]
-     },
-     "mean": 3.6
+     }
     },
     {
      "kind": "prop",
@@ -257998,7 +257867,7 @@
      "fair": 1.9,
      "min_dec": 1.95,
      "ref": 8.6,
-     "p_model": 0.59,
+     "p_model": 0.591,
      "label": "Jonathan Kuminga Over 8.5 Dobles intentados",
      "hr": {
       "l10": [
@@ -258015,101 +257884,16 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "stat": "fgm",
-     "side": "over",
-     "line": 7.5,
-     "p": 0.526,
-     "fair": 1.9,
-     "min_dec": 1.96,
-     "ref": 7.5,
-     "p_model": 0.586,
-     "label": "Darius Acuff Jr. Over 7.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 9.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "stat": "tov",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.585,
-     "fair": 1.71,
-     "min_dec": 1.76,
-     "ref": 2.9,
-     "p_model": 0.585,
-     "label": "Darius Acuff Jr. Over 2.5 Pérdidas",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 28,
-       "value": 4.2,
-       "lg": 3.5,
-       "n": 30
-      }
-     },
-     "mean": 3.3
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Keegan Murray",
-     "team": "SAC",
-     "stat": "fgm",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.523,
-     "fair": 1.91,
-     "min_dec": 1.97,
-     "ref": 4.9,
-     "p_model": 0.578,
-     "label": "Keegan Murray Over 4.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 5.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Jonathan Kuminga",
      "team": "MIN",
      "stat": "pf",
      "side": "over",
      "line": 2.5,
-     "p": 0.571,
-     "fair": 1.75,
+     "p": 0.569,
+     "fair": 1.76,
      "min_dec": 1.81,
      "ref": 2.9,
-     "p_model": 0.571,
+     "p_model": 0.569,
      "label": "Jonathan Kuminga Over 2.5 Faltas",
      "hr": {
       "l10": [
@@ -258128,52 +257912,26 @@
      "model_only": true,
      "player": "De'Andre Hunter",
      "team": "SAC",
-     "stat": "fga",
+     "stat": "pf",
      "side": "over",
-     "line": 10.5,
-     "p": 0.521,
-     "fair": 1.92,
-     "min_dec": 1.98,
-     "ref": 10.6,
-     "p_model": 0.569,
-     "label": "De'Andre Hunter Over 10.5 Tiros de campo intentados",
+     "line": 2.5,
+     "p": 0.567,
+     "fair": 1.76,
+     "min_dec": 1.82,
+     "ref": 2.9,
+     "p_model": 0.567,
+     "label": "De'Andre Hunter Over 2.5 Faltas",
      "hr": {
       "l10": [
-       8,
+       5,
        10
       ],
       "h2h": [
-       1,
+       0,
        2
       ]
      },
-     "mean": 11.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Keegan Murray",
-     "team": "SAC",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 4.5,
-     "p": 0.52,
-     "fair": 1.92,
-     "min_dec": 1.98,
-     "ref": 4.4,
-     "p_model": 0.568,
-     "label": "Keegan Murray Over 4.5 Triples intentados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 5.3
+     "mean": 3.0
     },
     {
      "kind": "prop",
@@ -258187,7 +257945,7 @@
      "fair": 1.93,
      "min_dec": 1.98,
      "ref": 5.9,
-     "p_model": 0.564,
+     "p_model": 0.563,
      "label": "Ayo Dosunmu Over 5.5 Triples intentados",
      "hr": {
       "l10": [
@@ -258199,33 +257957,33 @@
        1
       ]
      },
-     "mean": 6.3
+     "mean": 6.2
     },
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Domantas Sabonis",
+     "player": "De'Andre Hunter",
      "team": "SAC",
-     "stat": "fta",
+     "stat": "fga",
      "side": "over",
-     "line": 3.5,
-     "p": 0.519,
+     "line": 11.5,
+     "p": 0.518,
      "fair": 1.93,
      "min_dec": 1.99,
-     "ref": 3.6,
-     "p_model": 0.562,
-     "label": "Domantas Sabonis Over 3.5 Tiros libres intentados",
+     "ref": 12.0,
+     "p_model": 0.56,
+     "label": "De'Andre Hunter Over 11.5 Tiros de campo intentados",
      "hr": {
       "l10": [
-       5,
+       4,
        10
       ],
       "h2h": [
-       2,
+       0,
        2
       ]
      },
-     "mean": 4.8
+     "mean": 12.5
     },
     {
      "kind": "prop",
@@ -258239,7 +257997,7 @@
      "fair": 1.93,
      "min_dec": 1.99,
      "ref": 4.4,
-     "p_model": 0.556,
+     "p_model": 0.558,
      "label": "Jonathan Kuminga Over 4.5 Dobles anotados",
      "hr": {
       "l10": [
@@ -258261,11 +258019,11 @@
      "stat": "fgm",
      "side": "over",
      "line": 6.5,
-     "p": 0.515,
+     "p": 0.516,
      "fair": 1.94,
      "min_dec": 2.0,
      "ref": 6.1,
-     "p_model": 0.551,
+     "p_model": 0.552,
      "label": "Jonathan Kuminga Over 6.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -258278,31 +258036,6 @@
       ]
      },
      "mean": 7.5
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "stat": "dd",
-     "side": "over",
-     "line": 0.5,
-     "p": 0.536,
-     "fair": 1.87,
-     "min_dec": 1.92,
-     "ref": null,
-     "p_model": 0.536,
-     "label": "Domantas Sabonis Doble-doble: Sí",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     }
     }
    ],
    "err_bets": [
@@ -258315,16 +258048,16 @@
      "odds": -161,
      "dec": 1.622,
      "odds_assumed": false,
-     "p": 0.56,
+     "p": 0.574,
      "implied": 0.617,
-     "edge": -0.056,
-     "ev": -0.091,
+     "edge": -0.043,
+     "ev": -0.069,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.529,
+     "p_model": 0.582,
      "p_mkt": 0.571,
      "cand": false,
      "err": {
@@ -258346,14 +258079,14 @@
        2
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 1,
-       "value": 1.7,
-       "lg": 2.7,
+       "pos": "SG",
+       "rank": 15,
+       "value": 3.3,
+       "lg": 3.4,
        "n": 30
       }
      },
-     "mean": 1.9,
+     "mean": 2.1,
      "open": [
       1.5,
       1.622
@@ -258371,16 +258104,16 @@
      "odds": -118,
      "dec": 1.846,
      "odds_assumed": false,
-     "p": 0.654,
+     "p": 0.652,
      "implied": 0.542,
-     "edge": 0.112,
-     "ev": 0.207,
+     "edge": 0.11,
+     "ev": 0.204,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -108,
      "dec_ref": 1.926,
-     "p_model": 0.654,
+     "p_model": 0.652,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -258446,7 +258179,7 @@
        "n": 30
       }
      },
-     "mean": 20.6,
+     "mean": 20.7,
      "open": [
       15.5,
       1.757
@@ -258461,16 +258194,16 @@
      "odds": -123,
      "dec": 1.814,
      "odds_assumed": false,
-     "p": 0.62,
+     "p": 0.621,
      "implied": 0.551,
-     "edge": 0.069,
-     "ev": 0.125,
+     "edge": 0.07,
+     "ev": 0.126,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.62,
+     "p_model": 0.621,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -258495,6 +258228,50 @@
      "open": [
       16.5,
       1.814
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keegan Murray Over 4.5 Rebotes",
+     "player": "Keegan Murray",
+     "team": "SAC",
+     "line": 4.5,
+     "odds": -131,
+     "dec": 1.766,
+     "odds_assumed": false,
+     "p": 0.588,
+     "implied": 0.566,
+     "edge": 0.022,
+     "ev": 0.038,
+     "value": true,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.779,
+     "p_mkt": 0.524,
+     "cand": true,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 15,
+       "value": 8.1,
+       "lg": 8.1,
+       "n": 30
+      }
+     },
+     "mean": 7.5,
+     "open": [
+      4.5,
+      1.766
      ]
     },
     {
@@ -258527,50 +258304,6 @@
      "open": [
       -7.5,
       1.87
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keegan Murray Over 4.5 Rebotes",
-     "player": "Keegan Murray",
-     "team": "SAC",
-     "line": 4.5,
-     "odds": -131,
-     "dec": 1.766,
-     "odds_assumed": false,
-     "p": 0.584,
-     "implied": 0.566,
-     "edge": 0.017,
-     "ev": 0.031,
-     "value": true,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.762,
-     "p_mkt": 0.524,
-     "cand": true,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 6,
-       "value": 9.5,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 7.2,
-     "open": [
-      4.5,
-      1.766
      ]
     },
     {
@@ -258626,16 +258359,16 @@
      "odds": 107,
      "dec": 2.069,
      "odds_assumed": false,
-     "p": 0.481,
+     "p": 0.482,
      "implied": 0.483,
-     "edge": -0.002,
-     "ev": -0.004,
+     "edge": -0.001,
+     "ev": -0.002,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.583,
+     "p_model": 0.586,
      "p_mkt": 0.448,
      "cand": false,
      "hr": {
@@ -258655,7 +258388,7 @@
        "n": 30
       }
      },
-     "mean": 3.4,
+     "mean": 3.3,
      "open": [
       3.5,
       2.069
@@ -258701,16 +258434,16 @@
      "odds": 109,
      "dec": 2.087,
      "odds_assumed": false,
-     "p": 0.474,
+     "p": 0.473,
      "implied": 0.479,
-     "edge": -0.005,
-     "ev": -0.01,
+     "edge": -0.006,
+     "ev": -0.012,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.567,
+     "p_model": 0.563,
      "p_mkt": 0.444,
      "cand": false,
      "hr": {
@@ -258738,50 +258471,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jaden McDaniels Under 1.5 Triples",
-     "player": "Jaden McDaniels",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": -108,
-     "dec": 1.926,
-     "odds_assumed": false,
-     "p": 0.514,
-     "implied": 0.519,
-     "edge": -0.005,
-     "ev": -0.01,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.613,
-     "p_mkt": 0.481,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 19,
-       "value": 2.7,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.4,
-     "open": [
-      1.5,
-      1.926
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Bones Hyland Under 2.5 Triples",
      "player": "Bones Hyland",
      "team": "MIN",
@@ -258789,16 +258478,16 @@
      "odds": -121,
      "dec": 1.824,
      "odds_assumed": false,
-     "p": 0.543,
+     "p": 0.542,
      "implied": 0.548,
      "edge": -0.006,
-     "ev": -0.01,
+     "ev": -0.012,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.647,
+     "p_model": 0.644,
      "p_mkt": 0.508,
      "cand": false,
      "hr": {
@@ -258826,6 +258515,50 @@
     },
     {
      "kind": "prop",
+     "label": "Jaden McDaniels Under 1.5 Triples",
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -108,
+     "dec": 1.926,
+     "odds_assumed": false,
+     "p": 0.513,
+     "implied": 0.519,
+     "edge": -0.007,
+     "ev": -0.013,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.608,
+     "p_mkt": 0.481,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 19,
+       "value": 2.7,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 1.4,
+     "open": [
+      1.5,
+      1.926
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Trey Lyles Over 4.5 Rebotes",
      "player": "Trey Lyles",
      "team": "MIN",
@@ -258835,14 +258568,14 @@
      "odds_assumed": false,
      "p": 0.473,
      "implied": 0.48,
-     "edge": -0.008,
+     "edge": -0.007,
      "ev": -0.016,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 114,
      "dec_ref": 2.14,
-     "p_model": 0.556,
+     "p_model": 0.557,
      "p_mkt": 0.445,
      "cand": false,
      "hr": {
@@ -258912,16 +258645,16 @@
      "odds": -113,
      "dec": 1.886,
      "odds_assumed": false,
-     "p": 0.518,
+     "p": 0.516,
      "implied": 0.53,
-     "edge": -0.012,
-     "ev": -0.023,
+     "edge": -0.015,
+     "ev": -0.027,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -102,
      "dec_ref": 1.98,
-     "p_model": 0.6,
+     "p_model": 0.59,
      "p_mkt": 0.491,
      "cand": false,
      "hr": {
@@ -258934,10 +258667,10 @@
        2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 2.0,
-       "lg": 2.6,
+       "pos": "SF",
+       "rank": 1,
+       "value": 1.7,
+       "lg": 2.7,
        "n": 30
       }
      },
@@ -258949,142 +258682,6 @@
     },
     {
      "kind": "prop",
-     "label": "Darius Acuff Jr. Under 24.5 Puntos",
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "line": 24.5,
-     "odds": -126,
-     "dec": 1.792,
-     "odds_assumed": false,
-     "p": 0.545,
-     "implied": 0.558,
-     "edge": -0.013,
-     "ev": -0.023,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.545,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 27.6,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 24.9,
-     "open": [
-      24.5,
-      1.792
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 18 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Zach LaVine Under 16.5 Puntos",
-     "player": "Zach LaVine",
-     "team": "SAC",
-     "line": 16.5,
-     "odds": -124,
-     "dec": 1.807,
-     "odds_assumed": false,
-     "p": 0.539,
-     "implied": 0.553,
-     "edge": -0.015,
-     "ev": -0.027,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -113,
-     "dec_ref": 1.885,
-     "p_model": 0.617,
-     "p_mkt": 0.512,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 23.8,
-       "lg": 23.9,
-       "n": 30
-      }
-     },
-     "mean": 15.3,
-     "open": [
-      16.5,
-      1.807
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jonathan Kuminga Over 1.5 Triples",
-     "player": "Jonathan Kuminga",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": -103,
-     "dec": 1.973,
-     "odds_assumed": false,
-     "p": 0.489,
-     "implied": 0.507,
-     "edge": -0.018,
-     "ev": -0.035,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.549,
-     "p_mkt": 0.469,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 22,
-       "value": 3.1,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 2.0,
-     "open": [
-      1.5,
-      1.973
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Terrence Shannon Jr Under 1.5 Triples",
      "player": "Terrence Shannon Jr",
      "team": "MIN",
@@ -259092,16 +258689,16 @@
      "odds": -117,
      "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.521,
+     "p": 0.522,
      "implied": 0.54,
-     "edge": -0.019,
-     "ev": -0.035,
+     "edge": -0.018,
+     "ev": -0.034,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.584,
+     "p_model": 0.587,
      "p_mkt": 0.5,
      "cand": false,
      "hr": {
@@ -259129,46 +258726,46 @@
     },
     {
      "kind": "prop",
-     "label": "Domantas Sabonis Under 12.5 Rebotes",
-     "player": "Domantas Sabonis",
-     "team": "SAC",
-     "line": 12.5,
-     "odds": -136,
-     "dec": 1.737,
+     "label": "Jonathan Kuminga Over 1.5 Triples",
+     "player": "Jonathan Kuminga",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -103,
+     "dec": 1.973,
      "odds_assumed": false,
-     "p": 0.554,
-     "implied": 0.576,
-     "edge": -0.022,
-     "ev": -0.038,
+     "p": 0.489,
+     "implied": 0.507,
+     "edge": -0.018,
+     "ev": -0.036,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.615,
-     "p_mkt": 0.533,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.546,
+     "p_mkt": 0.469,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       2,
        10
       ],
       "h2h": [
        1,
-       2
+       1
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 12.7,
-       "lg": 14.7,
+       "pos": "SF",
+       "rank": 22,
+       "value": 3.1,
+       "lg": 2.7,
        "n": 30
       }
      },
-     "mean": 11.5,
+     "mean": 1.9,
      "open": [
-      12.5,
-      1.737
+      1.5,
+      1.973
      ]
     },
     {
@@ -259183,13 +258780,13 @@
      "p": 0.516,
      "implied": 0.538,
      "edge": -0.022,
-     "ev": -0.041,
+     "ev": -0.04,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -108,
      "dec_ref": 1.926,
-     "p_model": 0.569,
+     "p_model": 0.571,
      "p_mkt": 0.498,
      "cand": false,
      "hr": {
@@ -259261,50 +258858,6 @@
     },
     {
      "kind": "prop",
-     "label": "De'Andre Hunter Under 1.5 Triples",
-     "player": "De'Andre Hunter",
-     "team": "SAC",
-     "line": 1.5,
-     "odds": 116,
-     "dec": 2.158,
-     "odds_assumed": false,
-     "p": 0.44,
-     "implied": 0.463,
-     "edge": -0.024,
-     "ev": -0.051,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 128,
-     "dec_ref": 2.28,
-     "p_model": 0.471,
-     "p_mkt": 0.429,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 1,
-       "value": 1.7,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 1.9,
-     "open": [
-      1.5,
-      2.158
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jaden McDaniels Over 5.5 Rebotes",
      "player": "Jaden McDaniels",
      "team": "MIN",
@@ -259312,16 +258865,16 @@
      "odds": -156,
      "dec": 1.643,
      "odds_assumed": false,
-     "p": 0.577,
+     "p": 0.58,
      "implied": 0.609,
-     "edge": -0.032,
-     "ev": -0.052,
+     "edge": -0.029,
+     "ev": -0.047,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.577,
+     "p_model": 0.58,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -259349,90 +258902,94 @@
     },
     {
      "kind": "prop",
-     "label": "De'Andre Hunter Under 4.5 Rebotes",
-     "player": "De'Andre Hunter",
+     "label": "Darius Acuff Jr. Under 24.5 Puntos",
+     "player": "Darius Acuff Jr.",
      "team": "SAC",
-     "line": 4.5,
-     "odds": 109,
-     "dec": 2.085,
+     "line": 24.5,
+     "odds": -126,
+     "dec": 1.792,
      "odds_assumed": false,
-     "p": 0.455,
-     "implied": 0.48,
-     "edge": -0.025,
-     "ev": -0.052,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 118,
-     "dec_ref": 2.18,
-     "p_model": 0.486,
-     "p_mkt": 0.444,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 15,
-       "value": 8.1,
-       "lg": 8.1,
-       "n": 30
-      }
-     },
-     "mean": 5.0,
-     "open": [
-      4.5,
-      2.085
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "De'Andre Hunter Under 14.5 Puntos",
-     "player": "De'Andre Hunter",
-     "team": "SAC",
-     "line": 14.5,
-     "odds": -120,
-     "dec": 1.831,
-     "odds_assumed": false,
-     "p": 0.517,
-     "implied": 0.546,
+     "p": 0.529,
+     "implied": 0.558,
      "edge": -0.029,
-     "ev": -0.053,
+     "ev": -0.052,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.552,
-     "p_mkt": 0.506,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.529,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       6,
        10
       ],
       "h2h": [
-       2,
-       2
+       0,
+       0
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 2,
-       "value": 16.3,
-       "lg": 20.4,
+       "pos": "PG",
+       "rank": 20,
+       "value": 27.6,
+       "lg": 26.7,
        "n": 30
       }
      },
-     "mean": 14.7,
+     "mean": 25.4,
+     "open": [
+      24.5,
+      1.792
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 18 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "De'Andre Hunter Over 14.5 Puntos",
+     "player": "De'Andre Hunter",
+     "team": "SAC",
+     "line": 14.5,
+     "odds": -115,
+     "dec": 1.873,
+     "odds_assumed": false,
+     "p": 0.504,
+     "implied": 0.534,
+     "edge": -0.03,
+     "ev": -0.056,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.534,
+     "p_mkt": 0.494,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 23.8,
+       "lg": 23.9,
+       "n": 30
+      }
+     },
+     "mean": 16.4,
      "open": [
       14.5,
-      1.831
+      1.873
      ]
     },
     {
@@ -259444,16 +259001,16 @@
      "odds": -103,
      "dec": 1.967,
      "odds_assumed": false,
-     "p": 0.478,
+     "p": 0.48,
      "implied": 0.509,
-     "edge": -0.03,
-     "ev": -0.059,
+     "edge": -0.028,
+     "ev": -0.056,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 106,
      "dec_ref": 2.06,
-     "p_model": 0.501,
+     "p_model": 0.508,
      "p_mkt": 0.471,
      "cand": false,
      "hr": {
@@ -259485,6 +259042,50 @@
     },
     {
      "kind": "prop",
+     "label": "Domantas Sabonis Under 12.5 Rebotes",
+     "player": "Domantas Sabonis",
+     "team": "SAC",
+     "line": 12.5,
+     "odds": -136,
+     "dec": 1.737,
+     "odds_assumed": false,
+     "p": 0.543,
+     "implied": 0.576,
+     "edge": -0.033,
+     "ev": -0.057,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.573,
+     "p_mkt": 0.533,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 12.7,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 12.1,
+     "open": [
+      12.5,
+      1.737
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jaden McDaniels Over 19.5 Puntos",
      "player": "Jaden McDaniels",
      "team": "MIN",
@@ -259492,16 +259093,16 @@
      "odds": -132,
      "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.535,
+     "p": 0.532,
      "implied": 0.569,
-     "edge": -0.034,
-     "ev": -0.06,
+     "edge": -0.037,
+     "ev": -0.065,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.535,
+     "p_model": 0.532,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -259576,6 +259177,60 @@
      }
     },
     {
+     "kind": "prop",
+     "label": "De'Andre Hunter Over 1.5 Triples",
+     "player": "De'Andre Hunter",
+     "team": "SAC",
+     "line": 1.5,
+     "odds": -161,
+     "dec": 1.622,
+     "odds_assumed": false,
+     "p": 0.574,
+     "implied": 0.617,
+     "edge": -0.043,
+     "ev": -0.069,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.582,
+     "p_mkt": 0.571,
+     "cand": false,
+     "err": {
+      "r": "A",
+      "why": "promedia 2.2 triples (34 min) y la línea es 1.5; la casa paga 1.62 (57% sin margen)",
+      "p": 0.655,
+      "ev": 0.062,
+      "hit": 0.63,
+      "casa": 0.546,
+      "n": 449
+     },
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 3.3,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 2.1,
+     "open": [
+      1.5,
+      1.622
+     ],
+     "err_pick": true
+    },
+    {
      "kind": "total",
      "label": "Under 220.5",
      "player": null,
@@ -259608,33 +259263,121 @@
     },
     {
      "kind": "prop",
-     "label": "Zach LaVine Over 1.5 Triples",
-     "player": "Zach LaVine",
+     "label": "De'Andre Hunter Under 4.5 Rebotes",
+     "player": "De'Andre Hunter",
      "team": "SAC",
-     "line": 1.5,
-     "odds": -216,
-     "dec": 1.462,
+     "line": 4.5,
+     "odds": 109,
+     "dec": 2.085,
      "odds_assumed": false,
-     "p": 0.634,
-     "implied": 0.684,
-     "edge": -0.05,
-     "ev": -0.073,
+     "p": 0.446,
+     "implied": 0.48,
+     "edge": -0.033,
+     "ev": -0.07,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -190,
-     "dec_ref": 1.526,
-     "p_model": 0.634,
-     "p_mkt": null,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 118,
+     "dec_ref": 2.18,
+     "p_model": 0.453,
+     "p_mkt": 0.444,
      "cand": false,
      "hr": {
       "l10": [
-       8,
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 6.6,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 5.2,
+     "open": [
+      4.5,
+      2.085
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "De'Andre Hunter Over 4.5 Rebotes",
+     "player": "De'Andre Hunter",
+     "team": "SAC",
+     "line": 4.5,
+     "odds": -150,
+     "dec": 1.665,
+     "odds_assumed": false,
+     "p": 0.554,
+     "implied": 0.6,
+     "edge": -0.047,
+     "ev": -0.078,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.547,
+     "p_mkt": 0.556,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 6.6,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 5.2,
+     "open": [
+      4.5,
+      1.665
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "De'Andre Hunter Under 1.5 Triples",
+     "player": "De'Andre Hunter",
+     "team": "SAC",
+     "line": 1.5,
+     "odds": 116,
+     "dec": 2.158,
+     "odds_assumed": false,
+     "p": 0.426,
+     "implied": 0.463,
+     "edge": -0.037,
+     "ev": -0.08,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 128,
+     "dec_ref": 2.28,
+     "p_model": 0.418,
+     "p_mkt": 0.429,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
        10
       ],
       "h2h": [
        2,
-       4
+       2
       ],
       "dvp": {
        "pos": "SG",
@@ -259644,10 +259387,10 @@
        "n": 30
       }
      },
-     "mean": 2.4,
+     "mean": 2.1,
      "open": [
       1.5,
-      1.462
+      2.158
      ]
     },
     {
@@ -259700,6 +259443,50 @@
     },
     {
      "kind": "prop",
+     "label": "Jaden McDaniels Under 20.5 Puntos",
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "line": 20.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.508,
+     "implied": 0.558,
+     "edge": -0.05,
+     "ev": -0.09,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.508,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 23,
+       "value": 24.6,
+       "lg": 23.2,
+       "n": 30
+      }
+     },
+     "mean": 21.7,
+     "open": [
+      20.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Darius Acuff Jr. Over 2.5 Triples",
      "player": "Darius Acuff Jr.",
      "team": "SAC",
@@ -259707,16 +259494,16 @@
      "odds": -133,
      "dec": 1.75,
      "odds_assumed": false,
-     "p": 0.522,
+     "p": 0.52,
      "implied": 0.571,
-     "edge": -0.05,
-     "ev": -0.087,
+     "edge": -0.052,
+     "ev": -0.09,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.499,
+     "p_model": 0.492,
      "p_mkt": 0.529,
      "cand": false,
      "hr": {
@@ -259748,82 +259535,72 @@
     },
     {
      "kind": "prop",
-     "label": "De'Andre Hunter Over 1.5 Triples",
+     "label": "De'Andre Hunter Under 14.5 Puntos",
      "player": "De'Andre Hunter",
      "team": "SAC",
-     "line": 1.5,
-     "odds": -161,
-     "dec": 1.622,
+     "line": 14.5,
+     "odds": -120,
+     "dec": 1.831,
      "odds_assumed": false,
-     "p": 0.56,
-     "implied": 0.617,
-     "edge": -0.056,
-     "ev": -0.091,
+     "p": 0.496,
+     "implied": 0.546,
+     "edge": -0.05,
+     "ev": -0.092,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.529,
-     "p_mkt": 0.571,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.466,
+     "p_mkt": 0.506,
      "cand": false,
-     "err": {
-      "r": "A",
-      "why": "promedia 2.2 triples (34 min) y la línea es 1.5; la casa paga 1.62 (57% sin margen)",
-      "p": 0.655,
-      "ev": 0.062,
-      "hit": 0.63,
-      "casa": 0.546,
-      "n": 449
-     },
      "hr": {
       "l10": [
-       6,
+       4,
        10
       ],
       "h2h": [
-       0,
+       2,
        2
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 1,
-       "value": 1.7,
-       "lg": 2.7,
+       "pos": "SG",
+       "rank": 15,
+       "value": 23.8,
+       "lg": 23.9,
        "n": 30
       }
      },
-     "mean": 1.9,
+     "mean": 16.4,
      "open": [
-      1.5,
-      1.622
-     ],
-     "err_pick": true
+      14.5,
+      1.831
+     ]
     },
     {
      "kind": "prop",
-     "label": "De'Andre Hunter Over 4.5 Rebotes",
-     "player": "De'Andre Hunter",
+     "label": "Domantas Sabonis Over 12.5 Rebotes",
+     "player": "Domantas Sabonis",
      "team": "SAC",
-     "line": 4.5,
-     "odds": -150,
-     "dec": 1.665,
+     "line": 12.5,
+     "odds": -102,
+     "dec": 1.983,
      "odds_assumed": false,
-     "p": 0.546,
-     "implied": 0.6,
-     "edge": -0.055,
-     "ev": -0.092,
+     "p": 0.457,
+     "implied": 0.504,
+     "edge": -0.047,
+     "ev": -0.094,
      "value": false,
      "stat": "reb",
      "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.514,
-     "p_mkt": 0.556,
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.427,
+     "p_mkt": 0.467,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       5,
        10
       ],
       "h2h": [
@@ -259831,105 +259608,17 @@
        2
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 15,
-       "value": 8.1,
-       "lg": 8.1,
+       "pos": "C",
+       "rank": 4,
+       "value": 12.7,
+       "lg": 14.7,
        "n": 30
       }
      },
-     "mean": 5.0,
+     "mean": 12.1,
      "open": [
-      4.5,
-      1.665
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jaden McDaniels Under 20.5 Puntos",
-     "player": "Jaden McDaniels",
-     "team": "MIN",
-     "line": 20.5,
-     "odds": -126,
-     "dec": 1.792,
-     "odds_assumed": false,
-     "p": 0.506,
-     "implied": 0.558,
-     "edge": -0.052,
-     "ev": -0.093,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.506,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 23,
-       "value": 24.6,
-       "lg": 23.2,
-       "n": 30
-      }
-     },
-     "mean": 21.7,
-     "open": [
-      20.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "De'Andre Hunter Over 14.5 Puntos",
-     "player": "De'Andre Hunter",
-     "team": "SAC",
-     "line": 14.5,
-     "odds": -115,
-     "dec": 1.873,
-     "odds_assumed": false,
-     "p": 0.483,
-     "implied": 0.534,
-     "edge": -0.051,
-     "ev": -0.096,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.448,
-     "p_mkt": 0.494,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 2,
-       "value": 16.3,
-       "lg": 20.4,
-       "n": 30
-      }
-     },
-     "mean": 14.7,
-     "open": [
-      14.5,
-      1.873
+      12.5,
+      1.983
      ]
     },
     {
@@ -259978,6 +259667,50 @@
     },
     {
      "kind": "prop",
+     "label": "Jonathan Kuminga Under 1.5 Triples",
+     "player": "Jonathan Kuminga",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -134,
+     "dec": 1.745,
+     "odds_assumed": false,
+     "p": 0.511,
+     "implied": 0.573,
+     "edge": -0.062,
+     "ev": -0.107,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -127,
+     "dec_ref": 1.787,
+     "p_model": 0.454,
+     "p_mkt": 0.531,
+     "cand": false,
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       0,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 22,
+       "value": 3.1,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 1.9,
+     "open": [
+      1.5,
+      1.745
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Rudy Gobert Under 10.5 Rebotes",
      "player": "Rudy Gobert",
      "team": "MIN",
@@ -259988,13 +259721,13 @@
      "p": 0.484,
      "implied": 0.542,
      "edge": -0.058,
-     "ev": -0.107,
+     "ev": -0.108,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.431,
+     "p_model": 0.429,
      "p_mkt": 0.502,
      "cand": false,
      "hr": {
@@ -260022,47 +259755,51 @@
     },
     {
      "kind": "prop",
-     "label": "Jonathan Kuminga Under 1.5 Triples",
-     "player": "Jonathan Kuminga",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": -134,
-     "dec": 1.745,
+     "label": "Darius Acuff Jr. Over 23.5 Puntos",
+     "player": "Darius Acuff Jr.",
+     "team": "SAC",
+     "line": 23.5,
+     "odds": -132,
+     "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.511,
-     "implied": 0.573,
-     "edge": -0.062,
-     "ev": -0.109,
+     "p": 0.505,
+     "implied": 0.569,
+     "edge": -0.064,
+     "ev": -0.113,
      "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -127,
-     "dec_ref": 1.787,
-     "p_model": 0.451,
-     "p_mkt": 0.531,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.505,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       8,
+       4,
        10
       ],
       "h2h": [
        0,
-       1
+       0
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 22,
-       "value": 3.1,
-       "lg": 2.7,
+       "pos": "PG",
+       "rank": 20,
+       "value": 27.6,
+       "lg": 26.7,
        "n": 30
       }
      },
-     "mean": 2.0,
+     "mean": 25.4,
      "open": [
-      1.5,
-      1.745
-     ]
+      23.5,
+      1.757
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 18 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -260073,16 +259810,16 @@
      "odds": -117,
      "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.479,
+     "p": 0.478,
      "implied": 0.54,
-     "edge": -0.061,
-     "ev": -0.113,
+     "edge": -0.062,
+     "ev": -0.114,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.416,
+     "p_model": 0.413,
      "p_mkt": 0.5,
      "cand": false,
      "hr": {
@@ -260110,28 +259847,28 @@
     },
     {
      "kind": "prop",
-     "label": "Domantas Sabonis Over 12.5 Rebotes",
-     "player": "Domantas Sabonis",
+     "label": "Keegan Murray Over 1.5 Triples",
+     "player": "Keegan Murray",
      "team": "SAC",
-     "line": 12.5,
-     "odds": -102,
-     "dec": 1.983,
+     "line": 1.5,
+     "odds": -122,
+     "dec": 1.819,
      "odds_assumed": false,
-     "p": 0.446,
-     "implied": 0.504,
-     "edge": -0.058,
-     "ev": -0.115,
+     "p": 0.484,
+     "implied": 0.55,
+     "edge": -0.065,
+     "ev": -0.119,
      "value": false,
-     "stat": "reb",
+     "stat": "fg3m",
      "side": "over",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.385,
-     "p_mkt": 0.467,
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.41,
+     "p_mkt": 0.509,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       6,
        10
       ],
       "h2h": [
@@ -260139,17 +259876,17 @@
        2
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 12.7,
-       "lg": 14.7,
+       "pos": "SF",
+       "rank": 1,
+       "value": 1.7,
+       "lg": 2.7,
        "n": 30
       }
      },
-     "mean": 11.5,
+     "mean": 1.4,
      "open": [
-      12.5,
-      1.983
+      1.5,
+      1.819
      ]
     },
     {
@@ -260164,13 +259901,13 @@
      "p": 0.527,
      "implied": 0.6,
      "edge": -0.072,
-     "ev": -0.12,
+     "ev": -0.121,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.444,
+     "p_model": 0.443,
      "p_mkt": 0.555,
      "cand": false,
      "hr": {
@@ -260202,94 +259939,6 @@
     },
     {
      "kind": "prop",
-     "label": "Keegan Murray Over 1.5 Triples",
-     "player": "Keegan Murray",
-     "team": "SAC",
-     "line": 1.5,
-     "odds": -122,
-     "dec": 1.819,
-     "odds_assumed": false,
-     "p": 0.482,
-     "implied": 0.55,
-     "edge": -0.068,
-     "ev": -0.124,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.4,
-     "p_mkt": 0.509,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 2.0,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.4,
-     "open": [
-      1.5,
-      1.819
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Zach LaVine Over 16.5 Puntos",
-     "player": "Zach LaVine",
-     "team": "SAC",
-     "line": 16.5,
-     "odds": -111,
-     "dec": 1.899,
-     "odds_assumed": false,
-     "p": 0.461,
-     "implied": 0.527,
-     "edge": -0.065,
-     "ev": -0.124,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -102,
-     "dec_ref": 1.98,
-     "p_model": 0.383,
-     "p_mkt": 0.488,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 23.8,
-       "lg": 23.9,
-       "n": 30
-      }
-     },
-     "mean": 15.3,
-     "open": [
-      16.5,
-      1.899
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jonathan Kuminga Under 6.5 Rebotes",
      "player": "Jonathan Kuminga",
      "team": "MIN",
@@ -260297,16 +259946,16 @@
      "odds": -151,
      "dec": 1.664,
      "odds_assumed": false,
-     "p": 0.526,
+     "p": 0.527,
      "implied": 0.601,
-     "edge": -0.075,
-     "ev": -0.126,
+     "edge": -0.074,
+     "ev": -0.124,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.433,
+     "p_model": 0.437,
      "p_mkt": 0.556,
      "cand": false,
      "hr": {
@@ -260409,94 +260058,6 @@
     },
     {
      "kind": "prop",
-     "label": "Terrence Shannon Jr Over 3.5 Rebotes",
-     "player": "Terrence Shannon Jr",
-     "team": "MIN",
-     "line": 3.5,
-     "odds": -148,
-     "dec": 1.676,
-     "odds_assumed": false,
-     "p": 0.519,
-     "implied": 0.597,
-     "edge": -0.078,
-     "ev": -0.131,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.417,
-     "p_mkt": 0.552,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 4,
-       "value": 4.9,
-       "lg": 5.6,
-       "n": 30
-      }
-     },
-     "mean": 3.4,
-     "open": [
-      3.5,
-      1.676
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Zach LaVine Under 2.5 Triples",
-     "player": "Zach LaVine",
-     "team": "SAC",
-     "line": 2.5,
-     "odds": -210,
-     "dec": 1.477,
-     "odds_assumed": false,
-     "p": 0.588,
-     "implied": 0.677,
-     "edge": -0.089,
-     "ev": -0.132,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -185,
-     "dec_ref": 1.541,
-     "p_model": 0.588,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 3.3,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 2.4,
-     "open": [
-      2.5,
-      1.477
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jaden McDaniels Over 1.5 Triples",
      "player": "Jaden McDaniels",
      "team": "MIN",
@@ -260504,16 +260065,16 @@
      "odds": -128,
      "dec": 1.783,
      "odds_assumed": false,
-     "p": 0.486,
+     "p": 0.487,
      "implied": 0.561,
-     "edge": -0.075,
-     "ev": -0.133,
+     "edge": -0.073,
+     "ev": -0.131,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.387,
+     "p_model": 0.392,
      "p_mkt": 0.519,
      "cand": false,
      "hr": {
@@ -260541,6 +260102,50 @@
     },
     {
      "kind": "prop",
+     "label": "Terrence Shannon Jr Over 3.5 Rebotes",
+     "player": "Terrence Shannon Jr",
+     "team": "MIN",
+     "line": 3.5,
+     "odds": -148,
+     "dec": 1.676,
+     "odds_assumed": false,
+     "p": 0.518,
+     "implied": 0.597,
+     "edge": -0.079,
+     "ev": -0.132,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.414,
+     "p_mkt": 0.552,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 4,
+       "value": 4.9,
+       "lg": 5.6,
+       "n": 30
+      }
+     },
+     "mean": 3.3,
+     "open": [
+      3.5,
+      1.676
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Bones Hyland Over 2.5 Triples",
      "player": "Bones Hyland",
      "team": "MIN",
@@ -260548,16 +260153,16 @@
      "odds": -114,
      "dec": 1.881,
      "odds_assumed": false,
-     "p": 0.457,
+     "p": 0.458,
      "implied": 0.532,
-     "edge": -0.074,
-     "ev": -0.139,
+     "edge": -0.073,
+     "ev": -0.138,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.353,
+     "p_model": 0.356,
      "p_mkt": 0.492,
      "cand": false,
      "hr": {
@@ -260582,54 +260187,6 @@
       2.5,
       1.881
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Darius Acuff Jr. Over 23.5 Puntos",
-     "player": "Darius Acuff Jr.",
-     "team": "SAC",
-     "line": 23.5,
-     "odds": -132,
-     "dec": 1.757,
-     "odds_assumed": false,
-     "p": 0.487,
-     "implied": 0.569,
-     "edge": -0.082,
-     "ev": -0.144,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.487,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 27.6,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 24.9,
-     "open": [
-      23.5,
-      1.757
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 18 partidos esta temporada"
-     }
     },
     {
      "kind": "ml",
@@ -260671,16 +260228,16 @@
      "odds": -187,
      "dec": 1.535,
      "odds_assumed": false,
-     "p": 0.546,
+     "p": 0.545,
      "implied": 0.651,
-     "edge": -0.105,
-     "ev": -0.162,
+     "edge": -0.106,
+     "ev": -0.163,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -166,
      "dec_ref": 1.602,
-     "p_model": 0.546,
+     "p_model": 0.545,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -260715,16 +260272,16 @@
      "odds": -106,
      "dec": 1.946,
      "odds_assumed": false,
-     "p": 0.416,
+     "p": 0.412,
      "implied": 0.514,
-     "edge": -0.098,
-     "ev": -0.19,
+     "edge": -0.102,
+     "ev": -0.198,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 102,
      "dec_ref": 2.02,
-     "p_model": 0.238,
+     "p_model": 0.221,
      "p_mkt": 0.476,
      "cand": false,
      "hr": {
@@ -260737,14 +260294,14 @@
        2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 6,
-       "value": 9.5,
-       "lg": 10.1,
+       "pos": "SF",
+       "rank": 15,
+       "value": 8.1,
+       "lg": 8.1,
        "n": 30
       }
      },
-     "mean": 7.2,
+     "mean": 7.5,
      "open": [
       4.5,
       1.946
@@ -260803,16 +260360,16 @@
      "odds": -125,
      "dec": 1.799,
      "odds_assumed": false,
-     "p": 0.382,
+     "p": 0.385,
      "implied": 0.556,
-     "edge": -0.174,
-     "ev": -0.313,
+     "edge": -0.171,
+     "ev": -0.307,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -114,
      "dec_ref": 1.877,
-     "p_model": 0.382,
+     "p_model": 0.385,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -260876,7 +260433,7 @@
        "n": 30
       }
      },
-     "mean": 20.6,
+     "mean": 20.7,
      "open": [
       16.5,
       1.757
@@ -260889,12 +260446,12 @@
       "Jonathan Kuminga": [
        [
         "Bones Hyland",
-        4.3,
+        4.2,
         4.9
        ],
        [
         "Terrence Shannon Jr",
-        4.1,
+        4.0,
         5.6
        ],
        [
@@ -260905,19 +260462,19 @@
       ],
       "Ayo Dosunmu": [
        [
-        "Bones Hyland",
-        4.8,
-        4.7
-       ],
-       [
         "Terrence Shannon Jr",
         4.7,
-        5.6
+        5.7
+       ],
+       [
+        "Bones Hyland",
+        4.7,
+        4.7
        ],
        [
         "Jaden McDaniels",
         3.5,
-        2.7
+        2.6
        ]
       ],
       "Jaden McDaniels": [
@@ -260928,24 +260485,24 @@
        ],
        [
         "Terrence Shannon Jr",
-        4.2,
+        4.1,
         5.3
        ],
        [
         "Ayo Dosunmu",
-        2.8,
-        1.7
+        2.9,
+        1.8
        ]
       ],
       "Rudy Gobert": [
        [
         "Terrence Shannon Jr",
-        1.4,
+        1.3,
         2.3
        ],
        [
         "Bones Hyland",
-        1.3,
+        1.2,
         1.8
        ],
        [
@@ -260958,17 +260515,17 @@
        [
         "Bones Hyland",
         3.1,
-        3.2
+        3.1
        ],
        [
         "Jaden McDaniels",
         2.4,
-        2.1
+        2.0
        ],
        [
         "Ayo Dosunmu",
         2.3,
-        1.4
+        1.5
        ]
       ],
       "Trey Lyles": [
@@ -260991,18 +260548,18 @@
       "Bones Hyland": [
        [
         "Terrence Shannon Jr",
-        2.5,
+        2.6,
         2.6
+       ],
+       [
+        "Ayo Dosunmu",
+        2.5,
+        1.2
        ],
        [
         "Jaden McDaniels",
         2.4,
         1.6
-       ],
-       [
-        "Ayo Dosunmu",
-        2.3,
-        1.2
        ]
       ]
      },
@@ -261037,7 +260594,7 @@
      "planb": {
       "Jonathan Kuminga": {
        "p_play": 1.0,
-       "min": 39.7,
+       "min": 39.8,
        "picks": [
         {
          "kind": "prop",
@@ -261048,11 +260605,11 @@
          "side": "over",
          "line": 4.5,
          "dec": 2.082,
-         "p": 0.561,
+         "p": 0.558,
          "base_p": 0.473,
-         "ev": 0.169,
+         "ev": 0.161,
          "if_out": "Jonathan Kuminga",
-         "mean": 6.7,
+         "mean": 6.6,
          "mean0": 5.5
         },
         {
@@ -261064,9 +260621,9 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.604,
+         "p": 0.6,
          "base_p": 0.516,
-         "ev": 0.123,
+         "ev": 0.116,
          "if_out": "Jonathan Kuminga",
          "mean": 13.7,
          "mean0": 12.0
@@ -261086,9 +260643,9 @@
          "side": "over",
          "line": 4.5,
          "dec": 2.082,
-         "p": 0.557,
+         "p": 0.553,
          "base_p": 0.473,
-         "ev": 0.16,
+         "ev": 0.152,
          "if_out": "Ayo Dosunmu",
          "mean": 6.6,
          "mean0": 5.5
@@ -261102,9 +260659,9 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.603,
+         "p": 0.605,
          "base_p": 0.516,
-         "ev": 0.122,
+         "ev": 0.124,
          "if_out": "Ayo Dosunmu",
          "mean": 13.7,
          "mean0": 12.0
@@ -261113,7 +260670,7 @@
       },
       "Jaden McDaniels": {
        "p_play": 1.0,
-       "min": 38.3,
+       "min": 38.4,
        "picks": [
         {
          "kind": "prop",
@@ -261124,11 +260681,11 @@
          "side": "over",
          "line": 4.5,
          "dec": 2.082,
-         "p": 0.559,
+         "p": 0.55,
          "base_p": 0.473,
-         "ev": 0.164,
+         "ev": 0.146,
          "if_out": "Jaden McDaniels",
-         "mean": 6.6,
+         "mean": 6.5,
          "mean0": 5.5
         },
         {
@@ -261140,18 +260697,18 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.593,
+         "p": 0.601,
          "base_p": 0.516,
-         "ev": 0.102,
+         "ev": 0.117,
          "if_out": "Jaden McDaniels",
-         "mean": 13.5,
+         "mean": 13.6,
          "mean0": 12.0
         }
        ]
       },
       "Terrence Shannon Jr": {
        "p_play": 1.0,
-       "min": 29.6,
+       "min": 29.5,
        "picks": [
         {
          "kind": "prop",
@@ -261162,11 +260719,11 @@
          "side": "over",
          "line": 4.5,
          "dec": 2.082,
-         "p": 0.532,
+         "p": 0.528,
          "base_p": 0.473,
-         "ev": 0.108,
+         "ev": 0.099,
          "if_out": "Terrence Shannon Jr",
-         "mean": 6.3,
+         "mean": 6.2,
          "mean0": 5.5
         },
         {
@@ -261178,18 +260735,18 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.578,
+         "p": 0.585,
          "base_p": 0.516,
-         "ev": 0.076,
+         "ev": 0.088,
          "if_out": "Terrence Shannon Jr",
-         "mean": 13.2,
+         "mean": 13.3,
          "mean0": 12.0
         }
        ]
       },
       "Trey Lyles": {
        "p_play": 1.0,
-       "min": 25.6,
+       "min": 25.4,
        "picks": [
         {
          "kind": "prop",
@@ -261200,9 +260757,9 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.562,
+         "p": 0.565,
          "base_p": 0.516,
-         "ev": 0.045,
+         "ev": 0.05,
          "if_out": "Trey Lyles",
          "mean": 12.9,
          "mean0": 12.0
@@ -261222,11 +260779,11 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.86,
-         "p": 0.559,
+         "p": 0.562,
          "base_p": 0.516,
-         "ev": 0.039,
+         "ev": 0.045,
          "if_out": "Bones Hyland",
-         "mean": 12.9,
+         "mean": 12.8,
          "mean0": 12.0
         }
        ]
@@ -261238,101 +260795,171 @@
       "Keegan Murray": [
        [
         "Domantas Sabonis",
-        2.6,
-        4.6
-       ],
-       [
-        "Zach LaVine",
-        2.3,
+        2.8,
         4.7
        ],
        [
         "Darius Acuff Jr.",
-        2.0,
-        3.3
+        2.4,
+        3.7
+       ],
+       [
+        "Malik Monk",
+        1.8,
+        4.1
        ]
       ],
       "Darius Acuff Jr.": [
        [
         "Domantas Sabonis",
-        4.4,
-        4.2
-       ],
-       [
-        "Zach LaVine",
-        3.7,
-        4.3
+        4.9,
+        4.1
        ],
        [
         "De'Andre Hunter",
-        3.2,
-        3.7
+        3.6,
+        3.3
+       ],
+       [
+        "Malik Monk",
+        2.9,
+        3.9
        ]
       ],
       "De'Andre Hunter": [
        [
         "Domantas Sabonis",
-        2.8,
-        4.1
+        3.2,
+        4.3
        ],
        [
         "Darius Acuff Jr.",
-        2.4,
-        3.0
+        3.1,
+        3.5
        ],
        [
-        "Zach LaVine",
-        2.4,
-        4.2
+        "Malik Monk",
+        2.0,
+        3.7
        ]
       ],
       "Domantas Sabonis": [
        [
         "Darius Acuff Jr.",
-        3.5,
-        2.7
-       ],
-       [
-        "Zach LaVine",
-        2.7,
-        3.6
+        4.0,
+        3.1
        ],
        [
         "De'Andre Hunter",
-        2.4,
-        3.3
+        2.6,
+        3.2
+       ],
+       [
+        "Malik Monk",
+        2.3,
+        3.4
        ]
       ],
-      "Zach LaVine": [
+      "Precious Achiuwa": [
        [
         "Darius Acuff Jr.",
-        1.4,
-        1.5
+        1.6,
+        2.4
        ],
        [
         "Domantas Sabonis",
-        1.2,
-        1.6
+        1.6,
+        2.7
        ],
        [
         "De'Andre Hunter",
         1.0,
-        1.7
+        2.4
        ]
       ]
      },
-     "real": {},
-     "doubt": [
-      [
-       "Zach LaVine",
-       0.5
+     "real": {
+      "Zach LaVine": [
+       [
+        "Emanuel Sharp",
+        5.5,
+        2,
+        13
+       ],
+       [
+        "Domantas Sabonis",
+        5.4,
+        2,
+        12
+       ],
+       [
+        "Leaky Black",
+        3.6,
+        2,
+        11
+       ]
       ]
-     ],
+     },
+     "doubt": [],
      "planb": {
       "Keegan Murray": {
        "p_play": 1.0,
-       "min": 37.4,
+       "min": 38.6,
        "picks": [
+        {
+         "kind": "prop",
+         "label": "Domantas Sabonis Over 12.5 Rebotes",
+         "player": "Domantas Sabonis",
+         "team": "SAC",
+         "stat": "reb",
+         "side": "over",
+         "line": 12.5,
+         "dec": 1.983,
+         "p": 0.549,
+         "base_p": 0.457,
+         "ev": 0.089,
+         "if_out": "Keegan Murray",
+         "mean": 13.8,
+         "mean0": 12.1
+        },
+        {
+         "kind": "prop",
+         "label": "De'Andre Hunter Over 14.5 Puntos",
+         "player": "De'Andre Hunter",
+         "team": "SAC",
+         "stat": "pts",
+         "side": "over",
+         "line": 14.5,
+         "dec": 1.873,
+         "p": 0.561,
+         "base_p": 0.504,
+         "ev": 0.051,
+         "if_out": "Keegan Murray",
+         "mean": 18.0,
+         "mean0": 16.4
+        }
+       ]
+      },
+      "Darius Acuff Jr.": {
+       "p_play": 1.0,
+       "min": 35.9,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "De'Andre Hunter Over 14.5 Puntos",
+         "player": "De'Andre Hunter",
+         "team": "SAC",
+         "stat": "pts",
+         "side": "over",
+         "line": 14.5,
+         "dec": 1.873,
+         "p": 0.613,
+         "base_p": 0.504,
+         "ev": 0.148,
+         "if_out": "Darius Acuff Jr.",
+         "mean": 20.0,
+         "mean0": 16.4
+        },
         {
          "kind": "prop",
          "label": "Domantas Sabonis Over 12.5 Rebotes",
@@ -261343,71 +260970,17 @@
          "line": 12.5,
          "dec": 1.983,
          "p": 0.537,
-         "base_p": 0.446,
-         "ev": 0.066,
-         "if_out": "Keegan Murray",
-         "mean": 13.2,
-         "mean0": 11.5
-        }
-       ]
-      },
-      "Darius Acuff Jr.": {
-       "p_play": 1.0,
-       "min": 36.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "De'Andre Hunter Over 14.5 Puntos",
-         "player": "De'Andre Hunter",
-         "team": "SAC",
-         "stat": "pts",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.873,
-         "p": 0.591,
-         "base_p": 0.483,
-         "ev": 0.107,
+         "base_p": 0.457,
+         "ev": 0.064,
          "if_out": "Darius Acuff Jr.",
-         "mean": 17.9,
-         "mean0": 14.7
-        },
-        {
-         "kind": "prop",
-         "label": "Zach LaVine Over 16.5 Puntos",
-         "player": "Zach LaVine",
-         "team": "SAC",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.899,
-         "p": 0.581,
-         "base_p": 0.461,
-         "ev": 0.103,
-         "if_out": "Darius Acuff Jr.",
-         "mean": 19.0,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Domantas Sabonis Over 12.5 Rebotes",
-         "player": "Domantas Sabonis",
-         "team": "SAC",
-         "stat": "reb",
-         "side": "over",
-         "line": 12.5,
-         "dec": 1.983,
-         "p": 0.531,
-         "base_p": 0.446,
-         "ev": 0.052,
-         "if_out": "Darius Acuff Jr.",
-         "mean": 13.0,
-         "mean0": 11.5
+         "mean": 13.6,
+         "mean0": 12.1
         }
        ]
       },
       "De'Andre Hunter": {
        "p_play": 1.0,
-       "min": 34.2,
+       "min": 35.8,
        "picks": [
         {
          "kind": "prop",
@@ -261418,18 +260991,18 @@
          "side": "over",
          "line": 12.5,
          "dec": 1.983,
-         "p": 0.527,
-         "base_p": 0.446,
-         "ev": 0.045,
+         "p": 0.543,
+         "base_p": 0.457,
+         "ev": 0.076,
          "if_out": "De'Andre Hunter",
-         "mean": 13.0,
-         "mean0": 11.5
+         "mean": 13.6,
+         "mean0": 12.1
         }
        ]
       },
       "Domantas Sabonis": {
        "p_play": 1.0,
-       "min": 31.5,
+       "min": 33.1,
        "picks": [
         {
          "kind": "prop",
@@ -261440,28 +261013,12 @@
          "side": "over",
          "line": 14.5,
          "dec": 1.873,
-         "p": 0.567,
-         "base_p": 0.483,
-         "ev": 0.062,
+         "p": 0.589,
+         "base_p": 0.504,
+         "ev": 0.103,
          "if_out": "Domantas Sabonis",
-         "mean": 17.1,
-         "mean0": 14.7
-        },
-        {
-         "kind": "prop",
-         "label": "Zach LaVine Over 16.5 Puntos",
-         "player": "Zach LaVine",
-         "team": "SAC",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.899,
-         "p": 0.547,
-         "base_p": 0.461,
-         "ev": 0.039,
-         "if_out": "Domantas Sabonis",
-         "mean": 18.0,
-         "mean0": 15.3
+         "mean": 19.0,
+         "mean0": 16.4
         }
        ]
       }
