@@ -16,14 +16,10 @@
    "CJ McCollum",
    "Mouhamed Gueye",
    "Henri Veesaar",
-   "Andre Drummond"
+   "Andre Drummond",
+   "Josh Hart"
   ],
-  "gtd": {
-   "OG Anunoby": 0.35,
-   "Jordan Clarkson": 0.85,
-   "Miles McBride": 0.85,
-   "Josh Hart": 0.6
-  },
+  "gtd": {},
   "reserves": {
    "ATL": [
     {
@@ -116,7 +112,7 @@
    "name": "Jalen Brunson",
    "pos": "PG",
    "starter": true,
-   "min": 30.3,
+   "min": 34.2,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -158,9 +154,9 @@
    "name": "OG Anunoby",
    "pos": "PF",
    "starter": true,
-   "min": 29.6,
+   "min": 33.3,
    "g_cur": 15,
-   "p_play": 0.35,
+   "p_play": 1.0,
    "cur": {
     "min": 33.9,
     "pts": 16.3,
@@ -200,7 +196,7 @@
    "name": "Karl-Anthony Towns",
    "pos": "C",
    "starter": true,
-   "min": 28.5,
+   "min": 32.2,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -239,52 +235,10 @@
   },
   {
    "team": "NYK",
-   "name": "Josh Hart",
-   "pos": "SF",
-   "starter": true,
-   "min": 27.2,
-   "g_cur": 16,
-   "p_play": 0.6,
-   "cur": {
-    "min": 31.2,
-    "pts": 7.1,
-    "reb": 6.9,
-    "ast": 4.7,
-    "fg3m": 1.2,
-    "fgm": 2.8,
-    "fga": 8.0,
-    "fg3a": 4.5,
-    "stl": 1.5,
-    "blk": 0.3,
-    "tov": 1.6,
-    "pf": 2.9,
-    "ftm": 0.4,
-    "fta": 0.6
-   },
-   "prior": {
-    "min": 30.2,
-    "pts": 12.0,
-    "reb": 7.36,
-    "ast": 4.8,
-    "fg3m": 1.52,
-    "fgm": 4.56,
-    "fga": 8.97,
-    "fg3a": 3.67,
-    "stl": 1.14,
-    "blk": 0.26,
-    "tov": 1.94,
-    "pf": 2.5,
-    "ftm": 1.36,
-    "fta": 1.89
-   },
-   "slot": "SG"
-  },
-  {
-   "team": "NYK",
    "name": "Landry Shamet",
    "pos": "SG",
-   "starter": false,
-   "min": 24.2,
+   "starter": true,
+   "min": 27.2,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -318,14 +272,15 @@
     "pf": 1.51,
     "ftm": 1.06,
     "fta": 1.49
-   }
+   },
+   "slot": "SG"
   },
   {
    "team": "NYK",
    "name": "Mikal Bridges",
    "pos": "SF",
    "starter": true,
-   "min": 23.9,
+   "min": 27.0,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -367,9 +322,9 @@
    "name": "Miles McBride",
    "pos": "SG",
    "starter": false,
-   "min": 15.0,
+   "min": 16.9,
    "g_cur": 16,
-   "p_play": 0.85,
+   "p_play": 1.0,
    "cur": {
     "min": 17.2,
     "pts": 6.8,
@@ -408,7 +363,7 @@
    "name": "Tyler Kolek",
    "pos": "PG",
    "starter": false,
-   "min": 11.0,
+   "min": 12.4,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -449,7 +404,7 @@
    "name": "Jose Alvarado",
    "pos": "PG",
    "starter": false,
-   "min": 10.6,
+   "min": 11.9,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
@@ -490,7 +445,7 @@
    "name": "Pacôme Dadiet",
    "pos": "SG",
    "starter": false,
-   "min": 8.7,
+   "min": 9.8,
    "g_cur": 8,
    "p_play": 1.0,
    "cur": {
@@ -531,9 +486,9 @@
    "name": "Jordan Clarkson",
    "pos": "SG",
    "starter": false,
-   "min": 8.5,
+   "min": 9.6,
    "g_cur": 12,
-   "p_play": 0.85,
+   "p_play": 1.0,
    "cur": {
     "min": 9.8,
     "pts": 4.9,
@@ -572,7 +527,7 @@
    "name": "Mohamed Diawara",
    "pos": "SF",
    "starter": false,
-   "min": 8.4,
+   "min": 9.4,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -613,7 +568,7 @@
    "name": "James Wiseman",
    "pos": "C",
    "starter": false,
-   "min": 7.2,
+   "min": 8.1,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -654,7 +609,7 @@
    "name": "Dalton Knecht",
    "pos": "SF",
    "starter": false,
-   "min": 7.0,
+   "min": 7.9,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -1153,14 +1108,6 @@
     1.5,
     -155,
     130
-   ]
-  },
-  "Josh Hart": {
-   "reb": [
-    7.5,
-    100,
-    -140,
-    8.5
    ]
   },
   "Dyson Daniels": {
