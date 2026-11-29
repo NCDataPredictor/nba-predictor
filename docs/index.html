@@ -494,6 +494,13 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .aa-why li.warn { color: var(--bad) }
 .aa-item .take { justify-self: start; margin-top: 0 }
 .aa-all { margin-top: 12px }
+.ceil-lb { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px }
+.ceil-lb .pname { font-weight: 700 }
+.ceil-more { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 6px 14px 6px 50px; font-size: 14px; margin-top: -6px }
+.ceil-more .addc { margin-left: auto }
+.ceil-res { display: flex; align-items: center; gap: 8px; font-size: 13.5px }
+.ceil-rec { margin-top: 10px }
+@media (max-width: 640px) { .ceil-more { padding-left: 14px } }
 @media (max-width: 640px) {
   .aa-h { grid-template-columns: 22px minmax(0, 1fr) auto }
   .aa-qs { grid-row: 2; grid-column: 2 / -1; justify-content: flex-start }
@@ -1515,7 +1522,7 @@ function bajasIndex() {
   }
   const legOut = l => isOut(l.gid, l.player);
   for (const [d, pls] of Object.entries(INDEX.parlays || {})) INDEX.parlays[d] = pls.filter(pl => pl.result || !pl.legs.some(legOut));
-  for (const pl of [...Object.values(INDEX.dream || {}), ...Object.values(INDEX.dream_ladder || {})]) {
+  for (const pl of ["dream", "dream_ladder", "dream_ceil"].flatMap(k => Object.values(INDEX[k] || {}))) {
     if (pl.result) continue;
     pl.legs.forEach(l => { l._out = legOut(l); if (l.swaps) l.swaps = l.swaps.filter(x => !legOut(x)); });
   }
@@ -2053,6 +2060,7 @@ function renderIndex(scope = "reg") {
   </section>` : ""}
   ${todays.some(g => !g.result) ? `<p class="mk-cta"><button type="button" class="btn ghost" data-mkpick>+ Crea tu propio pick</button><span class="muted">Cualquier jugador o mercado de equipo de los partidos de hoy, con la línea y la cuota de tu casa, para sumarlo a tu combinada.</span></p>` : ""}
   ${parlaySection(todays, thr)}
+  ${ceilSection(scope)}
   ${dreamSection(scope)}
   ${cup ? cupStudy() : ""}
   <section class="section">
@@ -2316,7 +2324,7 @@ function dreamTot(legs, pl) {
   legs.forEach(l => (by[l.gid] = by[l.gid] || []).push(l));
   const p = Object.values(by).reduce((t, g) => t * (g.length === 2 ? Math.min(dreamPair(g[0], g[1], pl) * g[0].p * g[1].p, g[0].p, g[1].p) : g.reduce((x, l) => x * l.p, 1)), 1);
   // escalonado: el Bet Builder cobra la correlación positiva de las 2 patas del mismo partido (como en build_site)
-  const d = Object.values(by).reduce((t, g) => t * g.reduce((x, l) => x * l.dec, 1) / (pl.style === "ladder" && g.length === 2 ? Math.max(dreamPair(g[0], g[1], pl) ?? 1, 1) : 1), 1);
+  const d = Object.values(by).reduce((t, g) => t * g.reduce((x, l) => x * l.dec, 1) / ((pl.style === "ladder" || pl.style === "ceil") && g.length === 2 ? Math.max(dreamPair(g[0], g[1], pl) ?? 1, 1) : 1), 1);
   return { p, dec: d, fair: p ? 1 / p : null, ev: p * d - 1 };
 }
 // reemplazos que encajan para la pata i con lo demás ya elegido (las 3 mejores)
@@ -2325,7 +2333,7 @@ function dreamOpts(pl, i) {
   return (pl.legs[i].swaps || []).filter(s => { const t = cur.slice(); t[i] = s; return dreamOk(t, pl); }).slice(0, 3)
     .map(s => { const t = cur.slice(); t[i] = s; return { s, tot: dreamTot(t, pl) }; });
 }
-const SOFT_TXT = { p: "algo menos probable que las demás", dec: "la cuota total sale de 50–200" };
+const SOFT_TXT = { p: "algo menos probable que las demás", dec: "la cuota total sale del rango de esta soñadora" };
 function dreamLegLi(pl, i, open) {
   const o = pl.legs[i], l = dreamCur(pl)[i], sw = l !== o, live = pl.result == null && (o.swaps || []).length && !o._out;
   if (o._out && pl.result == null) return `<li class="ds-swapped bj-leg"><div><div class="lg">${dlbl(sw ? l : o)}${sw ? ftag(l.flag) : ""}</div><div class="kind">${KIND[l.kind] || l.kind} · <a href="#${l.gid}">${esc(l.game)}</a> · <span class="bj-w">${sw ? `en lugar de ${esc(o.player)} (baja)` : `${esc(o.player)} es baja: tu casa anula esta pata`}</span></div></div>
@@ -2348,7 +2356,8 @@ function dreamCard(pl, thr) {
   dreamSwLoad(DAY);
   const legs = dreamCur(pl), anySw = legs.some((l, i) => l !== pl.legs[i] || l._out);
   const t = anySw ? dreamTot(legs, pl) : pl, games = new Set(legs.map(l => l.gid)).size;
-  const out = anySw && (t.dec < DREAM_RULES.min || t.dec > DREAM_RULES.max);
+  const rng = pl.style === "ceil" ? CEIL_DREAM_DEC : [DREAM_RULES.min, DREAM_RULES.max];
+  const out = anySw && (t.dec < rng[0] || t.dec > rng[1]);
   return `<article class="pl-card dream-card" id="dream-card-${DK}" data-dk="${DK}">
     <header><h3>${pl.n} patas</h3><span class="kind">${games} partido${games > 1 ? "s" : ""}${anySw ? " · con tus cambios" : ""}</span>${resPill(pl.result)}</header>
     <ol class="pl-legs">${pl.legs.map((_, i) => dreamLegLi(pl, i, DREAM_OPEN === i)).join("")}</ol>
@@ -2358,10 +2367,11 @@ function dreamCard(pl, thr) {
       <div class="cell"><span class="k">Cuota justa</span><span class="v">${t.fair ? t.fair.toFixed(2) : "—"}</span></div>
       <div class="cell"><span class="k">${pl.units != null ? "Unidades" : "EV"}</span><span class="v">${pl.units != null ? `${pl.units >= 0 ? "+" : ""}${pl.units.toFixed(2)} u` : evPill(t.ev, thr)}</span></div>
     </div>
+    ${pl.style === "ceil" ? `<p class="pl-corr">Líneas de techo alto (bastante por encima de la de la casa). Las cuotas (≈) son estimadas: confírmalas en tu casa, sobre todo si van 2 del mismo partido en un Bet Builder.</p>` : ""}
     ${pl.style === "ladder" ? `<p class="pl-corr">Hoy con las líneas principales no llegaba a cuota 50, así que va armada como Bet Builders: en cada partido hasta 2 líneas X+ (más bajas que la principal). Las cuotas (≈) son estimadas con el margen de una casa colombiana: confírmalas en tu casa, el Bet Builder puede pagar algo distinto.</p>` : ""}
     ${pl.relaxed ? `<p class="pl-corr">Hoy con las reglas normales no llegaba a cuota 50, así que se aflojaron un poco: ${[pl.relaxed.leg_p ? `patas desde ${Math.round(pl.relaxed.leg_p * 100)}% de prob. (en vez de 55%)` : "", pl.relaxed.max_under ? `hasta ${Math.round(pl.relaxed.max_under * 100)}% de Unders (en vez de la mitad)` : ""].filter(Boolean).join(" y ")}.</p>` : ""}
     ${legs.some((l, i) => pl.legs[i]._out) && pl.result == null ? `<p class="pl-corr bj-w">Baja de última hora: ${pl.legs.filter(l => l._out).map(l => esc(l.player)).join(" y ")} no juega${pl.legs.filter(l => l._out).length > 1 ? "n" : ""}. ${DREAM_AUTO.size ? "Su pata se cambió por la más probable que cumple las reglas del soñador." : "No hay reemplazo que cumpla las reglas: la pata queda anulada."}</p>` : ""}
-    ${anySw ? `<p class="pl-corr">Con ${DREAM_AUTO.size && DREAM_AUTO.size === Object.keys(DREAM_SW).length ? "los cambios por bajas" : "tus reemplazos"}: la publicada era cuota ${pl.dec.toFixed(2)} y ${pct(pl.p)}.${out ? " La cuota total queda fuera de 50–200." : ""} El seguimiento del soñador sigue contando la publicada.${Object.keys(DREAM_SW).some(k => !DREAM_AUTO.has(+k)) ? ` <button type="button" class="ds-btn" data-dsw-reset>Volver a la publicada</button>` : ""}</p>` : ""}
+    ${anySw ? `<p class="pl-corr">Con ${DREAM_AUTO.size && DREAM_AUTO.size === Object.keys(DREAM_SW).length ? "los cambios por bajas" : "tus reemplazos"}: la publicada era cuota ${pl.dec.toFixed(2)} y ${pct(pl.p)}.${out ? " La cuota total queda fuera de ${rng[0]}–${rng[1]}." : ""} El seguimiento del soñador sigue contando la publicada.${Object.keys(DREAM_SW).some(k => !DREAM_AUTO.has(+k)) ? ` <button type="button" class="ds-btn" data-dsw-reset>Volver a la publicada</button>` : ""}</p>` : ""}
     ${plAddBtn({ ...pl, legs: legs.filter(l => !l._out) })}
   </article>`;
 }
@@ -2406,7 +2416,10 @@ function dreamPast(d, x, uTxt) {
 // El soñador es uno por jornada y va en la pestaña de sus patas: Copa, Liga o ambas si mezcla partidos (13-nov)
 const dreamIn = (pl, scope) => !pl || !(pl.legs || []).length || pl.legs.some(l => { const g = INDEX.games.find(x => x.id === l.gid); return !g || inScope(g, scope); });
 const DREAM_KINDS = [["dream", "Soñadora normal", "Las líneas principales más probables del modelo, como mucho 2 por partido y como mucho la mitad al Under."],
-  ["dream_ladder", "Soñadora escalonada (Bet Builder)", "En cada partido un Bet Builder de hasta 2 líneas X+ (más bajas que la principal, siempre al Over). Cuotas (≈) estimadas con el margen de una casa colombiana: confírmalas en tu casa."]];
+  ["dream_ladder", "Soñadora escalonada (Bet Builder)", "En cada partido un Bet Builder de hasta 2 líneas X+ (más bajas que la principal, siempre al Over). Cuotas (≈) estimadas con el margen de una casa colombiana: confírmalas en tu casa."],
+  ["dream_ceil", "Soñadora de techo", "Solo 2 líneas de techo alto (3 si la tercera es muy probable), las de más probabilidad juntas entre las de la sección Techo alto del día, hasta una cuota de 6 a 40. Cuotas (≈) estimadas: confírmalas en tu casa."]];
+const CEIL_DREAM_DEC = [6, 40];
+const dreamKinds = () => DREAM_KINDS.filter(([k]) => Object.keys(INDEX[k] || {}).length).length;
 const DREAM_PAST_MAX = 5;   // 24-nov, pedido de Nicolas: el seguimiento muestra solo las 5 últimas jornadas de cada soñadora
 function dreamBlock(kind, title, note, scope, thr) {
   useDream(kind);
@@ -2415,24 +2428,84 @@ function dreamBlock(kind, title, note, scope, thr) {
   if (!pl && !done.length) return "";
   const w = done.filter(d => all[d].result === "won").length, l = done.filter(d => all[d].result === "lost").length;
   const u = done.reduce((s, d) => s + all[d].units, 0), uTxt = x => `${x >= 0 ? "+" : ""}${x.toFixed(2)} u`;
-  const two = INDEX.dream_ladder && Object.keys(INDEX.dream_ladder).length;
+  const two = dreamKinds() > 1;
   return `${two ? `<h3>${esc(title)}</h3><p class="muted">${note}</p>` : ""}
-    ${pl ? `<p class="muted dl-hint">Toca el nombre de un jugador para ver su ficha con la línea de esa pata: sus últimos partidos, H2H y cuántas veces la habría pasado.</p><div class="pl-list">${dreamCard(pl, thr)}</div>` : `<div class="panel"><div class="empty">Hoy ninguna combinación de patas con buena probabilidad llega a cuota 50.</div></div>`}
+    ${pl ? `<p class="muted dl-hint">Toca el nombre de un jugador para ver su ficha con la línea de esa pata: sus últimos partidos, H2H y cuántas veces la habría pasado.</p><div class="pl-list">${dreamCard(pl, thr)}</div>` : `<div class="panel"><div class="empty">${kind === "dream_ceil" ? "Hoy no hay líneas de techo que juntas lleguen a cuota 6." : "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 50."}</div></div>`}
     ${done.length ? `<h3>Seguimiento${two ? ` · ${esc(title)}` : " del soñador"}</h3>
     <p class="muted">1 unidad por jornada. Acertados–fallados: ${w}–${l} · ${uTxt(u)}${w + l ? ` · ROI ${(100 * u / (w + l)) >= 0 ? "+" : ""}${(100 * u / (w + l)).toFixed(1)}%` : ""}</p>
     <p class="muted">${done.length > DREAM_PAST_MAX ? `Las ${DREAM_PAST_MAX} últimas jornadas (el récord de arriba cuenta todas). ` : ""}Toca una jornada para ver qué patas se acertaron y cuáles se fallaron.</p>
     <div class="dream-past">${done.slice(0, DREAM_PAST_MAX).map(d => dreamPast(d, all[d], uTxt)).join("")}</div>` : ""}`;
+}
+// Techo alto (29-nov, pedido de Nicolas con sus Bet Builders de Betano): líneas X+ bastante por encima de la principal de
+// la casa que el modelo ve alcanzables por el contexto del partido. build_site.py las arma desde la muestra de
+// simulaciones con la prob. ya corregida (la cola alta del modelo salía inflada en el backtest), sin tocar ningún pick.
+const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2 };
+function ceilWhy(c, k, g, note) {
+  const st = c.stat, lbl = (STAT_LABEL[st] || st).toLowerCase(), out = [];
+  const rival = c.team === g.home ? g.away : g.home;
+  out.push(`Proyección del modelo <b>${c.mean.toFixed(1)}</b> ${lbl}, con la línea de la casa en ${c.main ?? c.line}`);
+  const L = c.l10 || [];
+  if (L.length) { const n = L.filter(v => v >= k).length; out.push(`Últ.${L.length}: llegó a ${k}+ <b>${n} ${n === 1 ? "vez" : "veces"}</b> (máx. ${Math.max(...L)}) · ${L.join(" · ")}`); }
+  const H = c.h2h || [];
+  if (H.length) { const n = H.filter(v => v >= k).length; out.push(`Vs ${esc(rival)}: ${n} de ${H.length} con ${k}+ · ${H.join(" · ")}`); }
+  if (c.dvp && c.dvp.rank) out.push(`${esc(rival)} es ${c.dvp.rank}.º de ${c.dvp.n} en ${lbl} que concede a los ${esc(c.dvp.pos)} (${c.dvp.value} por partido; liga ${c.dvp.lg})${c.dvp.rank >= 21 ? " · <b>de los que más conceden</b>" : c.dvp.rank <= 10 ? " · ojo, de los que menos conceden" : ""}`);
+  if (c.mpg && c.min - c.mpg >= 2) out.push(`Más minutos de lo normal: <b>${c.min.toFixed(0)}</b> proyectados (promedia ${c.mpg.toFixed(0)})`);
+  if (note) out.push(`Contexto: ${esc(note)}`);
+  return out;
+}
+// una línea de techo como tarjeta (portada y pestaña Techo): prob., cuota mínima para que tenga valor y cuota ≈ estimada
+function ceilItem(l, c, g, note, i) {
+  const k = Math.round(l.line + 0.5), key = regLeg(l, l.gid, l.game), done = l.result || c.actual !== undefined;
+  const act = c.actual ?? l.actual, res = l.result || (act == null ? null : act >= k ? "won" : "lost");
+  return `<li class="aa-item ceil-item">
+    <div class="aa-h">${i != null ? `<span class="aa-n">${i + 1}</span>` : `<span></span>`}<div class="aa-t">${face(l.player, false, l.team)}<div><b class="ceil-lb">${pn(l.player, l.gid, l.stat, true, l.team)} ${sti(l.stat)}${k}+ ${esc(STAT_LABEL[l.stat] || l.stat)}</b><div class="kind">${esc(l.team)} · ${i != null ? `<a href="#${l.gid}">${esc(l.game)}</a> · ` : ""}línea de la casa ${c.main ?? c.line}</div></div></div>
+      <div class="aa-qs"><div class="aa-q"><span class="num"><b>${pct(l.p, 0)}</b></span><span class="kind">prob.</span></div>
+        <div class="aa-q"><span class="num"><b>${(c.dec_min ?? l.dec_min).toFixed(2)}</b></span><span class="kind">cuota mínima</span></div>
+        <div class="aa-q"><span class="num">≈ ${l.dec.toFixed(2)}</span><span class="kind">casa (estimada)</span></div></div>${done ? "" : addBtn(key)}</div>
+    <ul class="aa-why">${ceilWhy({ ...c, main: c.main ?? c.line }, k, g, note).map(w => `<li${/ojo/.test(w) ? ' class="warn"' : ""}>${w}</li>`).join("")}</ul>
+    ${res ? `<div class="ceil-res">${resPill(res)}${act != null ? ` <span class="muted">hizo <b>${act}</b></span>` : ` <span class="muted">no jugó</span>`}</div>` : ""}
+  </li>`;
+}
+const ceilGame = l => { const [a, h] = (l.game || "").split(" @ "); return { away: a, home: h }; };
+function ceilSection(scope = "reg") {
+  const all = INDEX.ceil_top || {};
+  const inSc = l => { const g = INDEX.games.find(x => x.id === l.gid); return !g || inScope(g, scope); };
+  const today = (all[DAY] || []).filter(l => inSc(l) && (l.result || !isOut(l.gid, l.player)));
+  const past = Object.keys(all).filter(d => d < DAY || (d === DAY && all[d].every(l => l.result))).flatMap(d => all[d].filter(inSc)).filter(l => l.result);
+  if (!today.length && !past.length) return "";
+  const w = past.filter(l => l.result === "won").length;
+  return `<section class="section" id="techo">
+    <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
+    <h2>Techo alto del día</h2>
+    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest las mejores de cada día pasaron casi la mitad de las veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
+    ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
+    ${past.length ? `<p class="muted ceil-rec">Jornadas anteriores: pasaron <b>${w} de ${past.length}</b> líneas de techo de esta sección (${pct(w / past.length, 0)}).</p>` : ""}
+  </section>`;
+}
+// pestaña Techo del partido: todos los jugadores, hasta 3 escalones cada uno
+function ceilTab(d) {
+  const g = d.game, cs = (d.ceil || []).filter(c => d.result || !isOut(d.id, c.player)), game = `${g.away} @ ${g.home}`;
+  if (!cs.length) return `<section class="section"><h2>Techo alto</h2><div class="panel"><div class="empty">${d.ceil ? "Ningún jugador de este partido tiene una línea de techo con buena probabilidad." : "Este partido se publicó antes de la sección de techo alto."}</div></div></section>`;
+  const note = t => ((d.context || {})[t] || {}).roster_note || "";
+  return `<section class="section">
+    <h2>Techo alto</h2>
+    <p class="lede">Por jugador, las líneas X+ bastante por encima de la de la casa que el modelo ve alcanzables en este partido (hasta 3 escalones). La prob. ya viene corregida; si tu casa paga más que la cuota mínima, tiene valor.</p>
+    <ol class="aa-list">${cs.map(c => c.rungs.map((r, j) => {
+      const l = { kind: "prop", label: `${c.player} ${r.k}+ ${STAT_LABEL[c.stat] || c.stat}`, player: c.player, team: c.team, line: r.k - 0.5, stat: c.stat, side: "over", p: r.p, dec: r.dec, gid: d.id, game };
+      return j ? `<li class="ceil-more">${dlbl(l)} <span class="muted">· ${pct(r.p, 0)} · cuota mínima ${r.dec_min.toFixed(2)} · ≈ ${r.dec.toFixed(2)}</span>${c.actual !== undefined ? ` ${resPill(c.actual == null ? null : c.actual >= r.k ? "won" : "lost")}` : addBtn(regLeg(l, d.id, game))}</li>` : ceilItem(l, { ...c, main: c.line, dec_min: r.dec_min }, g, note(c.team));
+    }).join("")).join("")}</ol>
+  </section>`;
 }
 function dreamSection(scope = "reg") {
   const thr = INDEX.value_ev, prev = DK;
   const body = DREAM_KINDS.map(([k, t, n]) => dreamBlock(k, t, n, scope, thr)).join("");
   useDream(prev);
   if (!body.trim()) return "";
-  const two = INDEX.dream_ladder && Object.keys(INDEX.dream_ladder).length;
+  const two = dreamKinds() > 1;
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Parlay soñador</h2>
-    <p class="lede">${two ? "Dos combinadas largas por día, para soñar, en prueba durante dos semanas para ver cuál funciona mejor" : "Una combinada larga por día, para soñar"}: las líneas que el modelo ve más probables de la jornada, juntas hasta una cuota total entre 50 y 200. Entre partidos las patas son independientes; del mismo partido van como mucho 2 y solo si en las simulaciones no se estorban. Una vez publicada, no cambia en el día. Es muy difícil de acertar: apuesta poco. Si tu casa no ofrece alguna pata, toca <b>No está en mi casa</b> y elige uno de los reemplazos: cumplen las mismas reglas y la cuota se recalcula.</p>
+    <p class="lede">${two ? "Varias combinadas por día, para soñar, cada una con su récord" : "Una combinada larga por día, para soñar"}: las líneas que el modelo ve más probables de la jornada, juntas hasta una cuota total entre 50 y 200 (la de techo, solo 2 o 3 líneas altas hasta cuota 40). Entre partidos las patas son independientes; del mismo partido van como mucho 2 y solo si en las simulaciones no se estorban. Una vez publicada, no cambia en el día. Es muy difícil de acertar: apuesta poco. Si tu casa no ofrece alguna pata, toca <b>No está en mi casa</b> y elige uno de los reemplazos: cumplen las mismas reglas y la cuota se recalcula.</p>
     ${body}
   </section>`;
 }
@@ -2789,7 +2862,7 @@ function h2hCell(d, p, k, line) {
 }
 
 // pestañas de la página del partido; la elegida se mantiene al pasar de un partido a otro
-const GT = [["picks", "Picks"], ["jug", "Jugadores"], ["ana", "Análisis"]];
+const GT = [["picks", "Picks"], ["jug", "Jugadores"], ["techo", "Techo"], ["ana", "Análisis"]];
 let GTAB = "picks";
 function gtShow(k, scroll) {
   GTAB = k;
@@ -2879,6 +2952,9 @@ async function renderGame(id) {
     <p class="foot">Resumen = proyección media de cada estadística en los minutos proyectados (P+R, P+A, R+A y PRA combinadas; ROB robos, TAP tapones, R+T robos + tapones, PÉR pérdidas, FAL faltas, TCA / TCI tiros de campo anotados / intentados, 2PA / 2PI dobles, 3PI triples intentados, TLA / TLI tiros libres; DD / TD probabilidad de doble-doble / triple-doble, contando puntos, rebotes, asistencias, robos y tapones); toca un encabezado (o usa "Ordenar") para ordenar la tabla. Media = promedio en las simulaciones. Rango = lo que hace en 8 de cada 10 partidos simulados. Línea justa = línea .5 más cercana a la media; P(over) = probabilidad de superarla. Si la casa publicó línea, se muestra con su cuota decimal y EV. Etiquetas: <b>Rookie</b> = novato, <b>Sin 2025-26</b> = no jugó la temporada pasada (lesión), <b>Sin datos previos</b> = el modelo no tiene su temporada pasada; con tan poca historia sus proyecciones varían mucho más (pasa el cursor o toca la etiqueta para ver el detalle).${d.h2h && d.h2h.games.length ? ` Vs rival = promedio del jugador contra este rival esta temporada y la pasada (liga y Copa), cuántas veces superó la línea (la de la casa si existe, si no la justa) y su valor en cada partido, del más reciente al más antiguo (ᶜ = partido de Copa).` : ""}</p>
   </section>
   ${woSection(d)}
+  </div>
+  <div class="gtab" data-gtab="techo"${GTAB === "techo" ? "" : " hidden"}>
+  ${ceilTab(d)}
   </div>`;
   // apuestas de props del partido por jugador y estadística (over y/o under, con su EV)
   const propBets = {};
