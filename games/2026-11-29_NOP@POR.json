@@ -9,7 +9,8 @@
   "notes": [
    "POR: Lillard y Hansen descartados; Morant (isquio) cuestionable",
    "NOP: Mathurin (pie) cuestionable",
-   "14:50 ET: Mathurin OUT (pie; HotTakes 14:41 ET)"
+   "14:50 ET: Mathurin OUT (pie; HotTakes 14:41 ET)",
+   "17:30 ET: Zion Williamson OUT (muslo; parte 17:00 ET) y Robert Williams III OUT (enfermedad)"
   ],
   "out": [
    "Dejounte Murray",
@@ -18,7 +19,9 @@
    "Chris Youngblood",
    "Vít Krejčí",
    "Shaedon Sharpe",
-   "Bennedict Mathurin"
+   "Bennedict Mathurin",
+   "Zion Williamson",
+   "Robert Williams III"
   ],
   "gtd": {
    "Julian Reese": 0.5
@@ -107,13 +110,13 @@
     "pace": 101.65
    },
    "adj": {
-    "o": -0.5,
+    "o": -1.5,
     "d": 0.0,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "Dejounte Murray (13.4 ppg) OUT"
+    "roster_note": "Dejounte Murray (13.4 ppg) y Zion Williamson (22.1 ppg) OUT"
    }
   }
  },
@@ -127,7 +130,7 @@
    "name": "Deni Avdija",
    "pos": "SF",
    "starter": true,
-   "min": 34.5,
+   "min": 37.2,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -169,7 +172,7 @@
    "name": "Toumani Camara",
    "pos": "PF",
    "starter": true,
-   "min": 31.5,
+   "min": 34.0,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -211,7 +214,7 @@
    "name": "Jrue Holiday",
    "pos": "PG",
    "starter": false,
-   "min": 29.0,
+   "min": 31.3,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -252,7 +255,7 @@
    "name": "Donovan Clingan",
    "pos": "C",
    "starter": true,
-   "min": 27.5,
+   "min": 29.6,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -294,7 +297,7 @@
    "name": "Ja Morant",
    "pos": "PG",
    "starter": true,
-   "min": 27.0,
+   "min": 29.2,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -336,7 +339,7 @@
    "name": "Sidy Cissoko",
    "pos": "SF",
    "starter": true,
-   "min": 26.4,
+   "min": 28.5,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -378,7 +381,7 @@
    "name": "Scoot Henderson",
    "pos": "PG",
    "starter": false,
-   "min": 24.7,
+   "min": 26.7,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -416,51 +419,10 @@
   },
   {
    "team": "POR",
-   "name": "Robert Williams III",
-   "pos": "C",
-   "starter": false,
-   "min": 17.4,
-   "g_cur": 16,
-   "p_play": 1.0,
-   "cur": {
-    "min": 16.6,
-    "pts": 6.5,
-    "reb": 6.2,
-    "ast": 1.0,
-    "fg3m": 0.0,
-    "fgm": 2.8,
-    "fga": 4.0,
-    "fg3a": 0.0,
-    "stl": 0.7,
-    "blk": 1.1,
-    "tov": 0.8,
-    "pf": 1.1,
-    "ftm": 1.0,
-    "fta": 1.2
-   },
-   "prior": {
-    "min": 17.1,
-    "pts": 6.73,
-    "reb": 7.03,
-    "ast": 1.02,
-    "fg3m": 0.15,
-    "fgm": 3.0,
-    "fga": 4.24,
-    "fg3a": 0.39,
-    "stl": 0.59,
-    "blk": 1.47,
-    "tov": 0.83,
-    "pf": 1.25,
-    "ftm": 0.58,
-    "fta": 0.97
-   }
-  },
-  {
-   "team": "POR",
    "name": "Jayson Kent",
    "pos": "SF",
    "starter": false,
-   "min": 12.9,
+   "min": 13.9,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -501,7 +463,7 @@
    "name": "Branden Carlson",
    "pos": "C",
    "starter": false,
-   "min": 9.0,
+   "min": 9.7,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -542,7 +504,7 @@
    "name": "Trey Murphy III",
    "pos": "SF",
    "starter": true,
-   "min": 26.9,
+   "min": 30.3,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
@@ -581,52 +543,10 @@
   },
   {
    "team": "NOP",
-   "name": "Zion Williamson",
-   "pos": "PF",
-   "starter": true,
-   "min": 26.8,
-   "g_cur": 18,
-   "p_play": 1.0,
-   "cur": {
-    "min": 32.7,
-    "pts": 22.1,
-    "reb": 5.4,
-    "ast": 2.8,
-    "fg3m": 0.3,
-    "fgm": 8.1,
-    "fga": 13.6,
-    "fg3a": 0.8,
-    "stl": 1.7,
-    "blk": 0.6,
-    "tov": 2.1,
-    "pf": 3.0,
-    "ftm": 5.6,
-    "fta": 7.3
-   },
-   "prior": {
-    "min": 29.7,
-    "pts": 21.0,
-    "reb": 5.69,
-    "ast": 3.21,
-    "fg3m": 0.02,
-    "fgm": 7.81,
-    "fga": 13.02,
-    "fg3a": 0.06,
-    "stl": 0.97,
-    "blk": 0.55,
-    "tov": 2.03,
-    "pf": 2.27,
-    "ftm": 5.37,
-    "fta": 7.5
-   },
-   "slot": "PF"
-  },
-  {
-   "team": "NOP",
    "name": "Jeremiah Fears",
    "pos": "PG",
    "starter": true,
-   "min": 25.2,
+   "min": 28.3,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -668,7 +588,7 @@
    "name": "Saddiq Bey",
    "pos": "SF",
    "starter": false,
-   "min": 24.9,
+   "min": 28.1,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -709,7 +629,7 @@
    "name": "Herbert Jones",
    "pos": "SF",
    "starter": true,
-   "min": 20.7,
+   "min": 23.3,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -751,7 +671,7 @@
    "name": "Yves Missi",
    "pos": "C",
    "starter": true,
-   "min": 19.3,
+   "min": 21.8,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -793,7 +713,7 @@
    "name": "Jordan Poole",
    "pos": "SG",
    "starter": false,
-   "min": 18.5,
+   "min": 20.9,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -834,7 +754,7 @@
    "name": "Derik Queen",
    "pos": "C",
    "starter": false,
-   "min": 18.0,
+   "min": 20.2,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -875,7 +795,7 @@
    "name": "Trendon Watford",
    "pos": "PF",
    "starter": false,
-   "min": 14.5,
+   "min": 16.3,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -916,7 +836,7 @@
    "name": "Karlo Matković",
    "pos": "PF",
    "starter": false,
-   "min": 13.9,
+   "min": 15.6,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -956,8 +876,8 @@
    "team": "NOP",
    "name": "DeAndre Jordan",
    "pos": "C",
-   "starter": false,
-   "min": 11.6,
+   "starter": true,
+   "min": 13.1,
    "g_cur": 5,
    "p_play": 1.0,
    "cur": {
@@ -991,14 +911,15 @@
     "pf": 1.33,
     "ftm": 0.92,
     "fta": 1.42
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "NOP",
    "name": "Jaron Pierre Jr.",
    "pos": "SG",
    "starter": false,
-   "min": 11.6,
+   "min": 13.0,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -1039,7 +960,7 @@
    "name": "Bryce McGowens",
    "pos": "SG",
    "starter": false,
-   "min": 8.2,
+   "min": 9.2,
    "g_cur": 8,
    "p_play": 1.0,
    "cur": {
@@ -1103,13 +1024,6 @@
     8.5
    ]
   },
-  "Robert Williams III": {
-   "reb": [
-    7.5,
-    110,
-    -140
-   ]
-  },
   "Deni Avdija": {
    "reb": [
     6.5,
@@ -1127,13 +1041,6 @@
     5.5,
     -105,
     -120
-   ]
-  },
-  "Zion Williamson": {
-   "reb": [
-    5.5,
-    118,
-    -135
    ]
   },
   "Trey Murphy III": {
