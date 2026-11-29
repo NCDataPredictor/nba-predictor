@@ -1,0 +1,1298 @@
+{
+ "game": {
+  "date": "2026-11-29",
+  "away": "LAC",
+  "home": "GSW",
+  "venue": "",
+  "tip_et": "20:30",
+  "neutral": false,
+  "notes": [
+   "GSW: Santos (rodilla) cuestionable",
+   "LAC: Konan Niederhäuser (dedo) cuestionable"
+  ],
+  "out": [
+   "Bradley Beal",
+   "Jordan Miller",
+   "Stephen Curry",
+   "Kristaps Porzingis",
+   "Moses Moody",
+   "Jimmy Butler III"
+  ],
+  "gtd": {
+   "Yanic Konan Niederhäuser": 0.5,
+   "Gui Santos": 0.55
+  },
+  "reserves": {
+   "LAC": [
+    {
+     "name": "Baba Miller",
+     "pos": "SF",
+     "min": 7.5,
+     "g": 15
+    },
+    {
+     "name": "Cam Christie",
+     "pos": "SG",
+     "min": 4.8,
+     "g": 9
+    },
+    {
+     "name": "Jalen Pickett",
+     "pos": "SG",
+     "min": 4.5,
+     "g": 6
+    },
+    {
+     "name": "Blake Wesley",
+     "pos": "SG",
+     "min": 4.5,
+     "g": 2
+    },
+    {
+     "name": "Nick Martinelli",
+     "pos": "SF",
+     "min": 4.3,
+     "g": 6
+    }
+   ],
+   "GSW": [
+    {
+     "name": "Malevy Leons",
+     "pos": "SF",
+     "min": 5.5,
+     "g": 12
+    }
+   ]
+  }
+ },
+ "db": {
+  "use": true,
+  "k_team": 0.6,
+  "k_dvp": 0.3
+ },
+ "league": {
+  "ortg": 115.0,
+  "pace": 100.5,
+  "home_adv_per100": 1.0
+ },
+ "shrink_games": 10,
+ "teams": {
+  "GSW": {
+   "cur": {
+    "gp": 0,
+    "ortg": 115.0,
+    "drtg": 115.0,
+    "pace": 100.5
+   },
+   "prior": {
+    "ortg": 114.01,
+    "drtg": 114.67,
+    "pace": 100.33
+   },
+   "adj": {
+    "o": -1.5,
+    "d": 0.25,
+    "pace": 0.0
+   },
+   "context": {
+    "b2b": false,
+    "roster_note": "Stephen Curry (27.8 ppg) OUT (abdomen, 3 partidos más)"
+   }
+  },
+  "LAC": {
+   "cur": {
+    "gp": 0,
+    "ortg": 115.0,
+    "drtg": 115.0,
+    "pace": 100.5
+   },
+   "prior": {
+    "ortg": 116.51,
+    "drtg": 115.47,
+    "pace": 97.57
+   },
+   "adj": {
+    "o": 0.0,
+    "d": 0.0,
+    "pace": 0.0
+   },
+   "context": {
+    "b2b": false,
+    "roster_note": ""
+   }
+  }
+ },
+ "matchup": {
+  "GSW": {},
+  "LAC": {}
+ },
+ "players": [
+  {
+   "team": "GSW",
+   "name": "Brandin Podziemski",
+   "pos": "SG",
+   "starter": true,
+   "min": 30.8,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 32.4,
+    "pts": 15.8,
+    "reb": 4.6,
+    "ast": 3.7,
+    "fg3m": 2.6,
+    "fgm": 5.4,
+    "fga": 12.1,
+    "fg3a": 6.9,
+    "stl": 1.0,
+    "blk": 0.5,
+    "tov": 1.6,
+    "pf": 2.3,
+    "ftm": 2.4,
+    "fta": 3.4
+   },
+   "prior": {
+    "min": 28.5,
+    "pts": 13.82,
+    "reb": 5.11,
+    "ast": 3.71,
+    "fg3m": 1.87,
+    "fgm": 4.8,
+    "fga": 10.56,
+    "fg3a": 5.02,
+    "stl": 1.07,
+    "blk": 0.18,
+    "tov": 1.6,
+    "pf": 1.66,
+    "ftm": 2.34,
+    "fta": 2.94
+   },
+   "slot": "SG"
+  },
+  {
+   "team": "GSW",
+   "name": "Yaxel Lendeborg",
+   "pos": "SF",
+   "starter": true,
+   "min": 30.1,
+   "g_cur": 19,
+   "p_play": 1.0,
+   "cur": {
+    "min": 31.7,
+    "pts": 18.9,
+    "reb": 7.4,
+    "ast": 3.5,
+    "fg3m": 1.8,
+    "fgm": 6.5,
+    "fga": 14.4,
+    "fg3a": 5.1,
+    "stl": 1.1,
+    "blk": 0.8,
+    "tov": 3.0,
+    "pf": 2.9,
+    "ftm": 4.2,
+    "fta": 5.5
+   },
+   "prior": {
+    "min": 31.7,
+    "pts": 18.9,
+    "reb": 7.4,
+    "ast": 3.5,
+    "fg3m": 1.8,
+    "fgm": 6.5,
+    "fga": 14.4,
+    "fg3a": 5.1,
+    "stl": 1.06,
+    "blk": 0.64,
+    "tov": 1.74,
+    "pf": 2.83,
+    "ftm": 4.2,
+    "fta": 5.5
+   },
+   "slot": "SF"
+  },
+  {
+   "team": "GSW",
+   "name": "Draymond Green",
+   "pos": "PF",
+   "starter": true,
+   "min": 24.5,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 25.8,
+    "pts": 3.7,
+    "reb": 4.8,
+    "ast": 6.3,
+    "fg3m": 0.6,
+    "fgm": 1.4,
+    "fga": 3.8,
+    "fg3a": 1.8,
+    "stl": 0.8,
+    "blk": 0.8,
+    "tov": 2.4,
+    "pf": 2.3,
+    "ftm": 0.3,
+    "fta": 0.5
+   },
+   "prior": {
+    "min": 27.5,
+    "pts": 8.38,
+    "reb": 5.51,
+    "ast": 5.53,
+    "fg3m": 1.49,
+    "fgm": 3.01,
+    "fga": 7.22,
+    "fg3a": 4.56,
+    "stl": 0.9,
+    "blk": 0.62,
+    "tov": 2.66,
+    "pf": 2.9,
+    "ftm": 0.87,
+    "fta": 1.24
+   },
+   "slot": "PF"
+  },
+  {
+   "team": "GSW",
+   "name": "De'Anthony Melton",
+   "pos": "SG",
+   "starter": true,
+   "min": 21.7,
+   "g_cur": 19,
+   "p_play": 1.0,
+   "cur": {
+    "min": 22.8,
+    "pts": 9.9,
+    "reb": 3.9,
+    "ast": 2.9,
+    "fg3m": 2.4,
+    "fgm": 3.2,
+    "fga": 8.2,
+    "fg3a": 5.7,
+    "stl": 1.4,
+    "blk": 0.5,
+    "tov": 1.9,
+    "pf": 2.3,
+    "ftm": 1.3,
+    "fta": 1.5
+   },
+   "prior": {
+    "min": 23.0,
+    "pts": 12.29,
+    "reb": 3.22,
+    "ast": 2.55,
+    "fg3m": 1.47,
+    "fgm": 4.39,
+    "fga": 10.78,
+    "fg3a": 5.0,
+    "stl": 1.57,
+    "blk": 0.41,
+    "tov": 1.86,
+    "pf": 1.86,
+    "ftm": 2.04,
+    "fta": 2.47
+   },
+   "slot": "PG"
+  },
+  {
+   "team": "GSW",
+   "name": "Will Richard",
+   "pos": "SG",
+   "starter": false,
+   "min": 18.6,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 19.6,
+    "pts": 6.7,
+    "reb": 2.2,
+    "ast": 1.1,
+    "fg3m": 1.0,
+    "fgm": 2.5,
+    "fga": 5.3,
+    "fg3a": 2.8,
+    "stl": 0.7,
+    "blk": 0.2,
+    "tov": 0.8,
+    "pf": 1.8,
+    "ftm": 0.7,
+    "fta": 0.9
+   },
+   "prior": {
+    "min": 19.9,
+    "pts": 6.39,
+    "reb": 2.49,
+    "ast": 1.35,
+    "fg3m": 1.03,
+    "fgm": 2.35,
+    "fga": 5.01,
+    "fg3a": 3.07,
+    "stl": 1.16,
+    "blk": 0.13,
+    "tov": 0.77,
+    "pf": 1.9,
+    "ftm": 0.67,
+    "fta": 0.78
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Gui Santos",
+   "pos": "PF",
+   "starter": true,
+   "min": 17.9,
+   "g_cur": 16,
+   "p_play": 0.55,
+   "cur": {
+    "min": 18.8,
+    "pts": 7.6,
+    "reb": 4.1,
+    "ast": 1.6,
+    "fg3m": 0.8,
+    "fgm": 2.6,
+    "fga": 5.7,
+    "fg3a": 2.2,
+    "stl": 0.6,
+    "blk": 0.3,
+    "tov": 1.1,
+    "pf": 1.7,
+    "ftm": 1.8,
+    "fta": 2.6
+   },
+   "prior": {
+    "min": 20.6,
+    "pts": 9.19,
+    "reb": 3.91,
+    "ast": 2.34,
+    "fg3m": 1.15,
+    "fgm": 3.38,
+    "fga": 6.76,
+    "fg3a": 3.26,
+    "stl": 0.9,
+    "blk": 0.32,
+    "tov": 1.5,
+    "pf": 2.09,
+    "ftm": 1.28,
+    "fta": 1.76
+   },
+   "slot": "C"
+  },
+  {
+   "team": "GSW",
+   "name": "Georges Niang",
+   "pos": "PF",
+   "starter": false,
+   "min": 17.2,
+   "g_cur": 19,
+   "p_play": 1.0,
+   "cur": {
+    "min": 18.1,
+    "pts": 6.7,
+    "reb": 2.7,
+    "ast": 1.3,
+    "fg3m": 1.2,
+    "fgm": 2.6,
+    "fga": 6.4,
+    "fg3a": 3.8,
+    "stl": 0.4,
+    "blk": 0.1,
+    "tov": 1.1,
+    "pf": 1.6,
+    "ftm": 0.4,
+    "fta": 0.5
+   },
+   "prior": {
+    "min": 18.1,
+    "pts": 6.7,
+    "reb": 2.7,
+    "ast": 1.3,
+    "fg3m": 1.2,
+    "fgm": 2.6,
+    "fga": 6.4,
+    "fg3a": 3.8,
+    "stl": 0.6,
+    "blk": 0.36,
+    "tov": 0.99,
+    "pf": 1.62,
+    "ftm": 0.4,
+    "fta": 0.5
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Al Horford",
+   "pos": "C",
+   "starter": false,
+   "min": 16.1,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 16.9,
+    "pts": 4.1,
+    "reb": 3.8,
+    "ast": 2.0,
+    "fg3m": 0.9,
+    "fgm": 1.6,
+    "fga": 4.8,
+    "fg3a": 3.0,
+    "stl": 0.4,
+    "blk": 1.0,
+    "tov": 0.6,
+    "pf": 1.1,
+    "ftm": 0.1,
+    "fta": 0.1
+   },
+   "prior": {
+    "min": 21.6,
+    "pts": 8.27,
+    "reb": 4.87,
+    "ast": 2.58,
+    "fg3m": 1.64,
+    "fgm": 3.07,
+    "fga": 7.2,
+    "fg3a": 4.56,
+    "stl": 0.67,
+    "blk": 1.13,
+    "tov": 0.93,
+    "pf": 1.13,
+    "ftm": 0.49,
+    "fta": 0.58
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Charles Bassey",
+   "pos": "C",
+   "starter": false,
+   "min": 15.6,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 16.4,
+    "pts": 8.9,
+    "reb": 6.1,
+    "ast": 0.8,
+    "fg3m": 0.0,
+    "fgm": 3.7,
+    "fga": 5.5,
+    "fg3a": 0.2,
+    "stl": 0.4,
+    "blk": 0.9,
+    "tov": 1.3,
+    "pf": 2.4,
+    "ftm": 1.5,
+    "fta": 2.0
+   },
+   "prior": {
+    "min": 11.8,
+    "pts": 5.85,
+    "reb": 4.38,
+    "ast": 0.54,
+    "fg3m": 0.0,
+    "fgm": 2.38,
+    "fga": 3.62,
+    "fg3a": 0.0,
+    "stl": 0.31,
+    "blk": 0.85,
+    "tov": 0.46,
+    "pf": 1.46,
+    "ftm": 1.08,
+    "fta": 1.54
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Brandon Williams",
+   "pos": "PG",
+   "starter": false,
+   "min": 14.8,
+   "g_cur": 12,
+   "p_play": 1.0,
+   "cur": {
+    "min": 15.6,
+    "pts": 10.3,
+    "reb": 2.1,
+    "ast": 2.3,
+    "fg3m": 0.7,
+    "fgm": 3.4,
+    "fga": 8.4,
+    "fg3a": 2.3,
+    "stl": 0.8,
+    "blk": 0.4,
+    "tov": 1.4,
+    "pf": 1.4,
+    "ftm": 2.8,
+    "fta": 3.4
+   },
+   "prior": {
+    "min": 22.2,
+    "pts": 13.02,
+    "reb": 2.89,
+    "ast": 3.88,
+    "fg3m": 0.55,
+    "fgm": 4.41,
+    "fga": 9.35,
+    "fg3a": 2.35,
+    "stl": 0.94,
+    "blk": 0.3,
+    "tov": 1.89,
+    "pf": 1.56,
+    "ftm": 3.65,
+    "fta": 4.61
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Gary Payton II",
+   "pos": "SG",
+   "starter": false,
+   "min": 13.4,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 14.1,
+    "pts": 5.2,
+    "reb": 2.0,
+    "ast": 0.6,
+    "fg3m": 0.5,
+    "fgm": 2.2,
+    "fga": 4.3,
+    "fg3a": 1.6,
+    "stl": 0.9,
+    "blk": 0.1,
+    "tov": 0.8,
+    "pf": 1.5,
+    "ftm": 0.4,
+    "fta": 0.4
+   },
+   "prior": {
+    "min": 15.6,
+    "pts": 7.49,
+    "reb": 3.63,
+    "ast": 1.68,
+    "fg3m": 0.51,
+    "fgm": 3.32,
+    "fga": 5.68,
+    "fg3a": 1.74,
+    "stl": 0.92,
+    "blk": 0.29,
+    "tov": 0.85,
+    "pf": 1.81,
+    "ftm": 0.36,
+    "fta": 0.55
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "LJ Cryer",
+   "pos": "PG",
+   "starter": false,
+   "min": 10.2,
+   "g_cur": 15,
+   "p_play": 1.0,
+   "cur": {
+    "min": 10.7,
+    "pts": 6.1,
+    "reb": 0.4,
+    "ast": 1.7,
+    "fg3m": 1.5,
+    "fgm": 2.1,
+    "fga": 5.4,
+    "fg3a": 3.9,
+    "stl": 0.1,
+    "blk": 0.0,
+    "tov": 0.2,
+    "pf": 0.8,
+    "ftm": 0.5,
+    "fta": 0.5
+   },
+   "prior": {
+    "min": 16.2,
+    "pts": 8.22,
+    "reb": 1.56,
+    "ast": 1.0,
+    "fg3m": 2.06,
+    "fgm": 2.61,
+    "fga": 6.5,
+    "fg3a": 5.22,
+    "stl": 0.17,
+    "blk": 0.0,
+    "tov": 0.78,
+    "pf": 1.56,
+    "ftm": 0.94,
+    "fta": 1.06
+   }
+  },
+  {
+   "team": "GSW",
+   "name": "Graham Ike",
+   "pos": "C",
+   "starter": false,
+   "min": 9.0,
+   "g_cur": 13,
+   "p_play": 1.0,
+   "cur": {
+    "min": 9.5,
+    "pts": 4.5,
+    "reb": 2.4,
+    "ast": 1.1,
+    "fg3m": 0.4,
+    "fgm": 1.5,
+    "fga": 3.4,
+    "fg3a": 0.8,
+    "stl": 0.4,
+    "blk": 0.5,
+    "tov": 0.6,
+    "pf": 1.5,
+    "ftm": 1.0,
+    "fta": 1.2
+   },
+   "prior": {
+    "min": 9.5,
+    "pts": 4.5,
+    "reb": 2.4,
+    "ast": 1.1,
+    "fg3m": 0.4,
+    "fgm": 1.5,
+    "fga": 3.4,
+    "fg3a": 0.8,
+    "stl": 0.28,
+    "blk": 0.4,
+    "tov": 0.6,
+    "pf": 1.06,
+    "ftm": 1.0,
+    "fta": 1.2
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Darius Garland",
+   "pos": "PG",
+   "starter": true,
+   "min": 28.4,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 32.9,
+    "pts": 20.6,
+    "reb": 2.2,
+    "ast": 6.6,
+    "fg3m": 2.6,
+    "fgm": 7.2,
+    "fga": 15.4,
+    "fg3a": 7.1,
+    "stl": 0.6,
+    "blk": 0.3,
+    "tov": 4.2,
+    "pf": 1.9,
+    "ftm": 3.7,
+    "fta": 4.3
+   },
+   "prior": {
+    "min": 29.8,
+    "pts": 18.78,
+    "reb": 2.38,
+    "ast": 6.69,
+    "fg3m": 2.71,
+    "fgm": 6.87,
+    "fga": 14.93,
+    "fg3a": 6.84,
+    "stl": 0.96,
+    "blk": 0.18,
+    "tov": 2.89,
+    "pf": 1.87,
+    "ftm": 2.33,
+    "fta": 2.71
+   },
+   "slot": "PG"
+  },
+  {
+   "team": "LAC",
+   "name": "Rui Hachimura",
+   "pos": "PF",
+   "starter": true,
+   "min": 26.1,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 30.2,
+    "pts": 14.3,
+    "reb": 6.4,
+    "ast": 2.0,
+    "fg3m": 2.3,
+    "fgm": 5.1,
+    "fga": 11.9,
+    "fg3a": 5.5,
+    "stl": 0.8,
+    "blk": 0.3,
+    "tov": 1.6,
+    "pf": 1.6,
+    "ftm": 1.8,
+    "fta": 2.7
+   },
+   "prior": {
+    "min": 28.3,
+    "pts": 11.47,
+    "reb": 3.32,
+    "ast": 0.84,
+    "fg3m": 1.71,
+    "fgm": 4.51,
+    "fga": 8.78,
+    "fg3a": 3.85,
+    "stl": 0.57,
+    "blk": 0.31,
+    "tov": 0.62,
+    "pf": 1.62,
+    "ftm": 0.74,
+    "fta": 1.06
+   },
+   "slot": "C"
+  },
+  {
+   "team": "LAC",
+   "name": "Brandon Ingram",
+   "pos": "SF",
+   "starter": true,
+   "min": 24.8,
+   "g_cur": 3,
+   "p_play": 1.0,
+   "cur": {
+    "min": 28.7,
+    "pts": 16.3,
+    "reb": 5.7,
+    "ast": 3.7,
+    "fg3m": 0.7,
+    "fgm": 6.0,
+    "fga": 17.3,
+    "fg3a": 5.3,
+    "stl": 1.0,
+    "blk": 0.0,
+    "tov": 2.7,
+    "pf": 1.7,
+    "ftm": 3.7,
+    "fta": 4.3
+   },
+   "prior": {
+    "min": 33.8,
+    "pts": 21.49,
+    "reb": 5.58,
+    "ast": 3.69,
+    "fg3m": 1.75,
+    "fgm": 7.97,
+    "fga": 16.73,
+    "fg3a": 4.58,
+    "stl": 0.75,
+    "blk": 0.71,
+    "tov": 2.43,
+    "pf": 1.92,
+    "ftm": 3.79,
+    "fta": 4.62
+   },
+   "slot": "SF"
+  },
+  {
+   "team": "LAC",
+   "name": "Derrick Jones Jr.",
+   "pos": "SF",
+   "starter": true,
+   "min": 24.0,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 27.8,
+    "pts": 9.8,
+    "reb": 4.2,
+    "ast": 1.2,
+    "fg3m": 1.6,
+    "fgm": 3.5,
+    "fga": 7.2,
+    "fg3a": 3.7,
+    "stl": 0.9,
+    "blk": 0.9,
+    "tov": 1.1,
+    "pf": 1.6,
+    "ftm": 1.2,
+    "fta": 2.0
+   },
+   "prior": {
+    "min": 26.9,
+    "pts": 10.08,
+    "reb": 3.46,
+    "ast": 1.38,
+    "fg3m": 1.1,
+    "fgm": 3.78,
+    "fga": 7.58,
+    "fg3a": 3.06,
+    "stl": 0.9,
+    "blk": 1.0,
+    "tov": 0.8,
+    "pf": 2.08,
+    "ftm": 1.42,
+    "fta": 1.86
+   },
+   "slot": "PF"
+  },
+  {
+   "team": "LAC",
+   "name": "Kris Dunn",
+   "pos": "SG",
+   "starter": true,
+   "min": 21.9,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 25.3,
+    "pts": 7.1,
+    "reb": 4.1,
+    "ast": 4.1,
+    "fg3m": 0.7,
+    "fgm": 2.7,
+    "fga": 5.7,
+    "fg3a": 2.3,
+    "stl": 1.8,
+    "blk": 0.5,
+    "tov": 1.5,
+    "pf": 2.2,
+    "ftm": 1.1,
+    "fta": 1.3
+   },
+   "prior": {
+    "min": 27.2,
+    "pts": 7.27,
+    "reb": 3.3,
+    "ast": 3.6,
+    "fg3m": 0.98,
+    "fgm": 2.77,
+    "fga": 5.82,
+    "fg3a": 2.61,
+    "stl": 1.6,
+    "blk": 0.17,
+    "tov": 1.35,
+    "pf": 2.3,
+    "ftm": 0.76,
+    "fta": 0.99
+   },
+   "slot": "SG"
+  },
+  {
+   "team": "LAC",
+   "name": "Brook Lopez",
+   "pos": "C",
+   "starter": false,
+   "min": 20.9,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 24.2,
+    "pts": 14.6,
+    "reb": 5.1,
+    "ast": 1.7,
+    "fg3m": 1.7,
+    "fgm": 5.4,
+    "fga": 10.1,
+    "fg3a": 4.1,
+    "stl": 0.4,
+    "blk": 0.8,
+    "tov": 1.3,
+    "pf": 2.6,
+    "ftm": 1.9,
+    "fta": 2.6
+   },
+   "prior": {
+    "min": 21.8,
+    "pts": 8.45,
+    "reb": 3.64,
+    "ast": 1.29,
+    "fg3m": 1.52,
+    "fgm": 3.09,
+    "fga": 7.23,
+    "fg3a": 4.23,
+    "stl": 0.6,
+    "blk": 1.16,
+    "tov": 0.81,
+    "pf": 2.05,
+    "ftm": 0.75,
+    "fta": 0.99
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Max Strus",
+   "pos": "SF",
+   "starter": false,
+   "min": 20.7,
+   "g_cur": 12,
+   "p_play": 1.0,
+   "cur": {
+    "min": 23.9,
+    "pts": 8.3,
+    "reb": 3.8,
+    "ast": 3.0,
+    "fg3m": 2.0,
+    "fgm": 2.7,
+    "fga": 7.6,
+    "fg3a": 5.8,
+    "stl": 0.9,
+    "blk": 0.0,
+    "tov": 1.0,
+    "pf": 2.5,
+    "ftm": 0.9,
+    "fta": 1.0
+   },
+   "prior": {
+    "min": 24.0,
+    "pts": 11.17,
+    "reb": 5.42,
+    "ast": 2.0,
+    "fg3m": 2.75,
+    "fgm": 3.92,
+    "fga": 8.83,
+    "fg3a": 6.83,
+    "stl": 0.25,
+    "blk": 0.0,
+    "tov": 0.75,
+    "pf": 2.83,
+    "ftm": 0.58,
+    "fta": 0.75
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Keaton Wagler",
+   "pos": "SG",
+   "starter": false,
+   "min": 18.4,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 21.3,
+    "pts": 10.9,
+    "reb": 3.4,
+    "ast": 2.6,
+    "fg3m": 1.3,
+    "fgm": 2.7,
+    "fga": 8.2,
+    "fg3a": 4.3,
+    "stl": 0.7,
+    "blk": 0.1,
+    "tov": 1.7,
+    "pf": 2.1,
+    "ftm": 4.2,
+    "fta": 4.8
+   },
+   "prior": {
+    "min": 21.3,
+    "pts": 10.9,
+    "reb": 3.4,
+    "ast": 2.6,
+    "fg3m": 1.3,
+    "fgm": 2.7,
+    "fga": 8.2,
+    "fg3a": 4.3,
+    "stl": 0.8,
+    "blk": 0.26,
+    "tov": 1.38,
+    "pf": 1.82,
+    "ftm": 4.2,
+    "fta": 4.8
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Kobe Sanders",
+   "pos": "SG",
+   "starter": false,
+   "min": 16.7,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 19.3,
+    "pts": 6.9,
+    "reb": 2.2,
+    "ast": 2.1,
+    "fg3m": 1.3,
+    "fgm": 2.3,
+    "fga": 6.0,
+    "fg3a": 3.7,
+    "stl": 0.7,
+    "blk": 0.1,
+    "tov": 1.1,
+    "pf": 1.4,
+    "ftm": 1.0,
+    "fta": 1.0
+   },
+   "prior": {
+    "min": 19.9,
+    "pts": 7.28,
+    "reb": 2.25,
+    "ast": 1.6,
+    "fg3m": 1.18,
+    "fgm": 2.63,
+    "fga": 5.65,
+    "fg3a": 2.88,
+    "stl": 0.72,
+    "blk": 0.15,
+    "tov": 1.19,
+    "pf": 2.15,
+    "ftm": 0.84,
+    "fta": 1.01
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Isaiah Jackson",
+   "pos": "C",
+   "starter": false,
+   "min": 14.3,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 16.6,
+    "pts": 7.3,
+    "reb": 4.6,
+    "ast": 1.6,
+    "fg3m": 0.1,
+    "fgm": 3.2,
+    "fga": 5.4,
+    "fg3a": 0.4,
+    "stl": 1.0,
+    "blk": 0.9,
+    "tov": 1.2,
+    "pf": 3.0,
+    "ftm": 0.8,
+    "fta": 1.4
+   },
+   "prior": {
+    "min": 16.5,
+    "pts": 6.73,
+    "reb": 5.27,
+    "ast": 0.95,
+    "fg3m": 0.0,
+    "fgm": 2.75,
+    "fga": 4.31,
+    "fg3a": 0.05,
+    "stl": 0.65,
+    "blk": 0.89,
+    "tov": 1.05,
+    "pf": 2.67,
+    "ftm": 1.24,
+    "fta": 1.91
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Gradey Dick",
+   "pos": "SG",
+   "starter": false,
+   "min": 13.1,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 15.1,
+    "pts": 6.8,
+    "reb": 2.8,
+    "ast": 0.7,
+    "fg3m": 0.8,
+    "fgm": 2.6,
+    "fga": 5.1,
+    "fg3a": 1.6,
+    "stl": 0.5,
+    "blk": 0.1,
+    "tov": 0.7,
+    "pf": 1.7,
+    "ftm": 0.8,
+    "fta": 1.0
+   },
+   "prior": {
+    "min": 14.0,
+    "pts": 5.99,
+    "reb": 1.93,
+    "ast": 0.67,
+    "fg3m": 0.74,
+    "fgm": 2.12,
+    "fga": 5.05,
+    "fg3a": 2.45,
+    "stl": 0.59,
+    "blk": 0.09,
+    "tov": 0.57,
+    "pf": 1.33,
+    "ftm": 1.01,
+    "fta": 1.16
+   }
+  },
+  {
+   "team": "LAC",
+   "name": "Yanic Konan Niederhäuser",
+   "pos": "C",
+   "starter": false,
+   "min": 10.7,
+   "g_cur": 5,
+   "p_play": 0.5,
+   "cur": {
+    "min": 12.4,
+    "pts": 3.2,
+    "reb": 2.8,
+    "ast": 0.4,
+    "fg3m": 0.0,
+    "fgm": 1.4,
+    "fga": 3.2,
+    "fg3a": 0.4,
+    "stl": 0.4,
+    "blk": 0.8,
+    "tov": 1.0,
+    "pf": 3.0,
+    "ftm": 0.4,
+    "fta": 0.6
+   },
+   "prior": {
+    "min": 10.6,
+    "pts": 4.4,
+    "reb": 2.92,
+    "ast": 0.3,
+    "fg3m": 0.03,
+    "fgm": 1.6,
+    "fga": 2.5,
+    "fg3a": 0.12,
+    "stl": 0.12,
+    "blk": 0.75,
+    "tov": 0.57,
+    "pf": 1.65,
+    "ftm": 1.18,
+    "fta": 1.55
+   }
+  }
+ ],
+ "market": {
+  "source": "NBA.com/games 29-nov (10 partidos de liga, gameIds 0022600302-311); consenso scoresandodds.com/nba?date=2026-11-29 (~11:40 ET) + ML por casa del comparador de Covers en odds/2026-11-29.json; Covers matchups 388788-388797",
+  "ml_home": -148,
+  "ml_away": 125,
+  "spread_home": -2.5,
+  "total": 216.5,
+  "spread_odds_home": -114,
+  "spread_odds_away": -106,
+  "over_odds": -105,
+  "under_odds": -115
+ },
+ "prop_lines": {
+  "Charles Bassey": {
+   "reb": [
+    7.5,
+    -135,
+    -132,
+    8.5
+   ]
+  },
+  "Yaxel Lendeborg": {
+   "reb": [
+    6.5,
+    -149,
+    -130,
+    7.5
+   ],
+   "fg3m": [
+    1.5,
+    -120,
+    110
+   ]
+  },
+  "Rui Hachimura": {
+   "reb": [
+    5.5,
+    110,
+    -137
+   ],
+   "fg3m": [
+    1.5,
+    -150,
+    135
+   ]
+  },
+  "Brandin Podziemski": {
+   "reb": [
+    4.5,
+    -150,
+    -144,
+    5.5
+   ],
+   "fg3m": [
+    2.5,
+    -105,
+    -105
+   ]
+  },
+  "Brandon Ingram": {
+   "reb": [
+    4.5,
+    -148,
+    -149,
+    5.5
+   ],
+   "fg3m": [
+    1.5,
+    110,
+    -115
+   ]
+  },
+  "Brook Lopez": {
+   "reb": [
+    4.5,
+    -125,
+    -145,
+    5.5
+   ],
+   "fg3m": [
+    1.5,
+    132,
+    -140
+   ]
+  },
+  "Draymond Green": {
+   "reb": [
+    4.5,
+    -120,
+    108
+   ]
+  },
+  "De'Anthony Melton": {
+   "reb": [
+    3.5,
+    -130,
+    -158,
+    4.5
+   ],
+   "fg3m": [
+    2.5,
+    122,
+    -140
+   ]
+  },
+  "Max Strus": {
+   "reb": [
+    3.5,
+    100,
+    102
+   ],
+   "fg3m": [
+    1.5,
+    -110,
+    110
+   ]
+  },
+  "Derrick Jones Jr.": {
+   "reb": [
+    3.5,
+    -102,
+    -114
+   ]
+  },
+  "Darius Garland": {
+   "fg3m": [
+    2.5,
+    110,
+    -110
+   ]
+  }
+ },
+ "alt_lines": {}
+}

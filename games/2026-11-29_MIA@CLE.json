@@ -1,0 +1,1459 @@
+{
+ "game": {
+  "date": "2026-11-29",
+  "away": "MIA",
+  "home": "CLE",
+  "venue": "",
+  "tip_et": "15:30",
+  "neutral": false,
+  "notes": [
+   "CLE: Mobley sin nota del día (ESPN Out con regreso 29-nov, CBS fuera hasta al menos el 29-nov) → gtd 0.3",
+   "MIA: sin lesionados"
+  ],
+  "out": [
+   "Nae'Qwan Tomlin"
+  ],
+  "gtd": {
+   "Evan Mobley": 0.3
+  },
+  "reserves": {
+   "MIA": [
+    {
+     "name": "Tre Donaldson",
+     "pos": "PG",
+     "min": 2.0,
+     "g": 3
+    },
+    {
+     "name": "Keshad Johnson",
+     "pos": "SF",
+     "min": 2.0,
+     "g": 2
+    },
+    {
+     "name": "Nick Richards",
+     "pos": "C",
+     "min": 2.0,
+     "g": 7
+    }
+   ],
+   "CLE": []
+  }
+ },
+ "db": {
+  "use": true,
+  "k_team": 0.6,
+  "k_dvp": 0.3
+ },
+ "league": {
+  "ortg": 115.0,
+  "pace": 100.5,
+  "home_adv_per100": 1.0
+ },
+ "shrink_games": 10,
+ "teams": {
+  "CLE": {
+   "cur": {
+    "gp": 0,
+    "ortg": 115.0,
+    "drtg": 115.0,
+    "pace": 100.5
+   },
+   "prior": {
+    "ortg": 118.51,
+    "drtg": 114.37,
+    "pace": 100.98
+   },
+   "adj": {
+    "o": -0.7,
+    "d": 0.35,
+    "pace": 0.0
+   },
+   "context": {
+    "b2b": false,
+    "roster_note": "Evan Mobley (16.9 ppg) probablemente OUT (ESPN Out, regreso estimado 29-nov)"
+   }
+  },
+  "MIA": {
+   "cur": {
+    "gp": 0,
+    "ortg": 115.0,
+    "drtg": 115.0,
+    "pace": 100.5
+   },
+   "prior": {
+    "ortg": 116.01,
+    "drtg": 113.87,
+    "pace": 104.5
+   },
+   "adj": {
+    "o": 0.0,
+    "d": 0.0,
+    "pace": 0.0
+   },
+   "context": {
+    "b2b": false,
+    "roster_note": ""
+   }
+  }
+ },
+ "matchup": {
+  "CLE": {},
+  "MIA": {}
+ },
+ "players": [
+  {
+   "team": "CLE",
+   "name": "James Harden",
+   "pos": "PG",
+   "starter": true,
+   "min": 25.2,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 34.6,
+    "pts": 19.1,
+    "reb": 4.7,
+    "ast": 6.1,
+    "fg3m": 2.8,
+    "fgm": 5.3,
+    "fga": 13.2,
+    "fg3a": 7.3,
+    "stl": 0.8,
+    "blk": 0.5,
+    "tov": 3.1,
+    "pf": 2.1,
+    "ftm": 5.6,
+    "fta": 6.3
+   },
+   "prior": {
+    "min": 34.9,
+    "pts": 23.6,
+    "reb": 4.8,
+    "ast": 7.96,
+    "fg3m": 3.07,
+    "fgm": 6.96,
+    "fga": 16.04,
+    "fg3a": 8.19,
+    "stl": 1.13,
+    "blk": 0.4,
+    "tov": 3.5,
+    "pf": 1.96,
+    "ftm": 6.61,
+    "fta": 7.49
+   },
+   "slot": "PG"
+  },
+  {
+   "team": "CLE",
+   "name": "Donovan Mitchell",
+   "pos": "SG",
+   "starter": true,
+   "min": 24.9,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 34.1,
+    "pts": 25.0,
+    "reb": 4.6,
+    "ast": 5.1,
+    "fg3m": 2.5,
+    "fgm": 8.9,
+    "fga": 18.1,
+    "fg3a": 7.3,
+    "stl": 1.4,
+    "blk": 0.6,
+    "tov": 2.9,
+    "pf": 2.7,
+    "ftm": 4.6,
+    "fta": 5.8
+   },
+   "prior": {
+    "min": 33.4,
+    "pts": 27.89,
+    "reb": 4.51,
+    "ast": 5.69,
+    "fg3m": 3.2,
+    "fgm": 9.69,
+    "fga": 20.04,
+    "fg3a": 8.8,
+    "stl": 1.49,
+    "blk": 0.29,
+    "tov": 2.83,
+    "pf": 2.33,
+    "ftm": 5.31,
+    "fta": 6.14
+   },
+   "slot": "SG"
+  },
+  {
+   "team": "CLE",
+   "name": "Evan Mobley",
+   "pos": "PF",
+   "starter": true,
+   "min": 23.3,
+   "g_cur": 12,
+   "p_play": 0.3,
+   "cur": {
+    "min": 32.0,
+    "pts": 16.9,
+    "reb": 7.3,
+    "ast": 3.6,
+    "fg3m": 1.9,
+    "fgm": 6.3,
+    "fga": 11.4,
+    "fg3a": 4.0,
+    "stl": 0.6,
+    "blk": 1.1,
+    "tov": 1.5,
+    "pf": 1.8,
+    "ftm": 2.3,
+    "fta": 3.8
+   },
+   "prior": {
+    "min": 32.0,
+    "pts": 18.15,
+    "reb": 9.02,
+    "ast": 3.6,
+    "fg3m": 0.95,
+    "fgm": 7.22,
+    "fga": 13.22,
+    "fg3a": 3.22,
+    "stl": 0.74,
+    "blk": 1.74,
+    "tov": 1.88,
+    "pf": 2.45,
+    "ftm": 2.77,
+    "fta": 4.57
+   },
+   "slot": "PF"
+  },
+  {
+   "team": "CLE",
+   "name": "Peyton Watson",
+   "pos": "SF",
+   "starter": true,
+   "min": 20.8,
+   "g_cur": 15,
+   "p_play": 1.0,
+   "cur": {
+    "min": 28.6,
+    "pts": 10.6,
+    "reb": 4.9,
+    "ast": 2.5,
+    "fg3m": 1.2,
+    "fgm": 3.9,
+    "fga": 9.9,
+    "fg3a": 4.1,
+    "stl": 0.8,
+    "blk": 1.8,
+    "tov": 1.9,
+    "pf": 3.1,
+    "ftm": 1.5,
+    "fta": 2.4
+   },
+   "prior": {
+    "min": 29.6,
+    "pts": 14.61,
+    "reb": 4.89,
+    "ast": 2.06,
+    "fg3m": 1.5,
+    "fgm": 5.28,
+    "fga": 10.76,
+    "fg3a": 3.65,
+    "stl": 0.93,
+    "blk": 1.13,
+    "tov": 1.72,
+    "pf": 2.52,
+    "ftm": 2.56,
+    "fta": 3.5
+   },
+   "slot": "SF"
+  },
+  {
+   "team": "CLE",
+   "name": "Jarrett Allen",
+   "pos": "C",
+   "starter": true,
+   "min": 20.5,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 28.1,
+    "pts": 12.6,
+    "reb": 8.2,
+    "ast": 1.7,
+    "fg3m": 0.2,
+    "fgm": 5.0,
+    "fga": 7.9,
+    "fg3a": 0.3,
+    "stl": 0.7,
+    "blk": 1.2,
+    "tov": 1.4,
+    "pf": 1.7,
+    "ftm": 2.4,
+    "fta": 3.3
+   },
+   "prior": {
+    "min": 27.2,
+    "pts": 15.36,
+    "reb": 8.5,
+    "ast": 1.79,
+    "fg3m": 0.02,
+    "fgm": 6.02,
+    "fga": 9.43,
+    "fg3a": 0.18,
+    "stl": 0.98,
+    "blk": 0.84,
+    "tov": 1.34,
+    "pf": 1.7,
+    "ftm": 3.3,
+    "fta": 4.66
+   },
+   "slot": "C"
+  },
+  {
+   "team": "CLE",
+   "name": "Sam Merrill",
+   "pos": "SG",
+   "starter": false,
+   "min": 17.8,
+   "g_cur": 13,
+   "p_play": 1.0,
+   "cur": {
+    "min": 24.4,
+    "pts": 7.6,
+    "reb": 2.9,
+    "ast": 1.8,
+    "fg3m": 1.5,
+    "fgm": 2.4,
+    "fga": 6.5,
+    "fg3a": 5.0,
+    "stl": 1.0,
+    "blk": 0.2,
+    "tov": 0.4,
+    "pf": 2.8,
+    "ftm": 1.3,
+    "fta": 1.5
+   },
+   "prior": {
+    "min": 26.5,
+    "pts": 12.75,
+    "reb": 2.56,
+    "ast": 2.4,
+    "fg3m": 3.04,
+    "fgm": 4.29,
+    "fga": 9.31,
+    "fg3a": 7.21,
+    "stl": 0.63,
+    "blk": 0.13,
+    "tov": 0.81,
+    "pf": 2.44,
+    "ftm": 1.13,
+    "fta": 1.33
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Jaylon Tyson",
+   "pos": "SF",
+   "starter": false,
+   "min": 16.9,
+   "g_cur": 10,
+   "p_play": 1.0,
+   "cur": {
+    "min": 23.2,
+    "pts": 8.2,
+    "reb": 3.3,
+    "ast": 2.4,
+    "fg3m": 1.5,
+    "fgm": 3.0,
+    "fga": 7.9,
+    "fg3a": 5.0,
+    "stl": 0.4,
+    "blk": 0.3,
+    "tov": 1.4,
+    "pf": 2.6,
+    "ftm": 0.7,
+    "fta": 0.9
+   },
+   "prior": {
+    "min": 27.0,
+    "pts": 13.21,
+    "reb": 5.12,
+    "ast": 2.23,
+    "fg3m": 2.02,
+    "fgm": 5.0,
+    "fga": 10.15,
+    "fg3a": 4.52,
+    "stl": 0.82,
+    "blk": 0.42,
+    "tov": 1.5,
+    "pf": 2.48,
+    "ftm": 1.2,
+    "fta": 1.62
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Meleek Thomas",
+   "pos": "SG",
+   "starter": false,
+   "min": 16.8,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 23.0,
+    "pts": 12.4,
+    "reb": 2.8,
+    "ast": 1.8,
+    "fg3m": 2.3,
+    "fgm": 4.9,
+    "fga": 10.3,
+    "fg3a": 5.6,
+    "stl": 1.3,
+    "blk": 0.2,
+    "tov": 1.1,
+    "pf": 2.5,
+    "ftm": 0.4,
+    "fta": 0.6
+   },
+   "prior": {
+    "min": 23.0,
+    "pts": 12.4,
+    "reb": 2.8,
+    "ast": 1.8,
+    "fg3m": 2.3,
+    "fgm": 4.9,
+    "fga": 10.3,
+    "fg3a": 5.6,
+    "stl": 0.86,
+    "blk": 0.28,
+    "tov": 1.49,
+    "pf": 1.96,
+    "ftm": 0.4,
+    "fta": 0.6
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Tyrese Proctor",
+   "pos": "PG",
+   "starter": false,
+   "min": 14.7,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 20.2,
+    "pts": 8.7,
+    "reb": 3.1,
+    "ast": 2.5,
+    "fg3m": 1.6,
+    "fgm": 3.2,
+    "fga": 6.7,
+    "fg3a": 3.7,
+    "stl": 0.4,
+    "blk": 0.1,
+    "tov": 0.6,
+    "pf": 2.1,
+    "ftm": 0.7,
+    "fta": 1.0
+   },
+   "prior": {
+    "min": 11.0,
+    "pts": 5.44,
+    "reb": 1.28,
+    "ast": 1.48,
+    "fg3m": 0.92,
+    "fgm": 1.86,
+    "fga": 4.5,
+    "fg3a": 2.62,
+    "stl": 0.5,
+    "blk": 0.0,
+    "tov": 0.8,
+    "pf": 1.18,
+    "ftm": 0.8,
+    "fta": 0.9
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Mario Hezonja",
+   "pos": "PF",
+   "starter": false,
+   "min": 13.6,
+   "g_cur": 19,
+   "p_play": 1.0,
+   "cur": {
+    "min": 18.7,
+    "pts": 8.4,
+    "reb": 5.5,
+    "ast": 1.7,
+    "fg3m": 1.1,
+    "fgm": 3.5,
+    "fga": 7.3,
+    "fg3a": 3.4,
+    "stl": 0.5,
+    "blk": 0.2,
+    "tov": 0.9,
+    "pf": 1.9,
+    "ftm": 0.3,
+    "fta": 0.5
+   },
+   "prior": {
+    "min": 18.7,
+    "pts": 8.4,
+    "reb": 5.5,
+    "ast": 1.7,
+    "fg3m": 1.1,
+    "fgm": 3.5,
+    "fga": 7.3,
+    "fg3a": 3.4,
+    "stl": 0.62,
+    "blk": 0.38,
+    "tov": 1.03,
+    "pf": 1.67,
+    "ftm": 0.3,
+    "fta": 0.5
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Thomas Bryant",
+   "pos": "C",
+   "starter": false,
+   "min": 10.6,
+   "g_cur": 13,
+   "p_play": 1.0,
+   "cur": {
+    "min": 14.5,
+    "pts": 8.3,
+    "reb": 3.8,
+    "ast": 0.8,
+    "fg3m": 1.1,
+    "fgm": 2.6,
+    "fga": 5.0,
+    "fg3a": 2.5,
+    "stl": 0.3,
+    "blk": 0.3,
+    "tov": 0.2,
+    "pf": 1.5,
+    "ftm": 2.0,
+    "fta": 2.5
+   },
+   "prior": {
+    "min": 12.2,
+    "pts": 6.17,
+    "reb": 3.42,
+    "ast": 0.55,
+    "fg3m": 0.78,
+    "fgm": 2.25,
+    "fga": 4.45,
+    "fg3a": 2.18,
+    "stl": 0.3,
+    "blk": 0.43,
+    "tov": 0.47,
+    "pf": 1.25,
+    "ftm": 0.88,
+    "fta": 1.1
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Riley Minix",
+   "pos": "SF",
+   "starter": false,
+   "min": 10.1,
+   "g_cur": 4,
+   "p_play": 1.0,
+   "cur": {
+    "min": 13.8,
+    "pts": 3.0,
+    "reb": 2.0,
+    "ast": 0.0,
+    "fg3m": 0.5,
+    "fgm": 1.3,
+    "fga": 4.3,
+    "fg3a": 2.8,
+    "stl": 0.0,
+    "blk": 0.0,
+    "tov": 0.0,
+    "pf": 1.3,
+    "ftm": 0.0,
+    "fta": 0.0
+   },
+   "prior": {
+    "min": 6.6,
+    "pts": 3.89,
+    "reb": 0.67,
+    "ast": 0.56,
+    "fg3m": 0.44,
+    "fgm": 1.56,
+    "fga": 2.56,
+    "fg3a": 1.33,
+    "stl": 0.22,
+    "blk": 0.11,
+    "tov": 0.33,
+    "pf": 0.56,
+    "ftm": 0.33,
+    "fta": 0.33
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Norchad Omier",
+   "pos": "PF",
+   "starter": false,
+   "min": 9.0,
+   "g_cur": 7,
+   "p_play": 1.0,
+   "cur": {
+    "min": 12.3,
+    "pts": 3.3,
+    "reb": 4.4,
+    "ast": 1.3,
+    "fg3m": 0.1,
+    "fgm": 1.4,
+    "fga": 2.3,
+    "fg3a": 0.6,
+    "stl": 0.6,
+    "blk": 0.3,
+    "tov": 0.1,
+    "pf": 2.0,
+    "ftm": 0.3,
+    "fta": 0.3
+   },
+   "prior": {
+    "min": 3.8,
+    "pts": 2.83,
+    "reb": 1.17,
+    "ast": 0.33,
+    "fg3m": 0.0,
+    "fgm": 1.17,
+    "fga": 1.67,
+    "fg3a": 0.17,
+    "stl": 0.17,
+    "blk": 0.0,
+    "tov": 0.0,
+    "pf": 0.67,
+    "ftm": 0.5,
+    "fta": 0.5
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Craig Porter Jr.",
+   "pos": "PG",
+   "starter": false,
+   "min": 8.6,
+   "g_cur": 13,
+   "p_play": 1.0,
+   "cur": {
+    "min": 11.8,
+    "pts": 2.1,
+    "reb": 2.3,
+    "ast": 1.8,
+    "fg3m": 0.1,
+    "fgm": 0.8,
+    "fga": 1.8,
+    "fg3a": 0.5,
+    "stl": 0.5,
+    "blk": 0.5,
+    "tov": 0.9,
+    "pf": 1.0,
+    "ftm": 0.5,
+    "fta": 0.5
+   },
+   "prior": {
+    "min": 17.9,
+    "pts": 4.52,
+    "reb": 3.44,
+    "ast": 3.2,
+    "fg3m": 0.52,
+    "fgm": 1.81,
+    "fga": 4.03,
+    "fg3a": 1.45,
+    "stl": 0.89,
+    "blk": 0.59,
+    "tov": 0.92,
+    "pf": 1.09,
+    "ftm": 0.38,
+    "fta": 0.62
+   }
+  },
+  {
+   "team": "CLE",
+   "name": "Tristan Enaruna",
+   "pos": "SF",
+   "starter": false,
+   "min": 7.3,
+   "g_cur": 3,
+   "p_play": 1.0,
+   "cur": {
+    "min": 10.0,
+    "pts": 2.3,
+    "reb": 1.7,
+    "ast": 0.3,
+    "fg3m": 0.0,
+    "fgm": 1.0,
+    "fga": 3.3,
+    "fg3a": 1.7,
+    "stl": 0.7,
+    "blk": 0.0,
+    "tov": 0.0,
+    "pf": 0.3,
+    "ftm": 0.3,
+    "fta": 0.7
+   },
+   "prior": {
+    "min": 9.6,
+    "pts": 4.11,
+    "reb": 1.56,
+    "ast": 0.78,
+    "fg3m": 0.33,
+    "fgm": 1.56,
+    "fga": 3.11,
+    "fg3a": 1.11,
+    "stl": 0.56,
+    "blk": 0.0,
+    "tov": 0.33,
+    "pf": 0.33,
+    "ftm": 0.67,
+    "fta": 0.89
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Davion Mitchell",
+   "pos": "PG",
+   "starter": true,
+   "min": 31.5,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 35.8,
+    "pts": 16.9,
+    "reb": 2.5,
+    "ast": 8.7,
+    "fg3m": 2.4,
+    "fgm": 6.1,
+    "fga": 12.1,
+    "fg3a": 5.6,
+    "stl": 1.3,
+    "blk": 0.6,
+    "tov": 2.6,
+    "pf": 2.6,
+    "ftm": 2.3,
+    "fta": 3.1
+   },
+   "prior": {
+    "min": 28.6,
+    "pts": 9.34,
+    "reb": 2.66,
+    "ast": 6.47,
+    "fg3m": 1.29,
+    "fgm": 3.73,
+    "fga": 7.61,
+    "fg3a": 3.26,
+    "stl": 0.97,
+    "blk": 0.16,
+    "tov": 1.54,
+    "pf": 2.59,
+    "ftm": 0.6,
+    "fta": 0.93
+   },
+   "slot": "PG"
+  },
+  {
+   "team": "MIA",
+   "name": "Bam Adebayo",
+   "pos": "C",
+   "starter": true,
+   "min": 29.1,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 33.0,
+    "pts": 19.4,
+    "reb": 8.3,
+    "ast": 3.4,
+    "fg3m": 0.8,
+    "fgm": 6.7,
+    "fga": 12.7,
+    "fg3a": 3.1,
+    "stl": 1.9,
+    "blk": 0.8,
+    "tov": 1.4,
+    "pf": 2.3,
+    "ftm": 5.2,
+    "fta": 6.9
+   },
+   "prior": {
+    "min": 32.4,
+    "pts": 20.11,
+    "reb": 10.03,
+    "ast": 3.18,
+    "fg3m": 1.74,
+    "fgm": 6.93,
+    "fga": 15.68,
+    "fg3a": 5.48,
+    "stl": 1.18,
+    "blk": 0.67,
+    "tov": 1.64,
+    "pf": 1.67,
+    "ftm": 4.51,
+    "fta": 5.79
+   },
+   "slot": "C"
+  },
+  {
+   "team": "MIA",
+   "name": "Giannis Antetokounmpo",
+   "pos": "PF",
+   "starter": true,
+   "min": 28.5,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 32.4,
+    "pts": 28.1,
+    "reb": 13.3,
+    "ast": 5.2,
+    "fg3m": 0.5,
+    "fgm": 10.8,
+    "fga": 18.0,
+    "fg3a": 2.2,
+    "stl": 0.9,
+    "blk": 1.2,
+    "tov": 3.2,
+    "pf": 2.6,
+    "ftm": 6.1,
+    "fta": 9.4
+   },
+   "prior": {
+    "min": 28.9,
+    "pts": 27.58,
+    "reb": 9.78,
+    "ast": 5.44,
+    "fg3m": 0.42,
+    "fgm": 10.36,
+    "fga": 16.61,
+    "fg3a": 1.25,
+    "stl": 0.94,
+    "blk": 0.67,
+    "tov": 3.19,
+    "pf": 2.39,
+    "ftm": 6.44,
+    "fta": 9.92
+   },
+   "slot": "PF"
+  },
+  {
+   "team": "MIA",
+   "name": "Pelle Larsson",
+   "pos": "SG",
+   "starter": false,
+   "min": 25.1,
+   "g_cur": 15,
+   "p_play": 1.0,
+   "cur": {
+    "min": 28.5,
+    "pts": 11.3,
+    "reb": 3.2,
+    "ast": 3.3,
+    "fg3m": 1.4,
+    "fgm": 3.5,
+    "fga": 7.2,
+    "fg3a": 3.2,
+    "stl": 1.3,
+    "blk": 0.1,
+    "tov": 2.0,
+    "pf": 3.1,
+    "ftm": 2.8,
+    "fta": 3.2
+   },
+   "prior": {
+    "min": 26.5,
+    "pts": 11.43,
+    "reb": 3.49,
+    "ast": 3.37,
+    "fg3m": 0.89,
+    "fgm": 3.96,
+    "fga": 7.99,
+    "fg3a": 2.74,
+    "stl": 0.7,
+    "blk": 0.23,
+    "tov": 1.44,
+    "pf": 2.11,
+    "ftm": 2.63,
+    "fta": 3.3
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Andrew Wiggins",
+   "pos": "SF",
+   "starter": true,
+   "min": 22.8,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 25.9,
+    "pts": 9.0,
+    "reb": 2.8,
+    "ast": 1.6,
+    "fg3m": 1.2,
+    "fgm": 3.3,
+    "fga": 7.5,
+    "fg3a": 3.8,
+    "stl": 0.6,
+    "blk": 0.8,
+    "tov": 0.7,
+    "pf": 2.0,
+    "ftm": 1.2,
+    "fta": 1.4
+   },
+   "prior": {
+    "min": 30.4,
+    "pts": 15.37,
+    "reb": 4.84,
+    "ast": 2.68,
+    "fg3m": 2.03,
+    "fgm": 5.74,
+    "fga": 12.07,
+    "fg3a": 4.9,
+    "stl": 1.12,
+    "blk": 1.01,
+    "tov": 1.51,
+    "pf": 2.29,
+    "ftm": 1.87,
+    "fta": 2.38
+   },
+   "slot": "SG"
+  },
+  {
+   "team": "MIA",
+   "name": "Klay Thompson",
+   "pos": "SF",
+   "starter": true,
+   "min": 21.5,
+   "g_cur": 17,
+   "p_play": 1.0,
+   "cur": {
+    "min": 24.4,
+    "pts": 13.9,
+    "reb": 1.6,
+    "ast": 2.4,
+    "fg3m": 3.7,
+    "fgm": 4.8,
+    "fga": 11.4,
+    "fg3a": 9.0,
+    "stl": 0.4,
+    "blk": 0.8,
+    "tov": 0.8,
+    "pf": 2.1,
+    "ftm": 0.6,
+    "fta": 0.6
+   },
+   "prior": {
+    "min": 21.7,
+    "pts": 11.74,
+    "reb": 2.07,
+    "ast": 1.39,
+    "fg3m": 2.93,
+    "fgm": 4.14,
+    "fga": 10.55,
+    "fg3a": 7.64,
+    "stl": 0.48,
+    "blk": 0.32,
+    "tov": 0.91,
+    "pf": 1.01,
+    "ftm": 0.52,
+    "fta": 0.68
+   },
+   "slot": "SF"
+  },
+  {
+   "team": "MIA",
+   "name": "Bobby Portis Jr.",
+   "pos": "PF",
+   "starter": false,
+   "min": 17.1,
+   "g_cur": 18,
+   "p_play": 1.0,
+   "cur": {
+    "min": 19.4,
+    "pts": 7.6,
+    "reb": 5.3,
+    "ast": 1.4,
+    "fg3m": 1.2,
+    "fgm": 2.9,
+    "fga": 7.4,
+    "fg3a": 4.1,
+    "stl": 0.6,
+    "blk": 0.4,
+    "tov": 0.8,
+    "pf": 1.9,
+    "ftm": 0.6,
+    "fta": 0.7
+   },
+   "prior": {
+    "min": 24.1,
+    "pts": 13.66,
+    "reb": 6.39,
+    "ast": 1.57,
+    "fg3m": 2.01,
+    "fgm": 5.46,
+    "fga": 11.19,
+    "fg3a": 4.42,
+    "stl": 0.61,
+    "blk": 0.18,
+    "tov": 0.99,
+    "pf": 1.64,
+    "ftm": 0.72,
+    "fta": 1.01
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Ryan Conwell",
+   "pos": "SG",
+   "starter": false,
+   "min": 16.5,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 18.7,
+    "pts": 7.4,
+    "reb": 1.8,
+    "ast": 1.3,
+    "fg3m": 1.5,
+    "fgm": 2.3,
+    "fga": 6.1,
+    "fg3a": 4.4,
+    "stl": 0.8,
+    "blk": 0.1,
+    "tov": 0.8,
+    "pf": 2.1,
+    "ftm": 1.3,
+    "fta": 1.5
+   },
+   "prior": {
+    "min": 18.7,
+    "pts": 7.4,
+    "reb": 1.8,
+    "ast": 1.3,
+    "fg3m": 1.5,
+    "fgm": 2.3,
+    "fga": 6.1,
+    "fg3a": 4.4,
+    "stl": 0.7,
+    "blk": 0.23,
+    "tov": 1.22,
+    "pf": 1.59,
+    "ftm": 1.3,
+    "fta": 1.5
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Tim Hardaway Jr.",
+   "pos": "SG",
+   "starter": false,
+   "min": 12.9,
+   "g_cur": 12,
+   "p_play": 1.0,
+   "cur": {
+    "min": 14.7,
+    "pts": 4.4,
+    "reb": 1.3,
+    "ast": 0.8,
+    "fg3m": 0.8,
+    "fgm": 1.3,
+    "fga": 5.2,
+    "fg3a": 3.6,
+    "stl": 0.3,
+    "blk": 0.3,
+    "tov": 0.6,
+    "pf": 0.8,
+    "ftm": 0.9,
+    "fta": 1.3
+   },
+   "prior": {
+    "min": 26.6,
+    "pts": 13.49,
+    "reb": 2.58,
+    "ast": 1.35,
+    "fg3m": 2.8,
+    "fgm": 4.35,
+    "fga": 9.74,
+    "fg3a": 6.88,
+    "stl": 0.53,
+    "blk": 0.12,
+    "tov": 0.54,
+    "pf": 1.25,
+    "ftm": 1.99,
+    "fta": 2.45
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Nikola Jović",
+   "pos": "PF",
+   "starter": false,
+   "min": 11.4,
+   "g_cur": 10,
+   "p_play": 1.0,
+   "cur": {
+    "min": 12.9,
+    "pts": 3.8,
+    "reb": 2.8,
+    "ast": 1.6,
+    "fg3m": 0.5,
+    "fgm": 1.1,
+    "fga": 3.4,
+    "fg3a": 2.0,
+    "stl": 0.4,
+    "blk": 0.6,
+    "tov": 0.8,
+    "pf": 1.2,
+    "ftm": 1.1,
+    "fta": 1.4
+   },
+   "prior": {
+    "min": 17.6,
+    "pts": 7.48,
+    "reb": 3.33,
+    "ast": 2.22,
+    "fg3m": 0.98,
+    "fgm": 2.5,
+    "fga": 6.83,
+    "fg3a": 3.63,
+    "stl": 0.57,
+    "blk": 0.37,
+    "tov": 1.41,
+    "pf": 1.41,
+    "ftm": 1.5,
+    "fta": 2.2
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Myron Gardner",
+   "pos": "SF",
+   "starter": false,
+   "min": 8.6,
+   "g_cur": 12,
+   "p_play": 1.0,
+   "cur": {
+    "min": 9.8,
+    "pts": 3.0,
+    "reb": 2.1,
+    "ast": 0.8,
+    "fg3m": 0.5,
+    "fgm": 0.9,
+    "fga": 2.0,
+    "fg3a": 1.5,
+    "stl": 0.0,
+    "blk": 0.3,
+    "tov": 0.6,
+    "pf": 0.7,
+    "ftm": 0.7,
+    "fta": 0.8
+   },
+   "prior": {
+    "min": 9.4,
+    "pts": 3.7,
+    "reb": 2.75,
+    "ast": 1.0,
+    "fg3m": 0.59,
+    "fgm": 1.34,
+    "fga": 2.8,
+    "fg3a": 1.45,
+    "stl": 0.45,
+    "blk": 0.18,
+    "tov": 0.39,
+    "pf": 1.77,
+    "ftm": 0.43,
+    "fta": 0.59
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Simone Fontecchio",
+   "pos": "SF",
+   "starter": false,
+   "min": 7.9,
+   "g_cur": 11,
+   "p_play": 1.0,
+   "cur": {
+    "min": 9.0,
+    "pts": 3.6,
+    "reb": 1.7,
+    "ast": 0.5,
+    "fg3m": 0.6,
+    "fgm": 1.3,
+    "fga": 3.3,
+    "fg3a": 2.3,
+    "stl": 0.1,
+    "blk": 0.3,
+    "tov": 0.5,
+    "pf": 1.2,
+    "ftm": 0.5,
+    "fta": 0.6
+   },
+   "prior": {
+    "min": 16.8,
+    "pts": 8.53,
+    "reb": 3.01,
+    "ast": 1.44,
+    "fg3m": 1.76,
+    "fgm": 2.77,
+    "fga": 6.73,
+    "fg3a": 4.69,
+    "stl": 0.53,
+    "blk": 0.13,
+    "tov": 0.7,
+    "pf": 1.49,
+    "ftm": 1.23,
+    "fta": 1.46
+   }
+  },
+  {
+   "team": "MIA",
+   "name": "Dru Smith",
+   "pos": "SG",
+   "starter": false,
+   "min": 7.0,
+   "g_cur": 7,
+   "p_play": 1.0,
+   "cur": {
+    "min": 8.0,
+    "pts": 2.1,
+    "reb": 0.9,
+    "ast": 1.3,
+    "fg3m": 0.4,
+    "fgm": 0.6,
+    "fga": 1.7,
+    "fg3a": 1.1,
+    "stl": 0.4,
+    "blk": 0.0,
+    "tov": 0.7,
+    "pf": 1.4,
+    "ftm": 0.6,
+    "fta": 0.9
+   },
+   "prior": {
+    "min": 16.4,
+    "pts": 5.64,
+    "reb": 2.47,
+    "ast": 2.57,
+    "fg3m": 0.54,
+    "fgm": 1.93,
+    "fga": 4.64,
+    "fg3a": 1.84,
+    "stl": 1.43,
+    "blk": 0.3,
+    "tov": 0.79,
+    "pf": 1.56,
+    "ftm": 1.24,
+    "fta": 1.5
+   }
+  }
+ ],
+ "market": {
+  "source": "NBA.com/games 29-nov (10 partidos de liga, gameIds 0022600302-311); consenso scoresandodds.com/nba?date=2026-11-29 (~11:40 ET) + ML por casa del comparador de Covers en odds/2026-11-29.json; Covers matchups 388788-388797",
+  "ml_home": -106,
+  "ml_away": -111,
+  "spread_home": 1.5,
+  "total": 239.5,
+  "spread_odds_home": -114,
+  "spread_odds_away": -106,
+  "over_odds": -115,
+  "under_odds": -106
+ },
+ "prop_lines": {
+  "Giannis Antetokounmpo": {
+   "reb": [
+    12.5,
+    -111,
+    -140,
+    13.5
+   ]
+  },
+  "Bam Adebayo": {
+   "reb": [
+    8.5,
+    -113,
+    104
+   ],
+   "pts": [
+    18.5,
+    -120,
+    -125,
+    19.5
+   ]
+  },
+  "Jarrett Allen": {
+   "reb": [
+    8.5,
+    -105,
+    -110
+   ],
+   "pts": [
+    12.5,
+    -122,
+    -120,
+    13.5
+   ]
+  },
+  "Peyton Watson": {
+   "reb": [
+    4.5,
+    -125,
+    115
+   ],
+   "fg3m": [
+    1.5,
+    110,
+    -110
+   ],
+   "pts": [
+    10.5,
+    -129,
+    -112,
+    11.5
+   ]
+  },
+  "James Harden": {
+   "reb": [
+    4.5,
+    -125,
+    -150,
+    5.5
+   ],
+   "fg3m": [
+    2.5,
+    -114,
+    100
+   ],
+   "pts": [
+    20.5,
+    -110,
+    -105,
+    21.5
+   ]
+  },
+  "Donovan Mitchell": {
+   "reb": [
+    4.5,
+    -105,
+    -110
+   ],
+   "fg3m": [
+    2.5,
+    110,
+    -125
+   ]
+  },
+  "Bobby Portis Jr.": {
+   "reb": [
+    4.5,
+    110,
+    -140
+   ],
+   "fg3m": [
+    1.5,
+    150,
+    -190
+   ]
+  },
+  "Jaylon Tyson": {
+   "reb": [
+    3.5,
+    -150,
+    122
+   ],
+   "fg3m": [
+    1.5,
+    111,
+    -130
+   ]
+  },
+  "Klay Thompson": {
+   "fg3m": [
+    3.5,
+    125,
+    -143
+   ],
+   "pts": [
+    11.5,
+    -160,
+    -118,
+    13.5
+   ]
+  },
+  "Davion Mitchell": {
+   "fg3m": [
+    1.5,
+    -165,
+    -190,
+    2.5
+   ],
+   "pts": [
+    13.5,
+    -175,
+    -125,
+    15.5
+   ]
+  },
+  "Sam Merrill": {
+   "fg3m": [
+    1.5,
+    -160,
+    140
+   ]
+  },
+  "Ryan Conwell": {
+   "fg3m": [
+    1.5,
+    -128,
+    107
+   ]
+  },
+  "Meleek Thomas": {
+   "fg3m": [
+    1.5,
+    -105,
+    -118
+   ],
+   "pts": [
+    8.5,
+    -121,
+    -120,
+    9.5
+   ]
+  },
+  "Andrew Wiggins": {
+   "fg3m": [
+    1.5,
+    170,
+    -182
+   ]
+  },
+  "Pelle Larsson": {
+   "fg3m": [
+    1.5,
+    145,
+    -165
+   ],
+   "pts": [
+    10.5,
+    100,
+    -120,
+    11.5
+   ]
+  }
+ },
+ "alt_lines": {}
+}
