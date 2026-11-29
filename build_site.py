@@ -1055,6 +1055,216 @@ def ladder_dream(rs):
 
 
 
+# Techo alto (pedido de Nicolas, 29-nov, con sus Bet Builders de Betano de ejemplo: Bam 10+ reb, Diabaté 13+ reb,
+# Giddey 10+ reb...): líneas X+ bastante por encima de la principal de la casa que, por el contexto del partido (bajas,
+# minutos, rival, ritmo), el modelo ve alcanzables. Solo lee la muestra de simulaciones (docs/data/sims/<id>.bin), así
+# que no cambia ningún pick. Umbral mínimo = línea principal + CEIL_STEP. La prob. es la escalera del modelo movida en
+# logit como la mezcla con la casa movió la línea principal (igual que `ladders`) y encogida con CEIL_SHRINK: en el
+# backtest del 22 al 28-nov (45 partidos) la cola alta del modelo salía inflada (decía 29% y pasaba 20%; en puntos
+# 29% → 16%), pero ordenaba bien: con la misma frecuencia en Últ.10, las que el modelo veía altas pasaban 4 veces más.
+# Las 5 mejores de cada día (prob. corregida) acertaron 14 de 30. Cuota ≈ = la de la casa estimada con su línea
+# principal y el margen de una casa colombiana; cuota mínima = la que hace falta para que tenga valor.
+CEIL_STATS = ("pts", "reb", "ast", "fg3m")
+CEIL_STEP = {"pts": 4, "reb": 2, "ast": 2, "fg3m": 2}
+CEIL_SHRINK = {"pts": 0.55, "reb": 0.75, "ast": 0.65, "fg3m": 0.8}  # real / dicho en el backtest
+CEIL_P = (0.18, 0.5)   # prob. corregida de cada escalón que se muestra
+CEIL_MIN = 20          # minutos proyectados mínimos
+CEIL_RUNGS = 3         # escalones por jugador y estadística
+CEIL_TOP = 8           # "Techo alto del día" en la portada (1 por jugador, los más probables)
+CEIL_TOP_STAT = 3      # como mucho 3 de la misma estadística, para que no salgan solo triples
+
+
+def ceilings(r, smp):
+    """Escalones de techo alto de un partido (ver arriba), por jugador y estadística, con los motivos."""
+    import math
+    from evaluate import norm
+    if not smp:
+        return []
+    lg = lambda p: math.log(p / (1 - p))
+    sg = lambda x: 1 / (1 + math.exp(-x))
+    g = r["game"]
+    pp = {p["name"]: p for p in r["summary"]["players"]}
+    rot = {x["name"]: x for t in (r.get("rotation") or {}).values() for x in t}
+    logs = player_logs(g["date"])
+    main = {}
+    for b in r["bets"]:
+        if b["kind"] == "prop" and not b.get("alt") and b.get("stat") in CEIL_STATS and b.get("line") is not None:
+            main.setdefault((b["player"], b["stat"]), b)
+    out = []
+    for (pl, st), b in main.items():
+        P = pp.get(pl)
+        if not P or P.get("p_play", 1) < PARLAY_P_PLAY or P["min"] < CEIL_MIN:
+            continue
+        on = smp.get(f"{pl}|on")
+        if on is None or f"{pl}|{st}" not in smp:
+            continue
+        x = smp[f"{pl}|{st}"][on > 0]
+        if len(x) < 300:
+            continue
+        sb = sm = 0.0  # desplazamientos de la mezcla y de la casa, del lado Over
+        pm, pk = b.get("p_model"), b.get("p_mkt")
+        if pk is not None and pm is not None and 0 < pm < 1 and 0 < b["p"] < 1 and 0 < pk < 1:
+            o = is_over(b)
+            f = (lambda p: p) if o else (lambda p: 1 - p)
+            sb, sm = lg(f(b["p"])) - lg(f(pm)), lg(f(pk)) - lg(f(pm))
+        rungs = []
+        for k in range(int(math.floor(b["line"])) + 1 + CEIL_STEP[st], int(x.max()) + 1):
+            raw = float((x >= k).mean())
+            if not 0.01 < raw < 0.99:
+                continue
+            q = sg(lg(raw) + sb)
+            p = q * CEIL_SHRINK[st]
+            if p > CEIL_P[1]:
+                continue
+            if p < CEIL_P[0]:
+                break
+            qm = sg(lg(raw) + sm) * CEIL_SHRINK[st]
+            dec = 1 / min(qm * CO_OVERROUND, 0.995)
+            rungs.append(dict(k=k, p=round(p, 3), p_model=round(q, 3), dec=round(dec, 2), dec_min=round((1 + VALUE_EV) / p, 2),
+                              ev=round(p * dec - 1, 3)))
+            if len(rungs) >= CEIL_RUNGS:
+                break
+        if not rungs:
+            continue
+        team = P["team"]
+        rival = g["home"] if team == g["away"] else g["away"]
+        hist = sorted(logs.get(norm(pl), {}).values(), key=lambda h: h["date"], reverse=True)
+        l10 = [h["line"][st] for h in hist if st in h["line"]][:HR_N]
+        h2h = [h["line"][st] for h in hist if st in h["line"] and rival in h["pair"] and (h["team"] or team) != rival][:5]
+        R = rot.get(pl, {})
+        out.append(dict(player=pl, team=team, pos=P.get("pos"), stat=st, line=b["line"], mean=round(float(x.mean()), 1),
+                        min=P["min"], mpg=R.get("mpg"), l10=l10, h2h=h2h, dvp=(b.get("hr") or {}).get("dvp"),
+                        rungs=rungs))
+    out.sort(key=lambda c: -c["rungs"][0]["p"])
+    return out
+
+
+def ceil_settle(r, res):
+    """Lo que hizo cada jugador del techo alto de un partido ya jugado."""
+    from evaluate import actual_line
+    for c in r.get("ceil") or []:
+        al = actual_line(res["players"], c["player"])
+        c["actual"] = al.get(c["stat"]) if al and al["min"] > 0 else None
+
+
+def ceil_leg(r, c, rung):
+    g = r["game"]
+    return dict(kind="prop", label=f"{c['player']} {rung['k']}+ {STAT_LABEL.get(c['stat'], c['stat'])}", player=c["player"],
+                team=c["team"], line=rung["k"] - 0.5, stat=c["stat"], side="over", p=rung["p"], dec=rung["dec"],
+                ev=rung["ev"], alt=True, est=True, ceil=True, main=c["line"], mean=c["mean"], gid=r["id"],
+                game=f"{g['away']} @ {g['home']}")
+
+
+def ceil_top(rs):
+    """"Techo alto del día": el escalón más probable de cada jugador, los CEIL_TOP mejores de la jornada."""
+    best = {}
+    for r in rs:
+        for c in r.get("ceil") or []:
+            l = dict(ceil_leg(r, c, c["rungs"][0]), dec_min=c["rungs"][0]["dec_min"], l10=c["l10"], h2h=c["h2h"],
+                     dvp=c["dvp"], min=c["min"], mpg=c["mpg"], tip_et=r["game"].get("tip_et"))
+            if "actual" in c:
+                l["actual"] = c.get("actual")
+                l["result"] = None if c.get("actual") is None else "won" if c["actual"] >= rung_k(l) else "lost"
+            if c["player"] not in best or best[c["player"]]["p"] < l["p"]:
+                best[c["player"]] = l
+    out, n = [], {}
+    for l in sorted(best.values(), key=lambda l: -l["p"]):
+        if n.get(l["stat"], 0) < CEIL_TOP_STAT:
+            n[l["stat"]] = n.get(l["stat"], 0) + 1
+            out.append(l)
+    return out[:CEIL_TOP]
+
+
+def rung_k(l):
+    return int(l["line"] + 0.5)
+
+
+# Soñadora de techo (pedido de Nicolas, 29-nov: "no mezcles tantas líneas, como son de valores tan altos"): 2 patas de
+# techo alto (3 solo si la tercera es casi segura dentro de lo que es un techo, CEIL_THIRD_P), la combinación con mayor
+# prob. conjunta y cuota estimada dentro de CEIL_DREAM_DEC. Mismas reglas que las otras soñadoras: sin repetir
+# jugador, del mismo partido como mucho 2 y solo si no se estorban en las simulaciones (corr. >= DREAM_MIN_CORR); al
+# par del mismo partido se le quita la correlación positiva de la cuota (el Bet Builder la cobra).
+CEIL_DREAM_DEC = (6.0, 40.0)
+CEIL_THIRD_P = 0.45
+CEIL_LEG_P = 0.25
+
+
+def ceil_dream(rs):
+    import math
+    from itertools import combinations
+    cands, smps, wide = [], {}, {}
+    for r in rs:
+        smp = read_sample(r["id"])
+        if not smp:
+            continue
+        smps[r["id"]] = smp
+        legs = [ceil_leg(r, c, c["rungs"][0]) for c in r.get("ceil") or []]
+        wide[r["id"]] = (sorted(legs, key=lambda l: -l["p"])[:DREAM_SWAP_POOL], smp)
+        cands += [l for l in legs if l["p"] >= CEIL_LEG_P]
+    hits = {}
+
+    def corr(a, b):
+        for l in (a, b):
+            k = (l["gid"], leg_key(l))
+            if k not in hits:
+                hits[k] = sample_hits(l, smps[l["gid"]])
+        ha, hb = hits[(a["gid"], leg_key(a))], hits[(b["gid"], leg_key(b))]
+        if not ha or not hb:
+            return None
+        ok = ha[1] & hb[1]
+        if ok.sum() < 100:
+            return None
+        pa, pb = ha[0][ok].mean(), hb[0][ok].mean()
+        return float((ha[0] & hb[0])[ok].mean() / (pa * pb)) if pa * pb else None
+
+    def total(legs):
+        by = {}
+        for l in legs:
+            by.setdefault(l["gid"], []).append(l)
+        p = d = 1.0
+        for gl in by.values():
+            if len(gl) > 2:
+                return None
+            if len(gl) == 2:
+                c = corr(*gl)
+                if c is None or c < DREAM_MIN_CORR:
+                    return None
+                p *= min(c * gl[0]["p"] * gl[1]["p"], gl[0]["p"], gl[1]["p"])
+                d *= gl[0]["dec"] * gl[1]["dec"] / max(c, 1.0)
+                for l in gl:
+                    l["corr"] = round(c, 2)
+            else:
+                p *= gl[0]["p"]
+                d *= gl[0]["dec"]
+        return p, d
+
+    best = None
+    for a, b in combinations(cands, 2):
+        if a["player"] == b["player"]:
+            continue
+        t = total([a, b])
+        if t and CEIL_DREAM_DEC[0] <= t[1] <= CEIL_DREAM_DEC[1] and (best is None or t[0] > best[0]):
+            best = (t[0], t[1], [dict(a), dict(b)])
+    if not best:
+        return None
+    p, d, legs = best
+    third = None
+    for c in cands:
+        if c["p"] < CEIL_THIRD_P or c["player"] in {l["player"] for l in legs}:
+            continue
+        t = total(legs + [c])
+        if t and t[1] <= CEIL_DREAM_DEC[1] and (third is None or t[0] > third[0]):
+            third = (t[0], t[1], dict(c))
+    if third:
+        p, d, legs = third[0], third[1], legs + [third[2]]
+    pl = parlay(sorted(legs, key=lambda l: (l["gid"], -l["p"])), p)
+    pl["dec"] = round(d, 2)
+    pl["ev"] = round(p * d - 1, 3)
+    pl.update(type="dream", style="ceil", games=len({l["gid"] for l in legs}), max_under=1.0)
+    dream_swaps(pl, wide, 1.0, leg_p=CEIL_LEG_P, rng=CEIL_DREAM_DEC, swap_dec=(CEIL_DREAM_DEC[0] * 0.8, CEIL_DREAM_DEC[1] * 1.5))
+    return pl
+
+
 # Reemplazos (pedido de Nicolas, 11-nov): si la casa no ofrece una pata (p. ej. el jugador no sale en Betano), la web
 # deja cambiarla por otra muy probable que cumpla las mismas reglas: p >= DREAM_LEG_P, EV >= 0, sin repetir jugador,
 # máx. DREAM_PER_GAME patas por partido y, si comparte partido con otra pata, correlación >= DREAM_MIN_CORR en las
@@ -1074,7 +1284,7 @@ def leg_key(l):
     return f"{l['player']}|{l['stat']}|{l['side']}|{l['line']}"
 
 
-def dream_swaps(pl, wide, max_under=DREAM_MAX_UNDER):
+def dream_swaps(pl, wide, max_under=DREAM_MAX_UNDER, leg_p=DREAM_LEG_P, rng=(DREAM_MIN, DREAM_MAX), swap_dec=DREAM_SWAP_DEC):
     legs = pl["legs"]
     n = len(legs)
     keys = {leg_key(l) for l in legs}
@@ -1113,9 +1323,9 @@ def dream_swaps(pl, wide, max_under=DREAM_MAX_UNDER):
                 if under - (l.get("side") == "under") + (c.get("side") == "under") > max_under * n:
                     continue
                 d = dec / l["dec"] * c["dec"]
-                if not DREAM_SWAP_DEC[0] <= d <= DREAM_SWAP_DEC[1]:
+                if not swap_dec[0] <= d <= swap_dec[1]:
                     continue
-                soft = (["p"] if c["p"] < DREAM_LEG_P else []) + ([] if DREAM_MIN <= d <= DREAM_MAX else ["dec"])
+                soft = (["p"] if c["p"] < leg_p else []) + ([] if rng[0] <= d <= rng[1] else ["dec"])
                 cc = None
                 if mates:
                     cc = corr(c, mates[0])
@@ -1740,7 +1950,7 @@ def main():
     stage, stage_for = opt("--stage"), opt("--for")
     if stage and stage not in STAGES:
         sys.exit(f"--stage debe ser uno de {', '.join(STAGES)}")
-    skip = {i + 1 for i, x in enumerate(argv) if x in ("--sims", "--stage", "--for", "--dream")}
+    skip = {i + 1 for i, x in enumerate(argv) if x in ("--sims", "--stage", "--for", "--dream", "--ceil-dream")}
     args = [x for i, x in enumerate(argv) if not x.startswith("--") and i not in skip]
     if not os.path.exists(os.path.join(HERE, "db", "rankings_latest.json")):
         subprocess.run([sys.executable, os.path.join(HERE, "db", "build_db.py")], check=False)
@@ -1791,6 +2001,9 @@ def main():
                 r = json.load(open(out_path))
                 cfg = load_game(p, r["used_db"])
                 r["ladders"] = ladders(cfg, simulate(cfg, r["sims"]), r["bets"] + r.get("alt_bets", []))
+            elif "--ceil-only" in argv and os.path.exists(out_path):
+                # solo el techo alto de un partido ya publicado sin jugar: lee su muestra, no re-simula ni cambia picks
+                r = json.load(open(out_path))
             elif "--hr-only" in argv and os.path.exists(out_path):
                 # solo recalcula los % de cumplimiento (últ. 10, H2H, DvP) de un partido ya publicado sin jugar,
                 # p. ej. tras bajar historiales nuevos a gamelogs/: no re-simula ni cambia ningún pick
@@ -1805,6 +2018,10 @@ def main():
         except Exception as e:  # un JSON roto no debe tumbar toda la jornada
             print(f"ERROR {os.path.basename(p)}: {e}")
             continue
+        if res:
+            ceil_settle(r, res)
+        elif os.path.exists(sample_path(gid)):
+            r["ceil"] = ceilings(r, read_sample(gid))  # techo alto (29-nov): solo lee la muestra
         add_means(r)
         flags = player_flags(date, p)
         apply_flags(r, flags)
@@ -1813,7 +2030,7 @@ def main():
             legs_by_date.setdefault(date, []).append(r.pop("_legs"))
         json.dump(r, open(out_path, "w"), ensure_ascii=False, separators=(",", ":"))
         keep[r["id"]] = index_entry(r)
-        if "result" not in r and "--hr-only" not in argv and "--ladder-only" not in argv:
+        if "result" not in r and not any(f in argv for f in ("--hr-only", "--ladder-only", "--ceil-only")):
             sim_dates.add(date)
         g, sm = r["game"], r["summary"]
         print(f"OK {r['id']}: {g['away']} {sm['proj'][g['away']]} - {g['home']} {sm['proj'][g['home']]}, "
@@ -1839,9 +2056,18 @@ def main():
                 for l in pl["legs"]:
                     if l.get("player") in all_flags:
                         l["flag"] = all_flags[l["player"]]
+    ceil_days = index.get("ceil_top", {})  # "Techo alto del día" por jornada (29-nov)
+    for date in {os.path.basename(p)[:10] for p in paths}:
+        ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date]
+        top = ceil_top([json.load(open(x)) for x in ps if os.path.exists(x)])
+        if top:
+            ceil_days[date] = top
+    ceil_days = {d: ceil_days[d] for d in sorted(ceil_days)[-14:]}
     dream = index.get("dream", {})  # parlay soñador por jornada
     dream_lad = index.get("dream_ladder", {})  # soñador escalonado por jornada (prueba desde 17-nov, DREAM_TRIAL)
-    kinds = [("Soñador", dream, dream_parlay)] + ([("Soñador escalonado", dream_lad, ladder_dream)] if DREAM_TRIAL else [])
+    dream_ceil = index.get("dream_ceil", {})  # soñadora de techo por jornada (29-nov)
+    kinds = [("Soñador", dream, dream_parlay)] + ([("Soñador escalonado", dream_lad, ladder_dream)] if DREAM_TRIAL else []) \
+        + [("Soñadora de techo", dream_ceil, ceil_dream)]
     # Una vez publicado, el soñador de la jornada NO se cambia (pedido de Nicolas, 17-nov: el 16-nov se rehízo en las
     # revisiones de la tarde y quien ya lo había metido se quedó con otro). Las bajas de última hora las cubre la web
     # cambiando la pata por su reemplazo. Solo se rehace a mano con --dream <fecha>.
@@ -1858,8 +2084,11 @@ def main():
                 redo.add(d)
         if opt("--dream"):  # --dream <fecha>: rehace el soñador con lo ya publicado (usar con un filtro "ninguno")
             redo.add(opt("--dream"))
+        if build is ceil_dream and opt("--ceil-dream"):  # --ceil-dream <fecha>: solo la de techo, sin tocar las demás
+            redo.add(opt("--ceil-dream"))
         for date in sorted(redo):
-            ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date and "result" not in g]
+            ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date and "result" not in g
+                  and (build is not ceil_dream or f"{date} {g.get('tip_et') or '00:00':>5}" > now_et)]  # techo: sin empezar
             if not ps:
                 continue
             pl = build([json.load(open(x)) for x in ps if os.path.exists(x)])
@@ -1913,7 +2142,7 @@ def main():
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, cup=cup_summary(), games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
     if stage == "morning":  # aviso "ya están los picks del día" (uno por jornada; avisos.py lo omite si ya existe)
         try:
             import avisos
