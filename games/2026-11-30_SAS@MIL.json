@@ -13,9 +13,15 @@
   "out": [
    "Tobias Harris",
    "Jayden Quaintance",
-   "Myles Turner"
+   "Myles Turner",
+   "Victor Wembanyama",
+   "Dylan Harper",
+   "Kasparas Jakučionis"
   ],
-  "gtd": {},
+  "gtd": {
+   "Keldon Johnson": 0.65,
+   "Jaime Jaquez Jr.": 0.5
+  },
   "reserves": {
    "SAS": [
     {
@@ -100,13 +106,13 @@
     "pace": 101.0
    },
    "adj": {
-    "o": -1.0,
-    "d": 1.0,
+    "o": -3.0,
+    "d": 2.5,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": ""
+    "roster_note": "Wembanyama (30.9 ppg, 12.6 reb) y Harper (18.3) OUT"
    }
   }
  },
@@ -120,7 +126,7 @@
    "name": "Tyler Herro",
    "pos": "SG",
    "starter": true,
-   "min": 28.3,
+   "min": 30.3,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -162,7 +168,7 @@
    "name": "Kyle Kuzma",
    "pos": "PF",
    "starter": true,
-   "min": 25.2,
+   "min": 27.0,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -204,9 +210,9 @@
    "name": "Jaime Jaquez Jr.",
    "pos": "SF",
    "starter": true,
-   "min": 25.0,
+   "min": 26.8,
    "g_cur": 20,
-   "p_play": 1.0,
+   "p_play": 0.5,
    "cur": {
     "min": 27.8,
     "pts": 14.5,
@@ -246,7 +252,7 @@
    "name": "Ryan Rollins",
    "pos": "PG",
    "starter": true,
-   "min": 22.1,
+   "min": 23.7,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -288,7 +294,7 @@
    "name": "Brayden Burries",
    "pos": "SG",
    "starter": true,
-   "min": 21.5,
+   "min": 23.0,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -330,7 +336,7 @@
    "name": "Kel'el Ware",
    "pos": "C",
    "starter": false,
-   "min": 17.8,
+   "min": 19.1,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -371,7 +377,7 @@
    "name": "Nate Ament",
    "pos": "SF",
    "starter": false,
-   "min": 16.8,
+   "min": 18.0,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -409,51 +415,10 @@
   },
   {
    "team": "MIL",
-   "name": "Kasparas Jakučionis",
-   "pos": "SG",
-   "starter": false,
-   "min": 15.8,
-   "g_cur": 18,
-   "p_play": 1.0,
-   "cur": {
-    "min": 17.6,
-    "pts": 8.2,
-    "reb": 2.5,
-    "ast": 3.3,
-    "fg3m": 0.9,
-    "fgm": 2.7,
-    "fga": 5.9,
-    "fg3a": 3.3,
-    "stl": 0.7,
-    "blk": 0.1,
-    "tov": 1.6,
-    "pf": 2.1,
-    "ftm": 1.9,
-    "fta": 2.3
-   },
-   "prior": {
-    "min": 17.9,
-    "pts": 6.19,
-    "reb": 2.6,
-    "ast": 2.58,
-    "fg3m": 1.25,
-    "fgm": 1.92,
-    "fga": 4.49,
-    "fg3a": 2.94,
-    "stl": 0.62,
-    "blk": 0.13,
-    "tov": 0.94,
-    "pf": 1.87,
-    "ftm": 1.09,
-    "fta": 1.25
-   }
-  },
-  {
-   "team": "MIL",
    "name": "Pete Nance",
    "pos": "PF",
    "starter": false,
-   "min": 15.6,
+   "min": 16.7,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -494,7 +459,7 @@
    "name": "AJ Green",
    "pos": "SG",
    "starter": false,
-   "min": 13.1,
+   "min": 14.1,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -535,7 +500,7 @@
    "name": "Ousmane Dieng",
    "pos": "C",
    "starter": false,
-   "min": 12.2,
+   "min": 13.1,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -576,7 +541,7 @@
    "name": "Gary Trent Jr.",
    "pos": "SG",
    "starter": false,
-   "min": 10.5,
+   "min": 11.3,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -617,7 +582,7 @@
    "name": "Jericho Sims",
    "pos": "C",
    "starter": false,
-   "min": 8.4,
+   "min": 9.0,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
@@ -658,7 +623,7 @@
    "name": "Caris LeVert",
    "pos": "SG",
    "starter": false,
-   "min": 7.5,
+   "min": 8.0,
    "g_cur": 6,
    "p_play": 1.0,
    "cur": {
@@ -696,94 +661,10 @@
   },
   {
    "team": "SAS",
-   "name": "Dylan Harper",
-   "pos": "SG",
-   "starter": true,
-   "min": 29.2,
-   "g_cur": 17,
-   "p_play": 1.0,
-   "cur": {
-    "min": 31.05,
-    "pts": 18.27,
-    "reb": 5.28,
-    "ast": 4.49,
-    "fg3m": 1.21,
-    "fgm": 7.21,
-    "fga": 13.96,
-    "fg3a": 3.49,
-    "stl": 0.91,
-    "blk": 0.09,
-    "tov": 1.56,
-    "pf": 2.04,
-    "ftm": 2.73,
-    "fta": 3.2
-   },
-   "prior": {
-    "min": 22.6,
-    "pts": 11.78,
-    "reb": 3.39,
-    "ast": 3.86,
-    "fg3m": 0.88,
-    "fgm": 4.8,
-    "fga": 9.51,
-    "fg3a": 2.58,
-    "stl": 0.78,
-    "blk": 0.35,
-    "tov": 1.43,
-    "pf": 2.01,
-    "ftm": 1.3,
-    "fta": 1.72
-   },
-   "slot": "SG"
-  },
-  {
-   "team": "SAS",
-   "name": "Victor Wembanyama",
-   "pos": "C",
-   "starter": true,
-   "min": 28.9,
-   "g_cur": 20,
-   "p_play": 1.0,
-   "cur": {
-    "min": 30.71,
-    "pts": 30.88,
-    "reb": 12.56,
-    "ast": 3.09,
-    "fg3m": 2.04,
-    "fgm": 11.57,
-    "fga": 21.57,
-    "fg3a": 6.52,
-    "stl": 1.43,
-    "blk": 3.86,
-    "tov": 2.14,
-    "pf": 1.81,
-    "ftm": 5.69,
-    "fta": 7.5
-   },
-   "prior": {
-    "min": 29.2,
-    "pts": 25.0,
-    "reb": 11.5,
-    "ast": 3.11,
-    "fg3m": 1.91,
-    "fgm": 8.64,
-    "fga": 16.88,
-    "fg3a": 5.47,
-    "stl": 1.03,
-    "blk": 3.08,
-    "tov": 2.42,
-    "pf": 2.44,
-    "ftm": 5.81,
-    "fta": 7.03
-   },
-   "slot": "C"
-  },
-  {
-   "team": "SAS",
    "name": "Stephon Castle",
    "pos": "SG",
    "starter": true,
-   "min": 28.8,
+   "min": 38.0,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -818,14 +699,14 @@
     "ftm": 4.15,
     "fta": 5.65
    },
-   "slot": "SF"
+   "slot": "SG"
   },
   {
    "team": "SAS",
    "name": "Devin Vassell",
    "pos": "SG",
    "starter": true,
-   "min": 28.6,
+   "min": 37.7,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -860,14 +741,14 @@
     "ftm": 1.58,
     "fta": 1.94
    },
-   "slot": "PF"
+   "slot": "SF"
   },
   {
    "team": "SAS",
    "name": "De'Aaron Fox",
    "pos": "PG",
    "starter": true,
-   "min": 27.1,
+   "min": 35.8,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -908,8 +789,8 @@
    "team": "SAS",
    "name": "Julian Champagnie",
    "pos": "SF",
-   "starter": false,
-   "min": 25.9,
+   "starter": true,
+   "min": 34.2,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -943,16 +824,17 @@
     "pf": 1.6,
     "ftm": 1.39,
     "fta": 1.65
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "SAS",
    "name": "Keldon Johnson",
    "pos": "PF",
    "starter": false,
-   "min": 22.7,
+   "min": 30.0,
    "g_cur": 21,
-   "p_play": 1.0,
+   "p_play": 0.65,
    "cur": {
     "min": 24.14,
     "pts": 8.43,
@@ -991,7 +873,7 @@
    "name": "Luke Kornet",
    "pos": "C",
    "starter": false,
-   "min": 14.1,
+   "min": 18.6,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -1031,8 +913,8 @@
    "team": "SAS",
    "name": "Harrison Barnes",
    "pos": "PF",
-   "starter": false,
-   "min": 13.3,
+   "starter": true,
+   "min": 17.5,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -1066,14 +948,15 @@
     "pf": 1.1,
     "ftm": 1.32,
     "fta": 1.6
-   }
+   },
+   "slot": "C"
   },
   {
    "team": "SAS",
    "name": "Carter Bryant",
    "pos": "PF",
    "starter": false,
-   "min": 11.5,
+   "min": 15.1,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -1114,7 +997,7 @@
    "name": "Jordan McLaughlin",
    "pos": "PG",
    "starter": false,
-   "min": 9.9,
+   "min": 13.1,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -1163,29 +1046,6 @@
   "under_odds": -113
  },
  "prop_lines": {
-  "Victor Wembanyama": {
-   "pts": [
-    29.5,
-    -120,
-    -110,
-    30.5
-   ],
-   "reb": [
-    12.5,
-    -115,
-    -105
-   ],
-   "ast": [
-    3.5,
-    130,
-    -165
-   ],
-   "fg3m": [
-    2.5,
-    150,
-    -175
-   ]
-  },
   "Tyler Herro": {
    "pts": [
     19.5,
@@ -1232,23 +1092,6 @@
     1.5,
     -135,
     125
-   ]
-  },
-  "Dylan Harper": {
-   "pts": [
-    14.5,
-    -110,
-    -110
-   ],
-   "reb": [
-    4.5,
-    -105,
-    -105
-   ],
-   "ast": [
-    3.5,
-    -114,
-    -110
    ]
   },
   "De'Aaron Fox": {

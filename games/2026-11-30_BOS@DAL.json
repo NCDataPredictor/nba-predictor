@@ -14,12 +14,13 @@
    "Tobi Lawal",
    "Dereck Lively II",
    "Sergio de Larrea",
-   "Tarik Biberovic"
+   "Tarik Biberovic",
+   "Paul George"
   ],
   "gtd": {
-   "Daniel Gafford": 0.65,
+   "Daniel Gafford": 0.85,
    "Caleb Martin": 0.25,
-   "Mitchell Robinson": 0.6
+   "Mitchell Robinson": 0.5
   },
   "reserves": {
    "BOS": [
@@ -83,7 +84,7 @@
    },
    "context": {
     "b2b": false,
-    "roster_note": "Lively y Lawal OUT; Gafford en duda, Caleb Martin dudoso"
+    "roster_note": "Lively y Lawal OUT; Gafford probable, Caleb Martin dudoso"
    }
   },
   "BOS": {
@@ -99,13 +100,13 @@
     "pace": 95.86
    },
    "adj": {
-    "o": 0.0,
-    "d": 0.0,
+    "o": -1.0,
+    "d": 0.2,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": ""
+    "roster_note": "Paul George (19.2 ppg) OUT (descanso)"
    }
   }
  },
@@ -329,7 +330,7 @@
    "starter": true,
    "min": 19.9,
    "g_cur": 19,
-   "p_play": 0.65,
+   "p_play": 0.85,
    "cur": {
     "min": 22.3,
     "pts": 8.9,
@@ -616,7 +617,7 @@
    "name": "Jayson Tatum",
    "pos": "SF",
    "starter": true,
-   "min": 30.4,
+   "min": 34.2,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -655,52 +656,10 @@
   },
   {
    "team": "BOS",
-   "name": "Paul George",
-   "pos": "PF",
-   "starter": true,
-   "min": 26.5,
-   "g_cur": 17,
-   "p_play": 1.0,
-   "cur": {
-    "min": 30.0,
-    "pts": 19.2,
-    "reb": 5.2,
-    "ast": 3.9,
-    "fg3m": 3.2,
-    "fgm": 6.9,
-    "fga": 15.4,
-    "fg3a": 7.8,
-    "stl": 2.1,
-    "blk": 0.4,
-    "tov": 2.7,
-    "pf": 3.1,
-    "ftm": 2.2,
-    "fta": 2.8
-   },
-   "prior": {
-    "min": 30.6,
-    "pts": 17.32,
-    "reb": 5.3,
-    "ast": 3.59,
-    "fg3m": 2.7,
-    "fgm": 6.08,
-    "fga": 13.86,
-    "fg3a": 6.89,
-    "stl": 1.68,
-    "blk": 0.43,
-    "tov": 1.73,
-    "pf": 2.27,
-    "ftm": 2.46,
-    "fta": 3.0
-   },
-   "slot": "SF"
-  },
-  {
-   "team": "BOS",
    "name": "Derrick White",
    "pos": "PG",
    "starter": true,
-   "min": 26.4,
+   "min": 29.7,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -742,7 +701,7 @@
    "name": "Payton Pritchard",
    "pos": "PG",
    "starter": false,
-   "min": 24.7,
+   "min": 27.8,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -783,7 +742,7 @@
    "name": "Neemias Queta",
    "pos": "C",
    "starter": true,
-   "min": 21.0,
+   "min": 23.6,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -825,7 +784,7 @@
    "name": "Sam Hauser",
    "pos": "PF",
    "starter": false,
-   "min": 19.1,
+   "min": 21.5,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -866,7 +825,7 @@
    "name": "Baylor Scheierman",
    "pos": "SF",
    "starter": false,
-   "min": 16.5,
+   "min": 18.5,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -906,10 +865,10 @@
    "team": "BOS",
    "name": "Mitchell Robinson",
    "pos": "C",
-   "starter": false,
-   "min": 15.5,
+   "starter": true,
+   "min": 17.5,
    "g_cur": 14,
-   "p_play": 0.6,
+   "p_play": 0.5,
    "cur": {
     "min": 17.6,
     "pts": 5.1,
@@ -941,14 +900,15 @@
     "pf": 2.12,
     "ftm": 0.7,
     "fta": 1.72
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "BOS",
    "name": "Jordan Walsh",
    "pos": "PF",
    "starter": true,
-   "min": 12.6,
+   "min": 14.2,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -983,14 +943,14 @@
     "ftm": 0.65,
     "fta": 0.84
    },
-   "slot": "PF"
+   "slot": "SF"
   },
   {
    "team": "BOS",
    "name": "Hugo González",
    "pos": "SG",
    "starter": false,
-   "min": 12.1,
+   "min": 13.6,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -1031,7 +991,7 @@
    "name": "Luka Garza",
    "pos": "C",
    "starter": false,
-   "min": 11.7,
+   "min": 13.2,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -1072,7 +1032,7 @@
    "name": "Mike Conley",
    "pos": "PG",
    "starter": false,
-   "min": 9.2,
+   "min": 10.3,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -1113,7 +1073,7 @@
    "name": "Chris Cenac Jr.",
    "pos": "PF",
    "starter": false,
-   "min": 7.1,
+   "min": 8.0,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -1154,7 +1114,7 @@
    "name": "Devin Carter",
    "pos": "PG",
    "starter": false,
-   "min": 7.1,
+   "min": 7.9,
    "g_cur": 2,
    "p_play": 1.0,
    "cur": {
@@ -1267,28 +1227,6 @@
     -155,
     -170,
     3.5
-   ]
-  },
-  "Paul George": {
-   "pts": [
-    17.5,
-    -105,
-    -112
-   ],
-   "reb": [
-    4.5,
-    -112,
-    102
-   ],
-   "ast": [
-    3.5,
-    110,
-    -120
-   ],
-   "fg3m": [
-    2.5,
-    -120,
-    100
    ]
   },
   "Payton Pritchard": {
