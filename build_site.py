@@ -1067,6 +1067,9 @@ def ladder_dream(rs):
 CEIL_STATS = ("pts", "reb", "ast", "fg3m")
 CEIL_STEP = {"pts": 4, "reb": 2, "ast": 2, "fg3m": 2}
 CEIL_SHRINK = {"pts": 0.55, "reb": 0.75, "ast": 0.65, "fg3m": 0.8}  # real / dicho en el backtest
+# 30-nov: cuotas X+ reales de Betano (74 escalones, 5 partidos) / nuestra cuota ≈: la estimada salía muy generosa.
+# Solo ajusta la cuota mostrada (y el EV), no la probabilidad del modelo.
+CEIL_DEC_ADJ = {"pts": 0.73, "reb": 0.88, "ast": 0.93, "fg3m": 1.0}
 CEIL_P = (0.18, 0.5)   # prob. corregida de cada escalón que se muestra
 CEIL_MIN = 20          # minutos proyectados mínimos
 CEIL_RUNGS = 3         # escalones por jugador y estadística
@@ -1131,7 +1134,7 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
             if p < p_rng[0]:
                 break
             qm = sg(lg(raw) + sm) * CEIL_SHRINK[st]
-            dec = 1 / min(qm * CO_OVERROUND, 0.995)
+            dec = max(1.01, CEIL_DEC_ADJ[st] / min(qm * CO_OVERROUND, 0.995))
             rungs.append(dict(k=k, p=round(p, 3), p_model=round(q, 3), dec=round(dec, 2), dec_min=round((1 + VALUE_EV) / p, 2),
                               ev=round(p * dec - 1, 3)))
             if len(rungs) >= n_rungs:
