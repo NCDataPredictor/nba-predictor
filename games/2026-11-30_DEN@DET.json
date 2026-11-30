@@ -16,13 +16,13 @@
    "Jalen Duren",
    "Ebuka Okorie",
    "Taurean Prince",
-   "Spencer Jones"
+   "Spencer Jones",
+   "Jamal Murray",
+   "Aaron Gordon",
+   "Christian Braun",
+   "DeMar DeRozan"
   ],
   "gtd": {
-   "Christian Braun": 0.5,
-   "Aaron Gordon": 0.5,
-   "Jamal Murray": 0.5,
-   "DeMar DeRozan": 0.65,
    "Paul Reed": 0.65,
    "Kevin Huerter": 0.65,
    "Duncan Robinson": 0.5
@@ -123,13 +123,13 @@
     "pace": 99.77
    },
    "adj": {
-    "o": -1.0,
-    "d": 1.0,
+    "o": -3.5,
+    "d": 2.0,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": ""
+    "roster_note": "Murray, Gordon, Braun y DeRozan OUT (descartados 17:45-17:57 ET)"
    }
   }
  },
@@ -599,7 +599,7 @@
    "name": "Nikola Jokić",
    "pos": "C",
    "starter": true,
-   "min": 34.8,
+   "min": 38.0,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -638,136 +638,10 @@
   },
   {
    "team": "DEN",
-   "name": "Jamal Murray",
-   "pos": "PG",
-   "starter": true,
-   "min": 34.6,
-   "g_cur": 18,
-   "p_play": 0.5,
-   "cur": {
-    "min": 36.74,
-    "pts": 25.93,
-    "reb": 4.7,
-    "ast": 5.32,
-    "fg3m": 3.02,
-    "fgm": 8.51,
-    "fga": 17.21,
-    "fg3a": 6.98,
-    "stl": 1.24,
-    "blk": 0.94,
-    "tov": 2.38,
-    "pf": 1.96,
-    "ftm": 5.79,
-    "fta": 6.46
-   },
-   "prior": {
-    "min": 35.4,
-    "pts": 25.4,
-    "reb": 4.4,
-    "ast": 7.13,
-    "fg3m": 3.27,
-    "fgm": 8.76,
-    "fga": 18.13,
-    "fg3a": 7.51,
-    "stl": 0.88,
-    "blk": 0.39,
-    "tov": 2.28,
-    "pf": 1.75,
-    "ftm": 4.61,
-    "fta": 5.2
-   },
-   "slot": "PG"
-  },
-  {
-   "team": "DEN",
-   "name": "Christian Braun",
-   "pos": "SG",
-   "starter": true,
-   "min": 31.4,
-   "g_cur": 18,
-   "p_play": 0.5,
-   "cur": {
-    "min": 33.36,
-    "pts": 14.02,
-    "reb": 4.62,
-    "ast": 2.68,
-    "fg3m": 1.76,
-    "fgm": 5.32,
-    "fga": 10.4,
-    "fg3a": 4.74,
-    "stl": 1.98,
-    "blk": 0.43,
-    "tov": 1.04,
-    "pf": 2.72,
-    "ftm": 1.53,
-    "fta": 1.81
-   },
-   "prior": {
-    "min": 31.8,
-    "pts": 11.95,
-    "reb": 4.8,
-    "ast": 2.73,
-    "fg3m": 0.98,
-    "fgm": 4.59,
-    "fga": 8.84,
-    "fg3a": 3.25,
-    "stl": 0.68,
-    "blk": 0.27,
-    "tov": 0.98,
-    "pf": 2.34,
-    "ftm": 1.8,
-    "fta": 2.3
-   },
-   "slot": "SG"
-  },
-  {
-   "team": "DEN",
-   "name": "Aaron Gordon",
-   "pos": "PF",
-   "starter": true,
-   "min": 27.5,
-   "g_cur": 18,
-   "p_play": 0.5,
-   "cur": {
-    "min": 29.21,
-    "pts": 11.3,
-    "reb": 4.91,
-    "ast": 2.17,
-    "fg3m": 0.91,
-    "fgm": 3.92,
-    "fga": 9.03,
-    "fg3a": 3.68,
-    "stl": 0.81,
-    "blk": 0.47,
-    "tov": 1.09,
-    "pf": 2.43,
-    "ftm": 2.55,
-    "fta": 3.4
-   },
-   "prior": {
-    "min": 27.9,
-    "pts": 16.17,
-    "reb": 5.81,
-    "ast": 2.67,
-    "fg3m": 1.69,
-    "fgm": 5.5,
-    "fga": 11.06,
-    "fg3a": 4.36,
-    "stl": 0.58,
-    "blk": 0.28,
-    "tov": 1.06,
-    "pf": 1.72,
-    "ftm": 3.47,
-    "fta": 4.53
-   },
-   "slot": "SF"
-  },
-  {
-   "team": "DEN",
    "name": "Cameron Johnson",
    "pos": "PF",
    "starter": true,
-   "min": 27.3,
+   "min": 38.0,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -802,55 +676,14 @@
     "ftm": 1.74,
     "fta": 2.07
    },
-   "slot": "PF"
-  },
-  {
-   "team": "DEN",
-   "name": "DeMar DeRozan",
-   "pos": "SF",
-   "starter": false,
-   "min": 20.8,
-   "g_cur": 17,
-   "p_play": 0.65,
-   "cur": {
-    "min": 22.04,
-    "pts": 9.58,
-    "reb": 2.09,
-    "ast": 2.28,
-    "fg3m": 0.19,
-    "fgm": 3.22,
-    "fga": 8.04,
-    "fg3a": 1.13,
-    "stl": 0.68,
-    "blk": 0.09,
-    "tov": 1.09,
-    "pf": 1.91,
-    "ftm": 3.04,
-    "fta": 3.69
-   },
-   "prior": {
-    "min": 31.3,
-    "pts": 18.43,
-    "reb": 2.94,
-    "ast": 4.1,
-    "fg3m": 0.61,
-    "fgm": 6.48,
-    "fga": 13.05,
-    "fg3a": 1.91,
-    "stl": 1.04,
-    "blk": 0.3,
-    "tov": 1.25,
-    "pf": 1.94,
-    "ftm": 4.86,
-    "fta": 5.6
-   }
+   "slot": "SF"
   },
   {
    "team": "DEN",
    "name": "Trevon Brazile",
    "pos": "PF",
-   "starter": false,
-   "min": 15.5,
+   "starter": true,
+   "min": 29.5,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -884,14 +717,15 @@
     "pf": 1.46,
     "ftm": 0.47,
     "fta": 0.85
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "DEN",
    "name": "Julian Strawther",
    "pos": "SG",
-   "starter": false,
-   "min": 15.1,
+   "starter": true,
+   "min": 28.8,
    "g_cur": 2,
    "p_play": 1.0,
    "cur": {
@@ -925,14 +759,15 @@
     "pf": 1.28,
     "ftm": 1.0,
     "fta": 1.23
-   }
+   },
+   "slot": "PG"
   },
   {
    "team": "DEN",
    "name": "Bryce Hopkins",
    "pos": "SF",
-   "starter": false,
-   "min": 12.2,
+   "starter": true,
+   "min": 23.2,
    "g_cur": 8,
    "p_play": 1.0,
    "cur": {
@@ -966,14 +801,15 @@
     "pf": 1.15,
     "ftm": 1.0,
     "fta": 1.4
-   }
+   },
+   "slot": "SG"
   },
   {
    "team": "DEN",
    "name": "Marvin Bagley III",
    "pos": "PF",
    "starter": false,
-   "min": 11.0,
+   "min": 21.0,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -1014,7 +850,7 @@
    "name": "Tyus Jones",
    "pos": "PG",
    "starter": false,
-   "min": 9.9,
+   "min": 18.9,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -1083,31 +919,6 @@
     1.5,
     155,
     -165
-   ]
-  },
-  "Jamal Murray": {
-   "pts": [
-    21.5,
-    -125,
-    -105,
-    22.5
-   ],
-   "reb": [
-    3.5,
-    -150,
-    -134,
-    4.5
-   ],
-   "ast": [
-    4.5,
-    -135,
-    -155,
-    5.5
-   ],
-   "fg3m": [
-    2.5,
-    140,
-    -150
    ]
   },
   "Daniss Jenkins": {
@@ -1189,19 +1000,6 @@
     6.5
    ]
   },
-  "Aaron Gordon": {
-   "pts": [
-    11.5,
-    -115,
-    100
-   ],
-   "reb": [
-    4.5,
-    -140,
-    -148,
-    5.5
-   ]
-  },
   "John Collins": {
    "pts": [
     11.5,
@@ -1219,18 +1017,6 @@
     1.5,
     168,
     -190
-   ]
-  },
-  "Christian Braun": {
-   "reb": [
-    4.5,
-    -105,
-    -111
-   ],
-   "fg3m": [
-    1.5,
-    140,
-    -150
    ]
   },
   "Cameron Johnson": {
