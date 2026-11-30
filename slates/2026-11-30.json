@@ -1,0 +1,1636 @@
+{
+ "date": "2026-11-30",
+ "sources": {
+  "schedule_odds": "NBA.com/games 30-nov (7 partidos de liga, gameIds 0022600312-318); consenso scoresandodds.com/nba?date=2026-11-30 (~12:10 ET) para 5 partidos (Covers matchup/<id>/odds vacío) y 9 casas de Covers para LAL@HOU y NOP@SAC; Covers matchups 388798-388804",
+  "players_cur": "basketball-reference teams/<ABR>/2027.html (30-nov ~11:30 ET) para los 14 equipos; DEN, DET, SAS, NOP y LAL sin el partido del 29-nov → completados con results/2026-11-29.json (media ponderada por G)",
+  "players_prior": "Game logs oficiales de nba.com 2025-26 (temporada regular completa)",
+  "injuries": "ESPN y CBS injuries (notas 29-nov), Sportsmole (30-nov 4:52 ET) y HoopsNightly (30-nov 8:35 ET) para Zion/LaVine",
+  "b2b": "DEN, DET, LAL, SAS, NOP y SAC jugaron el 29-nov",
+  "db": "BD de rankings: snapshot del 30-nov (B-Ref 2026-27; play types y zonas NBA.com del 27-oct; DvP statpick hasta 28-nov)",
+  "h2h": "h2h/2025-26.json (9 partidos de DEN-DET, OKC-BKN, LAL-HOU y SAS-MIL añadidos desde los game logs 2025-26; WAS-CHA, BOS-DAL y NOP-SAC ya estaban)",
+  "props": "scoresandodds /nba/props/<points|rebounds|assists|3-pointers>?date=2026-11-30 (mejor cuota por lado, ~12:15 ET), solo la parte leída literal de cada página (las colas de cada lista quedaron fuera); sin combinadas ni Betano"
+ },
+ "b2b_adj": {
+  "o": -1.0,
+  "d": 1.0,
+  "pace": -0.5
+ },
+ "games": [
+  {
+   "away": "WAS",
+   "home": "CHA",
+   "tip_et": "19:00",
+   "venue": "",
+   "market": {
+    "ml_home": -148,
+    "ml_away": 125,
+    "spread_home": -3.5,
+    "total": 214.5,
+    "spread_odds_home": -104,
+    "spread_odds_away": -116,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [],
+   "adj": {
+    "CHA": {
+     "o": -0.5,
+     "d": 0.0,
+     "why": "Schröder (10.2 ppg) y Knueppel OUT"
+    }
+   },
+   "out": [
+    "Justin Champagnie",
+    "Reece Beekman",
+    "Dennis Schröder",
+    "Kon Knueppel"
+   ],
+   "gtd": {
+    "Anthony Davis": 0.8
+   },
+   "notes": [
+    "WAS: Champagnie, Beekman, Watkins y Vukcevic OUT; A. Davis duda por enfermedad (Sportsmole 30-nov, tiene props abiertas) → gtd 0.8",
+    "CHA: Schröder y Knueppel OUT"
+   ]
+  },
+  {
+   "away": "DEN",
+   "home": "DET",
+   "tip_et": "19:00",
+   "venue": "",
+   "market": {
+    "ml_home": -124,
+    "ml_away": 105,
+    "spread_home": -1.5,
+    "total": 218.5,
+    "spread_odds_home": -114,
+    "spread_odds_away": -106,
+    "over_odds": -112,
+    "under_odds": -108
+   },
+   "b2b": [
+    "DEN",
+    "DET"
+   ],
+   "adj": {
+    "DET": {
+     "o": -2.0,
+     "d": 0.5,
+     "why": "Cade Cunningham (24.2 ppg) y Duncan Robinson (17.4) OUT; Duren OUT"
+    }
+   },
+   "out": [
+    "Cade Cunningham",
+    "Duncan Robinson",
+    "Jalen Duren",
+    "Ebuka Okorie",
+    "Taurean Prince"
+   ],
+   "gtd": {
+    "Spencer Jones": 0.5
+   },
+   "notes": [
+    "DET: Cunningham, D. Robinson y Duren OUT (Sportsmole 30-nov; sin props en las casas), Okorie y Prince OUT",
+    "DEN: Spencer Jones (pulgar) en duda tras salir del partido del 29-nov",
+    "Ambos en back-to-back"
+   ]
+  },
+  {
+   "away": "OKC",
+   "home": "BKN",
+   "tip_et": "19:30",
+   "venue": "",
+   "market": {
+    "ml_home": 270,
+    "ml_away": -336,
+    "spread_home": 8.5,
+    "total": 225.5,
+    "spread_odds_home": -106,
+    "spread_odds_away": -115,
+    "over_odds": -108,
+    "under_odds": -112
+   },
+   "b2b": [],
+   "adj": {
+    "OKC": {
+     "o": -0.5,
+     "d": 0.25,
+     "why": "Aday Mara y Jaylin Williams OUT, además de Holmgren, Jalen Williams y Wallace"
+    },
+    "BKN": {
+     "o": -0.75,
+     "d": 0.0,
+     "why": "Traoré (12.9 ppg) y Wagner (9.5) OUT"
+    }
+   },
+   "out": [
+    "Jaylin Williams",
+    "Aday Mara",
+    "Nikola Topić",
+    "Jalen Williams",
+    "Thomas Sorber",
+    "Chet Holmgren",
+    "Cason Wallace",
+    "Nolan Traore",
+    "Moritz Wagner"
+   ],
+   "gtd": {},
+   "notes": [
+    "OKC: Mara y Jaylin Williams descartados para el lunes (ESPN 29-nov); Holmgren, Jalen Williams, Wallace, Topić y Sorber OUT",
+    "BKN: Traoré y Wagner OUT (Sportsmole 30-nov; sin props)"
+   ]
+  },
+  {
+   "away": "LAL",
+   "home": "HOU",
+   "tip_et": "19:30",
+   "venue": "",
+   "market": {
+    "ml_home": -250,
+    "ml_away": 203,
+    "spread_home": -6.5,
+    "total": 222.5,
+    "spread_odds_home": -117,
+    "spread_odds_away": -104,
+    "over_odds": -109,
+    "under_odds": -111
+   },
+   "b2b": [
+    "LAL"
+   ],
+   "adj": {},
+   "out": [
+    "Steven Adams"
+   ],
+   "gtd": {},
+   "notes": [
+    "HOU: Steven Adams OUT",
+    "LAL: sin lesionados; back-to-back"
+   ]
+  },
+  {
+   "away": "BOS",
+   "home": "DAL",
+   "tip_et": "20:00",
+   "venue": "",
+   "market": {
+    "ml_home": 124,
+    "ml_away": -148,
+    "spread_home": 3.5,
+    "total": 216.5,
+    "spread_odds_home": -117,
+    "spread_odds_away": -103,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [],
+   "adj": {
+    "DAL": {
+     "o": -0.2,
+     "d": 0.3,
+     "why": "Lively y Lawal OUT; Gafford en duda, Caleb Martin dudoso"
+    }
+   },
+   "out": [
+    "Tobi Lawal",
+    "Dereck Lively II",
+    "Sergio de Larrea",
+    "Tarik Biberovic"
+   ],
+   "gtd": {
+    "Daniel Gafford": 0.65,
+    "Caleb Martin": 0.25,
+    "Mitchell Robinson": 0.6
+   },
+   "notes": [
+    "DAL: Gafford questionable (hombro, con props), C. Martin doubtful (tobillo); Lively, Lawal, de Larrea y Biberovic OUT",
+    "BOS: Mitchell Robinson (enfermedad) fuera el 29-nov, regreso estimado 30-nov → gtd 0.6"
+   ]
+  },
+  {
+   "away": "SAS",
+   "home": "MIL",
+   "tip_et": "20:00",
+   "venue": "",
+   "market": {
+    "ml_home": 505,
+    "ml_away": -700,
+    "spread_home": 13.5,
+    "total": 224.5,
+    "spread_odds_home": -112,
+    "spread_odds_away": -108,
+    "over_odds": -107,
+    "under_odds": -113
+   },
+   "b2b": [
+    "SAS"
+   ],
+   "adj": {
+    "MIL": {
+     "o": -0.2,
+     "d": 0.6,
+     "why": "Myles Turner (2.3 tapones) OUT"
+    }
+   },
+   "out": [
+    "Tobias Harris",
+    "Jayden Quaintance",
+    "Myles Turner"
+   ],
+   "gtd": {},
+   "notes": [
+    "MIL: Myles Turner OUT (rodilla); Herro, Jaquez y Kuzma vuelven (con props)",
+    "SAS: Harris y Quaintance OUT; back-to-back"
+   ]
+  },
+  {
+   "away": "NOP",
+   "home": "SAC",
+   "tip_et": "22:00",
+   "venue": "",
+   "market": {
+    "ml_home": 117,
+    "ml_away": -140,
+    "spread_home": 2.5,
+    "total": 228.5,
+    "spread_odds_home": -107,
+    "spread_odds_away": -113,
+    "over_odds": -107,
+    "under_odds": -115
+   },
+   "b2b": [
+    "NOP",
+    "SAC"
+   ],
+   "adj": {
+    "NOP": {
+     "o": -0.4,
+     "d": 0.0,
+     "why": "Dejounte Murray (13.4 ppg) OUT"
+    }
+   },
+   "out": [
+    "Dejounte Murray",
+    "Bennedict Mathurin",
+    "Maxime Raynaud",
+    "Ben Simmons"
+   ],
+   "gtd": {
+    "Zion Williamson": 0.65,
+    "Zach LaVine": 0.65,
+    "Julian Reese": 0.5
+   },
+   "notes": [
+    "NOP: Zion pasó de Out a Day-To-Day (HoopsNightly 8:35 ET) y tiene props → gtd 0.65; Mathurin y D. Murray OUT",
+    "SAC: LaVine pasó a Day-To-Day (HoopsNightly 8:35 ET), con props → gtd 0.65; Raynaud y Simmons OUT",
+    "Ambos en back-to-back"
+   ]
+  }
+ ],
+ "prop_lines": {
+  "Luka Dončić": {
+   "pts": [
+    32.5,
+    -106,
+    -120,
+    35.5
+   ],
+   "reb": [
+    6.5,
+    120,
+    -121
+   ],
+   "ast": [
+    7.5,
+    116,
+    -137
+   ],
+   "fg3m": [
+    3.5,
+    -157,
+    -155,
+    4.5
+   ]
+  },
+  "Shai Gilgeous-Alexander": {
+   "pts": [
+    31.5,
+    -105,
+    -112
+   ],
+   "reb": [
+    4.5,
+    124,
+    -130
+   ],
+   "ast": [
+    5.5,
+    -144,
+    120
+   ],
+   "fg3m": [
+    2.5,
+    120,
+    -145
+   ]
+  },
+  "Victor Wembanyama": {
+   "pts": [
+    29.5,
+    -120,
+    -110,
+    30.5
+   ],
+   "reb": [
+    12.5,
+    -115,
+    -105
+   ],
+   "ast": [
+    3.5,
+    130,
+    -165
+   ],
+   "fg3m": [
+    2.5,
+    150,
+    -175
+   ]
+  },
+  "Jayson Tatum": {
+   "pts": [
+    27.5,
+    -104,
+    -110
+   ],
+   "reb": [
+    7.5,
+    -115,
+    110
+   ],
+   "ast": [
+    6.5,
+    100,
+    -105
+   ],
+   "fg3m": [
+    2.5,
+    -155,
+    -190,
+    3.5
+   ]
+  },
+  "Darius Acuff Jr.": {
+   "pts": [
+    23.5,
+    -125,
+    -115,
+    25.5
+   ],
+   "ast": [
+    7.5,
+    -106,
+    -105
+   ],
+   "fg3m": [
+    2.5,
+    -150,
+    -169,
+    3.5
+   ]
+  },
+  "Nikola Jokić": {
+   "pts": [
+    23.5,
+    -110,
+    -110
+   ],
+   "reb": [
+    11.5,
+    -110,
+    -105
+   ],
+   "ast": [
+    8.5,
+    -120,
+    104
+   ],
+   "fg3m": [
+    1.5,
+    155,
+    -165
+   ]
+  },
+  "Anthony Davis": {
+   "pts": [
+    22.5,
+    -105,
+    -112
+   ],
+   "reb": [
+    9.5,
+    -115,
+    -120,
+    10.5
+   ]
+  },
+  "Cooper Flagg": {
+   "pts": [
+    21.5,
+    -120,
+    -120,
+    22.5
+   ],
+   "reb": [
+    6.5,
+    105,
+    -114
+   ],
+   "ast": [
+    5.5,
+    -124,
+    -120,
+    6.5
+   ],
+   "fg3m": [
+    1.5,
+    100,
+    100
+   ]
+  },
+  "Jamal Murray": {
+   "pts": [
+    21.5,
+    -125,
+    -105,
+    22.5
+   ],
+   "reb": [
+    3.5,
+    -150,
+    -134,
+    4.5
+   ],
+   "ast": [
+    4.5,
+    -135,
+    -155,
+    5.5
+   ],
+   "fg3m": [
+    2.5,
+    140,
+    -150
+   ]
+  },
+  "Austin Reaves": {
+   "pts": [
+    20.5,
+    -114,
+    -110,
+    21.5
+   ],
+   "ast": [
+    3.5,
+    -158,
+    -155,
+    4.5
+   ],
+   "fg3m": [
+    1.5,
+    -140,
+    128
+   ]
+  },
+  "Kyrie Irving": {
+   "pts": [
+    19.5,
+    -110,
+    -105,
+    20.5
+   ],
+   "ast": [
+    4.5,
+    114,
+    -105
+   ],
+   "fg3m": [
+    2.5,
+    -155,
+    -170,
+    3.5
+   ]
+  },
+  "Julius Randle": {
+   "pts": [
+    19.5,
+    -122,
+    -105,
+    20.5
+   ],
+   "reb": [
+    5.5,
+    -136,
+    116
+   ],
+   "ast": [
+    4.5,
+    116,
+    -138
+   ],
+   "fg3m": [
+    1.5,
+    110,
+    -125
+   ]
+  },
+  "Kevin Durant": {
+   "pts": [
+    20.5,
+    -110,
+    -108
+   ],
+   "reb": [
+    4.5,
+    -125,
+    115
+   ],
+   "ast": [
+    3.5,
+    102,
+    -112
+   ],
+   "fg3m": [
+    1.5,
+    -120,
+    105
+   ]
+  },
+  "Zion Williamson": {
+   "pts": [
+    20.5,
+    -117,
+    -105,
+    21.5
+   ],
+   "reb": [
+    5.5,
+    111,
+    -130
+   ]
+  },
+  "Alperen Sengun": {
+   "pts": [
+    20.5,
+    -110,
+    -112
+   ],
+   "reb": [
+    8.5,
+    -125,
+    -137,
+    9.5
+   ],
+   "ast": [
+    6.5,
+    108,
+    105
+   ]
+  },
+  "Brandon Miller": {
+   "pts": [
+    20.5,
+    -105,
+    -120,
+    21.5
+   ],
+   "reb": [
+    4.5,
+    105,
+    -125
+   ],
+   "ast": [
+    2.5,
+    -159,
+    -155,
+    3.5
+   ],
+   "fg3m": [
+    2.5,
+    -155,
+    -170,
+    3.5
+   ]
+  },
+  "Tyler Herro": {
+   "pts": [
+    19.5,
+    -115,
+    -136,
+    20.5
+   ],
+   "reb": [
+    3.5,
+    -150,
+    -155,
+    4.5
+   ],
+   "ast": [
+    4.5,
+    114,
+    -135
+   ],
+   "fg3m": [
+    2.5,
+    115,
+    -120
+   ]
+  },
+  "Ajay Mitchell": {
+   "pts": [
+    18.5,
+    -104,
+    -120,
+    19.5
+   ],
+   "reb": [
+    3.5,
+    -125,
+    122
+   ],
+   "ast": [
+    3.5,
+    -130,
+    108
+   ]
+  },
+  "Coby White": {
+   "pts": [
+    18.5,
+    -100,
+    -108
+   ],
+   "ast": [
+    4.5,
+    109,
+    -120
+   ],
+   "fg3m": [
+    2.5,
+    140,
+    -145
+   ]
+  },
+  "Naz Reid": {
+   "pts": [
+    18.5,
+    -112,
+    -111
+   ],
+   "reb": [
+    8.5,
+    -110,
+    -110
+   ],
+   "fg3m": [
+    2.5,
+    130,
+    -155
+   ]
+  },
+  "Michael Porter Jr.": {
+   "pts": [
+    18.5,
+    -104,
+    -120,
+    19.5
+   ],
+   "reb": [
+    6.5,
+    115,
+    -130
+   ],
+   "fg3m": [
+    2.5,
+    -138,
+    122
+   ]
+  },
+  "Zach LaVine": {
+   "pts": [
+    17.5,
+    -110,
+    -120,
+    18.5
+   ],
+   "fg3m": [
+    2.5,
+    112,
+    -125
+   ]
+  },
+  "Jeremiah Fears": {
+   "pts": [
+    17.5,
+    -125,
+    -110,
+    18.5
+   ],
+   "reb": [
+    4.5,
+    -129,
+    120
+   ],
+   "ast": [
+    5.5,
+    119,
+    115
+   ],
+   "fg3m": [
+    1.5,
+    110,
+    -127
+   ]
+  },
+  "Stephon Castle": {
+   "pts": [
+    17.5,
+    -116,
+    -120,
+    18.5
+   ],
+   "reb": [
+    5.5,
+    122,
+    -135
+   ],
+   "ast": [
+    6.5,
+    -132,
+    -115,
+    7.5
+   ],
+   "fg3m": [
+    1.5,
+    -135,
+    125
+   ]
+  },
+  "Paul George": {
+   "pts": [
+    17.5,
+    -105,
+    -112
+   ],
+   "reb": [
+    4.5,
+    -112,
+    102
+   ],
+   "ast": [
+    3.5,
+    110,
+    -120
+   ],
+   "fg3m": [
+    2.5,
+    -120,
+    100
+   ]
+  },
+  "Trey Murphy III": {
+   "pts": [
+    16.5,
+    -118,
+    -112,
+    17.5
+   ],
+   "reb": [
+    4.5,
+    -140,
+    120
+   ],
+   "fg3m": [
+    2.5,
+    105,
+    -120
+   ]
+  },
+  "AJ Dybantsa": {
+   "pts": [
+    16.5,
+    -112,
+    -110
+   ],
+   "reb": [
+    6.5,
+    -110,
+    -112
+   ],
+   "ast": [
+    3.5,
+    -120,
+    102
+   ],
+   "fg3m": [
+    1.5,
+    150,
+    -176
+   ]
+  },
+  "Daniss Jenkins": {
+   "pts": [
+    15.5,
+    -115,
+    -116,
+    16.5
+   ],
+   "ast": [
+    5.5,
+    -125,
+    -130,
+    6.5
+   ],
+   "fg3m": [
+    1.5,
+    -160,
+    144
+   ]
+  },
+  "Trae Young": {
+   "pts": [
+    15.5,
+    -115,
+    -132,
+    16.5
+   ],
+   "ast": [
+    8.5,
+    108,
+    -125
+   ],
+   "fg3m": [
+    1.5,
+    -155,
+    140
+   ]
+  },
+  "Isaiah Joe": {
+   "pts": [
+    15.5,
+    -118,
+    -115,
+    16.5
+   ],
+   "fg3m": [
+    3.5,
+    124,
+    -130
+   ]
+  },
+  "Matisse Thybulle": {
+   "pts": [
+    5.5,
+    -132,
+    100
+   ],
+   "reb": [
+    1.5,
+    -170,
+    135
+   ],
+   "ast": [
+    1.5,
+    160,
+    -210
+   ],
+   "fg3m": [
+    1.5,
+    126,
+    -155
+   ]
+  },
+  "Jake LaRavia": {
+   "pts": [
+    6.5,
+    -104,
+    -124
+   ],
+   "reb": [
+    3.5,
+    -120,
+    -105
+   ],
+   "ast": [
+    1.5,
+    105,
+    -135
+   ]
+  },
+  "Amen Thompson": {
+   "pts": [
+    15.5,
+    -111,
+    -105
+   ],
+   "reb": [
+    6.5,
+    -105,
+    -108
+   ],
+   "ast": [
+    2.5,
+    -173,
+    -160,
+    3.5
+   ]
+  },
+  "Kyshawn George": {
+   "pts": [
+    14.5,
+    -125,
+    -118,
+    15.5
+   ],
+   "reb": [
+    4.5,
+    -105,
+    -114
+   ],
+   "ast": [
+    3.5,
+    -125,
+    111
+   ],
+   "fg3m": [
+    1.5,
+    -195,
+    -166,
+    2.5
+   ]
+  },
+  "De'Andre Hunter": {
+   "pts": [
+    15.5,
+    100,
+    -115
+   ],
+   "reb": [
+    4.5,
+    -122,
+    105
+   ],
+   "fg3m": [
+    1.5,
+    -160,
+    140
+   ]
+  },
+  "Dylan Harper": {
+   "pts": [
+    14.5,
+    -110,
+    -110
+   ],
+   "reb": [
+    4.5,
+    -105,
+    -105
+   ],
+   "ast": [
+    3.5,
+    -114,
+    -110
+   ]
+  },
+  "Payton Pritchard": {
+   "pts": [
+    13.5,
+    -112,
+    -110,
+    14.5
+   ],
+   "ast": [
+    4.5,
+    100,
+    -114
+   ],
+   "fg3m": [
+    2.5,
+    105,
+    -115
+   ]
+  },
+  "Domantas Sabonis": {
+   "pts": [
+    14.5,
+    -106,
+    -112
+   ],
+   "reb": [
+    12.5,
+    -110,
+    100,
+    13.5
+   ],
+   "ast": [
+    4.5,
+    -132,
+    -160,
+    5.5
+   ]
+  },
+  "Jared McCain": {
+   "pts": [
+    13.5,
+    -127,
+    -120,
+    14.5
+   ],
+   "fg3m": [
+    2.5,
+    126,
+    -159
+   ]
+  },
+  "Derrick White": {
+   "pts": [
+    13.5,
+    -120,
+    -130,
+    14.5
+   ],
+   "ast": [
+    4.5,
+    102,
+    -104
+   ],
+   "fg3m": [
+    2.5,
+    144,
+    -169
+   ]
+  },
+  "Jabari Smith Jr.": {
+   "pts": [
+    13.5,
+    -115,
+    102
+   ],
+   "reb": [
+    5.5,
+    -140,
+    -154,
+    6.5
+   ],
+   "fg3m": [
+    1.5,
+    -155,
+    140
+   ]
+  },
+  "Mikel Brown Jr.": {
+   "pts": [
+    13.5,
+    -102,
+    -110
+   ],
+   "ast": [
+    3.5,
+    -132,
+    110
+   ],
+   "fg3m": [
+    2.5,
+    134,
+    -160
+   ]
+  },
+  "Fred VanVleet": {
+   "pts": [
+    12.5,
+    -105,
+    -122,
+    13.5
+   ],
+   "ast": [
+    4.5,
+    -125,
+    116
+   ],
+   "fg3m": [
+    2.5,
+    -105,
+    -110
+   ]
+  },
+  "Kevin Huerter": {
+   "pts": [
+    12.5,
+    -115,
+    -102
+   ],
+   "ast": [
+    3.5,
+    -146,
+    114
+   ],
+   "fg3m": [
+    1.5,
+    -140,
+    120
+   ]
+  },
+  "Quentin Grimes": {
+   "pts": [
+    12.5,
+    -115,
+    -102
+   ],
+   "ast": [
+    2.5,
+    -145,
+    -170,
+    3.5
+   ],
+   "fg3m": [
+    1.5,
+    -130,
+    115
+   ]
+  },
+  "Paul Reed": {
+   "pts": [
+    12.5,
+    -119,
+    -100
+   ],
+   "reb": [
+    7.5,
+    108,
+    -130
+   ]
+  },
+  "De'Aaron Fox": {
+   "pts": [
+    12.5,
+    -108,
+    -108
+   ],
+   "reb": [
+    3.5,
+    -105,
+    -103
+   ],
+   "ast": [
+    5.5,
+    100,
+    -115
+   ],
+   "fg3m": [
+    0.5,
+    -245,
+    -194,
+    1.5
+   ]
+  },
+  "Kyle Kuzma": {
+   "pts": [
+    12.5,
+    -105,
+    -105
+   ],
+   "reb": [
+    4.5,
+    -125,
+    -178,
+    5.5
+   ],
+   "ast": [
+    2.5,
+    110,
+    -140
+   ],
+   "fg3m": [
+    1.5,
+    -105,
+    105
+   ]
+  },
+  "Ausar Thompson": {
+   "pts": [
+    12.5,
+    -103,
+    -117
+   ],
+   "reb": [
+    7.5,
+    100,
+    -100
+   ],
+   "ast": [
+    5.5,
+    101,
+    -130,
+    6.5
+   ]
+  },
+  "Kel'el Ware": {
+   "pts": [
+    11.5,
+    -120,
+    -132,
+    12.5
+   ],
+   "reb": [
+    8.5,
+    -125,
+    -120,
+    9.5
+   ],
+   "fg3m": [
+    1.5,
+    165,
+    -190
+   ]
+  },
+  "P.J. Washington": {
+   "pts": [
+    10.5,
+    -125,
+    -104,
+    11.5
+   ],
+   "reb": [
+    5.5,
+    110,
+    115
+   ],
+   "fg3m": [
+    1.5,
+    -125,
+    105
+   ]
+  },
+  "Jaime Jaquez Jr.": {
+   "pts": [
+    11.5,
+    -122,
+    -114,
+    12.5
+   ],
+   "reb": [
+    4.5,
+    -120,
+    102
+   ]
+  },
+  "Brayden Burries": {
+   "pts": [
+    11.5,
+    -115,
+    -105
+   ],
+   "reb": [
+    5.5,
+    -154,
+    -152,
+    6.5
+   ],
+   "fg3m": [
+    1.5,
+    144,
+    -155
+   ]
+  },
+  "Devin Vassell": {
+   "pts": [
+    11.5,
+    -120,
+    -125,
+    12.5
+   ],
+   "reb": [
+    3.5,
+    -145,
+    -145,
+    4.5
+   ],
+   "ast": [
+    2.5,
+    110,
+    -140
+   ],
+   "fg3m": [
+    1.5,
+    -150,
+    137
+   ]
+  },
+  "Julian Champagnie": {
+   "pts": [
+    10.5,
+    -120,
+    -106,
+    11.5
+   ],
+   "reb": [
+    5.5,
+    105,
+    -113
+   ],
+   "fg3m": [
+    2.5,
+    -125,
+    122
+   ]
+  },
+  "Aaron Gordon": {
+   "pts": [
+    11.5,
+    -115,
+    100
+   ],
+   "reb": [
+    4.5,
+    -140,
+    -148,
+    5.5
+   ]
+  },
+  "Keegan Murray": {
+   "pts": [
+    11.5,
+    -118,
+    -105
+   ],
+   "reb": [
+    4.5,
+    -120,
+    120
+   ],
+   "fg3m": [
+    1.5,
+    110,
+    -110
+   ]
+  },
+  "Walker Kessler": {
+   "pts": [
+    11.5,
+    -110,
+    -108
+   ],
+   "reb": [
+    9.5,
+    -118,
+    -138,
+    10.5
+   ]
+  },
+  "John Collins": {
+   "pts": [
+    11.5,
+    -108,
+    -120,
+    12.5
+   ],
+   "reb": [
+    4.5,
+    -155,
+    -125,
+    5.5
+   ],
+   "fg3m": [
+    1.5,
+    168,
+    -190
+   ]
+  },
+  "Marcus Smart": {
+   "pts": [
+    5.5,
+    -118,
+    -108
+   ],
+   "ast": [
+    2.5,
+    145,
+    -185
+   ]
+  },
+  "Moussa Diabaté": {
+   "reb": [
+    10.5,
+    -125,
+    -115,
+    11.5
+   ]
+  },
+  "Day'Ron Sharpe": {
+   "reb": [
+    8.5,
+    105,
+    -125
+   ],
+   "ast": [
+    3.5,
+    -145,
+    -174,
+    4.5
+   ]
+  },
+  "Isaiah Hartenstein": {
+   "reb": [
+    11.5,
+    102,
+    100
+   ],
+   "ast": [
+    3.5,
+    -161,
+    -140,
+    4.5
+   ]
+  },
+  "Neemias Queta": {
+   "reb": [
+    8.5,
+    -110,
+    -102
+   ]
+  },
+  "Yves Missi": {
+   "reb": [
+    6.5,
+    -140,
+    -112,
+    7.5
+   ]
+  },
+  "Daniel Gafford": {
+   "reb": [
+    5.5,
+    -140,
+    -112,
+    6.5
+   ]
+  },
+  "Alex Sarr": {
+   "reb": [
+    5.5,
+    -132,
+    -145,
+    6.5
+   ]
+  },
+  "Tari Eason": {
+   "reb": [
+    4.5,
+    -140,
+    -145,
+    5.5
+   ]
+  },
+  "Kenrich Williams": {
+   "reb": [
+    4.5,
+    -125,
+    115
+   ],
+   "fg3m": [
+    1.5,
+    135,
+    -150
+   ]
+  },
+  "Danny Wolf": {
+   "reb": [
+    4.5,
+    -112,
+    107
+   ],
+   "fg3m": [
+    1.5,
+    100,
+    -120
+   ]
+  },
+  "Christian Braun": {
+   "reb": [
+    4.5,
+    -105,
+    -111
+   ],
+   "fg3m": [
+    1.5,
+    140,
+    -150
+   ]
+  },
+  "Zaccharie Risacher": {
+   "reb": [
+    4.5,
+    105,
+    105
+   ]
+  },
+  "Morez Johnson Jr.": {
+   "reb": [
+    4.5,
+    125,
+    -132
+   ]
+  },
+  "Noah Clowney": {
+   "reb": [
+    3.5,
+    -150,
+    120
+   ],
+   "fg3m": [
+    1.5,
+    115,
+    -130
+   ]
+  },
+  "Ryan Rollins": {
+   "reb": [
+    3.5,
+    -135,
+    122
+   ],
+   "ast": [
+    3.5,
+    -154,
+    -135,
+    4.5
+   ],
+   "fg3m": [
+    1.5,
+    -105,
+    100
+   ]
+  },
+  "Grayson Allen": {
+   "ast": [
+    3.5,
+    135,
+    -170
+   ],
+   "fg3m": [
+    2.5,
+    130,
+    -157
+   ]
+  },
+  "Herbert Jones": {
+   "ast": [
+    2.5,
+    130,
+    -165
+   ],
+   "fg3m": [
+    1.5,
+    135,
+    -140
+   ]
+  },
+  "Egor Dëmin": {
+   "fg3m": [
+    1.5,
+    -182,
+    -160,
+    2.5
+   ]
+  },
+  "Cameron Johnson": {
+   "fg3m": [
+    1.5,
+    -155,
+    135
+   ]
+  },
+  "Reed Sheppard": {
+   "fg3m": [
+    1.5,
+    -135,
+    112
+   ]
+  },
+  "Bennett Stirtz": {
+   "fg3m": [
+    1.5,
+    100,
+    -105
+   ]
+  },
+  "Javonte Green": {
+   "fg3m": [
+    1.5,
+    104,
+    -114
+   ]
+  }
+ }
+}
