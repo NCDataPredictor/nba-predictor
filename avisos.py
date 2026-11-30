@@ -252,10 +252,12 @@ def _post(payload, key):
         return json.loads(r.read().decode() or "{}")
 
 
-# Sitio central (22-nov): un solo OneSignal para NBA y Serie A. Cada suscriptor lleva un tag por liga ("nba",
-# "serie_a"). La NBA manda a quien tiene "nba" y también a quien no tiene "serie_a" (los suscritos de antes, sin tag).
-FILTRO_NBA = [{"field": "tag", "key": "nba", "relation": "=", "value": "1"}, {"operator": "OR"},
-              {"field": "tag", "key": "serie_a", "relation": "not_exists"}]
+# Sitio central: un solo OneSignal para NBA, Serie A, Premier y Champions, y cada liga manda en paralelo.
+# 30-nov: antes la NBA solo llegaba a quien tenía el tag "nba" o no tenía "serie_a"; quien activó los avisos desde una
+# liga de fútbol (tag serie_a/premier) y nunca abrió la campana de la NBA dejó de recibirla. Ahora va a todos los
+# suscritos salvo quien desactivó la NBA (tag nba = "0"); las ligas de fútbol usan la misma regla con su tag.
+FILTRO_NBA = [{"field": "tag", "key": "nba", "relation": "not_exists"}, {"operator": "OR"},
+              {"field": "tag", "key": "nba", "relation": "=", "value": "1"}]
 
 
 def push(title, body, url, ident):
@@ -277,8 +279,27 @@ def push(title, body, url, ident):
         detail = e.read().decode(errors="replace")[:300] if hasattr(e, "read") else ""
         print(f"No se pudo enviar «{title}»: {e} {detail}")
         return False
+    if not r.get("id") or r.get("errors"):
+        print(f"OneSignal no lo mandó a nadie: {title} → {r}")
+        return False
     print(f"Enviado: {title} → {r}")
+    entrega(app, key, r["id"])
     return True
+
+
+def entrega(app, key, nid, espera=15):
+    """Cuántos dispositivos lo recibieron (OneSignal tarda unos segundos en contarlo). Solo informa."""
+    import time
+    time.sleep(espera)
+    req = urllib.request.Request(f"https://api.onesignal.com/notifications/{nid}?app_id={app}",
+                                 headers={"Authorization": f"Key {key}"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read().decode())
+        print(f"  Entrega: {d.get('successful')} recibidos, {d.get('failed')} fallidos, {d.get('errored')} con error, "
+              f"{d.get('remaining')} pendientes")
+    except Exception as e:
+        print(f"  No se pudo leer la entrega: {e}")
 
 
 def send(before):
