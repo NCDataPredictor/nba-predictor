@@ -2443,7 +2443,7 @@ const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2 };
 function ceilWhy(c, k, g, note) {
   const st = c.stat, lbl = (STAT_LABEL[st] || st).toLowerCase(), out = [];
   const rival = c.team === g.home ? g.away : g.home;
-  out.push(`Proyección del modelo <b>${c.mean.toFixed(1)}</b> ${lbl}, con la línea de la casa en ${c.main ?? c.line}`);
+  out.push(c.noline ? `Proyección del modelo <b>${c.mean.toFixed(1)}</b> ${lbl}. Nuestras fuentes no traen línea de la casa para él: revisa la de tu casa` : `Proyección del modelo <b>${c.mean.toFixed(1)}</b> ${lbl}, con la línea de la casa en ${c.main ?? c.line}`);
   const L = c.l10 || [];
   if (L.length) { const n = L.filter(v => v >= k).length; out.push(`Últ.${L.length}: llegó a ${k}+ <b>${n} ${n === 1 ? "vez" : "veces"}</b> (máx. ${Math.max(...L)}) · ${L.join(" · ")}`); }
   const H = c.h2h || [];
@@ -2460,7 +2460,7 @@ function ceilItem(l, c, g, note, i) {
   const k = Math.round(l.line + 0.5), key = regLeg(l, l.gid, l.game), done = l.result || c.actual !== undefined;
   const act = c.actual ?? l.actual, res = l.result || (act == null ? null : act >= k ? "won" : "lost");
   return `<li class="aa-item ceil-item">
-    <div class="aa-h">${i != null ? `<span class="aa-n">${i + 1}</span>` : `<span></span>`}<div class="aa-t">${face(l.player, false, l.team)}<div><b class="ceil-lb">${pn(l.player, l.gid, l.stat, true, l.team)} ${sti(l.stat)}${k}+ ${esc(STAT_LABEL[l.stat] || l.stat)}</b><div class="kind">${esc(l.team)} · ${i != null ? `<a href="#${l.gid}">${esc(l.game)}</a> · ` : ""}línea de la casa ${c.main ?? c.line}</div></div></div>
+    <div class="aa-h">${i != null ? `<span class="aa-n">${i + 1}</span>` : `<span></span>`}<div class="aa-t">${face(l.player, false, l.team)}<div><b class="ceil-lb">${pn(l.player, l.gid, l.stat, true, l.team)} ${sti(l.stat)}${k}+ ${esc(STAT_LABEL[l.stat] || l.stat)}</b><div class="kind">${esc(l.team)} · ${i != null ? `<a href="#${l.gid}">${esc(l.game)}</a> · ` : ""}${c.noline ? "sin línea de la casa" : `línea de la casa ${c.main ?? c.line}`}</div></div></div>
       <div class="aa-qs"><div class="aa-q"><span class="num"><b>${pct(l.p, 0)}</b></span><span class="kind">prob.</span></div>
         <div class="aa-q"><span class="num"><b>${(c.dec_min ?? l.dec_min).toFixed(2)}</b></span><span class="kind">cuota mínima</span></div>
         <div class="aa-q"><span class="num">≈ ${l.dec.toFixed(2)}</span><span class="kind">casa (estimada)</span></div></div>${done ? "" : addBtn(key)}</div>
