@@ -21,6 +21,12 @@ Cada jornada se publica tres veces (tareas programadas en la nube, hora de Colom
 | `pregame` | 30-60 min antes del primer partido | bajas de última hora (ESPN injuries); re-simula solo si algo cambió | `python build_site.py HOY --sims 40000 --stage pregame --for HOY` |
 | `pregame` (horaria) | cada hora después, mientras queden partidos por empezar | bajas y cuotas de los partidos aún sin empezar; re-simula y publica solo si algo cambió; se detiene sola | `python build_site.py HOY_<AWAY>@<HOME> ... --sims 40000 --stage pregame --for HOY` |
 
+**Mañana: segunda fuente de props (obligatorio desde el 2-dic).** Además de las props del slate, la tarea de la
+mañana guarda SIEMPRE las de la otra fuente en `odds/props/HOY_CO.json` (Betano, leído desde el Chrome del PC: memoria
+nba-betano-chrome; todos los O/U, también robos, tapones y robos+tapones) o `odds/props/HOY_US.json` (scoresandodds,
+si el slate es de Betano), ANTES de `build_site.py`. Sin ese archivo la regla P de errores de cuota (error de precio)
+no puede salir. En las combinadas de scoresandodds pedir también `stl`, `blk` y `stocks` (los usa la regla R).
+
 **Revisiones horarias (10-nov):** la tarea de la mañana programa la primera revisión 45 min antes del primer partido con el prompt de `tareas/revision_bajas_cuotas.txt` (cambia FECHA y DETALLE). Cada revisión mira bajas y cuotas solo de los partidos que aún no empiezan y, al terminar, se reprograma una vez (dentro de 60 min, o 30 min antes del siguiente partido si es antes) mientras quede algún partido que empiece más de 40 min después; si no queda ninguno, no programa nada y la cadena se acaba. Para cambiar lo que hacen las revisiones basta editar ese archivo.
 
 **Bajas de última hora (11-nov):** `docs/data/bajas.json` es una lista rápida de jugadores confirmados fuera después de
@@ -112,5 +118,7 @@ No cambian los picks: sirven para medir con `python odds/compare_books.py <fecha
 justo (sin margen) del mercado de EE. UU. Si una fuente no tiene props ese día, no pasa nada: se guarda lo que haya.
 
 ### Errores de cuota
-`build_site.odds_errors` marca en cada prop `err` (regla A/B/C, el porqué, probabilidad y EV) y `err_cap` elige
-hasta 10 por jornada (2 por jugador). Van en `err_bets` del índice y la portada los muestra con su récord propio.
+`build_site.odds_errors` marca en cada prop `err` (desde el 2-dic reglas R = Under de robos y S = Under de
+suplentes; A/B/C apagadas; `price_errors` añade P = Betano paga más que lo justo de EE. UU.) y `err_cap` elige
+hasta 10 por jornada (2 por jugador). Aparte, `streak_obs`/`obs_cap` marcan hasta 8 "rachas en observación"
+(`obs_bets`, récord `obs_*`; no son picks). Van en `err_bets` del índice y la portada los muestra con su récord propio.
