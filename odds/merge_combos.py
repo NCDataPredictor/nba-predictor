@@ -12,7 +12,7 @@ Uso: python odds/merge_combos.py <fecha>   -> añade a slates/<fecha>.json las l
 import json, os, re, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STATS = ("pr", "pa", "ra", "pra", "fg3m")
+STATS = ("pr", "pa", "ra", "pra", "fg3m", "stl", "blk", "stocks")  # 1-dic: robos y tapones para la regla R de errores de cuota
 
 
 def norm(x):
