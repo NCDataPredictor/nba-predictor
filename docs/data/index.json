@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:21+00:00",
+ "generated": "2026-12-01T00:03+00:00",
  "value_ev": 0.03,
  "min_p": 0.5,
  "model": "1.7.1",
@@ -73,7 +73,7 @@
   },
   "2026-11-30": {
    "morning": "2026-11-30T16:29+00:00",
-   "pregame": "2026-11-30T23:21+00:00"
+   "pregame": "2026-12-01T00:03+00:00"
   }
  },
  "history": [
@@ -30576,17 +30576,17 @@
     "line": 5.5,
     "stat": "ast",
     "side": "over",
-    "p": 0.235,
-    "dec": 3.67,
+    "p": 0.229,
+    "dec": 3.76,
     "ev": -0.139,
     "alt": true,
     "est": true,
     "ceil": true,
     "main": 3.5,
-    "mean": 4.8,
+    "mean": 4.7,
     "gid": "2026-11-30-LAL-at-HOU",
     "game": "LAL @ HOU",
-    "dec_min": 4.39,
+    "dec_min": 4.49,
     "l10": [
      6,
      1,
@@ -246482,52 +246482,6 @@
    "top_bets": [
     {
      "kind": "prop",
-     "label": "Alperen Sengun Under 9.5 Rebotes",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 9.5,
-     "odds": -152,
-     "dec": 1.658,
-     "odds_assumed": false,
-     "p": 0.733,
-     "implied": 0.603,
-     "fair": -275,
-     "edge": 0.13,
-     "ev": 0.215,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -137,
-     "dec_ref": 1.73,
-     "p_model": 0.733,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 21,
-       "value": 15.1,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 7.4,
-     "open": [
-      9.5,
-      1.658
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Austin Reaves Under 21.5 Puntos",
      "player": "Austin Reaves",
      "team": "LAL",
@@ -246535,17 +246489,17 @@
      "odds": -121,
      "dec": 1.829,
      "odds_assumed": false,
-     "p": 0.637,
+     "p": 0.638,
      "implied": 0.547,
-     "fair": -175,
-     "edge": 0.09,
-     "ev": 0.165,
+     "fair": -176,
+     "edge": 0.091,
+     "ev": 0.167,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.637,
+     "p_model": 0.638,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -246581,17 +246535,17 @@
      "odds": -192,
      "dec": 1.522,
      "odds_assumed": false,
-     "p": 0.755,
+     "p": 0.752,
      "implied": 0.657,
-     "fair": -308,
-     "edge": 0.098,
-     "ev": 0.149,
+     "fair": -303,
+     "edge": 0.095,
+     "ev": 0.145,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -170,
      "dec_ref": 1.588,
-     "p_model": 0.755,
+     "p_model": 0.752,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -246616,6 +246570,52 @@
      "open": [
       3.5,
       1.522
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Alperen Sengun Under 9.5 Rebotes",
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "line": 9.5,
+     "odds": -152,
+     "dec": 1.658,
+     "odds_assumed": false,
+     "p": 0.687,
+     "implied": 0.603,
+     "fair": -219,
+     "edge": 0.084,
+     "ev": 0.139,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -137,
+     "dec_ref": 1.73,
+     "p_model": 0.687,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 21,
+       "value": 15.1,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 7.9,
+     "open": [
+      9.5,
+      1.658
      ]
     }
    ],
@@ -246673,40 +246673,14 @@
      "model_only": true,
      "player": "Amen Thompson",
      "team": "HOU",
-     "stat": "fgm",
-     "side": "over",
-     "line": 5.5,
-     "p": 0.551,
-     "fair": 1.81,
-     "min_dec": 1.87,
-     "ref": 5.8,
-     "p_model": 0.67,
-     "label": "Amen Thompson Over 5.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 7.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Amen Thompson",
-     "team": "HOU",
      "stat": "fg2m",
      "side": "over",
      "line": 5.5,
-     "p": 0.546,
-     "fair": 1.83,
-     "min_dec": 1.89,
-     "ref": 5.5,
-     "p_model": 0.654,
+     "p": 0.552,
+     "fair": 1.81,
+     "min_dec": 1.87,
+     "ref": 5.8,
+     "p_model": 0.673,
      "label": "Amen Thompson Over 5.5 Dobles anotados",
      "hr": {
       "l10": [
@@ -246718,33 +246692,7 @@
        3
       ]
      },
-     "mean": 7.5
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Amen Thompson",
-     "team": "HOU",
-     "stat": "ftm",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.543,
-     "fair": 1.84,
-     "min_dec": 1.9,
-     "ref": 3.0,
-     "p_model": 0.645,
-     "label": "Amen Thompson Over 2.5 Tiros libres anotados",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ]
-     },
-     "mean": 3.8
+     "mean": 7.7
     },
     {
      "kind": "prop",
@@ -246754,11 +246702,11 @@
      "stat": "fg2a",
      "side": "over",
      "line": 9.5,
-     "p": 0.542,
-     "fair": 1.85,
-     "min_dec": 1.9,
-     "ref": 9.4,
-     "p_model": 0.639,
+     "p": 0.552,
+     "fair": 1.81,
+     "min_dec": 1.87,
+     "ref": 9.9,
+     "p_model": 0.672,
      "label": "Amen Thompson Over 9.5 Dobles intentados",
      "hr": {
       "l10": [
@@ -246770,7 +246718,7 @@
        3
       ]
      },
-     "mean": 11.7
+     "mean": 12.1
     },
     {
      "kind": "prop",
@@ -246780,11 +246728,11 @@
      "stat": "fga",
      "side": "over",
      "line": 10.5,
-     "p": 0.537,
-     "fair": 1.86,
-     "min_dec": 1.92,
-     "ref": 10.3,
-     "p_model": 0.623,
+     "p": 0.547,
+     "fair": 1.83,
+     "min_dec": 1.88,
+     "ref": 10.8,
+     "p_model": 0.657,
      "label": "Amen Thompson Over 10.5 Tiros de campo intentados",
      "hr": {
       "l10": [
@@ -246796,33 +246744,33 @@
        3
       ]
      },
-     "mean": 12.5
+     "mean": 13.0
     },
     {
      "kind": "prop",
      "model_only": true,
      "player": "Jabari Smith Jr.",
      "team": "HOU",
-     "stat": "fgm",
+     "stat": "fga",
      "side": "over",
-     "line": 4.5,
-     "p": 0.531,
-     "fair": 1.88,
+     "line": 10.5,
+     "p": 0.53,
+     "fair": 1.89,
      "min_dec": 1.94,
-     "ref": 4.9,
-     "p_model": 0.603,
-     "label": "Jabari Smith Jr. Over 4.5 Tiros de campo anotados",
+     "ref": 10.9,
+     "p_model": 0.601,
+     "label": "Jabari Smith Jr. Over 10.5 Tiros de campo intentados",
      "hr": {
       "l10": [
-       6,
+       5,
        10
       ],
       "h2h": [
-       3,
+       2,
        3
       ]
      },
-     "mean": 5.6
+     "mean": 12.0
     },
     {
      "kind": "prop",
@@ -246853,16 +246801,68 @@
     {
      "kind": "prop",
      "model_only": true,
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "stat": "fgm",
+     "side": "over",
+     "line": 6.5,
+     "p": 0.525,
+     "fair": 1.9,
+     "min_dec": 1.96,
+     "ref": 6.1,
+     "p_model": 0.584,
+     "label": "Amen Thompson Over 6.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 7.8
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "stat": "pf",
+     "side": "over",
+     "line": 1.5,
+     "p": 0.569,
+     "fair": 1.76,
+     "min_dec": 1.81,
+     "ref": 1.8,
+     "p_model": 0.569,
+     "label": "Amen Thompson Over 1.5 Faltas",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 2.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
      "player": "Jabari Smith Jr.",
      "team": "HOU",
      "stat": "fg2m",
      "side": "over",
      "line": 2.5,
-     "p": 0.521,
+     "p": 0.52,
      "fair": 1.92,
      "min_dec": 1.98,
-     "ref": 2.8,
-     "p_model": 0.571,
+     "ref": 2.9,
+     "p_model": 0.567,
      "label": "Jabari Smith Jr. Over 2.5 Dobles anotados",
      "hr": {
       "l10": [
@@ -246879,66 +246879,14 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Kevin Durant",
-     "team": "HOU",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 3.5,
-     "p": 0.519,
-     "fair": 1.93,
-     "min_dec": 1.98,
-     "ref": 3.9,
-     "p_model": 0.564,
-     "label": "Kevin Durant Over 3.5 Triples intentados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ]
-     },
-     "mean": 4.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "stat": "fga",
-     "side": "over",
-     "line": 10.5,
-     "p": 0.519,
-     "fair": 1.93,
-     "min_dec": 1.98,
-     "ref": 10.3,
-     "p_model": 0.564,
-     "label": "Jabari Smith Jr. Over 10.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ]
-     },
-     "mean": 11.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Walker Kessler",
      "team": "LAL",
      "stat": "dd",
      "side": "over",
      "line": 0.5,
      "p": 0.37,
-     "fair": 2.71,
-     "min_dec": 2.79,
+     "fair": 2.7,
+     "min_dec": 2.78,
      "ref": null,
      "p_model": 0.37,
      "label": "Walker Kessler Doble-doble: Sí",
@@ -246950,6 +246898,31 @@
       "h2h": [
        0,
        0
+      ]
+     }
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "stat": "dd",
+     "side": "over",
+     "line": 0.5,
+     "p": 0.369,
+     "fair": 2.71,
+     "min_dec": 2.79,
+     "ref": null,
+     "p_model": 0.369,
+     "label": "Alperen Sengun Doble-doble: Sí",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
       ]
      }
     }
@@ -246967,13 +246940,13 @@
      "p": 0.469,
      "implied": 0.496,
      "edge": -0.027,
-     "ev": -0.054,
+     "ev": -0.055,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 105,
      "dec_ref": 2.05,
-     "p_model": 0.5,
+     "p_model": 0.497,
      "p_mkt": 0.459,
      "cand": false,
      "err": {
@@ -247002,7 +246975,7 @@
        "n": 30
       }
      },
-     "mean": 1.8,
+     "mean": 1.7,
      "open": [
       1.5,
       2.016
@@ -247018,16 +246991,16 @@
      "odds": -143,
      "dec": 1.698,
      "odds_assumed": false,
-     "p": 0.543,
+     "p": 0.549,
      "implied": 0.589,
-     "edge": -0.046,
-     "ev": -0.078,
+     "edge": -0.04,
+     "ev": -0.067,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.535,
+     "p_model": 0.561,
      "p_mkt": 0.545,
      "cand": false,
      "err": {
@@ -247056,7 +247029,7 @@
        "n": 30
       }
      },
-     "mean": 5.1,
+     "mean": 5.3,
      "open": [
       4.5,
       1.698
@@ -247076,16 +247049,16 @@
      "odds": -161,
      "dec": 1.622,
      "odds_assumed": false,
-     "p": 0.552,
+     "p": 0.553,
      "implied": 0.617,
-     "edge": -0.065,
-     "ev": -0.105,
+     "edge": -0.064,
+     "ev": -0.104,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.495,
+     "p_model": 0.498,
      "p_mkt": 0.571,
      "cand": false,
      "err": {
@@ -247125,51 +247098,6 @@
    "all_bets": [
     {
      "kind": "prop",
-     "label": "Alperen Sengun Under 9.5 Rebotes",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 9.5,
-     "odds": -152,
-     "dec": 1.658,
-     "odds_assumed": false,
-     "p": 0.733,
-     "implied": 0.603,
-     "edge": 0.13,
-     "ev": 0.215,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -137,
-     "dec_ref": 1.73,
-     "p_model": 0.733,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 21,
-       "value": 15.1,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 7.4,
-     "open": [
-      9.5,
-      1.658
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Austin Reaves Under 21.5 Puntos",
      "player": "Austin Reaves",
      "team": "LAL",
@@ -247177,16 +247105,16 @@
      "odds": -121,
      "dec": 1.829,
      "odds_assumed": false,
-     "p": 0.637,
+     "p": 0.638,
      "implied": 0.547,
-     "edge": 0.09,
-     "ev": 0.165,
+     "edge": 0.091,
+     "ev": 0.167,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.637,
+     "p_model": 0.638,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -247222,16 +247150,16 @@
      "odds": -192,
      "dec": 1.522,
      "odds_assumed": false,
-     "p": 0.755,
+     "p": 0.752,
      "implied": 0.657,
-     "edge": 0.098,
-     "ev": 0.149,
+     "edge": 0.095,
+     "ev": 0.145,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -170,
      "dec_ref": 1.588,
-     "p_model": 0.755,
+     "p_model": 0.752,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -247260,47 +247188,47 @@
     },
     {
      "kind": "prop",
-     "label": "Tari Eason Under 5.5 Rebotes",
-     "player": "Tari Eason",
+     "label": "Alperen Sengun Under 9.5 Rebotes",
+     "player": "Alperen Sengun",
      "team": "HOU",
-     "line": 5.5,
-     "odds": -161,
-     "dec": 1.62,
+     "line": 9.5,
+     "odds": -152,
+     "dec": 1.658,
      "odds_assumed": false,
-     "p": 0.692,
-     "implied": 0.617,
-     "edge": 0.075,
-     "ev": 0.121,
+     "p": 0.687,
+     "implied": 0.603,
+     "edge": 0.084,
+     "ev": 0.139,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -145,
-     "dec_ref": 1.69,
-     "p_model": 0.692,
+     "odds_ref": -137,
+     "dec_ref": 1.73,
+     "p_model": 0.687,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       6,
+       5,
        10
       ],
       "h2h": [
        1,
-       3
+       2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 8.8,
-       "lg": 10.1,
+       "pos": "C",
+       "rank": 21,
+       "value": 15.1,
+       "lg": 14.7,
        "n": 30
       }
      },
-     "mean": 4.4,
+     "mean": 7.9,
      "open": [
-      5.5,
-      1.62
+      9.5,
+      1.658
      ]
     },
     {
@@ -247312,16 +247240,16 @@
      "odds": -132,
      "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.605,
+     "p": 0.61,
      "implied": 0.569,
-     "edge": 0.036,
-     "ev": 0.063,
+     "edge": 0.041,
+     "ev": 0.072,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.605,
+     "p_model": 0.61,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -247342,10 +247270,55 @@
        "n": 30
       }
      },
-     "mean": 33.4,
+     "mean": 33.3,
      "open": [
       35.5,
       1.757
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Amen Thompson Over 2.5 Asistencias",
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "line": 2.5,
+     "odds": -195,
+     "dec": 1.512,
+     "odds_assumed": false,
+     "p": 0.702,
+     "implied": 0.661,
+     "edge": 0.041,
+     "ev": 0.061,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -173,
+     "dec_ref": 1.578,
+     "p_model": 0.702,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 17,
+       "value": 4.5,
+       "lg": 4.5,
+       "n": 30
+      }
+     },
+     "mean": 4.0,
+     "open": [
+      2.5,
+      1.512
      ]
     },
     {
@@ -247394,29 +247367,29 @@
     },
     {
      "kind": "prop",
-     "label": "Jabari Smith Jr. Under 6.5 Rebotes",
-     "player": "Jabari Smith Jr.",
+     "label": "Tari Eason Under 5.5 Rebotes",
+     "player": "Tari Eason",
      "team": "HOU",
-     "line": 6.5,
-     "odds": -172,
-     "dec": 1.58,
+     "line": 5.5,
+     "odds": -161,
+     "dec": 1.62,
      "odds_assumed": false,
-     "p": 0.661,
-     "implied": 0.633,
+     "p": 0.645,
+     "implied": 0.617,
      "edge": 0.028,
-     "ev": 0.044,
+     "ev": 0.045,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -154,
-     "dec_ref": 1.649,
-     "p_model": 0.661,
+     "odds_ref": -145,
+     "dec_ref": 1.69,
+     "p_model": 0.645,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       7,
+       6,
        10
       ],
       "h2h": [
@@ -247431,10 +247404,10 @@
        "n": 30
       }
      },
-     "mean": 5.6,
+     "mean": 4.8,
      "open": [
-      6.5,
-      1.58
+      5.5,
+      1.62
      ]
     },
     {
@@ -247471,50 +247444,6 @@
     },
     {
      "kind": "prop",
-     "label": "Amen Thompson Over 2.5 Asistencias",
-     "player": "Amen Thompson",
-     "team": "HOU",
-     "line": 2.5,
-     "odds": -195,
-     "dec": 1.512,
-     "odds_assumed": false,
-     "p": 0.673,
-     "implied": 0.661,
-     "edge": 0.012,
-     "ev": 0.018,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -173,
-     "dec_ref": 1.578,
-     "p_model": 0.673,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 17,
-       "value": 4.5,
-       "lg": 4.5,
-       "n": 30
-      }
-     },
-     "mean": 3.8,
-     "open": [
-      2.5,
-      1.512
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Quentin Grimes Under 1.5 Triples",
      "player": "Quentin Grimes",
      "team": "LAL",
@@ -247524,14 +247453,14 @@
      "odds_assumed": false,
      "p": 0.491,
      "implied": 0.488,
-     "edge": 0.004,
+     "edge": 0.003,
      "ev": 0.007,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.61,
+     "p_model": 0.609,
      "p_mkt": 0.451,
      "cand": false,
      "hr": {
@@ -247559,54 +247488,6 @@
     },
     {
      "kind": "prop",
-     "label": "Fred VanVleet Under 13.5 Puntos",
-     "player": "Fred VanVleet",
-     "team": "HOU",
-     "line": 13.5,
-     "odds": -134,
-     "dec": 1.744,
-     "odds_assumed": false,
-     "p": 0.574,
-     "implied": 0.573,
-     "edge": 0.001,
-     "ev": 0.001,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -122,
-     "dec_ref": 1.82,
-     "p_model": 0.574,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 25,
-       "value": 29.5,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 13.3,
-     "open": [
-      13.5,
-      1.744
-     ],
-     "flag": {
-      "t": "lesion",
-      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
      "label": "Austin Reaves Over 3.5 Asistencias",
      "player": "Austin Reaves",
      "team": "LAL",
@@ -247614,16 +247495,16 @@
      "odds": -177,
      "dec": 1.565,
      "odds_assumed": false,
-     "p": 0.636,
+     "p": 0.637,
      "implied": 0.639,
-     "edge": -0.003,
-     "ev": -0.005,
+     "edge": -0.002,
+     "ev": -0.003,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -158,
      "dec_ref": 1.633,
-     "p_model": 0.636,
+     "p_model": 0.637,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -247643,7 +247524,7 @@
        "n": 30
       }
      },
-     "mean": 4.7,
+     "mean": 4.8,
      "open": [
       3.5,
       1.565
@@ -247651,68 +247532,24 @@
     },
     {
      "kind": "prop",
-     "label": "Alperen Sengun Under 6.5 Asistencias",
-     "player": "Alperen Sengun",
+     "label": "Fred VanVleet Under 13.5 Puntos",
+     "player": "Fred VanVleet",
      "team": "HOU",
-     "line": 6.5,
-     "odds": -119,
-     "dec": 1.838,
+     "line": 13.5,
+     "odds": -134,
+     "dec": 1.744,
      "odds_assumed": false,
-     "p": 0.539,
-     "implied": 0.544,
+     "p": 0.568,
+     "implied": 0.573,
      "edge": -0.005,
      "ev": -0.009,
      "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.646,
-     "p_mkt": 0.504,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 1,
-       "value": 2.9,
-       "lg": 4.3,
-       "n": 30
-      }
-     },
-     "mean": 5.7,
-     "open": [
-      6.5,
-      1.838
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Alperen Sengun Under 20.5 Puntos",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 20.5,
-     "odds": -118,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.532,
-     "implied": 0.542,
-     "edge": -0.01,
-     "ev": -0.018,
-     "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.623,
-     "p_mkt": 0.502,
+     "odds_ref": -122,
+     "dec_ref": 1.82,
+     "p_model": 0.568,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
@@ -247720,65 +247557,113 @@
        10
       ],
       "h2h": [
-       1,
-       2
+       0,
+       0
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.5,
-       "lg": 21.9,
+       "pos": "PG",
+       "rank": 25,
+       "value": 29.5,
+       "lg": 26.7,
        "n": 30
       }
      },
-     "mean": 18.9,
+     "mean": 13.4,
      "open": [
-      20.5,
-      1.844
-     ]
+      13.5,
+      1.744
+     ],
+     "flag": {
+      "t": "lesion",
+      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
-     "label": "Matisse Thybulle Under 5.5 Puntos",
-     "player": "Matisse Thybulle",
-     "team": "LAL",
-     "line": 5.5,
-     "odds": -102,
-     "dec": 1.979,
+     "label": "Jabari Smith Jr. Under 6.5 Rebotes",
+     "player": "Jabari Smith Jr.",
+     "team": "HOU",
+     "line": 6.5,
+     "odds": -172,
+     "dec": 1.58,
      "odds_assumed": false,
-     "p": 0.494,
-     "implied": 0.505,
-     "edge": -0.012,
-     "ev": -0.023,
+     "p": 0.626,
+     "implied": 0.633,
+     "edge": -0.007,
+     "ev": -0.011,
      "value": false,
-     "stat": "pts",
+     "stat": "reb",
      "side": "under",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.571,
-     "p_mkt": 0.468,
+     "odds_ref": -154,
+     "dec_ref": 1.649,
+     "p_model": 0.626,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       7,
        10
       ],
       "h2h": [
        1,
-       1
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 3,
+       "value": 8.8,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.8,
+     "open": [
+      6.5,
+      1.58
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Amen Thompson Over 15.5 Puntos",
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "line": 15.5,
+     "odds": -121,
+     "dec": 1.828,
+     "odds_assumed": false,
+     "p": 0.536,
+     "implied": 0.547,
+     "edge": -0.011,
+     "ev": -0.02,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -111,
+     "dec_ref": 1.901,
+     "p_model": 0.625,
+     "p_mkt": 0.507,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       3
       ],
       "dvp": {
        "pos": "SF",
-       "rank": 13,
-       "value": 19.9,
+       "rank": 26,
+       "value": 22.6,
        "lg": 20.4,
        "n": 30
       }
      },
-     "mean": 5.5,
+     "mean": 19.7,
      "open": [
-      5.5,
-      1.979
+      15.5,
+      1.828
      ]
     },
     {
@@ -247790,16 +247675,16 @@
      "odds": -221,
      "dec": 1.452,
      "odds_assumed": false,
-     "p": 0.671,
+     "p": 0.672,
      "implied": 0.689,
      "edge": -0.017,
-     "ev": -0.025,
+     "ev": -0.024,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -210,
      "dec_ref": 1.476,
-     "p_model": 0.772,
+     "p_model": 0.775,
      "p_mkt": 0.638,
      "cand": false,
      "hr": {
@@ -247827,24 +247712,68 @@
     },
     {
      "kind": "prop",
-     "label": "Amen Thompson Over 15.5 Puntos",
-     "player": "Amen Thompson",
-     "team": "HOU",
-     "line": 15.5,
-     "odds": -121,
-     "dec": 1.828,
+     "label": "Matisse Thybulle Under 5.5 Puntos",
+     "player": "Matisse Thybulle",
+     "team": "LAL",
+     "line": 5.5,
+     "odds": -102,
+     "dec": 1.979,
      "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.547,
-     "edge": -0.016,
-     "ev": -0.028,
+     "p": 0.492,
+     "implied": 0.505,
+     "edge": -0.014,
+     "ev": -0.027,
      "value": false,
      "stat": "pts",
+     "side": "under",
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.563,
+     "p_mkt": 0.468,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 13,
+       "value": 19.9,
+       "lg": 20.4,
+       "n": 30
+      }
+     },
+     "mean": 5.6,
+     "open": [
+      5.5,
+      1.979
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Amen Thompson Over 6.5 Rebotes",
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "line": 6.5,
+     "odds": -116,
+     "dec": 1.864,
+     "odds_assumed": false,
+     "p": 0.521,
+     "implied": 0.536,
+     "edge": -0.016,
+     "ev": -0.029,
+     "value": false,
+     "stat": "reb",
      "side": "over",
-     "odds_ref": -111,
-     "dec_ref": 1.901,
-     "p_model": 0.606,
-     "p_mkt": 0.507,
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.593,
+     "p_mkt": 0.497,
      "cand": false,
      "hr": {
       "l10": [
@@ -247857,16 +247786,104 @@
       ],
       "dvp": {
        "pos": "SF",
-       "rank": 26,
-       "value": 22.6,
-       "lg": 20.4,
+       "rank": 22,
+       "value": 8.5,
+       "lg": 8.1,
        "n": 30
       }
      },
-     "mean": 19.3,
+     "mean": 7.8,
      "open": [
-      15.5,
-      1.828
+      6.5,
+      1.864
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Alperen Sengun Under 6.5 Asistencias",
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "line": 6.5,
+     "odds": -119,
+     "dec": 1.838,
+     "odds_assumed": false,
+     "p": 0.528,
+     "implied": 0.544,
+     "edge": -0.016,
+     "ev": -0.03,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 105,
+     "dec_ref": 2.05,
+     "p_model": 0.6,
+     "p_mkt": 0.504,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 1,
+       "value": 2.9,
+       "lg": 4.3,
+       "n": 30
+      }
+     },
+     "mean": 6.1,
+     "open": [
+      6.5,
+      1.838
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Alperen Sengun Under 20.5 Puntos",
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "line": 20.5,
+     "odds": -118,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.525,
+     "implied": 0.542,
+     "edge": -0.017,
+     "ev": -0.032,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.594,
+     "p_mkt": 0.502,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.5,
+       "lg": 21.9,
+       "n": 30
+      }
+     },
+     "mean": 19.6,
+     "open": [
+      20.5,
+      1.844
      ]
     },
     {
@@ -247878,16 +247895,16 @@
      "odds": -126,
      "dec": 1.795,
      "odds_assumed": false,
-     "p": 0.54,
+     "p": 0.539,
      "implied": 0.557,
      "edge": -0.018,
-     "ev": -0.031,
+     "ev": -0.033,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.611,
+     "p_model": 0.608,
      "p_mkt": 0.516,
      "cand": false,
      "hr": {
@@ -247922,16 +247939,16 @@
      "odds": 116,
      "dec": 2.158,
      "odds_assumed": false,
-     "p": 0.448,
+     "p": 0.447,
      "implied": 0.463,
-     "edge": -0.015,
-     "ev": -0.033,
+     "edge": -0.016,
+     "ev": -0.035,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 128,
      "dec_ref": 2.28,
-     "p_model": 0.505,
+     "p_model": 0.502,
      "p_mkt": 0.429,
      "cand": false,
      "hr": {
@@ -247986,50 +248003,6 @@
      "open": [
       6.5,
       1.966
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Kevin Durant Under 4.5 Rebotes",
-     "player": "Kevin Durant",
-     "team": "HOU",
-     "line": 4.5,
-     "odds": 103,
-     "dec": 2.032,
-     "odds_assumed": false,
-     "p": 0.473,
-     "implied": 0.492,
-     "edge": -0.019,
-     "ev": -0.038,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 115,
-     "dec_ref": 2.15,
-     "p_model": 0.527,
-     "p_mkt": 0.456,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 7.0,
-       "lg": 6.8,
-       "n": 30
-      }
-     },
-     "mean": 4.7,
-     "open": [
-      4.5,
-      2.032
      ]
     },
     {
@@ -248096,68 +248069,24 @@
     },
     {
      "kind": "prop",
-     "label": "Reed Sheppard Under 1.5 Triples",
-     "player": "Reed Sheppard",
+     "label": "Kevin Durant Over 3.5 Asistencias",
+     "player": "Kevin Durant",
      "team": "HOU",
-     "line": 1.5,
-     "odds": 105,
-     "dec": 2.053,
+     "line": 3.5,
+     "odds": -109,
+     "dec": 1.914,
      "odds_assumed": false,
-     "p": 0.468,
-     "implied": 0.487,
-     "edge": -0.019,
-     "ev": -0.04,
+     "p": 0.499,
+     "implied": 0.522,
+     "edge": -0.023,
+     "ev": -0.044,
      "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 112,
-     "dec_ref": 2.12,
-     "p_model": 0.518,
-     "p_mkt": 0.451,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 27,
-       "value": 4.2,
-       "lg": 3.7,
-       "n": 30
-      }
-     },
-     "mean": 1.8,
-     "open": [
-      1.5,
-      2.053
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Marcus Smart Under 5.5 Puntos",
-     "player": "Marcus Smart",
-     "team": "HOU",
-     "line": 5.5,
-     "odds": -112,
-     "dec": 1.891,
-     "odds_assumed": false,
-     "p": 0.507,
-     "implied": 0.529,
-     "edge": -0.022,
-     "ev": -0.041,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.559,
-     "p_mkt": 0.49,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.546,
+     "p_mkt": 0.484,
      "cand": false,
      "hr": {
       "l10": [
@@ -248165,65 +248094,21 @@
        10
       ],
       "h2h": [
-       0,
-       0
+       2,
+       3
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 25,
-       "value": 29.5,
-       "lg": 26.7,
+       "pos": "SG",
+       "rank": 16,
+       "value": 5.9,
+       "lg": 5.8,
        "n": 30
       }
      },
-     "mean": 5.8,
+     "mean": 4.1,
      "open": [
-      5.5,
-      1.891
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matisse Thybulle Under 1.5 Rebotes",
-     "player": "Matisse Thybulle",
-     "team": "LAL",
-     "line": 1.5,
-     "odds": 130,
-     "dec": 2.296,
-     "odds_assumed": false,
-     "p": 0.416,
-     "implied": 0.436,
-     "edge": -0.019,
-     "ev": -0.044,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 135,
-     "dec_ref": 2.35,
-     "p_model": 0.455,
-     "p_mkt": 0.403,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 2,
-       "value": 6.8,
-       "lg": 8.1,
-       "n": 30
-      }
-     },
-     "mean": 2.0,
-     "open": [
-      1.5,
-      2.296
+      3.5,
+      1.914
      ]
     },
     {
@@ -248237,14 +248122,14 @@
      "odds_assumed": false,
      "p": 0.572,
      "implied": 0.6,
-     "edge": -0.028,
-     "ev": -0.046,
+     "edge": -0.027,
+     "ev": -0.045,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -137,
      "dec_ref": 1.73,
-     "p_model": 0.621,
+     "p_model": 0.624,
      "p_mkt": 0.555,
      "cand": false,
      "hr": {
@@ -248272,46 +248157,90 @@
     },
     {
      "kind": "prop",
-     "label": "Kevin Durant Under 20.5 Puntos",
-     "player": "Kevin Durant",
-     "team": "HOU",
-     "line": 20.5,
-     "odds": -116,
-     "dec": 1.86,
+     "label": "Matisse Thybulle Under 1.5 Rebotes",
+     "player": "Matisse Thybulle",
+     "team": "LAL",
+     "line": 1.5,
+     "odds": 130,
+     "dec": 2.296,
      "odds_assumed": false,
-     "p": 0.513,
-     "implied": 0.538,
-     "edge": -0.025,
-     "ev": -0.046,
+     "p": 0.416,
+     "implied": 0.436,
+     "edge": -0.02,
+     "ev": -0.045,
      "value": false,
-     "stat": "pts",
+     "stat": "reb",
      "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.559,
-     "p_mkt": 0.498,
+     "odds_ref": 135,
+     "dec_ref": 2.35,
+     "p_model": 0.454,
+     "p_mkt": 0.403,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       3,
        10
       ],
       "h2h": [
-       2,
-       3
+       1,
+       1
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 5,
-       "value": 22.1,
-       "lg": 23.9,
+       "pos": "SF",
+       "rank": 2,
+       "value": 6.8,
+       "lg": 8.1,
        "n": 30
       }
      },
-     "mean": 20.5,
+     "mean": 2.0,
      "open": [
-      20.5,
-      1.86
+      1.5,
+      2.296
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Walker Kessler Over 9.5 Rebotes",
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "line": 9.5,
+     "odds": -130,
+     "dec": 1.77,
+     "odds_assumed": false,
+     "p": 0.539,
+     "implied": 0.565,
+     "edge": -0.026,
+     "ev": -0.046,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -118,
+     "dec_ref": 1.847,
+     "p_model": 0.539,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 9,
+       "value": 14.1,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 10.5,
+     "open": [
+      9.5,
+      1.77
      ]
     },
     {
@@ -248360,24 +248289,24 @@
     },
     {
      "kind": "prop",
-     "label": "Amen Thompson Over 6.5 Rebotes",
-     "player": "Amen Thompson",
+     "label": "Marcus Smart Under 5.5 Puntos",
+     "player": "Marcus Smart",
      "team": "HOU",
-     "line": 6.5,
-     "odds": -116,
-     "dec": 1.864,
+     "line": 5.5,
+     "odds": -112,
+     "dec": 1.891,
      "odds_assumed": false,
-     "p": 0.511,
-     "implied": 0.536,
+     "p": 0.504,
+     "implied": 0.529,
      "edge": -0.025,
      "ev": -0.047,
      "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.555,
-     "p_mkt": 0.497,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.547,
+     "p_mkt": 0.49,
      "cand": false,
      "hr": {
       "l10": [
@@ -248385,87 +248314,87 @@
        10
       ],
       "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 22,
-       "value": 8.5,
-       "lg": 8.1,
-       "n": 30
-      }
-     },
-     "mean": 7.5,
-     "open": [
-      6.5,
-      1.864
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Walker Kessler Over 9.5 Rebotes",
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "line": 9.5,
-     "odds": -130,
-     "dec": 1.77,
-     "odds_assumed": false,
-     "p": 0.535,
-     "implied": 0.565,
-     "edge": -0.03,
-     "ev": -0.053,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -118,
-     "dec_ref": 1.847,
-     "p_model": 0.535,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
        0,
        0
       ],
       "dvp": {
-       "pos": "C",
-       "rank": 9,
-       "value": 14.1,
-       "lg": 14.7,
+       "pos": "PG",
+       "rank": 25,
+       "value": 29.5,
+       "lg": 26.7,
        "n": 30
       }
      },
-     "mean": 10.5,
+     "mean": 5.8,
      "open": [
-      9.5,
-      1.77
+      5.5,
+      1.891
      ]
     },
     {
      "kind": "prop",
-     "label": "Luka Dončić Under 4.5 Triples",
-     "player": "Luka Dončić",
-     "team": "LAL",
-     "line": 4.5,
-     "odds": -173,
-     "dec": 1.576,
+     "label": "Jabari Smith Jr. Over 13.5 Puntos",
+     "player": "Jabari Smith Jr.",
+     "team": "HOU",
+     "line": 13.5,
+     "odds": -128,
+     "dec": 1.783,
      "odds_assumed": false,
-     "p": 0.6,
-     "implied": 0.634,
-     "edge": -0.035,
-     "ev": -0.054,
+     "p": 0.531,
+     "implied": 0.561,
+     "edge": -0.029,
+     "ev": -0.052,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.568,
+     "p_mkt": 0.519,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 8,
+       "value": 21.3,
+       "lg": 23.2,
+       "n": 30
+      }
+     },
+     "mean": 16.0,
+     "open": [
+      13.5,
+      1.783
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Reed Sheppard Under 1.5 Triples",
+     "player": "Reed Sheppard",
+     "team": "HOU",
+     "line": 1.5,
+     "odds": 105,
+     "dec": 2.053,
+     "odds_assumed": false,
+     "p": 0.462,
+     "implied": 0.487,
+     "edge": -0.025,
+     "ev": -0.052,
      "value": false,
      "stat": "fg3m",
      "side": "under",
-     "odds_ref": -155,
-     "dec_ref": 1.645,
-     "p_model": 0.6,
-     "p_mkt": null,
+     "odds_ref": 112,
+     "dec_ref": 2.12,
+     "p_model": 0.494,
+     "p_mkt": 0.451,
      "cand": false,
      "hr": {
       "l10": [
@@ -248478,42 +248407,86 @@
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 16,
-       "value": 3.6,
+       "rank": 27,
+       "value": 4.2,
        "lg": 3.7,
        "n": 30
       }
      },
-     "mean": 4.2,
+     "mean": 1.9,
      "open": [
-      4.5,
-      1.576
+      1.5,
+      2.053
      ]
     },
     {
      "kind": "prop",
-     "label": "Kevin Durant Under 1.5 Triples",
+     "label": "Kevin Durant Under 20.5 Puntos",
      "player": "Kevin Durant",
      "team": "HOU",
-     "line": 1.5,
-     "odds": -104,
-     "dec": 1.961,
+     "line": 20.5,
+     "odds": -116,
+     "dec": 1.86,
      "odds_assumed": false,
-     "p": 0.482,
-     "implied": 0.51,
-     "edge": -0.028,
+     "p": 0.508,
+     "implied": 0.538,
+     "edge": -0.029,
      "ev": -0.054,
      "value": false,
-     "stat": "fg3m",
+     "stat": "pts",
      "side": "under",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.513,
-     "p_mkt": 0.472,
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.54,
+     "p_mkt": 0.498,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 5,
+       "value": 22.1,
+       "lg": 23.9,
+       "n": 30
+      }
+     },
+     "mean": 21.0,
+     "open": [
+      20.5,
+      1.86
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kevin Durant Under 4.5 Rebotes",
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "line": 4.5,
+     "odds": 103,
+     "dec": 2.032,
+     "odds_assumed": false,
+     "p": 0.465,
+     "implied": 0.492,
+     "edge": -0.027,
+     "ev": -0.055,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 115,
+     "dec_ref": 2.15,
+     "p_model": 0.493,
+     "p_mkt": 0.456,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
        10
       ],
       "h2h": [
@@ -248522,16 +248495,16 @@
       ],
       "dvp": {
        "pos": "SG",
-       "rank": 14,
-       "value": 3.3,
-       "lg": 3.4,
+       "rank": 20,
+       "value": 7.0,
+       "lg": 6.8,
        "n": 30
       }
      },
-     "mean": 1.7,
+     "mean": 4.9,
      "open": [
-      1.5,
-      1.961
+      4.5,
+      2.032
      ]
     },
     {
@@ -248546,13 +248519,13 @@
      "p": 0.469,
      "implied": 0.496,
      "edge": -0.027,
-     "ev": -0.054,
+     "ev": -0.055,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 105,
      "dec_ref": 2.05,
-     "p_model": 0.5,
+     "p_model": 0.497,
      "p_mkt": 0.459,
      "cand": false,
      "err": {
@@ -248581,7 +248554,7 @@
        "n": 30
       }
      },
-     "mean": 1.8,
+     "mean": 1.7,
      "open": [
       1.5,
       2.016
@@ -248621,24 +248594,24 @@
     },
     {
      "kind": "prop",
-     "label": "Jabari Smith Jr. Over 13.5 Puntos",
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "line": 13.5,
-     "odds": -128,
-     "dec": 1.783,
+     "label": "Luka Dončić Under 4.5 Triples",
+     "player": "Luka Dončić",
+     "team": "LAL",
+     "line": 4.5,
+     "odds": -173,
+     "dec": 1.576,
      "odds_assumed": false,
-     "p": 0.528,
-     "implied": 0.561,
-     "edge": -0.033,
-     "ev": -0.059,
+     "p": 0.598,
+     "implied": 0.634,
+     "edge": -0.037,
+     "ev": -0.058,
      "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.554,
-     "p_mkt": 0.519,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -155,
+     "dec_ref": 1.645,
+     "p_model": 0.598,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
@@ -248646,109 +248619,21 @@
        10
       ],
       "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 8,
-       "value": 21.3,
-       "lg": 23.2,
-       "n": 30
-      }
-     },
-     "mean": 15.7,
-     "open": [
-      13.5,
-      1.783
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Kevin Durant Over 3.5 Asistencias",
-     "player": "Kevin Durant",
-     "team": "HOU",
-     "line": 3.5,
-     "odds": -109,
-     "dec": 1.914,
-     "odds_assumed": false,
-     "p": 0.491,
-     "implied": 0.522,
-     "edge": -0.032,
-     "ev": -0.061,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.511,
-     "p_mkt": 0.484,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
        2,
        3
       ],
       "dvp": {
-       "pos": "SG",
+       "pos": "PG",
        "rank": 16,
-       "value": 5.9,
-       "lg": 5.8,
+       "value": 3.6,
+       "lg": 3.7,
        "n": 30
       }
      },
-     "mean": 3.9,
+     "mean": 4.2,
      "open": [
-      3.5,
-      1.914
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jabari Smith Jr. Under 1.5 Triples",
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "line": 1.5,
-     "odds": 128,
-     "dec": 2.277,
-     "odds_assumed": false,
-     "p": 0.412,
-     "implied": 0.439,
-     "edge": -0.027,
-     "ev": -0.061,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 140,
-     "dec_ref": 2.4,
-     "p_model": 0.429,
-     "p_mkt": 0.407,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 7,
-       "value": 2.1,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 2.1,
-     "open": [
-      1.5,
-      2.277
+      4.5,
+      1.576
      ]
     },
     {
@@ -248760,16 +248645,16 @@
      "odds": -167,
      "dec": 1.6,
      "odds_assumed": false,
-     "p": 0.587,
+     "p": 0.586,
      "implied": 0.625,
-     "edge": -0.038,
-     "ev": -0.062,
+     "edge": -0.039,
+     "ev": -0.063,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -155,
      "dec_ref": 1.645,
-     "p_model": 0.61,
+     "p_model": 0.607,
      "p_mkt": 0.579,
      "cand": false,
      "hr": {
@@ -248797,24 +248682,24 @@
     },
     {
      "kind": "prop",
-     "label": "Marcus Smart Under 2.5 Asistencias",
-     "player": "Marcus Smart",
+     "label": "Kevin Durant Under 1.5 Triples",
+     "player": "Kevin Durant",
      "team": "HOU",
-     "line": 2.5,
-     "odds": -197,
-     "dec": 1.508,
+     "line": 1.5,
+     "odds": -104,
+     "dec": 1.961,
      "odds_assumed": false,
-     "p": 0.621,
-     "implied": 0.663,
-     "edge": -0.042,
-     "ev": -0.063,
+     "p": 0.477,
+     "implied": 0.51,
+     "edge": -0.033,
+     "ev": -0.065,
      "value": false,
-     "stat": "ast",
+     "stat": "fg3m",
      "side": "under",
-     "odds_ref": -185,
-     "dec_ref": 1.541,
-     "p_model": 0.643,
-     "p_mkt": 0.614,
+     "odds_ref": 105,
+     "dec_ref": 2.05,
+     "p_model": 0.49,
+     "p_mkt": 0.472,
      "cand": false,
      "hr": {
       "l10": [
@@ -248822,21 +248707,21 @@
        10
       ],
       "h2h": [
-       0,
-       0
+       1,
+       3
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 8.3,
-       "lg": 7.9,
+       "pos": "SG",
+       "rank": 14,
+       "value": 3.3,
+       "lg": 3.4,
        "n": 30
       }
      },
-     "mean": 2.2,
+     "mean": 1.8,
      "open": [
-      2.5,
-      1.508
+      1.5,
+      1.961
      ]
     },
     {
@@ -248850,14 +248735,14 @@
      "odds_assumed": false,
      "p": 0.526,
      "implied": 0.562,
-     "edge": -0.037,
+     "edge": -0.036,
      "ev": -0.065,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -124,
      "dec_ref": 1.806,
-     "p_model": 0.541,
+     "p_model": 0.542,
      "p_mkt": 0.521,
      "cand": false,
      "hr": {
@@ -248885,190 +248770,6 @@
     },
     {
      "kind": "prop",
-     "label": "Fred VanVleet Under 2.5 Triples",
-     "player": "Fred VanVleet",
-     "team": "HOU",
-     "line": 2.5,
-     "odds": -120,
-     "dec": 1.831,
-     "odds_assumed": false,
-     "p": 0.511,
-     "implied": 0.546,
-     "edge": -0.036,
-     "ev": -0.065,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.525,
-     "p_mkt": 0.506,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 27,
-       "value": 4.2,
-       "lg": 3.7,
-       "n": 30
-      }
-     },
-     "mean": 2.7,
-     "open": [
-      2.5,
-      1.831
-     ],
-     "flag": {
-      "t": "lesion",
-      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Fred VanVleet Under 4.5 Asistencias",
-     "player": "Fred VanVleet",
-     "team": "HOU",
-     "line": 4.5,
-     "odds": 104,
-     "dec": 2.037,
-     "odds_assumed": false,
-     "p": 0.457,
-     "implied": 0.491,
-     "edge": -0.034,
-     "ev": -0.069,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 116,
-     "dec_ref": 2.16,
-     "p_model": 0.465,
-     "p_mkt": 0.455,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 8.3,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 5.1,
-     "open": [
-      4.5,
-      2.037
-     ],
-     "flag": {
-      "t": "lesion",
-      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Walker Kessler Over 11.5 Puntos",
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "line": 11.5,
-     "odds": -119,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.503,
-     "implied": 0.542,
-     "edge": -0.039,
-     "ev": -0.072,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.506,
-     "p_mkt": 0.502,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 6,
-       "value": 20.3,
-       "lg": 21.9,
-       "n": 30
-      }
-     },
-     "mean": 12.7,
-     "open": [
-      11.5,
-      1.844
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Walker Kessler Under 11.5 Puntos",
-     "player": "Walker Kessler",
-     "team": "LAL",
-     "line": 11.5,
-     "odds": -116,
-     "dec": 1.86,
-     "odds_assumed": false,
-     "p": 0.497,
-     "implied": 0.538,
-     "edge": -0.041,
-     "ev": -0.076,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.494,
-     "p_mkt": 0.498,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 6,
-       "value": 20.3,
-       "lg": 21.9,
-       "n": 30
-      }
-     },
-     "mean": 12.7,
-     "open": [
-      11.5,
-      1.86
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Fred VanVleet Over 4.5 Asistencias",
      "player": "Fred VanVleet",
      "team": "HOU",
@@ -249076,16 +248777,16 @@
      "odds": -143,
      "dec": 1.698,
      "odds_assumed": false,
-     "p": 0.543,
+     "p": 0.549,
      "implied": 0.589,
-     "edge": -0.046,
-     "ev": -0.078,
+     "edge": -0.04,
+     "ev": -0.067,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.535,
+     "p_model": 0.561,
      "p_mkt": 0.545,
      "cand": false,
      "err": {
@@ -249114,7 +248815,7 @@
        "n": 30
       }
      },
-     "mean": 5.1,
+     "mean": 5.3,
      "open": [
       4.5,
       1.698
@@ -249127,6 +248828,94 @@
     },
     {
      "kind": "prop",
+     "label": "Marcus Smart Under 2.5 Asistencias",
+     "player": "Marcus Smart",
+     "team": "HOU",
+     "line": 2.5,
+     "odds": -197,
+     "dec": 1.508,
+     "odds_assumed": false,
+     "p": 0.617,
+     "implied": 0.663,
+     "edge": -0.046,
+     "ev": -0.069,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -185,
+     "dec_ref": 1.541,
+     "p_model": 0.627,
+     "p_mkt": 0.614,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 20,
+       "value": 8.3,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 2.2,
+     "open": [
+      2.5,
+      1.508
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Walker Kessler Under 11.5 Puntos",
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "line": 11.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.498,
+     "implied": 0.538,
+     "edge": -0.04,
+     "ev": -0.073,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.499,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 6,
+       "value": 20.3,
+       "lg": 21.9,
+       "n": 30
+      }
+     },
+     "mean": 12.6,
+     "open": [
+      11.5,
+      1.86
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jabari Smith Jr. Over 1.5 Triples",
      "player": "Jabari Smith Jr.",
      "team": "HOU",
@@ -249134,16 +248923,16 @@
      "odds": -178,
      "dec": 1.561,
      "odds_assumed": false,
-     "p": 0.588,
+     "p": 0.593,
      "implied": 0.641,
-     "edge": -0.053,
-     "ev": -0.083,
+     "edge": -0.047,
+     "ev": -0.074,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -155,
      "dec_ref": 1.645,
-     "p_model": 0.571,
+     "p_model": 0.594,
      "p_mkt": 0.593,
      "cand": false,
      "err": {
@@ -249172,10 +248961,54 @@
        "n": 30
       }
      },
-     "mean": 2.1,
+     "mean": 2.2,
      "open": [
       1.5,
       1.561
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jabari Smith Jr. Under 1.5 Triples",
+     "player": "Jabari Smith Jr.",
+     "team": "HOU",
+     "line": 1.5,
+     "odds": 128,
+     "dec": 2.277,
+     "odds_assumed": false,
+     "p": 0.407,
+     "implied": 0.439,
+     "edge": -0.033,
+     "ev": -0.074,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 140,
+     "dec_ref": 2.4,
+     "p_model": 0.406,
+     "p_mkt": 0.407,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 7,
+       "value": 2.1,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 2.2,
+     "open": [
+      1.5,
+      2.277
      ]
     },
     {
@@ -249187,16 +249020,16 @@
      "odds": -115,
      "dec": 1.873,
      "odds_assumed": false,
-     "p": 0.489,
+     "p": 0.494,
      "implied": 0.534,
-     "edge": -0.044,
-     "ev": -0.083,
+     "edge": -0.04,
+     "ev": -0.074,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.475,
+     "p_model": 0.494,
      "p_mkt": 0.494,
      "cand": false,
      "hr": {
@@ -249216,7 +249049,7 @@
        "n": 30
       }
      },
-     "mean": 2.7,
+     "mean": 2.8,
      "open": [
       2.5,
       1.873
@@ -249228,156 +249061,72 @@
     },
     {
      "kind": "prop",
-     "label": "Jake LaRavia Over 6.5 Puntos",
-     "player": "Jake LaRavia",
-     "team": "LAL",
-     "line": 6.5,
-     "odds": -107,
-     "dec": 1.932,
-     "odds_assumed": false,
-     "p": 0.474,
-     "implied": 0.518,
-     "edge": -0.043,
-     "ev": -0.084,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.459,
-     "p_mkt": 0.479,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 6,
-       "value": 21.0,
-       "lg": 23.2,
-       "n": 30
-      }
-     },
-     "mean": 6.8,
-     "open": [
-      6.5,
-      1.932
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Kevin Durant Under 3.5 Asistencias",
-     "player": "Kevin Durant",
+     "label": "Fred VanVleet Under 2.5 Triples",
+     "player": "Fred VanVleet",
      "team": "HOU",
-     "line": 3.5,
-     "odds": -126,
-     "dec": 1.794,
+     "line": 2.5,
+     "odds": -120,
+     "dec": 1.831,
      "odds_assumed": false,
-     "p": 0.509,
-     "implied": 0.558,
-     "edge": -0.048,
-     "ev": -0.086,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.489,
-     "p_mkt": 0.516,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 16,
-       "value": 5.9,
-       "lg": 5.8,
-       "n": 30
-      }
-     },
-     "mean": 3.9,
-     "open": [
-      3.5,
-      1.794
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Matisse Thybulle Over 1.5 Triples",
-     "player": "Matisse Thybulle",
-     "team": "LAL",
-     "line": 1.5,
-     "odds": 120,
-     "dec": 2.198,
-     "odds_assumed": false,
-     "p": 0.413,
-     "implied": 0.455,
-     "edge": -0.042,
-     "ev": -0.091,
+     "p": 0.506,
+     "implied": 0.546,
+     "edge": -0.041,
+     "ev": -0.074,
      "value": false,
      "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 126,
-     "dec_ref": 2.26,
-     "p_model": 0.39,
-     "p_mkt": 0.421,
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.505,
+     "p_mkt": 0.506,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       2,
        10
       ],
       "h2h": [
        0,
-       1
+       0
       ],
       "dvp": {
-       "pos": "SF",
-       "rank": 13,
-       "value": 2.6,
-       "lg": 2.7,
+       "pos": "PG",
+       "rank": 27,
+       "value": 4.2,
+       "lg": 3.7,
        "n": 30
       }
      },
-     "mean": 1.4,
+     "mean": 2.8,
      "open": [
-      1.5,
-      2.198
-     ]
+      2.5,
+      1.831
+     ],
+     "flag": {
+      "t": "lesion",
+      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
-     "label": "Jabari Smith Jr. Under 13.5 Puntos",
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "line": 13.5,
-     "odds": -108,
-     "dec": 1.926,
+     "label": "Walker Kessler Over 11.5 Puntos",
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "line": 11.5,
+     "odds": -119,
+     "dec": 1.844,
      "odds_assumed": false,
-     "p": 0.472,
-     "implied": 0.519,
-     "edge": -0.047,
-     "ev": -0.091,
+     "p": 0.502,
+     "implied": 0.542,
+     "edge": -0.04,
+     "ev": -0.075,
      "value": false,
      "stat": "pts",
-     "side": "under",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.446,
-     "p_mkt": 0.481,
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.501,
+     "p_mkt": 0.502,
      "cand": false,
      "hr": {
       "l10": [
@@ -249386,20 +249135,20 @@
       ],
       "h2h": [
        0,
-       3
+       0
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 8,
-       "value": 21.3,
-       "lg": 23.2,
+       "pos": "C",
+       "rank": 6,
+       "value": 20.3,
+       "lg": 21.9,
        "n": 30
       }
      },
-     "mean": 15.7,
+     "mean": 12.6,
      "open": [
-      13.5,
-      1.926
+      11.5,
+      1.844
      ]
     },
     {
@@ -249411,16 +249160,16 @@
      "odds": -133,
      "dec": 1.754,
      "odds_assumed": false,
-     "p": 0.518,
+     "p": 0.523,
      "implied": 0.57,
-     "edge": -0.052,
-     "ev": -0.092,
+     "edge": -0.047,
+     "ev": -0.082,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.487,
+     "p_model": 0.51,
      "p_mkt": 0.528,
      "cand": false,
      "hr": {
@@ -249440,7 +249189,7 @@
        "n": 30
       }
      },
-     "mean": 1.7,
+     "mean": 1.8,
      "open": [
       1.5,
       1.754
@@ -249448,47 +249197,51 @@
     },
     {
      "kind": "prop",
-     "label": "Jake LaRavia Under 1.5 Asistencias",
-     "player": "Jake LaRavia",
-     "team": "LAL",
-     "line": 1.5,
-     "odds": -140,
-     "dec": 1.712,
+     "label": "Fred VanVleet Under 4.5 Asistencias",
+     "player": "Fred VanVleet",
+     "team": "HOU",
+     "line": 4.5,
+     "odds": 104,
+     "dec": 2.037,
      "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.584,
-     "edge": -0.054,
-     "ev": -0.092,
+     "p": 0.451,
+     "implied": 0.491,
+     "edge": -0.04,
+     "ev": -0.082,
      "value": false,
      "stat": "ast",
      "side": "under",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.5,
-     "p_mkt": 0.541,
+     "odds_ref": 116,
+     "dec_ref": 2.16,
+     "p_model": 0.439,
+     "p_mkt": 0.455,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       5,
        10
       ],
       "h2h": [
-       2,
-       3
+       0,
+       0
       ],
       "dvp": {
-       "pos": "PF",
+       "pos": "PG",
        "rank": 20,
-       "value": 4.9,
-       "lg": 4.6,
+       "value": 8.3,
+       "lg": 7.9,
        "n": 30
       }
      },
-     "mean": 1.8,
+     "mean": 5.3,
      "open": [
-      1.5,
-      1.712
-     ]
+      4.5,
+      2.037
+     ],
+     "flag": {
+      "t": "lesion",
+      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -249499,16 +249252,16 @@
      "odds": 140,
      "dec": 2.398,
      "odds_assumed": false,
-     "p": 0.379,
+     "p": 0.383,
      "implied": 0.417,
-     "edge": -0.038,
-     "ev": -0.092,
+     "edge": -0.034,
+     "ev": -0.082,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 145,
      "dec_ref": 2.45,
-     "p_model": 0.357,
+     "p_model": 0.373,
      "p_mkt": 0.386,
      "cand": false,
      "hr": {
@@ -249536,6 +249289,318 @@
     },
     {
      "kind": "prop",
+     "label": "Jake LaRavia Over 6.5 Puntos",
+     "player": "Jake LaRavia",
+     "team": "LAL",
+     "line": 6.5,
+     "odds": -107,
+     "dec": 1.932,
+     "odds_assumed": false,
+     "p": 0.474,
+     "implied": 0.518,
+     "edge": -0.044,
+     "ev": -0.084,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -104,
+     "dec_ref": 1.962,
+     "p_model": 0.458,
+     "p_mkt": 0.479,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 6,
+       "value": 21.0,
+       "lg": 23.2,
+       "n": 30
+      }
+     },
+     "mean": 6.8,
+     "open": [
+      6.5,
+      1.932
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Fred VanVleet Over 12.5 Puntos",
+     "player": "Fred VanVleet",
+     "team": "HOU",
+     "line": 12.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.487,
+     "implied": 0.535,
+     "edge": -0.047,
+     "ev": -0.089,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.487,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 25,
+       "value": 29.5,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 13.4,
+     "open": [
+      12.5,
+      1.871
+     ],
+     "flag": {
+      "t": "lesion",
+      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Kevin Durant Over 4.5 Rebotes",
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "line": 4.5,
+     "odds": -143,
+     "dec": 1.701,
+     "odds_assumed": false,
+     "p": 0.535,
+     "implied": 0.588,
+     "edge": -0.053,
+     "ev": -0.09,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.507,
+     "p_mkt": 0.544,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 20,
+       "value": 7.0,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 4.9,
+     "open": [
+      4.5,
+      1.701
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Matisse Thybulle Over 1.5 Triples",
+     "player": "Matisse Thybulle",
+     "team": "LAL",
+     "line": 1.5,
+     "odds": 120,
+     "dec": 2.198,
+     "odds_assumed": false,
+     "p": 0.414,
+     "implied": 0.455,
+     "edge": -0.041,
+     "ev": -0.09,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 126,
+     "dec_ref": 2.26,
+     "p_model": 0.393,
+     "p_mkt": 0.421,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 13,
+       "value": 2.6,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 1.4,
+     "open": [
+      1.5,
+      2.198
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jake LaRavia Under 1.5 Asistencias",
+     "player": "Jake LaRavia",
+     "team": "LAL",
+     "line": 1.5,
+     "odds": -140,
+     "dec": 1.712,
+     "odds_assumed": false,
+     "p": 0.531,
+     "implied": 0.584,
+     "edge": -0.053,
+     "ev": -0.09,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.503,
+     "p_mkt": 0.541,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 20,
+       "value": 4.9,
+       "lg": 4.6,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "open": [
+      1.5,
+      1.712
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Reed Sheppard Over 1.5 Triples",
+     "player": "Reed Sheppard",
+     "team": "HOU",
+     "line": 1.5,
+     "odds": -146,
+     "dec": 1.686,
+     "odds_assumed": false,
+     "p": 0.538,
+     "implied": 0.593,
+     "edge": -0.055,
+     "ev": -0.092,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.506,
+     "p_mkt": 0.549,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 27,
+       "value": 4.2,
+       "lg": 3.7,
+       "n": 30
+      }
+     },
+     "mean": 1.9,
+     "open": [
+      1.5,
+      1.686
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kevin Durant Over 20.5 Puntos",
+     "player": "Kevin Durant",
+     "team": "HOU",
+     "line": 20.5,
+     "odds": -119,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.492,
+     "implied": 0.542,
+     "edge": -0.051,
+     "ev": -0.093,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.46,
+     "p_mkt": 0.502,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 5,
+       "value": 22.1,
+       "lg": 23.9,
+       "n": 30
+      }
+     },
+     "mean": 21.0,
+     "open": [
+      20.5,
+      1.844
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Matisse Thybulle Over 1.5 Rebotes",
      "player": "Matisse Thybulle",
      "team": "LAL",
@@ -249545,14 +249610,14 @@
      "odds_assumed": false,
      "p": 0.584,
      "implied": 0.644,
-     "edge": -0.061,
+     "edge": -0.06,
      "ev": -0.094,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -170,
      "dec_ref": 1.588,
-     "p_model": 0.545,
+     "p_model": 0.546,
      "p_mkt": 0.597,
      "cand": false,
      "hr": {
@@ -249580,51 +249645,47 @@
     },
     {
      "kind": "prop",
-     "label": "Fred VanVleet Over 12.5 Puntos",
-     "player": "Fred VanVleet",
+     "label": "Jabari Smith Jr. Under 13.5 Puntos",
+     "player": "Jabari Smith Jr.",
      "team": "HOU",
-     "line": 12.5,
-     "odds": -115,
-     "dec": 1.871,
+     "line": 13.5,
+     "odds": -108,
+     "dec": 1.926,
      "odds_assumed": false,
-     "p": 0.483,
-     "implied": 0.535,
+     "p": 0.469,
+     "implied": 0.519,
      "edge": -0.051,
-     "ev": -0.096,
+     "ev": -0.098,
      "value": false,
      "stat": "pts",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.483,
-     "p_mkt": null,
+     "side": "under",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.432,
+     "p_mkt": 0.481,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       5,
        10
       ],
       "h2h": [
        0,
-       0
+       3
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 25,
-       "value": 29.5,
-       "lg": 26.7,
+       "pos": "PF",
+       "rank": 8,
+       "value": 21.3,
+       "lg": 23.2,
        "n": 30
       }
      },
-     "mean": 13.3,
+     "mean": 16.0,
      "open": [
-      12.5,
-      1.871
-     ],
-     "flag": {
-      "t": "lesion",
-      "note": "No jugó la 2025-26 (ligamento cruzado de la rodilla); 17 partidos esta temporada"
-     }
+      13.5,
+      1.926
+     ]
     },
     {
      "kind": "prop",
@@ -249635,16 +249696,16 @@
      "odds": -153,
      "dec": 1.653,
      "odds_assumed": false,
-     "p": 0.546,
+     "p": 0.545,
      "implied": 0.605,
-     "edge": -0.059,
-     "ev": -0.097,
+     "edge": -0.06,
+     "ev": -0.099,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -138,
      "dec_ref": 1.725,
-     "p_model": 0.546,
+     "p_model": 0.545,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -249672,24 +249733,24 @@
     },
     {
      "kind": "prop",
-     "label": "Amen Thompson Under 6.5 Rebotes",
-     "player": "Amen Thompson",
+     "label": "Marcus Smart Over 5.5 Puntos",
+     "player": "Marcus Smart",
      "team": "HOU",
-     "line": 6.5,
-     "odds": -119,
-     "dec": 1.84,
+     "line": 5.5,
+     "odds": -123,
+     "dec": 1.814,
      "odds_assumed": false,
-     "p": 0.489,
-     "implied": 0.544,
+     "p": 0.496,
+     "implied": 0.551,
      "edge": -0.055,
-     "ev": -0.101,
+     "ev": -0.1,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.445,
-     "p_mkt": 0.503,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -118,
+     "dec_ref": 1.847,
+     "p_model": 0.453,
+     "p_mkt": 0.51,
      "cand": false,
      "hr": {
       "l10": [
@@ -249698,130 +249759,42 @@
       ],
       "h2h": [
        0,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 22,
-       "value": 8.5,
-       "lg": 8.1,
-       "n": 30
-      }
-     },
-     "mean": 7.5,
-     "open": [
-      6.5,
-      1.84
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Kevin Durant Over 20.5 Puntos",
-     "player": "Kevin Durant",
-     "team": "HOU",
-     "line": 20.5,
-     "odds": -119,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.487,
-     "implied": 0.542,
-     "edge": -0.055,
-     "ev": -0.102,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.441,
-     "p_mkt": 0.502,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 5,
-       "value": 22.1,
-       "lg": 23.9,
-       "n": 30
-      }
-     },
-     "mean": 20.5,
-     "open": [
-      20.5,
-      1.844
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Reed Sheppard Over 1.5 Triples",
-     "player": "Reed Sheppard",
-     "team": "HOU",
-     "line": 1.5,
-     "odds": -146,
-     "dec": 1.686,
-     "odds_assumed": false,
-     "p": 0.532,
-     "implied": 0.593,
-     "edge": -0.061,
-     "ev": -0.103,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.482,
-     "p_mkt": 0.549,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       3
+       0
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 27,
-       "value": 4.2,
-       "lg": 3.7,
+       "rank": 25,
+       "value": 29.5,
+       "lg": 26.7,
        "n": 30
       }
      },
-     "mean": 1.8,
+     "mean": 5.8,
      "open": [
-      1.5,
-      1.686
+      5.5,
+      1.814
      ]
     },
     {
      "kind": "prop",
-     "label": "Kevin Durant Over 4.5 Rebotes",
+     "label": "Kevin Durant Under 3.5 Asistencias",
      "player": "Kevin Durant",
      "team": "HOU",
-     "line": 4.5,
-     "odds": -143,
-     "dec": 1.701,
+     "line": 3.5,
+     "odds": -126,
+     "dec": 1.794,
      "odds_assumed": false,
-     "p": 0.527,
-     "implied": 0.588,
-     "edge": -0.061,
-     "ev": -0.104,
+     "p": 0.501,
+     "implied": 0.558,
+     "edge": -0.057,
+     "ev": -0.102,
      "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.473,
-     "p_mkt": 0.544,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.454,
+     "p_mkt": 0.516,
      "cand": false,
      "hr": {
       "l10": [
@@ -249829,21 +249802,21 @@
        10
       ],
       "h2h": [
-       2,
+       1,
        3
       ],
       "dvp": {
        "pos": "SG",
-       "rank": 20,
-       "value": 7.0,
-       "lg": 6.8,
+       "rank": 16,
+       "value": 5.9,
+       "lg": 5.8,
        "n": 30
       }
      },
-     "mean": 4.7,
+     "mean": 4.1,
      "open": [
-      4.5,
-      1.701
+      3.5,
+      1.794
      ]
     },
     {
@@ -249855,16 +249828,16 @@
      "odds": -161,
      "dec": 1.622,
      "odds_assumed": false,
-     "p": 0.552,
+     "p": 0.553,
      "implied": 0.617,
-     "edge": -0.065,
-     "ev": -0.105,
+     "edge": -0.064,
+     "ev": -0.104,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.495,
+     "p_model": 0.498,
      "p_mkt": 0.571,
      "cand": false,
      "err": {
@@ -249899,50 +249872,6 @@
       1.622
      ],
      "err_pick": true
-    },
-    {
-     "kind": "prop",
-     "label": "Marcus Smart Over 5.5 Puntos",
-     "player": "Marcus Smart",
-     "team": "HOU",
-     "line": 5.5,
-     "odds": -123,
-     "dec": 1.814,
-     "odds_assumed": false,
-     "p": 0.493,
-     "implied": 0.551,
-     "edge": -0.058,
-     "ev": -0.106,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -118,
-     "dec_ref": 1.847,
-     "p_model": 0.441,
-     "p_mkt": 0.51,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 25,
-       "value": 29.5,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 5.8,
-     "open": [
-      5.5,
-      1.814
-     ]
     },
     {
      "kind": "prop",
@@ -249999,14 +249928,14 @@
      "odds_assumed": false,
      "p": 0.428,
      "implied": 0.48,
-     "edge": -0.052,
-     "ev": -0.108,
+     "edge": -0.053,
+     "ev": -0.11,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 116,
      "dec_ref": 2.16,
-     "p_model": 0.379,
+     "p_model": 0.376,
      "p_mkt": 0.445,
      "cand": false,
      "hr": {
@@ -250041,16 +249970,16 @@
      "odds": -135,
      "dec": 1.74,
      "odds_assumed": false,
-     "p": 0.506,
+     "p": 0.508,
      "implied": 0.575,
-     "edge": -0.068,
-     "ev": -0.119,
+     "edge": -0.066,
+     "ev": -0.115,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -132,
      "dec_ref": 1.758,
-     "p_model": 0.429,
+     "p_model": 0.437,
      "p_mkt": 0.532,
      "cand": false,
      "hr": {
@@ -250070,10 +249999,54 @@
        "n": 30
       }
      },
-     "mean": 5.5,
+     "mean": 5.6,
      "open": [
       5.5,
       1.74
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Alperen Sengun Over 20.5 Puntos",
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "line": 20.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.475,
+     "implied": 0.538,
+     "edge": -0.063,
+     "ev": -0.117,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.406,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.5,
+       "lg": 21.9,
+       "n": 30
+      }
+     },
+     "mean": 19.6,
+     "open": [
+      20.5,
+      1.86
      ]
     },
     {
@@ -250085,16 +250058,16 @@
      "odds": -110,
      "dec": 1.912,
      "odds_assumed": false,
-     "p": 0.46,
+     "p": 0.461,
      "implied": 0.523,
-     "edge": -0.063,
-     "ev": -0.12,
+     "edge": -0.062,
+     "ev": -0.118,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.389,
+     "p_model": 0.392,
      "p_mkt": 0.484,
      "cand": false,
      "hr": {
@@ -250122,6 +250095,94 @@
     },
     {
      "kind": "prop",
+     "label": "Amen Thompson Under 6.5 Rebotes",
+     "player": "Amen Thompson",
+     "team": "HOU",
+     "line": 6.5,
+     "odds": -119,
+     "dec": 1.84,
+     "odds_assumed": false,
+     "p": 0.479,
+     "implied": 0.544,
+     "edge": -0.064,
+     "ev": -0.118,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.407,
+     "p_mkt": 0.503,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 22,
+       "value": 8.5,
+       "lg": 8.1,
+       "n": 30
+      }
+     },
+     "mean": 7.8,
+     "open": [
+      6.5,
+      1.84
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Alperen Sengun Over 6.5 Asistencias",
+     "player": "Alperen Sengun",
+     "team": "HOU",
+     "line": 6.5,
+     "odds": -116,
+     "dec": 1.865,
+     "odds_assumed": false,
+     "p": 0.472,
+     "implied": 0.536,
+     "edge": -0.064,
+     "ev": -0.119,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": 108,
+     "dec_ref": 2.08,
+     "p_model": 0.4,
+     "p_mkt": 0.496,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 1,
+       "value": 2.9,
+       "lg": 4.3,
+       "n": 30
+      }
+     },
+     "mean": 6.1,
+     "open": [
+      6.5,
+      1.865
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Amen Thompson Under 15.5 Puntos",
      "player": "Amen Thompson",
      "team": "HOU",
@@ -250129,16 +250190,16 @@
      "odds": -114,
      "dec": 1.877,
      "odds_assumed": false,
-     "p": 0.469,
+     "p": 0.464,
      "implied": 0.533,
-     "edge": -0.064,
-     "ev": -0.121,
+     "edge": -0.069,
+     "ev": -0.129,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.394,
+     "p_model": 0.375,
      "p_mkt": 0.493,
      "cand": false,
      "hr": {
@@ -250158,98 +250219,10 @@
        "n": 30
       }
      },
-     "mean": 19.3,
+     "mean": 19.7,
      "open": [
       15.5,
       1.877
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Luka Dončić Over 32.5 Puntos",
-     "player": "Luka Dončić",
-     "team": "LAL",
-     "line": 32.5,
-     "odds": -116,
-     "dec": 1.862,
-     "odds_assumed": false,
-     "p": 0.467,
-     "implied": 0.537,
-     "edge": -0.07,
-     "ev": -0.13,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
-     "p_model": 0.467,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 9,
-       "value": 25.1,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 33.4,
-     "open": [
-      32.5,
-      1.862
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Alperen Sengun Over 20.5 Puntos",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 20.5,
-     "odds": -116,
-     "dec": 1.86,
-     "odds_assumed": false,
-     "p": 0.468,
-     "implied": 0.538,
-     "edge": -0.07,
-     "ev": -0.13,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.377,
-     "p_mkt": 0.498,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.5,
-       "lg": 21.9,
-       "n": 30
-      }
-     },
-     "mean": 18.9,
-     "open": [
-      20.5,
-      1.86
      ]
     },
     {
@@ -250285,6 +250258,50 @@
     },
     {
      "kind": "prop",
+     "label": "Luka Dončić Over 32.5 Puntos",
+     "player": "Luka Dončić",
+     "team": "LAL",
+     "line": 32.5,
+     "odds": -116,
+     "dec": 1.862,
+     "odds_assumed": false,
+     "p": 0.464,
+     "implied": 0.537,
+     "edge": -0.073,
+     "ev": -0.136,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -106,
+     "dec_ref": 1.943,
+     "p_model": 0.464,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 9,
+       "value": 25.1,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 33.3,
+     "open": [
+      32.5,
+      1.862
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Luka Dončić Over 3.5 Triples",
      "player": "Luka Dončić",
      "team": "LAL",
@@ -250292,16 +250309,16 @@
      "odds": -176,
      "dec": 1.569,
      "odds_assumed": false,
-     "p": 0.548,
+     "p": 0.549,
      "implied": 0.637,
-     "edge": -0.089,
-     "ev": -0.14,
+     "edge": -0.088,
+     "ev": -0.139,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -157,
      "dec_ref": 1.637,
-     "p_model": 0.548,
+     "p_model": 0.549,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -250329,50 +250346,6 @@
     },
     {
      "kind": "prop",
-     "label": "Alperen Sengun Over 6.5 Asistencias",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 6.5,
-     "odds": -116,
-     "dec": 1.865,
-     "odds_assumed": false,
-     "p": 0.461,
-     "implied": 0.536,
-     "edge": -0.075,
-     "ev": -0.141,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": 108,
-     "dec_ref": 2.08,
-     "p_model": 0.354,
-     "p_mkt": 0.496,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 1,
-       "value": 2.9,
-       "lg": 4.3,
-       "n": 30
-      }
-     },
-     "mean": 5.7,
-     "open": [
-      6.5,
-      1.865
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Quentin Grimes Over 1.5 Triples",
      "player": "Quentin Grimes",
      "team": "LAL",
@@ -250382,14 +250355,14 @@
      "odds_assumed": false,
      "p": 0.509,
      "implied": 0.592,
-     "edge": -0.084,
+     "edge": -0.083,
      "ev": -0.141,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -130,
      "dec_ref": 1.769,
-     "p_model": 0.39,
+     "p_model": 0.391,
      "p_mkt": 0.549,
      "cand": false,
      "hr": {
@@ -250424,16 +250397,16 @@
      "odds": 156,
      "dec": 2.557,
      "odds_assumed": false,
-     "p": 0.329,
+     "p": 0.328,
      "implied": 0.391,
-     "edge": -0.062,
-     "ev": -0.16,
+     "edge": -0.063,
+     "ev": -0.162,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 160,
      "dec_ref": 2.6,
-     "p_model": 0.228,
+     "p_model": 0.225,
      "p_mkt": 0.362,
      "cand": false,
      "hr": {
@@ -250457,6 +250430,50 @@
      "open": [
       1.5,
       2.557
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jabari Smith Jr. Over 5.5 Rebotes",
+     "player": "Jabari Smith Jr.",
+     "team": "HOU",
+     "line": 5.5,
+     "odds": -156,
+     "dec": 1.643,
+     "odds_assumed": false,
+     "p": 0.495,
+     "implied": 0.609,
+     "edge": -0.114,
+     "ev": -0.187,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.495,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 3,
+       "value": 8.8,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.8,
+     "open": [
+      5.5,
+      1.643
      ]
     },
     {
@@ -250541,10 +250558,54 @@
        "n": 30
       }
      },
-     "mean": 4.7,
+     "mean": 4.8,
      "open": [
       4.5,
       1.576
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Tari Eason Over 4.5 Rebotes",
+     "player": "Tari Eason",
+     "team": "HOU",
+     "line": 4.5,
+     "odds": -156,
+     "dec": 1.643,
+     "odds_assumed": false,
+     "p": 0.481,
+     "implied": 0.609,
+     "edge": -0.128,
+     "ev": -0.21,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.481,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 3,
+       "value": 8.8,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 4.8,
+     "open": [
+      4.5,
+      1.643
      ]
     },
     {
@@ -250556,16 +250617,16 @@
      "odds": -179,
      "dec": 1.557,
      "odds_assumed": false,
-     "p": 0.504,
+     "p": 0.471,
      "implied": 0.642,
-     "edge": -0.138,
-     "ev": -0.215,
+     "edge": -0.171,
+     "ev": -0.267,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -160,
      "dec_ref": 1.625,
-     "p_model": 0.504,
+     "p_model": 0.471,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -250585,54 +250646,10 @@
        "n": 30
       }
      },
-     "mean": 3.8,
+     "mean": 4.0,
      "open": [
       3.5,
       1.557
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jabari Smith Jr. Over 5.5 Rebotes",
-     "player": "Jabari Smith Jr.",
-     "team": "HOU",
-     "line": 5.5,
-     "odds": -156,
-     "dec": 1.643,
-     "odds_assumed": false,
-     "p": 0.457,
-     "implied": 0.609,
-     "edge": -0.152,
-     "ev": -0.249,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.457,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 8.8,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 5.6,
-     "open": [
-      5.5,
-      1.643
      ]
     },
     {
@@ -250644,16 +250661,16 @@
      "odds": -125,
      "dec": 1.799,
      "odds_assumed": false,
-     "p": 0.4,
+     "p": 0.399,
      "implied": 0.556,
-     "edge": -0.156,
-     "ev": -0.28,
+     "edge": -0.157,
+     "ev": -0.282,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -114,
      "dec_ref": 1.877,
-     "p_model": 0.4,
+     "p_model": 0.399,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -250681,23 +250698,23 @@
     },
     {
      "kind": "prop",
-     "label": "Tari Eason Over 4.5 Rebotes",
-     "player": "Tari Eason",
+     "label": "Alperen Sengun Over 8.5 Rebotes",
+     "player": "Alperen Sengun",
      "team": "HOU",
-     "line": 4.5,
-     "odds": -156,
-     "dec": 1.643,
+     "line": 8.5,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
-     "p": 0.427,
-     "implied": 0.609,
+     "p": 0.398,
+     "implied": 0.58,
      "edge": -0.182,
-     "ev": -0.298,
+     "ev": -0.313,
      "value": false,
      "stat": "reb",
      "side": "over",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.427,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.398,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -250706,21 +250723,21 @@
        10
       ],
       "h2h": [
-       2,
-       3
+       1,
+       2
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 8.8,
-       "lg": 10.1,
+       "pos": "C",
+       "rank": 21,
+       "value": 15.1,
+       "lg": 14.7,
        "n": 30
       }
      },
-     "mean": 4.4,
+     "mean": 7.9,
      "open": [
-      4.5,
-      1.643
+      8.5,
+      1.725
      ]
     },
     {
@@ -250732,16 +250749,16 @@
      "odds": -161,
      "dec": 1.62,
      "odds_assumed": false,
-     "p": 0.42,
+     "p": 0.421,
      "implied": 0.617,
-     "edge": -0.197,
-     "ev": -0.32,
+     "edge": -0.196,
+     "ev": -0.318,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -145,
      "dec_ref": 1.69,
-     "p_model": 0.42,
+     "p_model": 0.421,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -250766,50 +250783,6 @@
       2.5,
       1.62
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Alperen Sengun Over 8.5 Rebotes",
-     "player": "Alperen Sengun",
-     "team": "HOU",
-     "line": 8.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.349,
-     "implied": 0.58,
-     "edge": -0.231,
-     "ev": -0.398,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.349,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 21,
-       "value": 15.1,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 7.4,
-     "open": [
-      8.5,
-      1.725
-     ]
     }
    ],
    "wo": {
@@ -250823,20 +250796,20 @@
        ],
        [
         "Walker Kessler",
-        3.9,
+        4.1,
         4.4
        ],
        [
         "Quentin Grimes",
         3.7,
-        4.9
+        4.8
        ]
       ],
       "Austin Reaves": [
        [
         "Luka Dončić",
-        4.8,
-        3.9
+        4.9,
+        4.0
        ],
        [
         "Walker Kessler",
@@ -250853,7 +250826,7 @@
        [
         "Luka Dončić",
         3.2,
-        3.6
+        3.7
        ],
        [
         "Austin Reaves",
@@ -250875,28 +250848,28 @@
        [
         "Austin Reaves",
         1.0,
-        3.1
+        3.2
        ],
        [
         "Walker Kessler",
-        0.8,
+        0.9,
         3.4
        ]
       ],
       "Quentin Grimes": [
        [
         "Luka Dončić",
-        2.5,
-        2.7
+        2.6,
+        2.8
        ],
        [
         "Austin Reaves",
-        1.6,
+        1.5,
         2.8
        ],
        [
         "Walker Kessler",
-        1.1,
+        1.3,
         3.0
        ]
       ],
@@ -250913,15 +250886,15 @@
        ],
        [
         "Walker Kessler",
-        0.8,
+        1.0,
         2.6
        ]
       ],
       "Matisse Thybulle": [
        [
         "Luka Dončić",
-        1.3,
-        2.5
+        1.4,
+        2.6
        ],
        [
         "Austin Reaves",
@@ -250929,9 +250902,9 @@
         2.6
        ],
        [
-        "Quentin Grimes",
-        0.7,
-        2.4
+        "Walker Kessler",
+        0.8,
+        2.8
        ]
       ]
      },
@@ -250940,7 +250913,7 @@
      "planb": {
       "Luka Dončić": {
        "p_play": 1.0,
-       "min": 35.1,
+       "min": 35.0,
        "picks": [
         {
          "kind": "prop",
@@ -250951,12 +250924,12 @@
          "side": "over",
          "line": 11.5,
          "dec": 1.844,
-         "p": 0.639,
-         "base_p": 0.503,
-         "ev": 0.179,
+         "p": 0.646,
+         "base_p": 0.502,
+         "ev": 0.191,
          "if_out": "Luka Dončić",
-         "mean": 16.6,
-         "mean0": 12.7
+         "mean": 16.7,
+         "mean0": 12.6
         },
         {
          "kind": "prop",
@@ -250967,9 +250940,9 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.932,
-         "p": 0.604,
+         "p": 0.61,
          "base_p": 0.474,
-         "ev": 0.166,
+         "ev": 0.178,
          "if_out": "Luka Dončić",
          "mean": 9.1,
          "mean0": 6.8
@@ -250983,12 +250956,12 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.74,
-         "p": 0.637,
-         "base_p": 0.506,
-         "ev": 0.109,
+         "p": 0.63,
+         "base_p": 0.508,
+         "ev": 0.097,
          "if_out": "Luka Dončić",
-         "mean": 7.5,
-         "mean0": 5.5
+         "mean": 7.4,
+         "mean0": 5.6
         },
         {
          "kind": "prop",
@@ -250999,9 +250972,9 @@
          "side": "over",
          "line": 12.5,
          "dec": 1.8,
-         "p": 0.611,
+         "p": 0.607,
          "base_p": 0.451,
-         "ev": 0.099,
+         "ev": 0.093,
          "if_out": "Luka Dončić",
          "mean": 13.3,
          "mean0": 9.6
@@ -251021,12 +250994,12 @@
          "side": "over",
          "line": 11.5,
          "dec": 1.844,
-         "p": 0.592,
-         "base_p": 0.503,
-         "ev": 0.092,
+         "p": 0.594,
+         "base_p": 0.502,
+         "ev": 0.094,
          "if_out": "Austin Reaves",
-         "mean": 15.0,
-         "mean0": 12.7
+         "mean": 14.9,
+         "mean0": 12.6
         },
         {
          "kind": "prop",
@@ -251037,9 +251010,9 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.795,
-         "p": 0.603,
-         "base_p": 0.54,
-         "ev": 0.082,
+         "p": 0.605,
+         "base_p": 0.539,
+         "ev": 0.086,
          "if_out": "Austin Reaves",
          "mean": 5.4,
          "mean0": 4.6
@@ -251053,9 +251026,9 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.932,
-         "p": 0.556,
+         "p": 0.561,
          "base_p": 0.474,
-         "ev": 0.075,
+         "ev": 0.084,
          "if_out": "Austin Reaves",
          "mean": 8.2,
          "mean0": 6.8
@@ -251075,28 +251048,28 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.795,
-         "p": 0.599,
-         "base_p": 0.54,
-         "ev": 0.076,
+         "p": 0.601,
+         "base_p": 0.539,
+         "ev": 0.079,
          "if_out": "Walker Kessler",
          "mean": 5.3,
          "mean0": 4.6
         },
         {
          "kind": "prop",
-         "label": "Jake LaRavia Over 6.5 Puntos",
+         "label": "Jake LaRavia Over 1.5 Asistencias",
          "player": "Jake LaRavia",
          "team": "LAL",
-         "stat": "pts",
+         "stat": "ast",
          "side": "over",
-         "line": 6.5,
-         "dec": 1.932,
-         "p": 0.535,
-         "base_p": 0.474,
-         "ev": 0.033,
+         "line": 1.5,
+         "dec": 2.016,
+         "p": 0.518,
+         "base_p": 0.469,
+         "ev": 0.044,
          "if_out": "Walker Kessler",
-         "mean": 7.8,
-         "mean0": 6.8
+         "mean": 2.0,
+         "mean0": 1.7
         }
        ]
       },
@@ -251113,10 +251086,32 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.795,
-         "p": 0.581,
-         "base_p": 0.54,
-         "ev": 0.042,
+         "p": 0.585,
+         "base_p": 0.539,
+         "ev": 0.05,
          "if_out": "Quentin Grimes",
+         "mean": 5.1,
+         "mean0": 4.6
+        }
+       ]
+      },
+      "Matisse Thybulle": {
+       "p_play": 1.0,
+       "min": 20.7,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Jake LaRavia Over 3.5 Rebotes",
+         "player": "Jake LaRavia",
+         "team": "LAL",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.795,
+         "p": 0.581,
+         "base_p": 0.539,
+         "ev": 0.043,
+         "if_out": "Matisse Thybulle",
          "mean": 5.1,
          "mean0": 4.6
         }
@@ -251128,14 +251123,14 @@
      "model": {
       "Amen Thompson": [
        [
-        "Kevin Durant",
-        3.3,
-        4.4
+        "Alperen Sengun",
+        3.6,
+        4.7
        ],
        [
-        "Alperen Sengun",
-        3.3,
-        4.4
+        "Kevin Durant",
+        3.4,
+        4.6
        ],
        [
         "Jabari Smith Jr.",
@@ -251145,96 +251140,134 @@
       ],
       "Jabari Smith Jr.": [
        [
-        "Kevin Durant",
-        2.7,
-        4.3
+        "Alperen Sengun",
+        2.9,
+        4.7
        ],
        [
-        "Alperen Sengun",
-        2.7,
-        4.3
+        "Kevin Durant",
+        2.8,
+        4.5
        ],
        [
         "Amen Thompson",
-        2.4,
-        4.3
+        2.6,
+        4.4
        ]
       ],
       "Kevin Durant": [
        [
         "Alperen Sengun",
-        3.5,
-        4.3
+        3.9,
+        4.6
        ],
        [
         "Amen Thompson",
-        3.3,
-        4.3
+        3.4,
+        4.4
        ],
        [
         "Jabari Smith Jr.",
-        2.7,
-        4.3
+        2.8,
+        4.4
        ]
       ],
       "Alperen Sengun": [
        [
         "Kevin Durant",
-        3.2,
-        3.9
+        3.5,
+        4.2
        ],
        [
         "Amen Thompson",
-        3.1,
-        3.9
+        3.3,
+        4.1
        ],
        [
         "Jabari Smith Jr.",
-        2.5,
-        4.0
+        2.6,
+        4.1
        ]
       ],
       "Fred VanVleet": [
        [
-        "Kevin Durant",
-        2.2,
-        3.6
+        "Alperen Sengun",
+        2.4,
+        3.9
        ],
        [
-        "Alperen Sengun",
-        2.2,
-        3.6
+        "Kevin Durant",
+        2.3,
+        3.8
        ],
        [
         "Amen Thompson",
         2.1,
-        3.6
+        3.7
        ]
       ],
       "Tari Eason": [
        [
-        "Alperen Sengun",
-        1.3,
-        2.5
+        "Kevin Durant",
+        1.4,
+        2.8
        ],
        [
+        "Alperen Sengun",
+        1.4,
+        2.9
+       ],
+       [
+        "Amen Thompson",
+        1.4,
+        2.8
+       ]
+      ],
+      "Reed Sheppard": [
+       [
         "Kevin Durant",
-        1.2,
+        1.6,
+        2.6
+       ],
+       [
+        "Alperen Sengun",
+        1.6,
         2.6
        ],
        [
         "Amen Thompson",
-        1.2,
-        2.6
+        1.5,
+        2.5
        ]
       ]
      },
-     "real": {},
+     "real": {
+      "Steven Adams": [
+       [
+        "Marcus Smart",
+        4.4,
+        8,
+        4
+       ],
+       [
+        "Alperen Sengun",
+        3.5,
+        10,
+        5
+       ],
+       [
+        "Bruce Thornton",
+        2.6,
+        7,
+        2
+       ]
+      ]
+     },
      "doubt": [],
      "planb": {
       "Amen Thompson": {
        "p_play": 1.0,
-       "min": 31.9,
+       "min": 33.5,
        "picks": [
         {
          "kind": "prop",
@@ -251245,12 +251278,28 @@
          "side": "over",
          "line": 13.5,
          "dec": 1.783,
-         "p": 0.607,
-         "base_p": 0.528,
-         "ev": 0.082,
+         "p": 0.611,
+         "base_p": 0.531,
+         "ev": 0.089,
          "if_out": "Amen Thompson",
-         "mean": 18.2,
-         "mean0": 15.7
+         "mean": 18.5,
+         "mean0": 16.0
+        },
+        {
+         "kind": "prop",
+         "label": "Kevin Durant Over 3.5 Asistencias",
+         "player": "Kevin Durant",
+         "team": "HOU",
+         "stat": "ast",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.914,
+         "p": 0.564,
+         "base_p": 0.499,
+         "ev": 0.079,
+         "if_out": "Amen Thompson",
+         "mean": 4.7,
+         "mean0": 4.1
         },
         {
          "kind": "prop",
@@ -251261,28 +251310,12 @@
          "side": "over",
          "line": 20.5,
          "dec": 1.844,
-         "p": 0.577,
-         "base_p": 0.487,
-         "ev": 0.064,
+         "p": 0.584,
+         "base_p": 0.492,
+         "ev": 0.077,
          "if_out": "Amen Thompson",
-         "mean": 23.8,
-         "mean0": 20.5
-        },
-        {
-         "kind": "prop",
-         "label": "Kevin Durant Over 3.5 Asistencias",
-         "player": "Kevin Durant",
-         "team": "HOU",
-         "stat": "ast",
-         "side": "over",
-         "line": 3.5,
-         "dec": 1.914,
-         "p": 0.555,
-         "base_p": 0.491,
-         "ev": 0.063,
-         "if_out": "Amen Thompson",
-         "mean": 4.4,
-         "mean0": 3.9
+         "mean": 24.4,
+         "mean0": 21.0
         },
         {
          "kind": "prop",
@@ -251293,18 +251326,18 @@
          "side": "over",
          "line": 20.5,
          "dec": 1.86,
-         "p": 0.562,
-         "base_p": 0.468,
-         "ev": 0.045,
+         "p": 0.576,
+         "base_p": 0.475,
+         "ev": 0.072,
          "if_out": "Amen Thompson",
-         "mean": 22.2,
-         "mean0": 18.9
+         "mean": 23.2,
+         "mean0": 19.6
         }
        ]
       },
       "Jabari Smith Jr.": {
        "p_play": 1.0,
-       "min": 31.7,
+       "min": 33.3,
        "picks": [
         {
          "kind": "prop",
@@ -251315,12 +251348,12 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.864,
-         "p": 0.583,
-         "base_p": 0.511,
-         "ev": 0.087,
+         "p": 0.592,
+         "base_p": 0.521,
+         "ev": 0.103,
          "if_out": "Jabari Smith Jr.",
-         "mean": 8.4,
-         "mean0": 7.5
+         "mean": 8.9,
+         "mean0": 7.8
         },
         {
          "kind": "prop",
@@ -251331,12 +251364,12 @@
          "side": "over",
          "line": 15.5,
          "dec": 1.828,
-         "p": 0.593,
-         "base_p": 0.531,
-         "ev": 0.083,
+         "p": 0.597,
+         "base_p": 0.536,
+         "ev": 0.091,
          "if_out": "Jabari Smith Jr.",
-         "mean": 21.7,
-         "mean0": 19.3
+         "mean": 22.3,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -251347,12 +251380,12 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.914,
-         "p": 0.557,
-         "base_p": 0.491,
-         "ev": 0.066,
+         "p": 0.562,
+         "base_p": 0.499,
+         "ev": 0.076,
          "if_out": "Jabari Smith Jr.",
-         "mean": 4.4,
-         "mean0": 3.9
+         "mean": 4.7,
+         "mean0": 4.1
         },
         {
          "kind": "prop",
@@ -251363,18 +251396,18 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.698,
-         "p": 0.612,
-         "base_p": 0.543,
-         "ev": 0.039,
+         "p": 0.618,
+         "base_p": 0.549,
+         "ev": 0.049,
          "if_out": "Jabari Smith Jr.",
-         "mean": 5.9,
-         "mean0": 5.1
+         "mean": 6.1,
+         "mean0": 5.3
         }
        ]
       },
       "Kevin Durant": {
        "p_play": 1.0,
-       "min": 31.3,
+       "min": 32.9,
        "picks": [
         {
          "kind": "prop",
@@ -251385,12 +251418,12 @@
          "side": "over",
          "line": 15.5,
          "dec": 1.828,
-         "p": 0.612,
-         "base_p": 0.531,
-         "ev": 0.119,
+         "p": 0.616,
+         "base_p": 0.536,
+         "ev": 0.127,
          "if_out": "Kevin Durant",
-         "mean": 22.6,
-         "mean0": 19.3
+         "mean": 23.1,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -251401,12 +251434,12 @@
          "side": "over",
          "line": 13.5,
          "dec": 1.783,
-         "p": 0.612,
-         "base_p": 0.528,
-         "ev": 0.091,
+         "p": 0.619,
+         "base_p": 0.531,
+         "ev": 0.103,
          "if_out": "Kevin Durant",
-         "mean": 18.4,
-         "mean0": 15.7
+         "mean": 18.8,
+         "mean0": 16.0
         },
         {
          "kind": "prop",
@@ -251417,12 +251450,12 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.864,
-         "p": 0.582,
-         "base_p": 0.511,
-         "ev": 0.085,
+         "p": 0.591,
+         "base_p": 0.521,
+         "ev": 0.101,
          "if_out": "Kevin Durant",
-         "mean": 8.5,
-         "mean0": 7.5
+         "mean": 8.9,
+         "mean0": 7.8
         },
         {
          "kind": "prop",
@@ -251433,18 +251466,18 @@
          "side": "over",
          "line": 20.5,
          "dec": 1.86,
-         "p": 0.569,
-         "base_p": 0.468,
-         "ev": 0.057,
+         "p": 0.583,
+         "base_p": 0.475,
+         "ev": 0.084,
          "if_out": "Kevin Durant",
-         "mean": 22.4,
-         "mean0": 18.9
+         "mean": 23.5,
+         "mean0": 19.6
         }
        ]
       },
       "Alperen Sengun": {
        "p_play": 1.0,
-       "min": 28.7,
+       "min": 30.6,
        "picks": [
         {
          "kind": "prop",
@@ -251455,12 +251488,12 @@
          "side": "over",
          "line": 15.5,
          "dec": 1.828,
-         "p": 0.607,
-         "base_p": 0.531,
-         "ev": 0.109,
+         "p": 0.613,
+         "base_p": 0.536,
+         "ev": 0.121,
          "if_out": "Alperen Sengun",
-         "mean": 22.4,
-         "mean0": 19.3
+         "mean": 23.0,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -251471,12 +251504,12 @@
          "side": "over",
          "line": 13.5,
          "dec": 1.783,
-         "p": 0.607,
-         "base_p": 0.528,
-         "ev": 0.082,
+         "p": 0.613,
+         "base_p": 0.531,
+         "ev": 0.093,
          "if_out": "Alperen Sengun",
-         "mean": 18.2,
-         "mean0": 15.7
+         "mean": 18.6,
+         "mean0": 16.0
         },
         {
          "kind": "prop",
@@ -251487,12 +251520,12 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.864,
-         "p": 0.576,
-         "base_p": 0.511,
-         "ev": 0.073,
+         "p": 0.585,
+         "base_p": 0.521,
+         "ev": 0.09,
          "if_out": "Alperen Sengun",
-         "mean": 8.4,
-         "mean0": 7.5
+         "mean": 8.8,
+         "mean0": 7.8
         },
         {
          "kind": "prop",
@@ -251503,35 +251536,19 @@
          "side": "over",
          "line": 20.5,
          "dec": 1.844,
-         "p": 0.576,
-         "base_p": 0.487,
-         "ev": 0.063,
+         "p": 0.586,
+         "base_p": 0.492,
+         "ev": 0.082,
          "if_out": "Alperen Sengun",
-         "mean": 23.7,
-         "mean0": 20.5
+         "mean": 24.5,
+         "mean0": 21.0
         }
        ]
       },
       "Fred VanVleet": {
        "p_play": 1.0,
-       "min": 27.0,
+       "min": 28.0,
        "picks": [
-        {
-         "kind": "prop",
-         "label": "Amen Thompson Over 15.5 Puntos",
-         "player": "Amen Thompson",
-         "team": "HOU",
-         "stat": "pts",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.828,
-         "p": 0.587,
-         "base_p": 0.531,
-         "ev": 0.072,
-         "if_out": "Fred VanVleet",
-         "mean": 21.4,
-         "mean0": 19.3
-        },
         {
          "kind": "prop",
          "label": "Amen Thompson Over 6.5 Rebotes",
@@ -251541,12 +251558,28 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.864,
-         "p": 0.573,
-         "base_p": 0.511,
-         "ev": 0.067,
+         "p": 0.581,
+         "base_p": 0.521,
+         "ev": 0.083,
          "if_out": "Fred VanVleet",
-         "mean": 8.3,
-         "mean0": 7.5
+         "mean": 8.7,
+         "mean0": 7.8
+        },
+        {
+         "kind": "prop",
+         "label": "Amen Thompson Over 15.5 Puntos",
+         "player": "Amen Thompson",
+         "team": "HOU",
+         "stat": "pts",
+         "side": "over",
+         "line": 15.5,
+         "dec": 1.828,
+         "p": 0.589,
+         "base_p": 0.536,
+         "ev": 0.077,
+         "if_out": "Fred VanVleet",
+         "mean": 21.8,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -251557,12 +251590,12 @@
          "side": "over",
          "line": 3.5,
          "dec": 1.914,
-         "p": 0.544,
-         "base_p": 0.491,
-         "ev": 0.042,
+         "p": 0.553,
+         "base_p": 0.499,
+         "ev": 0.058,
          "if_out": "Fred VanVleet",
-         "mean": 4.4,
-         "mean0": 3.9
+         "mean": 4.6,
+         "mean0": 4.1
         },
         {
          "kind": "prop",
@@ -251573,18 +251606,18 @@
          "side": "over",
          "line": 13.5,
          "dec": 1.783,
-         "p": 0.584,
-         "base_p": 0.528,
-         "ev": 0.042,
+         "p": 0.588,
+         "base_p": 0.531,
+         "ev": 0.048,
          "if_out": "Fred VanVleet",
-         "mean": 17.4,
-         "mean0": 15.7
+         "mean": 17.7,
+         "mean0": 16.0
         }
        ]
       },
       "Tari Eason": {
        "p_play": 1.0,
-       "min": 21.1,
+       "min": 22.9,
        "picks": [
         {
          "kind": "prop",
@@ -251595,12 +251628,50 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.864,
-         "p": 0.554,
-         "base_p": 0.511,
-         "ev": 0.032,
+         "p": 0.568,
+         "base_p": 0.521,
+         "ev": 0.058,
          "if_out": "Tari Eason",
-         "mean": 8.1,
-         "mean0": 7.5
+         "mean": 8.5,
+         "mean0": 7.8
+        },
+        {
+         "kind": "prop",
+         "label": "Kevin Durant Over 3.5 Asistencias",
+         "player": "Kevin Durant",
+         "team": "HOU",
+         "stat": "ast",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.914,
+         "p": 0.54,
+         "base_p": 0.499,
+         "ev": 0.034,
+         "if_out": "Tari Eason",
+         "mean": 4.4,
+         "mean0": 4.1
+        }
+       ]
+      },
+      "Reed Sheppard": {
+       "p_play": 1.0,
+       "min": 20.6,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Amen Thompson Over 6.5 Rebotes",
+         "player": "Amen Thompson",
+         "team": "HOU",
+         "stat": "reb",
+         "side": "over",
+         "line": 6.5,
+         "dec": 1.864,
+         "p": 0.565,
+         "base_p": 0.521,
+         "ev": 0.054,
+         "if_out": "Reed Sheppard",
+         "mean": 8.5,
+         "mean0": 7.8
         }
        ]
       }
@@ -265212,54 +265283,8 @@
    },
    "proj_total": 227.1,
    "used_db": true,
-   "n_value": 2,
+   "n_value": 1,
    "top_bets": [
-    {
-     "kind": "prop",
-     "label": "Jeremiah Fears Over 17.5 Puntos",
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "line": 17.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.668,
-     "implied": 0.58,
-     "fair": -201,
-     "edge": 0.088,
-     "ev": 0.152,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.668,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 23,
-       "value": 28.0,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 23.4,
-     "open": [
-      17.5,
-      1.725
-     ]
-    },
     {
      "kind": "prop",
      "label": "Darius Acuff Jr. Over 23.5 Puntos",
@@ -265312,6 +265337,52 @@
     },
     {
      "kind": "prop",
+     "label": "Jeremiah Fears Over 17.5 Puntos",
+     "player": "Jeremiah Fears",
+     "team": "NOP",
+     "line": 17.5,
+     "odds": -138,
+     "dec": 1.725,
+     "odds_assumed": false,
+     "p": 0.628,
+     "implied": 0.58,
+     "fair": -169,
+     "edge": 0.048,
+     "ev": 0.083,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.628,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 23,
+       "value": 28.0,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 22.2,
+     "open": [
+      17.5,
+      1.725
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jeremiah Fears Over 1.5 Triples",
      "player": "Jeremiah Fears",
      "team": "NOP",
@@ -265319,17 +265390,17 @@
      "odds": 101,
      "dec": 2.014,
      "odds_assumed": false,
-     "p": 0.518,
+     "p": 0.515,
      "implied": 0.497,
-     "fair": -107,
-     "edge": 0.021,
-     "ev": 0.043,
+     "fair": -106,
+     "edge": 0.019,
+     "ev": 0.037,
      "value": true,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 110,
      "dec_ref": 2.1,
-     "p_model": 0.692,
+     "p_model": 0.681,
      "p_mkt": 0.46,
      "cand": true,
      "hr": {
@@ -265349,7 +265420,7 @@
        "n": 30
       }
      },
-     "mean": 2.7,
+     "mean": 2.6,
      "open": [
       1.5,
       2.014
@@ -265366,17 +265437,17 @@
      "odds": 101,
      "dec": 2.014,
      "odds_assumed": false,
-     "p": 0.518,
+     "p": 0.515,
      "implied": 0.497,
-     "fair": -107,
-     "edge": 0.021,
-     "ev": 0.043,
+     "fair": -106,
+     "edge": 0.019,
+     "ev": 0.037,
      "value": true,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 110,
      "dec_ref": 2.1,
-     "p_model": 0.692,
+     "p_model": 0.681,
      "p_mkt": 0.46,
      "cand": true,
      "hr": {
@@ -265396,55 +265467,10 @@
        "n": 30
       }
      },
-     "mean": 2.7,
+     "mean": 2.6,
      "open": [
       1.5,
       2.014
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jeremiah Fears Over 5.5 Asistencias",
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "line": 5.5,
-     "odds": -115,
-     "dec": 1.869,
-     "odds_assumed": false,
-     "p": 0.554,
-     "implied": 0.535,
-     "fair": -124,
-     "edge": 0.019,
-     "ev": 0.036,
-     "value": true,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": 119,
-     "dec_ref": 2.19,
-     "p_model": 0.731,
-     "p_mkt": 0.495,
-     "cand": true,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 16,
-       "value": 7.9,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 8.1,
-     "open": [
-      5.5,
-      1.869
      ]
     }
    ],
@@ -265459,9 +265485,9 @@
        "line": 4.5,
        "stat": "reb",
        "side": "over",
-       "p": 0.605,
+       "p": 0.601,
        "dec": 1.673,
-       "ev": 0.012,
+       "ev": 0.006,
        "gid": "2026-11-30-NOP-at-SAC",
        "game": "NOP @ SAC"
       },
@@ -265481,12 +265507,12 @@
       }
      ],
      "n": 2,
-     "p": 0.348,
-     "p_indep": 0.347,
+     "p": 0.345,
+     "p_indep": 0.344,
      "corr": 1.0,
      "dec": 2.96,
-     "fair": 2.88,
-     "ev": 0.028,
+     "fair": 2.9,
+     "ev": 0.021,
      "type": "sgp"
     }
    ],
@@ -265499,11 +265525,11 @@
      "stat": "fg3a",
      "side": "over",
      "line": 4.5,
-     "p": 0.566,
-     "fair": 1.77,
-     "min_dec": 1.82,
+     "p": 0.563,
+     "fair": 1.78,
+     "min_dec": 1.83,
      "ref": 4.9,
-     "p_model": 0.721,
+     "p_model": 0.71,
      "label": "Jeremiah Fears Over 4.5 Triples intentados",
      "hr": {
       "l10": [
@@ -265515,33 +265541,7 @@
        4
       ]
      },
-     "mean": 6.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jordan Poole",
-     "team": "NOP",
-     "stat": "fga",
-     "side": "over",
-     "line": 9.5,
-     "p": 0.558,
-     "fair": 1.79,
-     "min_dec": 1.85,
-     "ref": 9.6,
-     "p_model": 0.692,
-     "label": "Jordan Poole Over 9.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 12.3
+     "mean": 6.4
     },
     {
      "kind": "prop",
@@ -265572,58 +265572,6 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Jordan Poole",
-     "team": "NOP",
-     "stat": "fgm",
-     "side": "over",
-     "line": 3.5,
-     "p": 0.557,
-     "fair": 1.8,
-     "min_dec": 1.85,
-     "ref": 3.9,
-     "p_model": 0.689,
-     "label": "Jordan Poole Over 3.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 4.9
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jordan Poole",
-     "team": "NOP",
-     "stat": "fg3a",
-     "side": "over",
-     "line": 5.5,
-     "p": 0.555,
-     "fair": 1.8,
-     "min_dec": 1.86,
-     "ref": 5.9,
-     "p_model": 0.684,
-     "label": "Jordan Poole Over 5.5 Triples intentados",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 7.7
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Darius Acuff Jr.",
      "team": "SAC",
      "stat": "fga",
@@ -265646,84 +265594,6 @@
       ]
      },
      "mean": 24.3
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jordan Poole",
-     "team": "NOP",
-     "stat": "pf",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.659,
-     "fair": 1.52,
-     "min_dec": 1.56,
-     "ref": 2.9,
-     "p_model": 0.659,
-     "label": "Jordan Poole Over 2.5 Faltas",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 3.4
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "stat": "fgm",
-     "side": "over",
-     "line": 6.5,
-     "p": 0.546,
-     "fair": 1.83,
-     "min_dec": 1.89,
-     "ref": 6.9,
-     "p_model": 0.654,
-     "label": "Jeremiah Fears Over 6.5 Tiros de campo anotados",
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ]
-     },
-     "mean": 8.7
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "stat": "fga",
-     "side": "over",
-     "line": 16.5,
-     "p": 0.546,
-     "fair": 1.83,
-     "min_dec": 1.89,
-     "ref": 16.3,
-     "p_model": 0.654,
-     "label": "Jeremiah Fears Over 16.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       4
-      ]
-     },
-     "mean": 19.3
     },
     {
      "kind": "prop",
@@ -265754,6 +265624,32 @@
     {
      "kind": "prop",
      "model_only": true,
+     "player": "Jordan Poole",
+     "team": "NOP",
+     "stat": "fg3a",
+     "side": "over",
+     "line": 5.5,
+     "p": 0.542,
+     "fair": 1.84,
+     "min_dec": 1.9,
+     "ref": 5.9,
+     "p_model": 0.641,
+     "label": "Jordan Poole Over 5.5 Triples intentados",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 7.2
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
      "player": "Darius Acuff Jr.",
      "team": "SAC",
      "stat": "fg2m",
@@ -265773,6 +265669,110 @@
       "h2h": [
        1,
        1
+      ]
+     },
+     "mean": 8.2
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jordan Poole",
+     "team": "NOP",
+     "stat": "fgm",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.539,
+     "fair": 1.85,
+     "min_dec": 1.91,
+     "ref": 3.9,
+     "p_model": 0.632,
+     "label": "Jordan Poole Over 3.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 4.5
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jordan Poole",
+     "team": "NOP",
+     "stat": "fga",
+     "side": "over",
+     "line": 9.5,
+     "p": 0.539,
+     "fair": 1.85,
+     "min_dec": 1.91,
+     "ref": 9.6,
+     "p_model": 0.631,
+     "label": "Jordan Poole Over 9.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 11.4
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jordan Poole",
+     "team": "NOP",
+     "stat": "pf",
+     "side": "over",
+     "line": 2.5,
+     "p": 0.628,
+     "fair": 1.59,
+     "min_dec": 1.64,
+     "ref": 2.9,
+     "p_model": 0.628,
+     "label": "Jordan Poole Over 2.5 Faltas",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 3.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jeremiah Fears",
+     "team": "NOP",
+     "stat": "fgm",
+     "side": "over",
+     "line": 6.5,
+     "p": 0.535,
+     "fair": 1.87,
+     "min_dec": 1.93,
+     "ref": 6.9,
+     "p_model": 0.616,
+     "label": "Jeremiah Fears Over 6.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       3,
+       4
       ]
      },
      "mean": 8.2
@@ -265828,6 +265828,32 @@
       ]
      },
      "mean": 13.2
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jeremiah Fears",
+     "team": "NOP",
+     "stat": "fga",
+     "side": "over",
+     "line": 16.5,
+     "p": 0.534,
+     "fair": 1.87,
+     "min_dec": 1.93,
+     "ref": 16.3,
+     "p_model": 0.612,
+     "label": "Jeremiah Fears Over 16.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ]
+     },
+     "mean": 18.6
     },
     {
      "kind": "prop",
@@ -265909,61 +265935,54 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Saddiq Bey",
+     "player": "Derik Queen",
      "team": "NOP",
-     "stat": "fgm",
-     "side": "over",
-     "line": 5.5,
-     "p": 0.515,
-     "fair": 1.94,
-     "min_dec": 2.0,
-     "ref": 5.9,
-     "p_model": 0.551,
-     "label": "Saddiq Bey Over 5.5 Tiros de campo anotados",
+     "stat": "fta",
+     "side": "under",
+     "line": 3.5,
+     "p": 0.519,
+     "fair": 1.93,
+     "min_dec": 1.98,
+     "ref": 4.4,
+     "p_model": 0.564,
+     "label": "Derik Queen Under 3.5 Tiros libres intentados",
      "hr": {
       "l10": [
-       4,
+       6,
        10
       ],
       "h2h": [
-       2,
+       3,
        4
       ]
      },
-     "mean": 6.4
+     "mean": 3.7
     },
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Derik Queen",
+     "player": "Zion Williamson",
      "team": "NOP",
-     "stat": "tov",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.55,
-     "fair": 1.82,
-     "min_dec": 1.87,
-     "ref": 2.7,
-     "p_model": 0.55,
-     "label": "Derik Queen Over 2.5 Pérdidas",
+     "stat": "fta",
+     "side": "under",
+     "line": 7.5,
+     "p": 0.519,
+     "fair": 1.93,
+     "min_dec": 1.99,
+     "ref": 8.1,
+     "p_model": 0.562,
+     "label": "Zion Williamson Under 7.5 Tiros libres intentados",
      "hr": {
       "l10": [
-       4,
+       5,
        10
       ],
       "h2h": [
-       1,
+       4,
        4
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 8,
-       "value": 2.6,
-       "lg": 3.0,
-       "n": 30
-      }
+      ]
      },
-     "mean": 3.1
+     "mean": 7.5
     },
     {
      "kind": "prop",
@@ -265973,11 +265992,11 @@
      "stat": "dd",
      "side": "over",
      "line": 0.5,
-     "p": 0.462,
-     "fair": 2.16,
-     "min_dec": 2.23,
+     "p": 0.434,
+     "fair": 2.3,
+     "min_dec": 2.37,
      "ref": null,
-     "p_model": 0.462,
+     "p_model": 0.434,
      "label": "Jeremiah Fears Doble-doble: Sí",
      "hr": {
       "l10": [
@@ -266023,11 +266042,11 @@
      "stat": "td",
      "side": "over",
      "line": 0.5,
-     "p": 0.08,
-     "fair": 12.53,
-     "min_dec": 12.91,
+     "p": 0.072,
+     "fair": 13.9,
+     "min_dec": 14.32,
      "ref": null,
-     "p_model": 0.08,
+     "p_model": 0.072,
      "label": "Jeremiah Fears Triple-doble: Sí",
      "hr": {
       "l10": [
@@ -266068,51 +266087,6 @@
    ],
    "err_bets": [],
    "all_bets": [
-    {
-     "kind": "prop",
-     "label": "Jeremiah Fears Over 17.5 Puntos",
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "line": 17.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.668,
-     "implied": 0.58,
-     "edge": 0.088,
-     "ev": 0.152,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.668,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 23,
-       "value": 28.0,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 23.4,
-     "open": [
-      17.5,
-      1.725
-     ]
-    },
     {
      "kind": "prop",
      "label": "Darius Acuff Jr. Over 23.5 Puntos",
@@ -266164,6 +266138,51 @@
     },
     {
      "kind": "prop",
+     "label": "Jeremiah Fears Over 17.5 Puntos",
+     "player": "Jeremiah Fears",
+     "team": "NOP",
+     "line": 17.5,
+     "odds": -138,
+     "dec": 1.725,
+     "odds_assumed": false,
+     "p": 0.628,
+     "implied": 0.58,
+     "edge": 0.048,
+     "ev": 0.083,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.628,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 23,
+       "value": 28.0,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 22.2,
+     "open": [
+      17.5,
+      1.725
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jeremiah Fears Over 1.5 Triples",
      "player": "Jeremiah Fears",
      "team": "NOP",
@@ -266171,16 +266190,16 @@
      "odds": 101,
      "dec": 2.014,
      "odds_assumed": false,
-     "p": 0.518,
+     "p": 0.515,
      "implied": 0.497,
-     "edge": 0.021,
-     "ev": 0.043,
+     "edge": 0.019,
+     "ev": 0.037,
      "value": true,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 110,
      "dec_ref": 2.1,
-     "p_model": 0.692,
+     "p_model": 0.681,
      "p_mkt": 0.46,
      "cand": true,
      "hr": {
@@ -266200,7 +266219,7 @@
        "n": 30
       }
      },
-     "mean": 2.7,
+     "mean": 2.6,
      "open": [
       1.5,
       2.014
@@ -266215,18 +266234,18 @@
      "odds": -115,
      "dec": 1.869,
      "odds_assumed": false,
-     "p": 0.554,
+     "p": 0.55,
      "implied": 0.535,
-     "edge": 0.019,
-     "ev": 0.036,
-     "value": true,
+     "edge": 0.015,
+     "ev": 0.028,
+     "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": 119,
      "dec_ref": 2.19,
-     "p_model": 0.731,
+     "p_model": 0.714,
      "p_mkt": 0.495,
-     "cand": true,
+     "cand": false,
      "hr": {
       "l10": [
        4,
@@ -266244,7 +266263,7 @@
        "n": 30
       }
      },
-     "mean": 8.1,
+     "mean": 7.9,
      "open": [
       5.5,
       1.869
@@ -266259,16 +266278,16 @@
      "odds": 103,
      "dec": 2.03,
      "odds_assumed": false,
-     "p": 0.502,
+     "p": 0.503,
      "implied": 0.493,
-     "edge": 0.009,
-     "ev": 0.019,
+     "edge": 0.01,
+     "ev": 0.02,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 111,
      "dec_ref": 2.11,
-     "p_model": 0.639,
+     "p_model": 0.642,
      "p_mkt": 0.456,
      "cand": false,
      "hr": {
@@ -266391,16 +266410,16 @@
      "odds": -149,
      "dec": 1.673,
      "odds_assumed": false,
-     "p": 0.605,
+     "p": 0.601,
      "implied": 0.598,
-     "edge": 0.007,
-     "ev": 0.012,
+     "edge": 0.003,
+     "ev": 0.006,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -129,
      "dec_ref": 1.775,
-     "p_model": 0.758,
+     "p_model": 0.744,
      "p_mkt": 0.554,
      "cand": false,
      "hr": {
@@ -266420,7 +266439,7 @@
        "n": 30
       }
      },
-     "mean": 7.2,
+     "mean": 7.0,
      "open": [
       4.5,
       1.673
@@ -266844,16 +266863,16 @@
      "odds": -129,
      "dec": 1.778,
      "odds_assumed": false,
-     "p": 0.541,
+     "p": 0.539,
      "implied": 0.563,
-     "edge": -0.021,
-     "ev": -0.038,
+     "edge": -0.023,
+     "ev": -0.042,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -117,
      "dec_ref": 1.855,
-     "p_model": 0.541,
+     "p_model": 0.539,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -266873,7 +266892,7 @@
        "n": 30
       }
      },
-     "mean": 23.2,
+     "mean": 23.1,
      "open": [
       20.5,
       1.778
@@ -267122,16 +267141,16 @@
      "odds": -115,
      "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.496,
+     "p": 0.497,
      "implied": 0.535,
-     "edge": -0.038,
-     "ev": -0.072,
+     "edge": -0.037,
+     "ev": -0.07,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.496,
+     "p_model": 0.497,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -267151,7 +267170,7 @@
        "n": 30
       }
      },
-     "mean": 23.2,
+     "mean": 23.1,
      "open": [
       21.5,
       1.871
@@ -267522,16 +267541,16 @@
      "odds": -142,
      "dec": 1.702,
      "odds_assumed": false,
-     "p": 0.498,
+     "p": 0.497,
      "implied": 0.587,
-     "edge": -0.089,
-     "ev": -0.152,
+     "edge": -0.09,
+     "ev": -0.153,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -130,
      "dec_ref": 1.769,
-     "p_model": 0.361,
+     "p_model": 0.358,
      "p_mkt": 0.544,
      "cand": false,
      "hr": {
@@ -267607,6 +267626,50 @@
     },
     {
      "kind": "prop",
+     "label": "Jeremiah Fears Under 1.5 Triples",
+     "player": "Jeremiah Fears",
+     "team": "NOP",
+     "line": 1.5,
+     "odds": -140,
+     "dec": 1.714,
+     "odds_assumed": false,
+     "p": 0.485,
+     "implied": 0.583,
+     "edge": -0.099,
+     "ev": -0.169,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -127,
+     "dec_ref": 1.787,
+     "p_model": 0.319,
+     "p_mkt": 0.54,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 10,
+       "value": 3.4,
+       "lg": 3.7,
+       "n": 30
+      }
+     },
+     "mean": 2.6,
+     "open": [
+      1.5,
+      1.714
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Keegan Murray Over 1.5 Triples",
      "player": "Keegan Murray",
      "team": "SAC",
@@ -267651,50 +267714,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jeremiah Fears Under 1.5 Triples",
-     "player": "Jeremiah Fears",
-     "team": "NOP",
-     "line": 1.5,
-     "odds": -140,
-     "dec": 1.714,
-     "odds_assumed": false,
-     "p": 0.482,
-     "implied": 0.583,
-     "edge": -0.101,
-     "ev": -0.174,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -127,
-     "dec_ref": 1.787,
-     "p_model": 0.308,
-     "p_mkt": 0.54,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       4
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 10,
-       "value": 3.4,
-       "lg": 3.7,
-       "n": 30
-      }
-     },
-     "mean": 2.7,
-     "open": [
-      1.5,
-      1.714
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jeremiah Fears Under 4.5 Rebotes",
      "player": "Jeremiah Fears",
      "team": "NOP",
@@ -267702,16 +267721,16 @@
      "odds": 107,
      "dec": 2.074,
      "odds_assumed": false,
-     "p": 0.395,
+     "p": 0.399,
      "implied": 0.482,
-     "edge": -0.087,
-     "ev": -0.18,
+     "edge": -0.083,
+     "ev": -0.173,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 120,
      "dec_ref": 2.2,
-     "p_model": 0.242,
+     "p_model": 0.256,
      "p_mkt": 0.446,
      "cand": false,
      "hr": {
@@ -267731,7 +267750,7 @@
        "n": 30
       }
      },
-     "mean": 7.2,
+     "mean": 7.0,
      "open": [
       4.5,
       2.074
@@ -267746,16 +267765,16 @@
      "odds": -120,
      "dec": 1.835,
      "odds_assumed": false,
-     "p": 0.446,
+     "p": 0.45,
      "implied": 0.545,
-     "edge": -0.099,
-     "ev": -0.182,
+     "edge": -0.095,
+     "ev": -0.174,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.269,
+     "p_model": 0.286,
      "p_mkt": 0.505,
      "cand": false,
      "hr": {
@@ -267775,7 +267794,7 @@
        "n": 30
       }
      },
-     "mean": 8.1,
+     "mean": 7.9,
      "open": [
       5.5,
       1.835
@@ -267838,16 +267857,16 @@
      "odds": -121,
      "dec": 1.829,
      "odds_assumed": false,
-     "p": 0.371,
+     "p": 0.411,
      "implied": 0.547,
-     "edge": -0.176,
-     "ev": -0.321,
+     "edge": -0.136,
+     "ev": -0.248,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.371,
+     "p_model": 0.411,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -267867,7 +267886,7 @@
        "n": 30
       }
      },
-     "mean": 23.4,
+     "mean": 22.2,
      "open": [
       18.5,
       1.829
@@ -267879,104 +267898,104 @@
      "model": {
       "Jeremiah Fears": [
        [
-        "Jordan Poole",
-        4.3,
-        5.7
+        "Zion Williamson",
+        3.8,
+        4.2
        ],
        [
-        "Zion Williamson",
-        3.6,
-        4.1
+        "Jordan Poole",
+        3.8,
+        5.5
        ],
        [
         "Saddiq Bey",
         3.2,
-        3.9
-       ]
-      ],
-      "Saddiq Bey": [
-       [
-        "Jordan Poole",
-        3.7,
-        4.9
-       ],
-       [
-        "Zion Williamson",
-        3.1,
-        3.7
-       ],
-       [
-        "Derik Queen",
-        2.7,
-        4.8
+        4.6
        ]
       ],
       "Zion Williamson": [
        [
         "Jordan Poole",
-        2.6,
-        3.3
+        4.0,
+        4.9
        ],
        [
         "Saddiq Bey",
-        2.4,
-        2.8
+        3.6,
+        4.3
        ],
        [
-        "Jeremiah Fears",
-        2.0,
-        1.6
+        "Derik Queen",
+        3.1,
+        4.9
+       ]
+      ],
+      "Saddiq Bey": [
+       [
+        "Zion Williamson",
+        3.3,
+        3.7
+       ],
+       [
+        "Jordan Poole",
+        3.2,
+        4.7
+       ],
+       [
+        "Derik Queen",
+        2.4,
+        4.7
        ]
       ],
       "Jordan Poole": [
        [
         "Zion Williamson",
-        3.0,
+        3.1,
         3.1
        ],
        [
         "Saddiq Bey",
-        2.8,
-        2.9
+        2.6,
+        3.3
        ],
        [
         "Derik Queen",
-        2.6,
-        3.8
+        2.2,
+        3.6
        ]
       ],
       "Derik Queen": [
        [
-        "Jordan Poole",
-        2.8,
-        3.8
-       ],
-       [
         "Zion Williamson",
-        2.2,
+        2.3,
         3.0
        ],
        [
+        "Jordan Poole",
+        2.3,
+        3.6
+       ],
+       [
         "Saddiq Bey",
-        2.0,
-        2.8
+        1.9,
+        3.2
        ]
       ],
       "Trendon Watford": [
        [
+        "Zion Williamson",
+        1.4,
+        2.3
+       ],
+       [
         "Jordan Poole",
-        1.7,
-        2.8
+        1.3,
+        2.5
        ],
        [
         "Saddiq Bey",
-        1.3,
-        2.1
-       ],
-       [
-        "Zion Williamson",
         1.2,
-        2.3
+        2.4
        ]
       ]
      },
@@ -268036,16 +268055,11 @@
        ]
       ]
      },
-     "doubt": [
-      [
-       "Zion Williamson",
-       0.65
-      ]
-     ],
+     "doubt": [],
      "planb": {
       "Jeremiah Fears": {
        "p_play": 1.0,
-       "min": 39.7,
+       "min": 38.8,
        "picks": [
         {
          "kind": "prop",
@@ -268057,7 +268071,7 @@
          "line": 5.5,
          "dec": 2.03,
          "p": 0.564,
-         "base_p": 0.502,
+         "base_p": 0.503,
          "ev": 0.144,
          "if_out": "Jeremiah Fears",
          "mean": 8.0,
@@ -268067,7 +268081,7 @@
       },
       "Saddiq Bey": {
        "p_play": 1.0,
-       "min": 36.1,
+       "min": 34.6,
        "picks": [
         {
          "kind": "prop",
@@ -268079,7 +268093,7 @@
          "line": 5.5,
          "dec": 2.03,
          "p": 0.556,
-         "base_p": 0.502,
+         "base_p": 0.503,
          "ev": 0.129,
          "if_out": "Saddiq Bey",
          "mean": 7.9,
@@ -268089,7 +268103,7 @@
       },
       "Jordan Poole": {
        "p_play": 1.0,
-       "min": 31.7,
+       "min": 30.0,
        "picks": [
         {
          "kind": "prop",
@@ -268100,9 +268114,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 2.03,
-         "p": 0.545,
-         "base_p": 0.502,
-         "ev": 0.107,
+         "p": 0.548,
+         "base_p": 0.503,
+         "ev": 0.112,
          "if_out": "Jordan Poole",
          "mean": 7.8,
          "mean0": 7.2
@@ -268111,7 +268125,7 @@
       },
       "Derik Queen": {
        "p_play": 1.0,
-       "min": 30.6,
+       "min": 28.8,
        "picks": [
         {
          "kind": "prop",
@@ -268122,9 +268136,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 2.03,
-         "p": 0.547,
-         "base_p": 0.502,
-         "ev": 0.11,
+         "p": 0.544,
+         "base_p": 0.503,
+         "ev": 0.105,
          "if_out": "Derik Queen",
          "mean": 7.8,
          "mean0": 7.2
