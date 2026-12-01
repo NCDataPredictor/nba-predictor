@@ -1,6 +1,15 @@
 # Cambios del modelo
 
 
+## Soñadora mixta — 2026-12-02 (pedido de Nicolas, 1-dic)
+- Fin de la prueba de 2 semanas (17-nov a 1-dic): normal 0-10 (patas 63%) y escalonada 0-10 (patas 67%); con 7-10
+  patas la combinada entera sale ~2-3% de los días.
+- Desde la jornada del 2-dic, una sola soñadora (`mixed_dream`, index `dream_mix`): Over/Under de la línea principal y
+  X+ escalonadas, de cualquier estadística (también robos, tapones, pérdidas, robos+tapones), cuota 27-35 (~30), máx. 8
+  patas, 2 por partido si no se estorban, mitad al Under como mucho; elige la mayor prob. conjunta.
+- Backtest 27-30 nov (únicos días con simulaciones guardadas): 0-4, patas 14/25 (56%, decía 61%), prob. conjunta ~4,4%.
+- La web deja de mostrar la normal y la escalonada (salvo en sus jornadas); la de techo sigue igual.
+
 ## Modelo 1.8 — 2026-12-01: picks más probables y con EV >= 0
 Pedido de Nicolas (15-nov, para la recalibración de fin de mes): que los picks sean los que tienen buena
 probabilidad de cumplirse según el contexto y además EV positivo o al menos 0, no los de EV alto y poca

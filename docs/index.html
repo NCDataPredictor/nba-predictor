@@ -1522,7 +1522,7 @@ function bajasIndex() {
   }
   const legOut = l => isOut(l.gid, l.player);
   for (const [d, pls] of Object.entries(INDEX.parlays || {})) INDEX.parlays[d] = pls.filter(pl => pl.result || !pl.legs.some(legOut));
-  for (const pl of ["dream", "dream_ladder", "dream_ceil"].flatMap(k => Object.values(INDEX[k] || {}))) {
+  for (const pl of ["dream", "dream_ladder", "dream_mix", "dream_ceil"].flatMap(k => Object.values(INDEX[k] || {}))) {
     if (pl.result) continue;
     pl.legs.forEach(l => { l._out = legOut(l); if (l.swaps) l.swaps = l.swaps.filter(x => !legOut(x)); });
   }
@@ -2324,7 +2324,7 @@ function dreamTot(legs, pl) {
   legs.forEach(l => (by[l.gid] = by[l.gid] || []).push(l));
   const p = Object.values(by).reduce((t, g) => t * (g.length === 2 ? Math.min(dreamPair(g[0], g[1], pl) * g[0].p * g[1].p, g[0].p, g[1].p) : g.reduce((x, l) => x * l.p, 1)), 1);
   // escalonado: el Bet Builder cobra la correlación positiva de las 2 patas del mismo partido (como en build_site)
-  const d = Object.values(by).reduce((t, g) => t * g.reduce((x, l) => x * l.dec, 1) / ((pl.style === "ladder" || pl.style === "ceil") && g.length === 2 ? Math.max(dreamPair(g[0], g[1], pl) ?? 1, 1) : 1), 1);
+  const d = Object.values(by).reduce((t, g) => t * g.reduce((x, l) => x * l.dec, 1) / ((pl.style === "ladder" || pl.style === "ceil" || pl.style === "mix") && g.length === 2 ? Math.max(dreamPair(g[0], g[1], pl) ?? 1, 1) : 1), 1);
   return { p, dec: d, fair: p ? 1 / p : null, ev: p * d - 1 };
 }
 // reemplazos que encajan para la pata i con lo demás ya elegido (las 3 mejores)
@@ -2415,22 +2415,27 @@ function dreamPast(d, x, uTxt) {
 }
 // El soñador es uno por jornada y va en la pestaña de sus patas: Copa, Liga o ambas si mezcla partidos (13-nov)
 const dreamIn = (pl, scope) => !pl || !(pl.legs || []).length || pl.legs.some(l => { const g = INDEX.games.find(x => x.id === l.gid); return !g || inScope(g, scope); });
-const DREAM_KINDS = [["dream", "Soñadora normal", "Las líneas principales más probables del modelo, como mucho 2 por partido y como mucho la mitad al Under."],
+const DREAM_KINDS = [["dream_mix", "Soñadora", "Las líneas más probables del día, de cualquier estadística: Over/Under de la línea principal (cuota de la casa) y líneas X+ (cuota ≈ estimada), juntas hasta una cuota de unos 30. Del mismo partido van como mucho 2 (Bet Builder) y como mucho la mitad al Under."],
+  ["dream", "Soñadora normal", "Las líneas principales más probables del modelo, como mucho 2 por partido y como mucho la mitad al Under."],
   ["dream_ladder", "Soñadora escalonada (Bet Builder)", "En cada partido un Bet Builder de hasta 2 líneas X+ (más bajas que la principal, siempre al Over). Cuotas (≈) estimadas con el margen de una casa colombiana: confírmalas en tu casa."],
   ["dream_ceil", "Soñadora de techo", "Solo 2 líneas de techo alto (3 si la tercera es muy probable), las de más probabilidad juntas entre las de la sección Techo alto del día, hasta una cuota de 6 a 40. Cuotas (≈) estimadas: confírmalas en tu casa."]];
 const CEIL_DREAM_DEC = [6, 40];
-const dreamKinds = () => DREAM_KINDS.filter(([k]) => Object.keys(INDEX[k] || {}).length).length;
+// 1-dic: la normal y la escalonada (prueba 17-nov a 1-dic) se reemplazan por la mixta; solo se muestran en sus jornadas
+const DREAM_RETIRED = ["dream", "dream_ladder"];
+const dreamShown = k => DREAM_RETIRED.includes(k) ? !!(INDEX[k] || {})[DAY] : Object.keys(INDEX[k] || {}).length > 0;
+const dreamKinds = () => DREAM_KINDS.filter(([k]) => dreamShown(k)).length;
 const DREAM_PAST_MAX = 5;   // 24-nov, pedido de Nicolas: el seguimiento muestra solo las 5 últimas jornadas de cada soñadora
 function dreamBlock(kind, title, note, scope, thr) {
   useDream(kind);
   const all0 = INDEX[kind] || {}, all = Object.fromEntries(Object.entries(all0).filter(([, x]) => dreamIn(x, scope))), pl = all[DAY];
   const done = Object.keys(all).sort().reverse().filter(d => all[d].units != null && all[d].result);
   if (!pl && !done.length) return "";
+  if (DREAM_RETIRED.includes(kind) && !pl) return "";
   const w = done.filter(d => all[d].result === "won").length, l = done.filter(d => all[d].result === "lost").length;
   const u = done.reduce((s, d) => s + all[d].units, 0), uTxt = x => `${x >= 0 ? "+" : ""}${x.toFixed(2)} u`;
   const two = dreamKinds() > 1;
   return `${two ? `<h3>${esc(title)}</h3><p class="muted">${note}</p>` : ""}
-    ${pl ? `<p class="muted dl-hint">Toca el nombre de un jugador para ver su ficha con la línea de esa pata: sus últimos partidos, H2H y cuántas veces la habría pasado.</p><div class="pl-list">${dreamCard(pl, thr)}</div>` : `<div class="panel"><div class="empty">${kind === "dream_ceil" ? "Hoy no hay líneas de techo que juntas lleguen a cuota 6." : "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 50."}</div></div>`}
+    ${pl ? `<p class="muted dl-hint">Toca el nombre de un jugador para ver su ficha con la línea de esa pata: sus últimos partidos, H2H y cuántas veces la habría pasado.</p><div class="pl-list">${dreamCard(pl, thr)}</div>` : `<div class="panel"><div class="empty">${kind === "dream_ceil" ? "Hoy no hay líneas de techo que juntas lleguen a cuota 6." : (kind === "dream_mix" ? "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 27." : "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 50.")}</div></div>`}
     ${done.length ? `<h3>Seguimiento${two ? ` · ${esc(title)}` : " del soñador"}</h3>
     <p class="muted">1 unidad por jornada. Acertados–fallados: ${w}–${l} · ${uTxt(u)}${w + l ? ` · ROI ${(100 * u / (w + l)) >= 0 ? "+" : ""}${(100 * u / (w + l)).toFixed(1)}%` : ""}</p>
     <p class="muted">${done.length > DREAM_PAST_MAX ? `Las ${DREAM_PAST_MAX} últimas jornadas (el récord de arriba cuenta todas). ` : ""}Toca una jornada para ver qué patas se acertaron y cuáles se fallaron.</p>
@@ -2507,7 +2512,7 @@ function dreamSection(scope = "reg") {
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Parlay soñador</h2>
-    <p class="lede">${two ? "Varias combinadas por día, para soñar, cada una con su récord" : "Una combinada larga por día, para soñar"}: las líneas que el modelo ve más probables de la jornada, juntas hasta una cuota total entre 50 y 200 (la de techo, solo 2 o 3 líneas altas hasta cuota 40). Entre partidos las patas son independientes; del mismo partido van como mucho 2 y solo si en las simulaciones no se estorban. Una vez publicada, no cambia en el día. Es muy difícil de acertar: apuesta poco. Si tu casa no ofrece alguna pata, toca <b>No está en mi casa</b> y elige uno de los reemplazos: cumplen las mismas reglas y la cuota se recalcula.</p>
+    <p class="lede">${two ? "Varias combinadas por día, para soñar, cada una con su récord" : "Una combinada larga por día, para soñar"}: las líneas que el modelo ve más probables de la jornada, juntas hasta una cuota total de unos 30 (desde el 2-dic; antes, entre 50 y 200; la de techo, solo 2 o 3 líneas altas hasta cuota 40). Entre partidos las patas son independientes; del mismo partido van como mucho 2 y solo si en las simulaciones no se estorban. Una vez publicada, no cambia en el día. Es muy difícil de acertar: apuesta poco. Si tu casa no ofrece alguna pata, toca <b>No está en mi casa</b> y elige uno de los reemplazos: cumplen las mismas reglas y la cuota se recalcula.</p>
     ${body}
   </section>`;
 }
