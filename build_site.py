@@ -963,7 +963,7 @@ LAD_MAX_LEGS = 12
 LAD_STATS = ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra")
 
 
-def ladder_legs(r, smp):
+def ladder_legs(r, smp, stats=None):
     """Patas "X+" de un partido con cuota estimada de casa colombiana (ver arriba)."""
     import math
     lg = lambda p: math.log(p / (1 - p))
@@ -977,7 +977,7 @@ def ladder_legs(r, smp):
             anchor[(b["player"], b["stat"])] = (lg(b["p"]) - lg(b["p_model"]), lg(b["p_mkt"]) - lg(b["p_model"]), b["team"])
     out = []
     for (pl, st), (sb, sm, team) in anchor.items():
-        if st not in LAD_STATS or pp.get(pl, 0) < PARLAY_P_PLAY:
+        if st not in (stats or LAD_STATS) or pp.get(pl, 0) < PARLAY_P_PLAY:
             continue
         on = smp.get(f"{pl}|on")
         parts = DREAM_STATS.get(st, (st,))
@@ -1062,6 +1062,96 @@ def ladder_dream(rs):
     dream_swaps(pl, wide, 1.0)  # "No está en mi casa" (pedido de Nicolas, 15-nov): otras X+ con las mismas reglas
     return pl
 
+
+
+# Soñadora mixta (1-dic, Nicolas tras 2 semanas de prueba: normal 0-10 y escalonada 0-10, con patas que sí cumplían
+# 63% y 67%): una sola soñadora con cuota ~30 (menos patas) que mezcla Over/Under de la línea principal (cuota real de
+# la casa) y X+ escalonadas (cuota estimada), de cualquier estadística, y elige la combinación con la mayor prob.
+# conjunta. Dentro de un partido hasta 2 patas (Bet Builder) solo si no se estorban en las simulaciones; a la cuota del
+# par se le quita la correlación positiva, como cobra la casa. Como mucho la mitad de las patas al Under (9-nov).
+DREAM_MIX = True
+MIX_FROM = "2026-12-02"  # primera jornada con la mixta (la del 1-dic ya tenía publicadas las dos de la prueba)
+MIX_MIN, MIX_MAX = 27.0, 35.0
+MIX_MAX_LEGS = 8
+MIX_POOL = 14
+LAD_STATS_MIX = LAD_STATS + ("stl", "blk", "tov", "stocks")
+
+
+def mixed_dream(rs, max_under=DREAM_MAX_UNDER, rng=None):
+    import math
+    from itertools import combinations
+    lo, hi = rng or (MIX_MIN, MIX_MAX)
+    opts, wide = [], {}
+    for r in rs:
+        g = r["game"]
+        smp = read_sample(r["id"])
+        old = [b for b in r["bets"] + r.get("alt_bets", []) if "dec_ref" not in b]
+        for b in localize_odds(old):
+            if "dec_ref" in b:
+                b["ev"] = round(b["p"] * b["dec"] - 1, 3)
+        pp = {p["name"]: p.get("p_play", 1) for p in r["summary"]["players"]}
+        mk = lambda b: dict({k: b.get(k) for k in LEG_KEYS}, gid=r["id"], game=f"{g['away']} @ {g['home']}",
+                            **({"flag": b["flag"]} if b.get("flag") else {}))
+        main = [mk(b) for b in r["bets"] + r.get("alt_bets", [])
+                if (not b.get("alt") or b["dec"] >= ALT_LEG_MIN_DEC) and b["kind"] == "prop" and b.get("stat")
+                and b.get("p_mkt") is not None and b["p"] >= DREAM_LEG_P and b["ev"] >= DREAM_LEG_EV
+                and pp.get(b["player"], 0) >= PARLAY_P_PLAY and (b.get("flag") or {}).get("t") not in NO_UNDER_FLAGS]
+        lad = ladder_legs(r, smp, LAD_STATS_MIX) if smp else []
+        # una pata por jugador, estadística, lado y banda de prob.: la de más p × cuota
+        best = {}
+        for l in main + lad:
+            k = (l["player"], l["stat"], l.get("side"), round(l["p"], 1))
+            if k not in best or l["p"] * l["dec"] > best[k]["p"] * best[k]["dec"]:
+                best[k] = l
+        pool = sorted(best.values(), key=lambda l: -l["p"])
+        if not pool:
+            continue
+        wide[r["id"]] = (pool[:DREAM_SWAP_POOL], smp)
+        pool = pool[:MIX_POOL]
+        o = [(math.log(l["p"]), math.log(l["dec"]), (l,)) for l in pool]
+        if smp:
+            hits = [sample_hits(l, smp) for l in pool]
+            for i, j in combinations(range(len(pool)), 2):
+                a, b = pool[i], pool[j]
+                if a["player"] == b["player"] or not hits[i] or not hits[j]:
+                    continue
+                ok = hits[i][1] & hits[j][1]
+                if ok.sum() < 100:
+                    continue
+                pa, pb = hits[i][0][ok].mean(), hits[j][0][ok].mean()
+                c = (hits[i][0] & hits[j][0])[ok].mean() / (pa * pb) if pa * pb else 0
+                if c < DREAM_MIN_CORR:
+                    continue
+                p = min(c * a["p"] * b["p"], a["p"], b["p"])
+                d = a["dec"] * b["dec"] / max(c, 1.0)
+                o.append((math.log(p), math.log(d), (dict(a, corr=round(c, 2)), dict(b, corr=round(c, 2)))))
+        opts.append(o)
+    top = math.log(hi)
+    best = {(0, 0, 0): (0.0, (), 0.0)}
+    for o in opts:
+        nxt = dict(best)
+        for (n, u, d), (lp, ls, ld0) in best.items():
+            for olp, old, ol in o:
+                n2, ld = n + len(ol), ld0 + old
+                u2 = u + sum(l.get("side") == "under" for l in ol)
+                if n2 > MIX_MAX_LEGS or ld > top + 1e-9:
+                    continue
+                k = (n2, u2, round(ld * 50))
+                if k not in nxt or nxt[k][0] < lp + olp:
+                    nxt[k] = (lp + olp, ls + ol, ld)
+        best = nxt
+    ok = [(lp, ls, ld) for (n, u, d), (lp, ls, ld) in best.items()
+          if ls and u <= max_under * n and math.log(lo) <= ld]
+    if not ok:
+        return None
+    lp, legs, ld = max(ok, key=lambda x: x[0])
+    legs = sorted(legs, key=lambda l: (l["gid"], -l["p"]))
+    pl = parlay(list(legs), math.exp(lp))
+    pl["dec"] = round(math.exp(ld), 2)
+    pl["ev"] = round(math.exp(lp) * pl["dec"] - 1, 3)
+    pl.update(type="dream", style="mix", games=len({l["gid"] for l in legs}), max_under=max_under)
+    dream_swaps(pl, wide, max_under, rng=(lo, hi), swap_dec=(lo * 0.8, hi * 1.5))
+    return pl
 
 
 # Techo alto (pedido de Nicolas, 29-nov, con sus Bet Builders de Betano de ejemplo: Bam 10+ reb, Diabaté 13+ reb,
@@ -2160,8 +2250,13 @@ def main():
     dream = index.get("dream", {})  # parlay soñador por jornada
     dream_lad = index.get("dream_ladder", {})  # soñador escalonado por jornada (prueba desde 17-nov, DREAM_TRIAL)
     dream_ceil = index.get("dream_ceil", {})  # soñadora de techo por jornada (29-nov)
-    kinds = [("Soñador", dream, dream_parlay)] + ([("Soñador escalonado", dream_lad, ladder_dream)] if DREAM_TRIAL else []) \
-        + [("Soñadora de techo", dream_ceil, ceil_dream)]
+    dream_mix = index.get("dream_mix", {})  # soñadora mixta (1-dic): reemplaza a la normal y la escalonada desde MIX_FROM
+    if DREAM_MIX:  # las dos de la prueba solo se liquidan (y se arman para jornadas anteriores a MIX_FROM)
+        kinds = [("Soñador", dream, dream_parlay), ("Soñador escalonado", dream_lad, ladder_dream),
+                 ("Soñadora", dream_mix, mixed_dream), ("Soñadora de techo", dream_ceil, ceil_dream)]
+    else:
+        kinds = [("Soñador", dream, dream_parlay)] + ([("Soñador escalonado", dream_lad, ladder_dream)] if DREAM_TRIAL else []) \
+            + [("Soñadora de techo", dream_ceil, ceil_dream)]
     # Una vez publicado, el soñador de la jornada NO se cambia (pedido de Nicolas, 17-nov: el 16-nov se rehízo en las
     # revisiones de la tarde y quien ya lo había metido se quedó con otro). Las bajas de última hora las cubre la web
     # cambiando la pata por su reemplazo. Solo se rehace a mano con --dream <fecha>.
@@ -2180,6 +2275,8 @@ def main():
             redo.add(opt("--dream"))
         if build is ceil_dream and opt("--ceil-dream"):  # --ceil-dream <fecha>: solo la de techo, sin tocar las demás
             redo.add(opt("--ceil-dream"))
+        if DREAM_MIX:  # desde MIX_FROM solo la mixta; antes, solo las de la prueba
+            redo = {d for d in redo if (d >= MIX_FROM) == (build is mixed_dream) or build is ceil_dream}
         for date in sorted(redo):
             ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date and "result" not in g
                   and (build is not ceil_dream or f"{date} {g.get('tip_et') or '00:00':>5}" > now_et)]  # techo: sin empezar
@@ -2236,7 +2333,7 @@ def main():
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
     if stage == "morning":  # aviso "ya están los picks del día" (uno por jornada; avisos.py lo omite si ya existe)
         try:
             import avisos
