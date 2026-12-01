@@ -8,7 +8,8 @@
   "neutral": false,
   "notes": [
    "MIL: Myles Turner OUT (rodilla); Herro, Jaquez y Kuzma vuelven (con props)",
-   "SAS: Harris y Quaintance OUT; back-to-back"
+   "SAS: Harris y Quaintance OUT; back-to-back",
+   "19:35 ET: Keldon Johnson good to go; Jaquez OUT (CBS/RotoWire)"
   ],
   "out": [
    "Tobias Harris",
@@ -16,12 +17,10 @@
    "Myles Turner",
    "Victor Wembanyama",
    "Dylan Harper",
-   "Kasparas Jakučionis"
+   "Kasparas Jakučionis",
+   "Jaime Jaquez Jr."
   ],
-  "gtd": {
-   "Keldon Johnson": 0.65,
-   "Jaime Jaquez Jr.": 0.5
-  },
+  "gtd": {},
   "reserves": {
    "SAS": [
     {
@@ -126,7 +125,7 @@
    "name": "Tyler Herro",
    "pos": "SG",
    "starter": true,
-   "min": 30.3,
+   "min": 34.2,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -168,7 +167,7 @@
    "name": "Kyle Kuzma",
    "pos": "PF",
    "starter": true,
-   "min": 27.0,
+   "min": 30.4,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -207,52 +206,10 @@
   },
   {
    "team": "MIL",
-   "name": "Jaime Jaquez Jr.",
-   "pos": "SF",
-   "starter": true,
-   "min": 26.8,
-   "g_cur": 20,
-   "p_play": 0.5,
-   "cur": {
-    "min": 27.8,
-    "pts": 14.5,
-    "reb": 5.1,
-    "ast": 2.9,
-    "fg3m": 1.7,
-    "fgm": 5.3,
-    "fga": 11.4,
-    "fg3a": 4.4,
-    "stl": 0.7,
-    "blk": 0.1,
-    "tov": 1.8,
-    "pf": 1.7,
-    "ftm": 2.2,
-    "fta": 2.9
-   },
-   "prior": {
-    "min": 28.3,
-    "pts": 15.36,
-    "reb": 5.0,
-    "ast": 4.69,
-    "fg3m": 0.77,
-    "fgm": 6.19,
-    "fga": 12.2,
-    "fg3a": 2.44,
-    "stl": 0.68,
-    "blk": 0.28,
-    "tov": 2.03,
-    "pf": 1.83,
-    "ftm": 2.21,
-    "fta": 2.88
-   },
-   "slot": "PF"
-  },
-  {
-   "team": "MIL",
    "name": "Ryan Rollins",
    "pos": "PG",
    "starter": true,
-   "min": 23.7,
+   "min": 26.7,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -294,7 +251,7 @@
    "name": "Brayden Burries",
    "pos": "SG",
    "starter": true,
-   "min": 23.0,
+   "min": 25.9,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -336,7 +293,7 @@
    "name": "Kel'el Ware",
    "pos": "C",
    "starter": false,
-   "min": 19.1,
+   "min": 21.5,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -377,7 +334,7 @@
    "name": "Nate Ament",
    "pos": "SF",
    "starter": false,
-   "min": 18.0,
+   "min": 20.3,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -417,8 +374,8 @@
    "team": "MIL",
    "name": "Pete Nance",
    "pos": "PF",
-   "starter": false,
-   "min": 16.7,
+   "starter": true,
+   "min": 18.8,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -452,14 +409,15 @@
     "pf": 1.32,
     "ftm": 0.09,
     "fta": 0.23
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "MIL",
    "name": "AJ Green",
    "pos": "SG",
    "starter": false,
-   "min": 14.1,
+   "min": 15.8,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -500,7 +458,7 @@
    "name": "Ousmane Dieng",
    "pos": "C",
    "starter": false,
-   "min": 13.1,
+   "min": 14.7,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -541,7 +499,7 @@
    "name": "Gary Trent Jr.",
    "pos": "SG",
    "starter": false,
-   "min": 11.3,
+   "min": 12.7,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -582,7 +540,7 @@
    "name": "Jericho Sims",
    "pos": "C",
    "starter": false,
-   "min": 9.0,
+   "min": 10.1,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
@@ -623,7 +581,7 @@
    "name": "Caris LeVert",
    "pos": "SG",
    "starter": false,
-   "min": 8.0,
+   "min": 9.0,
    "g_cur": 6,
    "p_play": 1.0,
    "cur": {
@@ -834,7 +792,7 @@
    "starter": false,
    "min": 30.0,
    "g_cur": 21,
-   "p_play": 0.65,
+   "p_play": 1.0,
    "cur": {
     "min": 24.14,
     "pts": 8.43,
@@ -1157,19 +1115,6 @@
     1.5,
     165,
     -190
-   ]
-  },
-  "Jaime Jaquez Jr.": {
-   "pts": [
-    11.5,
-    -122,
-    -114,
-    12.5
-   ],
-   "reb": [
-    4.5,
-    -120,
-    102
    ]
   },
   "Brayden Burries": {
