@@ -1175,10 +1175,12 @@ CEIL_RUNGS = 3         # escalones por jugador y estadística
 CEIL_TOP = 8           # "Techo alto del día" en la portada (1 por jugador, los más probables)
 CEIL_OPP_OUT = {"reb": 7.0, "ast": 5.0}  # aviso "el rival juega sin X" si X promedia esto o más en la temporada
 CEIL_NOLINE = ("reb",)  # estadísticas que entran aunque la casa no tenga línea (30-nov)
+CEIL_SHADOW = ("pts", "ast", "fg3m")  # 1-dic (Nicolas: "hay que verlas todas"): techo sin línea de estas estadísticas se
+                                      # guarda en r["ceil_shadow"] y se liquida, pero NO se muestra; medir ~15-dic
 CEIL_TOP_STAT = 3      # como mucho 3 de la misma estadística, para que no salgan solo triples
 
 
-def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
+def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None, noline=None):
     """Escalones de techo alto de un partido (ver arriba), por jugador y estadística, con los motivos."""
     import math
     from evaluate import norm
@@ -1199,7 +1201,7 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None):
     # casa, con la línea justa del modelo (media .5) como referencia y sin mezcla con la casa. Backtest 22-28 nov: 24%
     # real vs 21% dicho (n=50). Puntos (8%) y asistencias (14%) sin línea salían mal: no entran.
     for P0 in r["summary"]["players"]:
-        for st in CEIL_NOLINE:
+        for st in (CEIL_NOLINE if noline is None else noline):
             d0 = P0.get(st) or {}
             if (P0["name"], st) not in main and d0.get("mean") is not None:
                 main[(P0["name"], st)] = dict(kind="prop", player=P0["name"], stat=st, side="over", noline=True,
@@ -1324,7 +1326,7 @@ def ceil_out(cfg, r):
 def ceil_settle(r, res):
     """Lo que hizo cada jugador del techo alto de un partido ya jugado."""
     from evaluate import actual_line
-    for c in (r.get("ceil") or []) + [x for o in r.get("ceil_out") or [] for x in o["rows"]]:
+    for c in (r.get("ceil") or []) + (r.get("ceil_shadow") or []) + [x for o in r.get("ceil_out") or [] for x in o["rows"]]:
         al = actual_line(res["players"], c["player"])
         c["actual"] = al.get(c["stat"]) if al and al["min"] > 0 else None
 
@@ -2203,7 +2205,9 @@ def main():
         if res:
             ceil_settle(r, res)
         elif os.path.exists(sample_path(gid)):
-            r["ceil"] = ceilings(r, read_sample(gid))  # techo alto (29-nov): solo lee la muestra
+            smp_c = read_sample(gid)
+            r["ceil"] = ceilings(r, smp_c)  # techo alto (29-nov): solo lee la muestra
+            r["ceil_shadow"] = [c for c in ceilings(r, smp_c, noline=CEIL_SHADOW) if c.get("noline") and c["stat"] in CEIL_SHADOW]
             if CEIL_OUT_ON and ("--ceil-only" in argv or not any(f in argv for f in ("--hr-only", "--ladder-only"))):
                 r["ceil_out"] = ceil_out(load_game(p, r["used_db"]), r)  # techo si el dudoso no juega
         add_means(r)
