@@ -8,15 +8,17 @@
   "neutral": false,
   "notes": [
    "TOR: Kawhi y Barrett OUT; Graves en duda (cadera, con props)",
-   "HOU: back-to-back (jugó el 30-nov vs LAL); Crawford en duda (rodilla)"
+   "HOU: back-to-back (jugó el 30-nov vs LAL); Crawford en duda (rodilla)",
+   "18:15: VanVleet y Crawford OUT (parte oficial)"
   ],
   "out": [
    "Kawhi Leonard",
-   "RJ Barrett"
+   "RJ Barrett",
+   "Fred VanVleet",
+   "Isaiah Crawford"
   ],
   "gtd": {
-   "Allen Graves": 0.7,
-   "Isaiah Crawford": 0.5
+   "Allen Graves": 0.7
   },
   "reserves": {
    "TOR": [
@@ -45,12 +47,6 @@
      "pos": "C",
      "min": 7.2,
      "g": 12
-    },
-    {
-     "name": "Isaiah Crawford",
-     "pos": "SF",
-     "min": 5.4,
-     "g": 13
     },
     {
      "name": "Jae'Sean Tate",
@@ -92,13 +88,13 @@
     "pace": 97.26
    },
    "adj": {
-    "o": -1.0,
-    "d": 1.0,
+    "o": -1.6,
+    "d": 1.25,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": ""
+    "roster_note": "Fred VanVleet (rodilla, b2b) y Crawford OUT"
    }
   },
   "TOR": {
@@ -134,7 +130,7 @@
    "name": "Kevin Durant",
    "pos": "SF",
    "starter": true,
-   "min": 29.9,
+   "min": 33.7,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -169,14 +165,14 @@
     "ftm": 5.23,
     "fta": 5.99
    },
-   "slot": "SG"
+   "slot": "PG"
   },
   {
    "team": "HOU",
    "name": "Alperen Sengun",
    "pos": "C",
    "starter": true,
-   "min": 29.7,
+   "min": 33.4,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -211,14 +207,14 @@
     "ftm": 3.61,
     "fta": 5.22
    },
-   "slot": "C"
+   "slot": "PF"
   },
   {
    "team": "HOU",
    "name": "Jabari Smith Jr.",
    "pos": "PF",
    "starter": true,
-   "min": 29.7,
+   "min": 33.4,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -253,14 +249,14 @@
     "ftm": 2.1,
     "fta": 2.71
    },
-   "slot": "PF"
+   "slot": "SF"
   },
   {
    "team": "HOU",
    "name": "Amen Thompson",
    "pos": "SF",
    "starter": true,
-   "min": 29.4,
+   "min": 33.1,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -295,56 +291,14 @@
     "ftm": 3.85,
     "fta": 4.94
    },
-   "slot": "SF"
-  },
-  {
-   "team": "HOU",
-   "name": "Fred VanVleet",
-   "pos": "PG",
-   "starter": true,
-   "min": 27.0,
-   "g_cur": 17,
-   "p_play": 1.0,
-   "cur": {
-    "min": 29.8,
-    "pts": 13.8,
-    "reb": 2.8,
-    "ast": 5.5,
-    "fg3m": 2.8,
-    "fgm": 4.9,
-    "fga": 11.2,
-    "fg3a": 7.2,
-    "stl": 1.1,
-    "blk": 0.4,
-    "tov": 1.1,
-    "pf": 2.5,
-    "ftm": 1.2,
-    "fta": 1.6
-   },
-   "prior": {
-    "min": 29.8,
-    "pts": 13.8,
-    "reb": 2.8,
-    "ast": 5.5,
-    "fg3m": 2.8,
-    "fgm": 4.9,
-    "fga": 11.2,
-    "fg3a": 7.2,
-    "stl": 1.12,
-    "blk": 0.36,
-    "tov": 1.94,
-    "pf": 2.55,
-    "ftm": 1.2,
-    "fta": 1.6
-   },
-   "slot": "PG"
+   "slot": "SG"
   },
   {
    "team": "HOU",
    "name": "Tari Eason",
    "pos": "PF",
    "starter": false,
-   "min": 22.0,
+   "min": 24.7,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -385,7 +339,7 @@
    "name": "Marcus Smart",
    "pos": "PG",
    "starter": false,
-   "min": 19.2,
+   "min": 21.7,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -426,7 +380,7 @@
    "name": "Reed Sheppard",
    "pos": "PG",
    "starter": false,
-   "min": 17.8,
+   "min": 20.0,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -466,8 +420,8 @@
    "team": "HOU",
    "name": "Steven Adams",
    "pos": "C",
-   "starter": false,
-   "min": 12.2,
+   "starter": true,
+   "min": 13.8,
    "g_cur": 6,
    "p_play": 1.0,
    "cur": {
@@ -501,14 +455,15 @@
     "pf": 1.72,
     "ftm": 1.47,
     "fta": 2.53
-   }
+   },
+   "slot": "C"
   },
   {
    "team": "HOU",
    "name": "Clint Capela",
    "pos": "C",
    "starter": false,
-   "min": 12.2,
+   "min": 13.7,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -549,7 +504,7 @@
    "name": "Bogdan Bogdanović",
    "pos": "SG",
    "starter": false,
-   "min": 11.0,
+   "min": 12.4,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -1003,14 +958,14 @@
  ],
  "market": {
   "source": "NBA.com/games 1-dic (8 partidos de liga, gameIds 0022600319-326); consenso scoresandodds.com/nba?date=2026-12-01 (~11:30 ET); Covers matchups 388805-388812 (sin cuotas por casa por la mañana)",
-  "ml_home": -222,
-  "ml_away": 184,
+  "ml_home": -228,
+  "ml_away": 189,
   "spread_home": -6.5,
-  "total": 217.5,
-  "spread_odds_home": -102,
-  "spread_odds_away": -118,
-  "over_odds": -110,
-  "under_odds": -110
+  "total": 214.5,
+  "spread_odds_home": -105,
+  "spread_odds_away": -115,
+  "over_odds": -112,
+  "under_odds": -108
  },
  "prop_lines": {
   "Tari Eason": {
@@ -1174,18 +1129,6 @@
     2.5,
     -105,
     -105
-   ]
-  },
-  "Fred VanVleet": {
-   "ast": [
-    5.5,
-    100,
-    -115
-   ],
-   "fg3m": [
-    2.5,
-    110,
-    -140
    ]
   },
   "Reed Sheppard": {

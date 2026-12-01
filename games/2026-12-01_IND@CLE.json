@@ -8,16 +8,15 @@
   "neutral": false,
   "notes": [
    "IND: Haliburton probable según la nota de ESPN (CBS: decisión de último minuto; tiene props abiertas) → gtd 0.75; McConnell en duda",
-   "CLE: Mobley OUT (vuelta en 1-2 semanas)"
+   "CLE: Mobley OUT (vuelta en 1-2 semanas)",
+   "18:15: Harden OUT (enfermedad, parte de las 18:00); Haliburton y McConnell disponibles"
   ],
   "out": [
    "Ben Sheppard",
-   "Evan Mobley"
+   "Evan Mobley",
+   "James Harden"
   ],
-  "gtd": {
-   "Tyrese Haliburton": 0.75,
-   "T.J. McConnell": 0.5
-  },
+  "gtd": {},
   "reserves": {
    "IND": [],
    "CLE": []
@@ -48,13 +47,13 @@
     "pace": 100.98
    },
    "adj": {
-    "o": -0.7,
-    "d": 0.35,
+    "o": -1.7,
+    "d": 0.6,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "Evan Mobley (16.9 ppg) OUT"
+    "roster_note": "Evan Mobley (16.9 ppg) y James Harden (enfermedad, parte 18:00) OUT"
    }
   },
   "IND": {
@@ -87,52 +86,10 @@
  "players": [
   {
    "team": "CLE",
-   "name": "James Harden",
-   "pos": "PG",
-   "starter": true,
-   "min": 27.9,
-   "g_cur": 19,
-   "p_play": 1.0,
-   "cur": {
-    "min": 34.5,
-    "pts": 19.1,
-    "reb": 4.6,
-    "ast": 6.3,
-    "fg3m": 2.7,
-    "fgm": 5.4,
-    "fga": 13.3,
-    "fg3a": 7.2,
-    "stl": 0.8,
-    "blk": 0.5,
-    "tov": 3.0,
-    "pf": 2.1,
-    "ftm": 5.6,
-    "fta": 6.3
-   },
-   "prior": {
-    "min": 34.9,
-    "pts": 23.6,
-    "reb": 4.8,
-    "ast": 7.96,
-    "fg3m": 3.07,
-    "fgm": 6.96,
-    "fga": 16.04,
-    "fg3a": 8.19,
-    "stl": 1.13,
-    "blk": 0.4,
-    "tov": 3.5,
-    "pf": 1.96,
-    "ftm": 6.61,
-    "fta": 7.49
-   },
-   "slot": "PG"
-  },
-  {
-   "team": "CLE",
    "name": "Donovan Mitchell",
    "pos": "SG",
    "starter": true,
-   "min": 27.6,
+   "min": 31.2,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -174,7 +131,7 @@
    "name": "Peyton Watson",
    "pos": "SF",
    "starter": true,
-   "min": 23.1,
+   "min": 26.1,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -216,7 +173,7 @@
    "name": "Jarrett Allen",
    "pos": "C",
    "starter": true,
-   "min": 23.0,
+   "min": 26.0,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -258,7 +215,7 @@
    "name": "Sam Merrill",
    "pos": "SG",
    "starter": false,
-   "min": 19.5,
+   "min": 22.1,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -299,7 +256,7 @@
    "name": "Jaylon Tyson",
    "pos": "SF",
    "starter": true,
-   "min": 18.9,
+   "min": 21.4,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -341,7 +298,7 @@
    "name": "Meleek Thomas",
    "pos": "SG",
    "starter": false,
-   "min": 18.7,
+   "min": 21.1,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -381,8 +338,8 @@
    "team": "CLE",
    "name": "Tyrese Proctor",
    "pos": "PG",
-   "starter": false,
-   "min": 16.3,
+   "starter": true,
+   "min": 18.4,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -416,14 +373,15 @@
     "pf": 1.18,
     "ftm": 0.8,
     "fta": 0.9
-   }
+   },
+   "slot": "PG"
   },
   {
    "team": "CLE",
    "name": "Mario Hezonja",
    "pos": "PF",
    "starter": false,
-   "min": 14.8,
+   "min": 16.8,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -464,7 +422,7 @@
    "name": "Thomas Bryant",
    "pos": "C",
    "starter": false,
-   "min": 11.6,
+   "min": 13.1,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -505,7 +463,7 @@
    "name": "Riley Minix",
    "pos": "SF",
    "starter": false,
-   "min": 11.2,
+   "min": 12.6,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -546,7 +504,7 @@
    "name": "Norchad Omier",
    "pos": "PF",
    "starter": false,
-   "min": 9.9,
+   "min": 11.3,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -587,7 +545,7 @@
    "name": "Craig Porter Jr.",
    "pos": "PG",
    "starter": false,
-   "min": 9.5,
+   "min": 10.8,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -628,7 +586,7 @@
    "name": "Tristan Enaruna",
    "pos": "SF",
    "starter": false,
-   "min": 8.1,
+   "min": 9.2,
    "g_cur": 3,
    "p_play": 1.0,
    "cur": {
@@ -671,7 +629,7 @@
    "starter": true,
    "min": 25.0,
    "g_cur": 4,
-   "p_play": 0.75,
+   "p_play": 1.0,
    "cur": {
     "min": 33.0,
     "pts": 21.8,
@@ -1168,7 +1126,7 @@
    "starter": false,
    "min": 10.3,
    "g_cur": 8,
-   "p_play": 0.5,
+   "p_play": 1.0,
    "cur": {
     "min": 13.6,
     "pts": 7.1,
@@ -1287,14 +1245,14 @@
  ],
  "market": {
   "source": "NBA.com/games 1-dic (8 partidos de liga, gameIds 0022600319-326); consenso scoresandodds.com/nba?date=2026-12-01 (~11:30 ET); Covers matchups 388805-388812 (sin cuotas por casa por la mañana)",
-  "ml_home": -155,
-  "ml_away": 130,
+  "ml_home": -161,
+  "ml_away": 136,
   "spread_home": -3.5,
-  "total": 237.5,
-  "spread_odds_home": -106,
-  "spread_odds_away": -114,
-  "over_odds": -112,
-  "under_odds": -108
+  "total": 238.5,
+  "spread_odds_home": -109,
+  "spread_odds_away": -111,
+  "over_odds": -113,
+  "under_odds": -107
  },
  "prop_lines": {
   "Donovan Mitchell": {
@@ -1343,30 +1301,6 @@
     1.5,
     -120,
     103
-   ]
-  },
-  "James Harden": {
-   "pts": [
-    19.5,
-    -110,
-    -110,
-    20.5
-   ],
-   "reb": [
-    4.5,
-    -135,
-    111
-   ],
-   "ast": [
-    6.5,
-    -135,
-    -130,
-    7.5
-   ],
-   "fg3m": [
-    2.5,
-    -105,
-    -105
    ]
   },
   "Jarrett Allen": {
