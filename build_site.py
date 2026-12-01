@@ -243,8 +243,16 @@ def daily_cap(rs, max_player=MAX_PER_PLAYER, max_daily=MAX_DAILY):
 #      una casa colombiana (con las de EE. UU. llevadas a margen CO quedó en cero en 12-19 nov).
 # La prob. que se publica es la de la casa sin margen + ERR_UP de la regla (lo que acertó de más en el backtest) y
 # solo entra si así el EV >= 0. Por jornada: máximo ERR_PER_PLAYER por jugador (uno por familia) y ERR_DAILY.
+# 1-dic (Nicolas eligió "cambiar A y B por las dos nuevas"): con 16.682 props de todas las estadísticas, buscando en
+# 1-19 nov y comprobando en 20-30 nov, A (54%, −26 u) y B (55%) se rompieron en la 2.ª mitad. Aguantan en las dos:
+#   R: Under de robos con promedio de temporada <= línea: 92 líneas, 75% vs 57% de la casa (ROI +20% / +23%).
+#   S: Under de suplente en rebotes (promedio <= 0,9 × línea), triples o puntos (promedio <= línea): 367, 63,5% vs
+#      53,7% (ROI +11% en ambas mitades). Re-medir ~15-dic.
 ERR_RULES = {"A": dict(up=0.084, hit=0.630, casa=0.546, n=449), "B": dict(up=0.12, hit=0.643, casa=0.521, n=115),
-             "C": dict(up=0.046, hit=0.555, casa=0.509, n=888)}
+             "C": dict(up=0.046, hit=0.555, casa=0.509, n=888),
+             "R": dict(up=0.178, hit=0.750, casa=0.572, n=92, per="1-30 nov"),
+             "S": dict(up=0.099, hit=0.636, casa=0.537, n=367, per="1-30 nov")}
+ERR_ACTIVE = ("R", "S")
 ERR_LOW = ("fg3m", "ast", "stl", "blk", "tov")
 ERR_UNDER = ("pts", "reb", "pr", "ra", "pra", "pa", "fg3m")
 ERR_PER_PLAYER, ERR_DAILY = 2, 10
@@ -269,15 +277,12 @@ def odds_errors(cfg, bets, co_odds):
             continue
         avg = sum(cur[k] for k in parts)
         rule = None
-        if b["side"] == "over" and p.get("starter"):
-            if st == "ast" and avg >= ln * 1.15:
-                rule = "B"
-            elif st in ERR_LOW and ln <= 1.5 and avg >= ln * 1.2:
-                rule = "A"
-        elif (b["side"] == "under" and not p.get("starter") and co_odds and st in ERR_UNDER
-              and p["cur"]["min"] < ERR_C_MAX_MIN and not (p.get("min_note") or "").startswith("sube")):
-            rule = "C"  # no a un sexto hombre de 30 min ni a quien le están subiendo los minutos
-        if not rule:
+        if b["side"] == "under" and st == "stl" and avg <= ln:
+            rule = "R"
+        elif b["side"] == "under" and not p.get("starter") and ln > 0 and (
+                (st == "reb" and avg <= 0.9 * ln) or (st in ("fg3m", "pts") and avg <= ln)):
+            rule = "S"
+        if rule not in ERR_ACTIVE:
             continue
         R = ERR_RULES[rule]
         pe = min(b["p_mkt"] + R["up"], 0.95)
@@ -286,12 +291,13 @@ def odds_errors(cfg, bets, co_odds):
             continue
         lab = STAT_LABEL.get(st, st).lower()
         mn = p.get("min_note")
-        why = (f"promedia {avg:.1f} {lab} ({p['cur']['min']:.0f} min) y la línea es {ln:g}" if rule != "C" else
-               f"suplente: promedia {avg:.1f} {lab} en {p['cur']['min']:.0f} min, línea {ln:g}")
+        why = (f"suplente: promedia {avg:.1f} {lab} en {p['cur']['min']:.0f} min y la línea es {ln:g}" if rule == "S" else
+               f"promedia {avg:.1f} {lab} ({p['cur']['min']:.0f} min) y la línea es {ln:g}")
         why += f"; la casa paga {b['dec']:.2f} ({b['p_mkt']:.0%} sin margen)"
         if mn:
             why += f". Minutos: {mn}"
-        b["err"] = dict(r=rule, why=why, p=round(pe, 3), ev=round(ev, 3), hit=R["hit"], casa=R["casa"], n=R["n"])
+        b["err"] = dict(r=rule, why=why, p=round(pe, 3), ev=round(ev, 3), hit=R["hit"], casa=R["casa"], n=R["n"],
+                        per=R.get("per", "1-19 nov"))
     return bets
 
 
