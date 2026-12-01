@@ -48,7 +48,7 @@ STAT_LABEL = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "fg3m": "
               "fg2a": "Dobles intentados", "ftm": "Tiros libres anotados", "fta": "Tiros libres intentados",
               "dd": "Doble-doble", "td": "Triple-doble"}
 DEFAULT_ODDS = -110
-VALUE_EV = 0.03  # EV mínimo para marcar una apuesta como "con valor"
+VALUE_EV = 0.0  # EV mínimo para marcar una apuesta como "con valor" (1.8: 3% -> 0%, ver PICK_RULES_18 abajo)
 
 # Modelo 1.5 (1-nov, diagnóstico + backtest 26-31 oct aprobado por Nicolas): el modelo se creía con más ventaja de
 # la que tenía (decía 64% en sus picks, la casa pedía 54%, se acertó 49%). Ahora:
@@ -60,12 +60,19 @@ VALUE_EV = 0.03  # EV mínimo para marcar una apuesta como "con valor"
 # - por jornada, como mucho MAX_PER_PLAYER picks por jugador (y uno por familia: puntos/P+R/P+A/PRA, rebotes/R+A,
 #   asistencias, robos/tapones...) y MAX_DAILY picks en total, los de mayor EV. "cand" = pasa el filtro por apuesta;
 #   "value" = además entra en el tope de la jornada.
-MKT_W = 0.25
+MKT_W = 0.30  # 1.8: 0.25 -> 0.30
+# 1.8 (29-nov, pedido de Nicolas el 15-nov: picks con buena probabilidad de cumplirse y EV >= 0, no picks de EV alto
+# y poca probabilidad). PICK_RULES_18: backtest con las 16.212 props liquidadas del 1 al 28-nov (cuotas publicadas, a
+# margen Betano desde el 12-nov), tope 15/jornada y 2/jugador:
+#   1.5–1.7 (MKT_W 0.25, p >= 50%, EV >= 3%, orden EV x p): 268 picks, 53,7%, cuota 1,91, +8,8 u (publicados: 273, +8,6 u)
+#   1.8     (MKT_W 0.30, p >= 55%, EV >= 0,  orden prob.) : 358 picks, 62,6%, cuota 1,70, +20,9 u; 3 de 4 semanas en +
+# Ordenar por probabilidad es lo que más aporta (con cualquier peso y piso sube el acierto 5-10 pp); EV >= 3% con
+# cuotas colombianas deja fuera justo los picks más probables. Con p >= 60% salen menos picks y menos unidades.
 # Probabilidad mínima de un pick (15-nov, pedido de Nicolas): salían como pick con valor (y pick del día) Overs 0.5
 # triples de pívots y aleros a cuota ~4 con 26-29% de probabilidad, solo porque el EV daba positivo. Desde el 1-nov los
 # candidatos con p < 50% fueron 123 (38,6% acertados, −11,8 u) y los de p >= 50% 474 (+25,9 u). Por debajo de MIN_P la
 # apuesta se muestra pero no se recomienda; las de cuota alta siguen disponibles para el soñador y los parlays.
-MIN_P = 0.50
+MIN_P = 0.55  # 1.8: 0.50 -> 0.55
 MAX_PER_PLAYER = 2
 MAX_DAILY = 15
 # Versiones del modelo por jornada (pedido de Nicolas, 8-nov): el historial separa picks y unidades por versión para
@@ -82,6 +89,7 @@ MODEL_VERSIONS = [
     ("1.6.2", "2026-11-14", "tiros, libres, pérdidas y faltas calibrados; picks sin cuota de pérdidas y faltas"),
     ("1.7", "2026-11-20", "minutos por los últimos partidos (rotación real y cambios de rol) y errores de cuota"),
     ("1.7.1", "2026-11-26", "minutos según qué compañeros clave juegan hoy (cambio de rol por bajas)"),
+    ("1.8", "2026-11-30", "picks más probables: p >= 55%, EV >= 0, ordenados por probabilidad, 30% modelo"),
 ]
 MODEL = MODEL_VERSIONS[-1][0]
 
@@ -202,13 +210,14 @@ def daily_cap(rs, max_player=MAX_PER_PLAYER, max_daily=MAX_DAILY):
     # orden por EV x prob. (15-nov): entre dos picks de EV parecido entra el más probable. Backtest 1-14 nov con
     # MIN_P: por EV 157 picks +19,5 u; por EV x p 157 picks 58,6% +20,7 u; solo por prob. +0,6 u (las muy probables
     # pagan poco y el modelo se pasa de confiado en ellas)
-    cands = sorted(((b["ev"] * b["p"], i, b) for i, r in enumerate(rs) for b in r["bets"]
-                    if b.get("cand", b.get("value"))), key=lambda x: -x[0])
+    # 1.8 (29-nov): orden por probabilidad (y EV si empatan): entre los que tienen EV >= 0 entran los más probables
+    cands = sorted(((b["p"], b["ev"], i, b) for i, r in enumerate(rs) for b in r["bets"]
+                    if b.get("cand", b.get("value"))), key=lambda x: (-x[0], -x[1]))
     for r in rs:
         for b in r["bets"]:
             b["value"] = False
     n, per, fam = 0, {}, set()
-    for _, i, b in cands:
+    for _, _, i, b in cands:
         if n >= max_daily:
             break
         k = (rs[i]["id"], b.get("player") or b.get("team"))

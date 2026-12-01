@@ -1,5 +1,24 @@
 # Cambios del modelo
 
+
+## Modelo 1.8 — 2026-11-30: picks más probables y con EV >= 0
+Pedido de Nicolas (15-nov, para la recalibración de fin de mes): que los picks sean los que tienen buena
+probabilidad de cumplirse según el contexto y además EV positivo o al menos 0, no los de EV alto y poca
+probabilidad (Reed / A. Thompson Over 0.5 triples al 26–45%).
+
+- Backtest con las 16.212 props liquidadas del 1 al 28-nov (prob. del modelo y cuotas tal como se publicaron, a
+  margen Betano desde el 12-nov; tope 15 por jornada y 2 por jugador):
+  - reglas 1.5–1.7 (`MKT_W` 0,25, p >= 50%, EV >= 3%, orden EV x p): 268 picks, 53,7% de acierto, cuota media
+    1,91, +8,8 u (lo publicado de verdad: 273 picks, 52,4%, +8,6 u).
+  - 1.8 (`MKT_W` 0,30, `MIN_P` 0,55, `VALUE_EV` 0, orden por probabilidad): 358 picks (~14 por jornada), 62,6%,
+    cuota media 1,70, +20,9 u; semanas +11,7 / −4,9 / +5,6 / +8,5. La prob. publicada (61,7%) cuadra con el acierto.
+  - Ordenar por probabilidad es lo que más aporta: con cualquier peso y piso sube el acierto 5–10 pp. Pedir EV >= 3%
+    con cuotas colombianas deja fuera justo los picks más probables; con piso 60% salen menos picks y menos unidades.
+- `daily_cap` ordena por probabilidad (EV si empatan) y la portada lista los picks del más al menos probable.
+- Revisión de la 1.6 con las jornadas 12–28 nov (116 partidos): totales del modelo +2,4 sobre lo real (casa +0,6),
+  dentro del rango 10–90% el 82%; puntos de jugador 8,5% bajo el percentil 10 y 9,1% sobre el 90 (bien calibrados).
+  No se tocan.
+
 ## Modelo 1.7.1 — 2026-11-26: minutos según qué compañeros clave juegan hoy
 - Re-prueba del contexto de rol (context.py, apagado desde el 12-nov) con todas las jornadas 1-24 nov (7.668 líneas
   de casa, `BT_FROM=2026-11-01 BT_TO=2026-11-24 python bt_stars.py 0.93 1.1 1.3 3000 0 0 4 1e9`), sobre el 1.7.
