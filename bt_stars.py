@@ -1,12 +1,13 @@
 """Backtest 1.6.1/1.7: proyección de minutos y puntos frente a lo real por nivel de anotador (cur pts), jornadas BT_FROM..BT_TO (por defecto 1-11 nov).
     python bt_stars.py GARBAGE_CUT PTS_GAMMA MIN_BETA [n] [RECENT_W RECENT_MW CTX_K]   (CTX_K 0 = sin contexto)
 """
-import glob, json, sys, statistics as st
+import glob, json, os, sys, statistics as st
 import numpy as np
 import model
 from evaluate import norm
 
 model.GARBAGE_CUT, model.PTS_GAMMA, model.MIN_BETA = float(sys.argv[1]), float(sys.argv[2]), float(sys.argv[3])
+model.MIN_L10_W = float(os.environ.get("MIN_L10_W", 0))
 N = int(sys.argv[4]) if len(sys.argv) > 4 else 3000
 if len(sys.argv) > 7:
     model.RECENT_W, model.RECENT_MW, model.CTX_K = map(float, sys.argv[5:8])

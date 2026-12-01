@@ -69,6 +69,7 @@ MAX_MIN = 44
 # 1.7 (20-nov): MIN_BETA 1.15 -> 1.3 junto con minutes.py. Backtest 1-19 nov (6.228 líneas, 2.697 jugadores):
 # P(over) 0.471 -> 0.488 (real 0.492), log loss 0.7154 -> 0.7122; titulares de 30+ min con +0.8 min de más.
 GARBAGE_CUT, PTS_GAMMA, MIN_BETA = 0.93, 1.1, 1.3
+MIN_L10_W = 0.5  # 1.8.1 (backtest 1-30 nov: log loss props 0.7124 -> 0.7087, MAE min 4.98 -> 4.88): peso de la media de minutos de sus últimos partidos jugados (titulares sanos)
 # 1.7, contexto del jugador (context.py): forma reciente (últimos 5) y partidos con la misma situación de compañeros
 # clave que hoy. RECENT_W / RECENT_MW = peso de las tasas por minuto / minutos recientes; el contexto pesa n / (n + CTX_K)
 # 1.7.1 (re-prueba 25-nov, 1-24 nov, 7.668 líneas): solo los minutos según los compañeros clave (CTX_RK sin uso);
@@ -359,6 +360,20 @@ def simulate(cfg, n=20000, seed=7):
             k2 = tot / max(sum(pw.values()), 1e-6)
             for p in tp:
                 base_min[p["name"]] = min(pw[p["name"]] * k2, MAX_MIN)
+        if MIN_L10_W:  # 1.8.1 (propuesta 1-dic): titulares sanos hacia la media de sus últimos partidos jugados
+            tot = sum(base_min[p["name"]] for p in tp)
+            adj = {}
+            for p in tp:
+                pl = [m for m in (p.get("min_seq") or []) if m > 0]
+                if p["starter"] and p.get("p_play", 1.0) >= 0.9 and len(pl) >= 3:
+                    adj[p["name"]] = min((1 - MIN_L10_W) * base_min[p["name"]] + MIN_L10_W * sum(pl) / len(pl), MAX_MIN)
+            rest = [p for p in tp if p["name"] not in adj]
+            free = tot - sum(adj.values())
+            have = sum(base_min[p["name"]] for p in rest)
+            if adj and rest and free > 0 and have > 0:
+                for p in rest:
+                    base_min[p["name"]] = min(base_min[p["name"]] * free / have, MAX_MIN)
+                base_min.update(adj)
 
     # minutos: ruido + salidas tempranas + bajas de última hora (p_play); los minutos que faltan
     # se reparten entre los que juegan para que el equipo siga sumando sus 240
