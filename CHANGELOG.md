@@ -1,7 +1,7 @@
 # Cambios del modelo
 
 
-## Modelo 1.8 — 2026-11-30: picks más probables y con EV >= 0
+## Modelo 1.8 — 2026-12-01: picks más probables y con EV >= 0
 Pedido de Nicolas (15-nov, para la recalibración de fin de mes): que los picks sean los que tienen buena
 probabilidad de cumplirse según el contexto y además EV positivo o al menos 0, no los de EV alto y poca
 probabilidad (Reed / A. Thompson Over 0.5 triples al 26–45%).
