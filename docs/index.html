@@ -4692,7 +4692,7 @@ function pickCard(b, thr, big) {
     <div class="pcd-pick">${m ? `<span class="pcd-side ${m[1] === "Over" ? "o" : "u"}">${m[1] === "Over" ? "Más de" : "Menos de"}</span><b class="pcd-ln num">${m[2]}</b><span class="pcd-st">${sti(stOf(b))}${esc(m[3])}</span>` : `<span class="pcd-st">${sti(stOf(b))}${esc(rest)}</span>`}
       <span class="pcd-odd"><small>Cuota</small><b class="num">${dc}</b>${mvTxt(b)}</span></div>
     ${bajaWarn(b, gid)}
-    ${b.err ? `<div class="pcd-pb"><b>Error de cuota</b>: ${esc(b.err.why)}. Con esta regla acertaron ${pct(b.err.hit, 0)} cuando la casa pedía ${pct(b.err.casa, 0)} (${b.err.n} líneas, 1-19 nov).</div>` : ""}
+    ${b.err ? `<div class="pcd-pb"><b>Error de cuota</b>: ${esc(b.err.why)}. Con esta regla acertaron ${pct(b.err.hit, 0)} cuando la casa pedía ${pct(b.err.casa, 0)} (${b.err.n} líneas, ${esc(b.err.per || "1-19 nov")}).</div>` : ""}
     ${b.if_out ? `<div class="pcd-pb">Si no juega <b>${esc(b.if_out)}</b>: prob. ${pct(b.base_p, 0)} → <b>${pct(b.p, 0)}</b>${b.mean0 != null && b.mean != null ? `, proyección ${b.mean0} → <b>${b.mean}</b>` : ""}${g && (g.value_bets || []).some(v => v.label === b.label) ? " (ya es pick del día)" : ""}</div>` : ""}
     ${vizOr(b, "pcd-viz")}
     ${mvc(b.p, impOf(b), b.ev, thr)}
@@ -4813,7 +4813,7 @@ function errSection(todays, thr) {
   if (!list.length && !(rec.w + rec.l)) return "";
   return `<section class="section">
     <h2>Errores de cuota</h2>
-    <p class="lede">Líneas que la casa suele poner mal, elegidas por reglas que ganaron en 5.901 líneas del 1 al 19 de noviembre: titulares con línea baja (0.5 o 1.5) por debajo de su promedio, asistencias de titulares por debajo de su promedio y Unders de suplentes (estos solo con cuotas de Betano). Cada una dice por qué. Probabilidad = la de la casa sin margen más lo que esa regla acertó de más.${rec.w + rec.l ? ` Récord desde que se publican: <b>${rec.w}–${rec.l}</b> (${rec.u >= 0 ? "+" : ""}${rec.u.toFixed(2)} u).` : ""}</p>
+    <p class="lede">Líneas que la casa suele poner mal, elegidas por reglas que ganaron en las dos mitades de noviembre (16.682 líneas de todas las estadísticas): Under de robos cuando el jugador promedia la línea o menos, y Under de suplentes en rebotes, triples y puntos cuando su promedio está por debajo de la línea. Cada una dice por qué. Probabilidad = la de la casa sin margen más lo que esa regla acertó de más.${rec.w + rec.l ? ` Récord desde que se publican: <b>${rec.w}–${rec.l}</b> (${rec.u >= 0 ? "+" : ""}${rec.u.toFixed(2)} u).` : ""}</p>
     ${list.length ? pickCards(list, thr) : `<div class="panel empty">Hoy ninguna línea cumple las reglas.</div>`}
   </section>`;
 }
