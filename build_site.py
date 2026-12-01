@@ -301,6 +301,110 @@ def odds_errors(cfg, bets, co_odds):
     return bets
 
 
+# Regla P (1-dic, Nicolas eligió "comparar casas y rachas en observación"): la MISMA prop (jugador, estadística y
+# línea) en Betano y en las casas de EE. UU. Si la cuota de Betano, con la probabilidad justa (sin margen) de EE. UU.,
+# da EV >= PRICE_EV, es un error de precio de Betano. Necesita odds/props/<fecha>_CO.json (Betano, leído desde el Chrome
+# del PC) cuando el slate es de EE. UU., o odds/props/<fecha>_US.json cuando el slate es de Betano.
+PRICE_EV = 0.04
+
+
+def load_other_book(date, region):
+    p = os.path.join(HERE, "odds", "props", f"{date}_{'US' if region == 'CO' else 'CO'}.json")
+    if not os.path.exists(p):
+        return None
+    from evaluate import norm
+    return {norm(k): v for k, v in json.load(open(p)).items()}
+
+
+def price_errors(date, bets, region):
+    other = load_other_book(date, region)
+    if not other:
+        return bets
+    from evaluate import norm
+    dec_ = lambda a: 1 + (a / 100 if a > 0 else 100 / -a)
+    for b in bets:
+        if b.get("err") or b["kind"] != "prop" or b.get("alt") or b.get("side") not in ("over", "under") \
+                or b.get("p_mkt") is None or b.get("odds_assumed"):
+            continue
+        v = (other.get(norm(b["player"])) or {}).get(b["stat"])
+        if not v or v[0] != b["line"] or v[1] is None or v[2] is None:
+            continue
+        o, u = dec_(v[1]), dec_(v[2])
+        if region == "CO":  # el slate es Betano: la justa sale de EE. UU.
+            po = (1 / o) / (1 / o + 1 / u)
+            pf, db, book = (po if b["side"] == "over" else 1 - po), b["dec"], None
+        else:  # el slate es EE. UU. (p_mkt ya es su prob. sin margen): la cuota es la de Betano
+            pf, db, book = b["p_mkt"], (o if b["side"] == "over" else u), "Betano"
+        ev = pf * db - 1
+        if ev < PRICE_EV:
+            continue
+        lab = STAT_LABEL.get(b["stat"], b["stat"]).lower()
+        side = "Más de" if b["side"] == "over" else "Menos de"
+        why = (f"Betano paga {db:.2f} al {side} {b['line']:g} {lab}; en las casas de EE. UU. la prob. justa es "
+               f"{pf:.0%} (cuota justa {1 / pf:.2f})")
+        b["err"] = dict(r="P", why=why, p=round(pf, 3), ev=round(ev, 3), hit=None, casa=None, n=None,
+                        **({"dec": round(db, 3), "book": book} if book else {}))
+    return bets
+
+
+# Rachas en observación (1-dic, pedido de Nicolas): 3 a 5 partidos seguidos pasando la línea de hoy (del lado de la
+# prop), cuota >= OBS_MIN_DEC, la proyección del modelo también la pasa y sus minutos proyectados no bajan más de 1
+# frente a sus últimos 5. En noviembre las rachas solas no ganaron a la casa (acierto ≈ lo que pedía la cuota): van
+# aparte, con récord propio, y no cuentan como picks. Medir ~15-dic.
+OBS_STREAK = (3, 5)
+OBS_MIN_DEC = 1.70
+OBS_DAILY = 8
+
+
+def streak_obs(date, bets, summ_players):
+    from evaluate import norm
+    logs = player_logs(date)
+    mins = {p["name"]: p.get("min") for p in summ_players}
+    for b in bets:
+        b.pop("obs", None)
+        if b["kind"] != "prop" or b.get("alt") or b.get("side") not in ("over", "under") or b.get("odds_assumed"):
+            continue
+        hist = sorted((h for h in logs.get(norm(b["player"]), {}).values() if h["cur"] and b["stat"] in h["line"]
+                       and (h["line"].get("min") or 0) > 0), key=lambda h: h["date"], reverse=True)
+        if len(hist) < 5:
+            continue
+        ov = b["side"] == "over"
+        n = 0
+        for h in hist:
+            x = h["line"][b["stat"]]
+            if (x > b["line"]) if ov else (x < b["line"]):
+                n += 1
+            else:
+                break
+        b["streak"] = n
+        m, l5 = mins.get(b["player"]), sum(h["line"]["min"] for h in hist[:5]) / 5
+        mean = b.get("mean")
+        if not (OBS_STREAK[0] <= n <= OBS_STREAK[1] and b["dec"] >= OBS_MIN_DEC and mean is not None and m is not None
+                and ((mean > b["line"]) if ov else (mean < b["line"])) and m >= l5 - 1):
+            continue
+        lab = STAT_LABEL.get(b["stat"], b["stat"]).lower()
+        b["obs"] = dict(n=n, why=f"{n} partidos seguidos {'por encima' if ov else 'por debajo'} de {b['line']:g} {lab}; "
+                                 f"el modelo proyecta {mean:.1f} con {m:.0f} min (últ. 5: {l5:.0f})")
+    return bets
+
+
+def obs_cap(rs, max_daily=OBS_DAILY):
+    cands = sorted(((b["p"], i, b) for i, r in enumerate(rs) for b in r["bets"] if b.get("obs")), key=lambda x: -x[0])
+    for r in rs:
+        for b in r["bets"]:
+            b.pop("obs_pick", None)
+    n, seen = 0, set()
+    for _, i, b in cands:
+        if n >= max_daily:
+            break
+        if b["player"] in seen:
+            continue
+        seen.add(b["player"])
+        b["obs_pick"] = True
+        n += 1
+    return rs
+
+
 def err_cap(rs, max_player=ERR_PER_PLAYER, max_daily=ERR_DAILY):
     """Elige los errores de cuota de la jornada (b["err_pick"]) entre los partidos sin jugar, por EV."""
     cands = sorted(((b["err"]["ev"], i, b) for i, r in enumerate(rs) for b in r["bets"] if b.get("err")),
@@ -1958,6 +2062,7 @@ def run_game(path, n):
         localize_odds(pb)
     bets = market_blend(tb + pb, player_flags(g["date"], path))
     odds_errors(cfg, bets, cfg_raw.get("prop_odds_region") == "CO")
+    price_errors(g["date"], bets, cfg_raw.get("prop_odds_region") or "US")
     R = load_rankings()
     mv = matchup_view(R, g, summ["players"], summ.get("db_report")) if R else None
     r = dict(id=game_id(path), game=g, market=cfg.get("market", {}), used_db=use_db, sims=n,
@@ -1968,6 +2073,7 @@ def run_game(path, n):
     add_hit_rates(cfg, r["bets"] + r["model_picks"])
     r["rotation"] = rotation_view(cfg, summ)
     add_means(r)
+    streak_obs(g["date"], r["bets"], summ["players"])  # rachas en observación (1-dic)
     base = {bet_key(b): b for b in r["bets"] if b["kind"] == "prop" and not b.get("alt")}
     flags = player_flags(g["date"], path)
     r["without"] = without_view(cfg, s, n, plan_b=lambda a, t, sw: plan_b_bets(cfg, base, flags, a, t, sw))  # "Sin un jugador" + picks plan B
@@ -2109,7 +2215,9 @@ def index_entry(r):
              proj_total=sm["proj_total"], used_db=r["used_db"],
              n_value=len(vb), top_bets=r["bets"][:3], value_bets=vb, parlays=r.get("parlays", []),
              model_picks=r.get("model_picks", []),
-             err_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")} for b in r["bets"] if b.get("err_pick")],
+             err_bets=[dict({k: v for k, v in b.items() if k not in ("books", "fair")}, dec=b["err"].get("dec", b["dec"]))
+                       for b in r["bets"] if b.get("err_pick")],
+             obs_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")} for b in r["bets"] if b.get("obs_pick")],
              all_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")} for b in r["bets"]])
     if "result" not in r and r.get("without"):
         e["wo"] = wo_index(r)
@@ -2122,8 +2230,14 @@ def index_entry(r):
         if eb:
             e["result"].update(err_won=sum(b.get("result") == "won" for b in eb),
                                err_lost=sum(b.get("result") == "lost" for b in eb),
-                               err_units=round(sum(b["dec"] - 1 if b.get("result") == "won" else
+                               err_units=round(sum(b["err"].get("dec", b["dec"]) - 1 if b.get("result") == "won" else
                                                    -1 if b.get("result") == "lost" else 0 for b in eb), 2))
+        ob = [b for b in r["bets"] if b.get("obs_pick")]
+        if ob:
+            e["result"].update(obs_won=sum(b.get("result") == "won" for b in ob),
+                               obs_lost=sum(b.get("result") == "lost" for b in ob),
+                               obs_units=round(sum(b["dec"] - 1 if b.get("result") == "won" else
+                                                   -1 if b.get("result") == "lost" else 0 for b in ob), 2))
     return e
 
 
@@ -2232,7 +2346,7 @@ def main():
               f"{keep[r['id']]['n_value']} apuestas con valor" + (" (resultado real cargado)" if res else ""))
     for date in sorted(sim_dates):  # 1.5: tope de picks por jugador y por jornada, entre todos sus partidos sin jugar
         ps = [os.path.join(OUT, f"{gid}.json") for gid, e in keep.items() if e["date"] == date and "result" not in e]
-        rs = err_cap(daily_cap([json.load(open(x)) for x in ps if os.path.exists(x)]))
+        rs = obs_cap(err_cap(daily_cap([json.load(open(x)) for x in ps if os.path.exists(x)])))
         for r in rs:
             json.dump(r, open(os.path.join(OUT, f"{r['id']}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
             keep[r["id"]] = index_entry(r)
