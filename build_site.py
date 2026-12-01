@@ -89,7 +89,7 @@ MODEL_VERSIONS = [
     ("1.6.2", "2026-11-14", "tiros, libres, pérdidas y faltas calibrados; picks sin cuota de pérdidas y faltas"),
     ("1.7", "2026-11-20", "minutos por los últimos partidos (rotación real y cambios de rol) y errores de cuota"),
     ("1.7.1", "2026-11-26", "minutos según qué compañeros clave juegan hoy (cambio de rol por bajas)"),
-    ("1.8", "2026-11-30", "picks más probables: p >= 55%, EV >= 0, ordenados por probabilidad, 30% modelo"),
+    ("1.8", "2026-12-01", "picks más probables: p >= 55%, EV >= 0, ordenados por probabilidad, 30% modelo"),
 ]
 MODEL = MODEL_VERSIONS[-1][0]
 
