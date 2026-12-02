@@ -8,7 +8,8 @@
   "neutral": false,
   "notes": [
    "MIN: LaMelo (tobillo), Clark, DiVincenzo y Edwards OUT",
-   "POR: Lillard y Yang Hansen OUT; Avdija (cuádriceps) y R. Williams III (enfermedad) en duda con props; Youngblood en duda"
+   "POR: Lillard y Yang Hansen OUT; Avdija (cuádriceps) y R. Williams III (enfermedad) en duda con props; Youngblood en duda",
+   "18:15: R. Williams III OUT (parte 16:00); Avdija y Youngblood siguen en duda"
   ],
   "out": [
    "LaMelo Ball",
@@ -16,11 +17,11 @@
    "Anthony Edwards",
    "Damian Lillard",
    "Yang Hansen",
-   "Vít Krejčí"
+   "Vít Krejčí",
+   "Robert Williams III"
   ],
   "gtd": {
    "Deni Avdija": 0.7,
-   "Robert Williams III": 0.7,
    "Chris Youngblood": 0.5
   },
   "reserves": {
@@ -98,12 +99,12 @@
    },
    "adj": {
     "o": -1.0,
-    "d": 0.25,
+    "d": 0.5,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "Damian Lillard (20.9 ppg) y Yang Hansen OUT; Avdija en duda"
+    "roster_note": "Damian Lillard (20.9 ppg), Yang Hansen y Robert Williams III OUT; Avdija en duda"
    }
   },
   "MIN": {
@@ -139,7 +140,7 @@
    "name": "Deni Avdija",
    "pos": "SF",
    "starter": true,
-   "min": 31.4,
+   "min": 33.7,
    "g_cur": 18,
    "p_play": 0.7,
    "cur": {
@@ -181,7 +182,7 @@
    "name": "Toumani Camara",
    "pos": "PF",
    "starter": true,
-   "min": 29.7,
+   "min": 31.9,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -223,7 +224,7 @@
    "name": "Jrue Holiday",
    "pos": "PG",
    "starter": false,
-   "min": 27.7,
+   "min": 29.7,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -264,7 +265,7 @@
    "name": "Donovan Clingan",
    "pos": "C",
    "starter": true,
-   "min": 26.3,
+   "min": 28.2,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -306,7 +307,7 @@
    "name": "Ja Morant",
    "pos": "PG",
    "starter": true,
-   "min": 25.8,
+   "min": 27.7,
    "g_cur": 5,
    "p_play": 1.0,
    "cur": {
@@ -348,7 +349,7 @@
    "name": "Sidy Cissoko",
    "pos": "SF",
    "starter": true,
-   "min": 25.3,
+   "min": 27.2,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -390,7 +391,7 @@
    "name": "Scoot Henderson",
    "pos": "PG",
    "starter": false,
-   "min": 23.7,
+   "min": 25.5,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -428,51 +429,10 @@
   },
   {
    "team": "POR",
-   "name": "Robert Williams III",
-   "pos": "C",
-   "starter": false,
-   "min": 16.3,
-   "g_cur": 16,
-   "p_play": 0.7,
-   "cur": {
-    "min": 16.6,
-    "pts": 6.5,
-    "reb": 6.2,
-    "ast": 1.0,
-    "fg3m": 0.0,
-    "fgm": 2.8,
-    "fga": 4.0,
-    "fg3a": 0.0,
-    "stl": 0.7,
-    "blk": 1.1,
-    "tov": 0.8,
-    "pf": 1.1,
-    "ftm": 1.0,
-    "fta": 1.2
-   },
-   "prior": {
-    "min": 17.1,
-    "pts": 6.73,
-    "reb": 7.03,
-    "ast": 1.02,
-    "fg3m": 0.15,
-    "fgm": 3.0,
-    "fga": 4.24,
-    "fg3a": 0.39,
-    "stl": 0.59,
-    "blk": 1.47,
-    "tov": 0.83,
-    "pf": 1.25,
-    "ftm": 0.58,
-    "fta": 0.97
-   }
-  },
-  {
-   "team": "POR",
    "name": "Chris Youngblood",
    "pos": "SG",
    "starter": false,
-   "min": 13.1,
+   "min": 14.1,
    "g_cur": 6,
    "p_play": 0.5,
    "cur": {
@@ -513,7 +473,7 @@
    "name": "Jayson Kent",
    "pos": "SF",
    "starter": false,
-   "min": 12.1,
+   "min": 13.0,
    "g_cur": 10,
    "p_play": 1.0,
    "cur": {
@@ -554,7 +514,7 @@
    "name": "Branden Carlson",
    "pos": "C",
    "starter": false,
-   "min": 8.5,
+   "min": 9.1,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -926,14 +886,14 @@
  ],
  "market": {
   "source": "NBA.com/games 1-dic (8 partidos de liga, gameIds 0022600319-326); consenso scoresandodds.com/nba?date=2026-12-01 (~11:30 ET); Covers matchups 388805-388812 (sin cuotas por casa por la mañana)",
-  "ml_home": -141,
-  "ml_away": 119,
+  "ml_home": -142,
+  "ml_away": 120,
   "spread_home": -2.5,
-  "total": 219.5,
-  "spread_odds_home": -116,
-  "spread_odds_away": -105,
-  "over_odds": -107,
-  "under_odds": -113
+  "total": 216.5,
+  "spread_odds_home": -112,
+  "spread_odds_away": -108,
+  "over_odds": -116,
+  "under_odds": -105
  },
  "prop_lines": {
   "Ayo Dosunmu": {
@@ -975,18 +935,6 @@
     1.5,
     170,
     -220
-   ]
-  },
-  "Robert Williams III": {
-   "pts": [
-    5.5,
-    -120,
-    -105
-   ],
-   "reb": [
-    5.5,
-    -140,
-    110
    ]
   },
   "Rudy Gobert": {
