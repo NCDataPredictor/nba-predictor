@@ -85,9 +85,16 @@ cruces que falten, sin WebFetch a basketball-reference. Si el CSV va atrasado, a
   `https://nba-predictor-9hf.pages.dev/` (más adelante, dominio propio); cada partido en `#<id>`.
 - **Aviso "ya están los picks del día" (18-nov):** `build_site.py ... --stage morning` añade a `docs/data/avisos.json`
   un aviso por jornada en cuanto hay picks con valor o soñadora en partidos por empezar (si la mañana sale sin props,
-  lo deja para la siguiente corrida de mañana; nunca repite). Tras el squash-merge de la mañana, anota el sha de
-  origin/main de antes del merge y corre `git fetch origin main && git checkout origin/main -- docs/data/avisos.json docs/data/index.json && python avisos.py send --before <ese sha>`
+  lo deja para la siguiente corrida de mañana; nunca repite). La acción de merge automático lo manda al mergear
+  (ver abajo); a mano, si hiciera falta: `python avisos.py send --before <sha de main antes del merge>`
   (misma idempotency_key que la acción de GitHub: no duplica).
+- **Merge automático de las rutinas (2-dic):** las sesiones ya NO mergean. Los PRs de resultados, picks de la
+  mañana y revisiones de bajas/cuotas llevan la etiqueta `auto-merge`, que se pone justo después de crear el PR:
+  `gh api repos/NCDataPredictor/nba-predictor/issues/<N>/labels -f "labels[]=auto-merge"`. La acción
+  `.github/workflows/automerge.yml` lo mergea con squash, pide el redespliegue de Cloudflare y manda los avisos
+  nuevos de `docs/data/avisos.json`. Si el PR choca con main, comenta en el PR: rebasar y hacer push (se mergea
+  sola). Comprobar con `gh api repos/NCDataPredictor/nba-predictor/pulls/<N> --jq .merged`. Los cambios de
+  modelo o de la web que Nicolas debe revisar NO llevan la etiqueta.
 - Los enlaces de los avisos usan `docs/data/push.json` → `"site"`. Si cambia la dirección, actualízala ahí y
   en OneSignal (Settings → Push & In-App → Web → Site URL).
 - `migracion/redireccion-github-io/index.html` es la página para la dirección vieja de github.io: redirige a la
