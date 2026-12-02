@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:33+00:00",
+ "generated": "2026-12-02T03:32+00:00",
  "value_ev": 0.0,
  "min_p": 0.55,
  "model": "1.8.1",
@@ -73,7 +73,7 @@
   },
   "2026-12-01": {
    "morning": "2026-12-01T16:31+00:00",
-   "pregame": "2026-12-02T02:33+00:00"
+   "pregame": "2026-12-02T03:32+00:00"
   }
  },
  "history": [
@@ -33835,49 +33835,102 @@
    },
    {
     "kind": "prop",
-    "label": "Joan Beringer 7+ Rebotes",
-    "player": "Joan Beringer",
-    "team": "MIN",
-    "line": 6.5,
+    "label": "Yaxel Lendeborg 9+ Rebotes",
+    "player": "Yaxel Lendeborg",
+    "team": "GSW",
+    "line": 8.5,
     "stat": "reb",
     "side": "over",
-    "p": 0.326,
-    "dec": 3.01,
-    "ev": -0.016,
+    "p": 0.319,
+    "dec": 2.55,
+    "ev": -0.185,
+    "alt": true,
+    "est": true,
+    "ceil": true,
+    "main": 6.5,
+    "mean": 8.2,
+    "gid": "2026-12-01-UTA-at-GSW",
+    "game": "UTA @ GSW",
+    "dec_min": 3.13,
+    "l10": [
+     8,
+     7,
+     8,
+     8,
+     8,
+     5,
+     8,
+     7,
+     10,
+     7
+    ],
+    "h2h": [],
+    "dvp": {
+     "pos": "SF",
+     "rank": 29,
+     "value": 9.1,
+     "lg": 8.1,
+     "n": 30
+    },
+    "min": 32.8,
+    "mpg": 32.0,
+    "opp_out": [],
+    "noline": false,
+    "tip_et": "22:00"
+   },
+   {
+    "kind": "prop",
+    "label": "Jrue Holiday 7+ Asistencias",
+    "player": "Jrue Holiday",
+    "team": "POR",
+    "line": 6.5,
+    "stat": "ast",
+    "side": "over",
+    "p": 0.317,
+    "dec": 2.72,
+    "ev": -0.139,
     "alt": true,
     "est": true,
     "ceil": true,
     "main": 4.5,
-    "mean": 8.8,
+    "mean": 6.8,
     "gid": "2026-12-01-MIN-at-POR",
     "game": "MIN @ POR",
-    "dec_min": 3.06,
+    "dec_min": 3.16,
     "l10": [
+     0,
      6,
-     4,
+     7,
      5,
-     4,
-     4,
+     7,
+     7,
      3,
-     4,
      5,
-     9,
-     3
+     2,
+     0
     ],
     "h2h": [
+     3,
+     12,
      4,
-     1
+     5,
+     7
     ],
     "dvp": {
-     "pos": "C",
-     "rank": 14,
-     "value": 14.6,
-     "lg": 14.7,
+     "pos": "PG",
+     "rank": 6,
+     "value": 7.2,
+     "lg": 7.9,
      "n": 30
     },
-    "min": 24.1,
-    "mpg": 17.0,
-    "opp_out": [],
+    "min": 36.6,
+    "mpg": 28.1,
+    "opp_out": [
+     [
+      "LaMelo Ball",
+      5.9
+     ]
+    ],
     "noline": false,
     "tip_et": "23:00"
    },
@@ -33985,62 +34038,6 @@
     ],
     "noline": false,
     "tip_et": "19:00"
-   },
-   {
-    "kind": "prop",
-    "label": "Jrue Holiday 7+ Asistencias",
-    "player": "Jrue Holiday",
-    "team": "POR",
-    "line": 6.5,
-    "stat": "ast",
-    "side": "over",
-    "p": 0.283,
-    "dec": 3.05,
-    "ev": -0.139,
-    "alt": true,
-    "est": true,
-    "ceil": true,
-    "main": 4.5,
-    "mean": 6.3,
-    "gid": "2026-12-01-MIN-at-POR",
-    "game": "MIN @ POR",
-    "dec_min": 3.54,
-    "l10": [
-     0,
-     6,
-     7,
-     5,
-     7,
-     7,
-     3,
-     5,
-     2,
-     0
-    ],
-    "h2h": [
-     3,
-     12,
-     4,
-     5,
-     7
-    ],
-    "dvp": {
-     "pos": "PG",
-     "rank": 6,
-     "value": 7.2,
-     "lg": 7.9,
-     "n": 30
-    },
-    "min": 35.1,
-    "mpg": 28.1,
-    "opp_out": [
-     [
-      "LaMelo Ball",
-      5.9
-     ]
-    ],
-    "noline": false,
-    "tip_et": "23:00"
    },
    {
     "kind": "prop",
@@ -282948,17 +282945,17 @@
      "odds": -126,
      "dec": 1.792,
      "odds_assumed": false,
-     "p": 0.678,
+     "p": 0.706,
      "implied": 0.558,
-     "fair": -211,
-     "edge": 0.12,
-     "ev": 0.215,
+     "fair": -240,
+     "edge": 0.148,
+     "ev": 0.265,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.678,
+     "p_model": 0.706,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -282979,7 +282976,7 @@
        "n": 30
       }
      },
-     "mean": 6.4,
+     "mean": 6.6,
      "streak": 0,
      "open": [
       4.5,
@@ -282995,17 +282992,17 @@
      "odds": -115,
      "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.591,
+     "p": 0.614,
      "implied": 0.535,
-     "fair": -144,
-     "edge": 0.057,
-     "ev": 0.106,
+     "fair": -159,
+     "edge": 0.08,
+     "ev": 0.149,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.591,
+     "p_model": 0.614,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -283026,7 +283023,7 @@
        "n": 30
       }
      },
-     "mean": 22.6,
+     "mean": 22.0,
      "streak": 1,
      "open": [
       24.5,
@@ -283042,17 +283039,17 @@
      "odds": 164,
      "dec": 2.644,
      "odds_assumed": false,
-     "p": 0.403,
+     "p": 0.402,
      "implied": 0.378,
-     "fair": 148,
-     "edge": 0.025,
-     "ev": 0.065,
+     "fair": 149,
+     "edge": 0.024,
+     "ev": 0.063,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 170,
      "dec_ref": 2.7,
-     "p_model": 0.526,
+     "p_model": 0.523,
      "p_mkt": 0.35,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -283095,17 +283092,17 @@
      "odds": -153,
      "dec": 1.654,
      "odds_assumed": false,
-     "p": 0.635,
+     "p": 0.636,
      "implied": 0.605,
-     "fair": -174,
-     "edge": 0.031,
-     "ev": 0.051,
+     "fair": -175,
+     "edge": 0.032,
+     "ev": 0.052,
      "value": true,
      "stat": "reb",
      "side": "over",
      "odds_ref": -145,
      "dec_ref": 1.69,
-     "p_model": 0.811,
+     "p_model": 0.814,
      "p_mkt": 0.56,
      "cand": true,
      "hr": {
@@ -283141,17 +283138,17 @@
      "odds": -170,
      "dec": 1.587,
      "odds_assumed": false,
-     "p": 0.641,
+     "p": 0.644,
      "implied": 0.63,
-     "fair": -178,
-     "edge": 0.011,
-     "ev": 0.017,
+     "fair": -181,
+     "edge": 0.013,
+     "ev": 0.021,
      "value": true,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.775,
+     "p_model": 0.784,
      "p_mkt": 0.583,
      "cand": true,
      "hr": {
@@ -283190,9 +283187,9 @@
        "line": 2.5,
        "stat": "fg3m",
        "side": "under",
-       "p": 0.641,
+       "p": 0.644,
        "dec": 1.587,
-       "ev": 0.017,
+       "ev": 0.021,
        "gid": "2026-12-01-MIN-at-POR",
        "game": "MIN @ POR"
       },
@@ -283204,24 +283201,108 @@
        "line": 4.5,
        "stat": "reb",
        "side": "over",
-       "p": 0.635,
+       "p": 0.636,
        "dec": 1.654,
-       "ev": 0.051,
+       "ev": 0.052,
        "gid": "2026-12-01-MIN-at-POR",
        "game": "MIN @ POR"
       }
      ],
      "n": 2,
-     "p": 0.407,
-     "p_indep": 0.407,
+     "p": 0.41,
+     "p_indep": 0.41,
      "corr": 1.0,
      "dec": 2.62,
-     "fair": 2.46,
-     "ev": 0.069,
+     "fair": 2.44,
+     "ev": 0.076,
+     "type": "sgp"
+    },
+    {
+     "legs": [
+      {
+       "kind": "prop",
+       "label": "Sidy Cissoko Under 1.5 Triples",
+       "player": "Sidy Cissoko",
+       "team": "POR",
+       "line": 1.5,
+       "stat": "fg3m",
+       "side": "under",
+       "p": 0.571,
+       "dec": 1.75,
+       "ev": -0.0,
+       "gid": "2026-12-01-MIN-at-POR",
+       "game": "MIN @ POR"
+      },
+      {
+       "kind": "prop",
+       "label": "Trey Lyles Over 6.5 Puntos",
+       "player": "Trey Lyles",
+       "team": "MIN",
+       "line": 6.5,
+       "stat": "pts",
+       "side": "over",
+       "p": 0.559,
+       "dec": 1.852,
+       "ev": 0.036,
+       "gid": "2026-12-01-MIN-at-POR",
+       "game": "MIN @ POR",
+       "flag": {
+        "t": "sin_datos",
+        "note": "Sin datos 2025-26 en el modelo; 21 partidos esta temporada"
+       }
+      },
+      {
+       "kind": "prop",
+       "label": "Donovan Clingan Under 12.5 Rebotes",
+       "player": "Donovan Clingan",
+       "team": "POR",
+       "line": 12.5,
+       "stat": "reb",
+       "side": "under",
+       "p": 0.555,
+       "dec": 1.821,
+       "ev": 0.01,
+       "gid": "2026-12-01-MIN-at-POR",
+       "game": "MIN @ POR"
+      }
+     ],
+     "n": 3,
+     "p": 0.179,
+     "p_indep": 0.177,
+     "corr": 1.01,
+     "dec": 5.9,
+     "fair": 5.59,
+     "ev": 0.056,
      "type": "sgp"
     }
    ],
    "model_picks": [
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Sidy Cissoko",
+     "team": "POR",
+     "stat": "fgm",
+     "side": "under",
+     "line": 2.5,
+     "p": 0.559,
+     "fair": 1.79,
+     "min_dec": 1.79,
+     "ref": 3.1,
+     "p_model": 0.696,
+     "label": "Sidy Cissoko Under 2.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 2.0
+    },
     {
      "kind": "prop",
      "model_only": true,
@@ -283230,11 +283311,11 @@
      "stat": "fg3a",
      "side": "over",
      "line": 3.5,
-     "p": 0.554,
+     "p": 0.551,
      "fair": 1.81,
      "min_dec": 1.81,
      "ref": 3.6,
-     "p_model": 0.68,
+     "p_model": 0.671,
      "label": "Trey Lyles Over 3.5 Triples intentados",
      "hr": {
       "l10": [
@@ -283246,7 +283327,33 @@
        1
       ]
      },
-     "mean": 5.1
+     "mean": 5.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Toumani Camara",
+     "team": "POR",
+     "stat": "fgm",
+     "side": "under",
+     "line": 3.5,
+     "p": 0.549,
+     "fair": 1.82,
+     "min_dec": 1.82,
+     "ref": 4.7,
+     "p_model": 0.662,
+     "label": "Toumani Camara Under 3.5 Tiros de campo anotados",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 3.0
     },
     {
      "kind": "prop",
@@ -283272,25 +283379,25 @@
        5
       ]
      },
-     "mean": 13.7
+     "mean": 13.8
     },
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Toumani Camara",
+     "player": "Jrue Holiday",
      "team": "POR",
-     "stat": "fgm",
-     "side": "under",
-     "line": 3.5,
+     "stat": "fga",
+     "side": "over",
+     "line": 12.5,
      "p": 0.54,
      "fair": 1.85,
      "min_dec": 1.85,
-     "ref": 4.4,
-     "p_model": 0.634,
-     "label": "Toumani Camara Under 3.5 Tiros de campo anotados",
+     "ref": 12.8,
+     "p_model": 0.635,
+     "label": "Jrue Holiday Over 12.5 Tiros de campo intentados",
      "hr": {
       "l10": [
-       7,
+       5,
        10
       ],
       "h2h": [
@@ -283298,7 +283405,7 @@
        5
       ]
      },
-     "mean": 3.2
+     "mean": 14.7
     },
     {
      "kind": "prop",
@@ -283308,11 +283415,11 @@
      "stat": "fgm",
      "side": "under",
      "line": 7.5,
-     "p": 0.54,
+     "p": 0.539,
      "fair": 1.85,
      "min_dec": 1.85,
      "ref": 8.6,
-     "p_model": 0.633,
+     "p_model": 0.631,
      "label": "Ayo Dosunmu Under 7.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -283334,11 +283441,11 @@
      "stat": "fg2a",
      "side": "under",
      "line": 9.5,
-     "p": 0.538,
+     "p": 0.537,
      "fair": 1.86,
      "min_dec": 1.86,
      "ref": 10.2,
-     "p_model": 0.627,
+     "p_model": 0.623,
      "label": "Ayo Dosunmu Under 9.5 Dobles intentados",
      "hr": {
       "l10": [
@@ -283355,17 +283462,17 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Scoot Henderson",
+     "player": "Donovan Clingan",
      "team": "POR",
-     "stat": "fg2m",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.529,
-     "fair": 1.89,
-     "min_dec": 1.89,
-     "ref": 2.6,
-     "p_model": 0.596,
-     "label": "Scoot Henderson Over 2.5 Dobles anotados",
+     "stat": "fgm",
+     "side": "under",
+     "line": 4.5,
+     "p": 0.537,
+     "fair": 1.86,
+     "min_dec": 1.86,
+     "ref": 5.2,
+     "p_model": 0.622,
+     "label": "Donovan Clingan Under 4.5 Tiros de campo anotados",
      "hr": {
       "l10": [
        6,
@@ -283373,62 +283480,10 @@
       ],
       "h2h": [
        3,
-       4
-      ]
-     },
-     "mean": 3.6
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Scoot Henderson",
-     "team": "POR",
-     "stat": "ftm",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.528,
-     "fair": 1.89,
-     "min_dec": 1.89,
-     "ref": 2.9,
-     "p_model": 0.592,
-     "label": "Scoot Henderson Over 2.5 Tiros libres anotados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       4
-      ]
-     },
-     "mean": 3.8
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "stat": "fga",
-     "side": "over",
-     "line": 12.5,
-     "p": 0.527,
-     "fair": 1.9,
-     "min_dec": 1.9,
-     "ref": 12.0,
-     "p_model": 0.59,
-     "label": "Jrue Holiday Over 12.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       4,
        5
       ]
      },
-     "mean": 14.1
+     "mean": 4.2
     },
     {
      "kind": "prop",
@@ -283438,11 +283493,11 @@
      "stat": "fg2a",
      "side": "over",
      "line": 5.5,
-     "p": 0.527,
-     "fair": 1.9,
-     "min_dec": 1.9,
-     "ref": 5.6,
-     "p_model": 0.59,
+     "p": 0.535,
+     "fair": 1.87,
+     "min_dec": 1.87,
+     "ref": 5.9,
+     "p_model": 0.618,
      "label": "Scoot Henderson Over 5.5 Dobles intentados",
      "hr": {
       "l10": [
@@ -283454,7 +283509,33 @@
        4
       ]
      },
-     "mean": 6.8
+     "mean": 7.1
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "stat": "fg2m",
+     "side": "under",
+     "line": 3.5,
+     "p": 0.534,
+     "fair": 1.87,
+     "min_dec": 1.87,
+     "ref": 4.0,
+     "p_model": 0.613,
+     "label": "Donovan Clingan Under 3.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ]
+     },
+     "mean": 3.1
     },
     {
      "kind": "prop",
@@ -283464,11 +283545,11 @@
      "stat": "fgm",
      "side": "over",
      "line": 5.5,
-     "p": 0.524,
-     "fair": 1.91,
-     "min_dec": 1.91,
-     "ref": 5.5,
-     "p_model": 0.581,
+     "p": 0.533,
+     "fair": 1.88,
+     "min_dec": 1.88,
+     "ref": 5.8,
+     "p_model": 0.611,
      "label": "Jrue Holiday Over 5.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -283480,7 +283561,163 @@
        5
       ]
      },
-     "mean": 6.6
+     "mean": 6.9
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Scoot Henderson",
+     "team": "POR",
+     "stat": "fg2m",
+     "side": "over",
+     "line": 2.5,
+     "p": 0.533,
+     "fair": 1.88,
+     "min_dec": 1.88,
+     "ref": 2.7,
+     "p_model": 0.61,
+     "label": "Scoot Henderson Over 2.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ]
+     },
+     "mean": 3.7
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "fga",
+     "side": "under",
+     "line": 16.5,
+     "p": 0.533,
+     "fair": 1.88,
+     "min_dec": 1.88,
+     "ref": 17.1,
+     "p_model": 0.609,
+     "label": "Deni Avdija Under 16.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ]
+     },
+     "mean": 15.4
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "fg3a",
+     "side": "under",
+     "line": 5.5,
+     "p": 0.531,
+     "fair": 1.88,
+     "min_dec": 1.88,
+     "ref": 6.0,
+     "p_model": 0.605,
+     "label": "Deni Avdija Under 5.5 Triples intentados",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ]
+     },
+     "mean": 5.1
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Toumani Camara",
+     "team": "POR",
+     "stat": "fga",
+     "side": "under",
+     "line": 9.5,
+     "p": 0.527,
+     "fair": 1.9,
+     "min_dec": 1.9,
+     "ref": 10.8,
+     "p_model": 0.59,
+     "label": "Toumani Camara Under 9.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ]
+     },
+     "mean": 9.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "stat": "fg2a",
+     "side": "over",
+     "line": 5.5,
+     "p": 0.526,
+     "fair": 1.9,
+     "min_dec": 1.9,
+     "ref": 5.8,
+     "p_model": 0.588,
+     "label": "Jrue Holiday Over 5.5 Dobles intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 7.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "stat": "fga",
+     "side": "under",
+     "line": 8.5,
+     "p": 0.526,
+     "fair": 1.9,
+     "min_dec": 1.9,
+     "ref": 9.4,
+     "p_model": 0.586,
+     "label": "Donovan Clingan Under 8.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 8.1
     },
     {
      "kind": "prop",
@@ -283490,11 +283727,11 @@
      "stat": "fgm",
      "side": "over",
      "line": 3.5,
-     "p": 0.524,
+     "p": 0.525,
      "fair": 1.91,
      "min_dec": 1.91,
      "ref": 3.8,
-     "p_model": 0.581,
+     "p_model": 0.583,
      "label": "Rudy Gobert Over 3.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -283516,11 +283753,11 @@
      "stat": "fg2m",
      "side": "over",
      "line": 3.5,
-     "p": 0.524,
+     "p": 0.525,
      "fair": 1.91,
      "min_dec": 1.91,
      "ref": 3.8,
-     "p_model": 0.581,
+     "p_model": 0.583,
      "label": "Rudy Gobert Over 3.5 Dobles anotados",
      "hr": {
       "l10": [
@@ -283537,146 +283774,16 @@
     {
      "kind": "prop",
      "model_only": true,
-     "player": "Toumani Camara",
-     "team": "POR",
-     "stat": "fga",
-     "side": "under",
-     "line": 9.5,
-     "p": 0.518,
-     "fair": 1.93,
-     "min_dec": 1.93,
-     "ref": 10.2,
-     "p_model": 0.562,
-     "label": "Toumani Camara Under 9.5 Tiros de campo intentados",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ]
-     },
-     "mean": 9.2
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Toumani Camara",
-     "team": "POR",
-     "stat": "fg3a",
-     "side": "under",
-     "line": 6.5,
-     "p": 0.519,
-     "fair": 1.93,
-     "min_dec": 1.93,
-     "ref": 7.1,
-     "p_model": 0.562,
-     "label": "Toumani Camara Under 6.5 Triples intentados",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ]
-     },
-     "mean": 6.4
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "stat": "fg2m",
-     "side": "over",
-     "line": 2.5,
-     "p": 0.519,
-     "fair": 1.93,
-     "min_dec": 1.93,
-     "ref": 2.8,
-     "p_model": 0.562,
-     "label": "Jrue Holiday Over 2.5 Dobles anotados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ]
-     },
-     "mean": 3.7
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "stat": "fg2a",
-     "side": "over",
-     "line": 5.5,
-     "p": 0.519,
-     "fair": 1.93,
-     "min_dec": 1.93,
-     "ref": 5.4,
-     "p_model": 0.562,
-     "label": "Jrue Holiday Over 5.5 Dobles intentados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ]
-     },
-     "mean": 6.7
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Ayo Dosunmu",
-     "team": "MIN",
-     "stat": "fg2m",
-     "side": "under",
-     "line": 4.5,
-     "p": 0.518,
-     "fair": 1.93,
-     "min_dec": 1.93,
-     "ref": 5.8,
-     "p_model": 0.559,
-     "label": "Ayo Dosunmu Under 4.5 Dobles anotados",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ]
-     },
-     "mean": 4.5
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
      "player": "Jrue Holiday",
      "team": "POR",
      "stat": "pf",
      "side": "over",
      "line": 1.5,
-     "p": 0.558,
-     "fair": 1.79,
-     "min_dec": 1.79,
-     "ref": 1.7,
-     "p_model": 0.558,
+     "p": 0.581,
+     "fair": 1.72,
+     "min_dec": 1.72,
+     "ref": 1.8,
+     "p_model": 0.581,
      "label": "Jrue Holiday Over 1.5 Faltas",
      "hr": {
       "l10": [
@@ -283688,7 +283795,33 @@
        5
       ]
      },
-     "mean": 1.9
+     "mean": 2.0
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Toumani Camara",
+     "team": "POR",
+     "stat": "fg3a",
+     "side": "under",
+     "line": 6.5,
+     "p": 0.524,
+     "fair": 1.91,
+     "min_dec": 1.91,
+     "ref": 7.5,
+     "p_model": 0.579,
+     "label": "Toumani Camara Under 6.5 Triples intentados",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 6.2
     },
     {
      "kind": "prop",
@@ -283698,11 +283831,11 @@
      "stat": "fgm",
      "side": "under",
      "line": 7.5,
-     "p": 0.516,
-     "fair": 1.94,
-     "min_dec": 1.94,
-     "ref": 8.0,
-     "p_model": 0.555,
+     "p": 0.523,
+     "fair": 1.91,
+     "min_dec": 1.91,
+     "ref": 8.5,
+     "p_model": 0.577,
      "label": "Deni Avdija Under 7.5 Tiros de campo anotados",
      "hr": {
       "l10": [
@@ -283714,33 +283847,189 @@
        4
       ]
      },
-     "mean": 7.6
+     "mean": 7.4
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "stat": "fg2a",
+     "side": "under",
+     "line": 5.5,
+     "p": 0.522,
+     "fair": 1.91,
+     "min_dec": 1.91,
+     "ref": 6.3,
+     "p_model": 0.574,
+     "label": "Donovan Clingan Under 5.5 Dobles intentados",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 5.3
     },
     {
      "kind": "prop",
      "model_only": true,
      "player": "Jrue Holiday",
      "team": "POR",
-     "stat": "fg3a",
+     "stat": "fg2m",
      "side": "over",
-     "line": 6.5,
-     "p": 0.515,
-     "fair": 1.94,
-     "min_dec": 1.94,
-     "ref": 6.6,
-     "p_model": 0.55,
-     "label": "Jrue Holiday Over 6.5 Triples intentados",
+     "line": 2.5,
+     "p": 0.522,
+     "fair": 1.92,
+     "min_dec": 1.92,
+     "ref": 2.9,
+     "p_model": 0.573,
+     "label": "Jrue Holiday Over 2.5 Dobles anotados",
      "hr": {
       "l10": [
-       2,
+       5,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ]
+     },
+     "mean": 3.8
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Scoot Henderson",
+     "team": "POR",
+     "stat": "fga",
+     "side": "over",
+     "line": 11.5,
+     "p": 0.517,
+     "fair": 1.93,
+     "min_dec": 1.93,
+     "ref": 11.7,
+     "p_model": 0.558,
+     "label": "Scoot Henderson Over 11.5 Tiros de campo intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ]
+     },
+     "mean": 12.7
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "fg2a",
+     "side": "under",
+     "line": 10.5,
+     "p": 0.516,
+     "fair": 1.94,
+     "min_dec": 1.94,
+     "ref": 11.1,
+     "p_model": 0.554,
+     "label": "Deni Avdija Under 10.5 Dobles intentados",
+     "hr": {
+      "l10": [
+       6,
        10
       ],
       "h2h": [
        2,
+       4
+      ]
+     },
+     "mean": 10.3
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Scoot Henderson",
+     "team": "POR",
+     "stat": "fta",
+     "side": "over",
+     "line": 3.5,
+     "p": 0.516,
+     "fair": 1.94,
+     "min_dec": 1.94,
+     "ref": 3.8,
+     "p_model": 0.554,
+     "label": "Scoot Henderson Over 3.5 Tiros libres intentados",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ]
+     },
+     "mean": 4.9
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "stat": "fg2m",
+     "side": "under",
+     "line": 4.5,
+     "p": 0.516,
+     "fair": 1.94,
+     "min_dec": 1.94,
+     "ref": 5.8,
+     "p_model": 0.554,
+     "label": "Ayo Dosunmu Under 4.5 Dobles anotados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       4,
        5
       ]
      },
-     "mean": 7.3
+     "mean": 4.6
+    },
+    {
+     "kind": "prop",
+     "model_only": true,
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "fta",
+     "side": "under",
+     "line": 7.5,
+     "p": 0.516,
+     "fair": 1.94,
+     "min_dec": 1.94,
+     "ref": 8.9,
+     "p_model": 0.553,
+     "label": "Deni Avdija Under 7.5 Tiros libres intentados",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ]
+     },
+     "mean": 7.8
     },
     {
      "kind": "prop",
@@ -283766,31 +284055,6 @@
        5
       ]
      }
-    },
-    {
-     "kind": "prop",
-     "model_only": true,
-     "player": "Donovan Clingan",
-     "team": "POR",
-     "stat": "dd",
-     "side": "over",
-     "line": 0.5,
-     "p": 0.353,
-     "fair": 2.83,
-     "min_dec": 2.83,
-     "ref": null,
-     "p_model": 0.353,
-     "label": "Donovan Clingan Doble-doble: Sí",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ]
-     }
     }
    ],
    "err_bets": [
@@ -283803,16 +284067,16 @@
      "odds": -110,
      "dec": 1.906,
      "odds_assumed": false,
-     "p": 0.541,
+     "p": 0.534,
      "implied": 0.525,
-     "edge": 0.016,
-     "ev": 0.031,
+     "edge": 0.009,
+     "ev": 0.017,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -102,
      "dec_ref": 1.98,
-     "p_model": 0.67,
+     "p_model": 0.646,
      "p_mkt": 0.486,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -283843,7 +284107,7 @@
        "n": 30
       }
      },
-     "mean": 1.2,
+     "mean": 1.3,
      "streak": 0,
      "open": [
       1.5,
@@ -283860,16 +284124,16 @@
      "odds": -132,
      "dec": 1.759,
      "odds_assumed": false,
-     "p": 0.523,
+     "p": 0.524,
      "implied": 0.568,
-     "edge": -0.046,
-     "ev": -0.081,
+     "edge": -0.045,
+     "ev": -0.079,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.514,
+     "p_model": 0.518,
      "p_mkt": 0.526,
      "cand": false,
      "err": {
@@ -283899,7 +284163,7 @@
        "n": 30
       }
      },
-     "mean": 14.7,
+     "mean": 14.6,
      "streak": 0,
      "open": [
       13.5,
@@ -283916,16 +284180,16 @@
      "odds": -115,
      "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.483,
+     "p": 0.474,
      "implied": 0.534,
-     "edge": -0.051,
-     "ev": -0.096,
+     "edge": -0.061,
+     "ev": -0.113,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.456,
+     "p_model": 0.425,
      "p_mkt": 0.495,
      "cand": false,
      "err": {
@@ -283955,7 +284219,7 @@
        "n": 30
       }
      },
-     "mean": 19.0,
+     "mean": 19.7,
      "streak": 0,
      "open": [
       16.5,
@@ -283972,16 +284236,16 @@
      "odds": -117,
      "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.439,
+     "p": 0.441,
      "implied": 0.54,
-     "edge": -0.101,
-     "ev": -0.187,
+     "edge": -0.099,
+     "ev": -0.184,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.296,
+     "p_model": 0.302,
      "p_mkt": 0.5,
      "cand": false,
      "err": {
@@ -284035,16 +284299,16 @@
      "odds": -126,
      "dec": 1.792,
      "odds_assumed": false,
-     "p": 0.678,
+     "p": 0.706,
      "implied": 0.558,
-     "edge": 0.12,
-     "ev": 0.215,
+     "edge": 0.148,
+     "ev": 0.265,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.678,
+     "p_model": 0.706,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -284065,7 +284329,7 @@
        "n": 30
       }
      },
-     "mean": 6.4,
+     "mean": 6.6,
      "streak": 0,
      "open": [
       4.5,
@@ -284081,16 +284345,16 @@
      "odds": -115,
      "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.591,
+     "p": 0.614,
      "implied": 0.535,
-     "edge": 0.057,
-     "ev": 0.106,
+     "edge": 0.08,
+     "ev": 0.149,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.591,
+     "p_model": 0.614,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -284111,7 +284375,7 @@
        "n": 30
       }
      },
-     "mean": 22.6,
+     "mean": 22.0,
      "streak": 1,
      "open": [
       24.5,
@@ -284127,16 +284391,16 @@
      "odds": 164,
      "dec": 2.644,
      "odds_assumed": false,
-     "p": 0.403,
+     "p": 0.402,
      "implied": 0.378,
-     "edge": 0.025,
-     "ev": 0.065,
+     "edge": 0.024,
+     "ev": 0.063,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 170,
      "dec_ref": 2.7,
-     "p_model": 0.526,
+     "p_model": 0.523,
      "p_mkt": 0.35,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -284177,16 +284441,16 @@
      "odds": -153,
      "dec": 1.654,
      "odds_assumed": false,
-     "p": 0.635,
+     "p": 0.636,
      "implied": 0.605,
-     "edge": 0.031,
-     "ev": 0.051,
+     "edge": 0.032,
+     "ev": 0.052,
      "value": true,
      "stat": "reb",
      "side": "over",
      "odds_ref": -145,
      "dec_ref": 1.69,
-     "p_model": 0.811,
+     "p_model": 0.814,
      "p_mkt": 0.56,
      "cand": true,
      "hr": {
@@ -284222,16 +284486,16 @@
      "odds": -163,
      "dec": 1.615,
      "odds_assumed": false,
-     "p": 0.649,
+     "p": 0.651,
      "implied": 0.619,
-     "edge": 0.03,
-     "ev": 0.048,
+     "edge": 0.032,
+     "ev": 0.051,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -146,
      "dec_ref": 1.685,
-     "p_model": 0.649,
+     "p_model": 0.651,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -284261,6 +284525,52 @@
     },
     {
      "kind": "prop",
+     "label": "Deni Avdija Under 7.5 Rebotes",
+     "player": "Deni Avdija",
+     "team": "POR",
+     "line": 7.5,
+     "odds": -140,
+     "dec": 1.713,
+     "odds_assumed": false,
+     "p": 0.61,
+     "implied": 0.584,
+     "edge": 0.026,
+     "ev": 0.045,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -127,
+     "dec_ref": 1.787,
+     "p_model": 0.61,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 6.7,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 6.9,
+     "streak": 2,
+     "open": [
+      7.5,
+      1.713
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Ayo Dosunmu Under 4.5 Asistencias",
      "player": "Ayo Dosunmu",
      "team": "MIN",
@@ -284268,16 +284578,16 @@
      "odds": -138,
      "dec": 1.725,
      "odds_assumed": false,
-     "p": 0.606,
+     "p": 0.604,
      "implied": 0.58,
-     "edge": 0.026,
-     "ev": 0.045,
+     "edge": 0.024,
+     "ev": 0.042,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.606,
+     "p_model": 0.604,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
@@ -284314,16 +284624,16 @@
      "odds": -102,
      "dec": 1.976,
      "odds_assumed": false,
-     "p": 0.526,
+     "p": 0.525,
      "implied": 0.506,
-     "edge": 0.02,
-     "ev": 0.04,
+     "edge": 0.018,
+     "ev": 0.037,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 112,
      "dec_ref": 2.12,
-     "p_model": 0.661,
+     "p_model": 0.655,
      "p_mkt": 0.469,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -284364,16 +284674,16 @@
      "odds": -117,
      "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.561,
+     "p": 0.559,
      "implied": 0.54,
-     "edge": 0.021,
-     "ev": 0.039,
+     "edge": 0.019,
+     "ev": 0.036,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.704,
+     "p_model": 0.698,
      "p_mkt": 0.5,
      "cand": true,
      "hr": {
@@ -284413,16 +284723,16 @@
      "odds": -102,
      "dec": 1.983,
      "odds_assumed": false,
-     "p": 0.521,
+     "p": 0.52,
      "implied": 0.504,
-     "edge": 0.017,
-     "ev": 0.033,
+     "edge": 0.016,
+     "ev": 0.032,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 110,
      "dec_ref": 2.1,
-     "p_model": 0.647,
+     "p_model": 0.645,
      "p_mkt": 0.467,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -284452,60 +284762,49 @@
     },
     {
      "kind": "prop",
-     "label": "Scoot Henderson Under 1.5 Triples",
-     "player": "Scoot Henderson",
+     "label": "Jrue Holiday Over 3.5 Rebotes",
+     "player": "Jrue Holiday",
      "team": "POR",
-     "line": 1.5,
-     "odds": -110,
-     "dec": 1.906,
+     "line": 3.5,
+     "odds": -182,
+     "dec": 1.55,
      "odds_assumed": false,
-     "p": 0.541,
-     "implied": 0.525,
-     "edge": 0.016,
+     "p": 0.665,
+     "implied": 0.645,
+     "edge": 0.02,
      "ev": 0.031,
      "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -102,
-     "dec_ref": 1.98,
-     "p_model": 0.67,
-     "p_mkt": 0.486,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -162,
+     "dec_ref": 1.617,
+     "p_model": 0.665,
+     "p_mkt": null,
      "cand": false,
-     "no_value_why": "probabilidad menor al 55%",
-     "err": {
-      "r": "S",
-      "why": "suplente: promedia 1.3 triples en 24 min y la línea es 1.5; la casa paga 1.91 (49% sin margen)",
-      "p": 0.585,
-      "ev": 0.115,
-      "hit": 0.636,
-      "casa": 0.537,
-      "n": 367,
-      "per": "1-30 nov"
-     },
+     "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       4,
+       5,
        10
       ],
       "h2h": [
        3,
-       4
+       5
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
+       "rank": 23,
+       "value": 5.9,
+       "lg": 5.6,
        "n": 30
       }
      },
-     "mean": 1.2,
+     "mean": 5.0,
      "streak": 0,
      "open": [
-      1.5,
-      1.906
-     ],
-     "err_pick": true
+      3.5,
+      1.55
+     ]
     },
     {
      "kind": "ml",
@@ -284541,52 +284840,6 @@
     },
     {
      "kind": "prop",
-     "label": "Deni Avdija Under 7.5 Rebotes",
-     "player": "Deni Avdija",
-     "team": "POR",
-     "line": 7.5,
-     "odds": -140,
-     "dec": 1.713,
-     "odds_assumed": false,
-     "p": 0.595,
-     "implied": 0.584,
-     "edge": 0.011,
-     "ev": 0.019,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -127,
-     "dec_ref": 1.787,
-     "p_model": 0.595,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 6.7,
-       "lg": 6.8,
-       "n": 30
-      }
-     },
-     "mean": 7.0,
-     "streak": 2,
-     "open": [
-      7.5,
-      1.713
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Toumani Camara Under 2.5 Triples",
      "player": "Toumani Camara",
      "team": "POR",
@@ -284594,16 +284847,16 @@
      "odds": -170,
      "dec": 1.587,
      "odds_assumed": false,
-     "p": 0.641,
+     "p": 0.644,
      "implied": 0.63,
-     "edge": 0.011,
-     "ev": 0.017,
+     "edge": 0.013,
+     "ev": 0.021,
      "value": true,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -140,
      "dec_ref": 1.714,
-     "p_model": 0.775,
+     "p_model": 0.784,
      "p_mkt": 0.583,
      "cand": true,
      "hr": {
@@ -284629,6 +284882,63 @@
       2.5,
       1.587
      ]
+    },
+    {
+     "kind": "prop",
+     "label": "Scoot Henderson Under 1.5 Triples",
+     "player": "Scoot Henderson",
+     "team": "POR",
+     "line": 1.5,
+     "odds": -110,
+     "dec": 1.906,
+     "odds_assumed": false,
+     "p": 0.534,
+     "implied": 0.525,
+     "edge": 0.009,
+     "ev": 0.017,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -102,
+     "dec_ref": 1.98,
+     "p_model": 0.646,
+     "p_mkt": 0.486,
+     "cand": false,
+     "no_value_why": "probabilidad menor al 55%",
+     "err": {
+      "r": "S",
+      "why": "suplente: promedia 1.3 triples en 24 min y la línea es 1.5; la casa paga 1.91 (49% sin margen)",
+      "p": 0.585,
+      "ev": 0.115,
+      "hit": 0.636,
+      "casa": 0.537,
+      "n": 367,
+      "per": "1-30 nov"
+     },
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 18,
+       "value": 3.7,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 1.3,
+     "streak": 0,
+     "open": [
+      1.5,
+      1.906
+     ],
+     "err_pick": true
     },
     {
      "kind": "spread",
@@ -284664,29 +284974,28 @@
     },
     {
      "kind": "prop",
-     "label": "Bones Hyland Under 3.5 Asistencias",
-     "player": "Bones Hyland",
-     "team": "MIN",
-     "line": 3.5,
-     "odds": 105,
-     "dec": 2.046,
+     "label": "Donovan Clingan Under 12.5 Rebotes",
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "line": 12.5,
+     "odds": -122,
+     "dec": 1.821,
      "odds_assumed": false,
-     "p": 0.493,
-     "implied": 0.489,
+     "p": 0.555,
+     "implied": 0.549,
      "edge": 0.005,
      "ev": 0.01,
      "value": false,
-     "stat": "ast",
+     "stat": "reb",
      "side": "under",
-     "odds_ref": 114,
-     "dec_ref": 2.14,
-     "p_model": 0.589,
-     "p_mkt": 0.453,
-     "cand": false,
-     "no_value_why": "probabilidad menor al 55%",
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.662,
+     "p_mkt": 0.509,
+     "cand": true,
      "hr": {
       "l10": [
-       4,
+       5,
        10
       ],
       "h2h": [
@@ -284694,18 +285003,18 @@
        5
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 1,
-       "value": 5.7,
-       "lg": 7.9,
+       "pos": "C",
+       "rank": 6,
+       "value": 13.1,
+       "lg": 14.7,
        "n": 30
       }
      },
-     "mean": 3.3,
+     "mean": 10.9,
      "streak": 0,
      "open": [
-      3.5,
-      2.046
+      12.5,
+      1.821
      ]
     },
     {
@@ -284717,16 +285026,16 @@
      "odds": -113,
      "dec": 1.889,
      "odds_assumed": false,
-     "p": 0.533,
+     "p": 0.534,
      "implied": 0.529,
-     "edge": 0.003,
-     "ev": 0.006,
+     "edge": 0.004,
+     "ev": 0.008,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 108,
      "dec_ref": 2.08,
-     "p_model": 0.632,
+     "p_model": 0.635,
      "p_mkt": 0.49,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
@@ -284752,6 +285061,52 @@
      "open": [
       3.5,
       1.889
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Bones Hyland Under 3.5 Asistencias",
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "line": 3.5,
+     "odds": 105,
+     "dec": 2.046,
+     "odds_assumed": false,
+     "p": 0.492,
+     "implied": 0.489,
+     "edge": 0.003,
+     "ev": 0.006,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 114,
+     "dec_ref": 2.14,
+     "p_model": 0.583,
+     "p_mkt": 0.453,
+     "cand": false,
+     "no_value_why": "probabilidad menor al 55%",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 1,
+       "value": 5.7,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 3.4,
+     "streak": 0,
+     "open": [
+      3.5,
+      2.046
      ]
     },
     {
@@ -284800,6 +285155,51 @@
      ]
     },
     {
+     "kind": "prop",
+     "label": "Sidy Cissoko Under 1.5 Triples",
+     "player": "Sidy Cissoko",
+     "team": "POR",
+     "line": 1.5,
+     "odds": -133,
+     "dec": 1.75,
+     "odds_assumed": false,
+     "p": 0.571,
+     "implied": 0.571,
+     "edge": -0.0,
+     "ev": -0.0,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.67,
+     "p_mkt": 0.529,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 1,
+       "value": 1.6,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 1.2,
+     "streak": 0,
+     "open": [
+      1.5,
+      1.75
+     ]
+    },
+    {
      "kind": "total",
      "label": "Over 216.5",
      "player": null,
@@ -284832,141 +285232,6 @@
     },
     {
      "kind": "prop",
-     "label": "Sidy Cissoko Under 1.5 Triples",
-     "player": "Sidy Cissoko",
-     "team": "POR",
-     "line": 1.5,
-     "odds": -133,
-     "dec": 1.75,
-     "odds_assumed": false,
-     "p": 0.571,
-     "implied": 0.571,
-     "edge": -0.001,
-     "ev": -0.001,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.668,
-     "p_mkt": 0.529,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 1,
-       "value": 1.6,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 1.2,
-     "streak": 0,
-     "open": [
-      1.5,
-      1.75
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Donovan Clingan Under 12.5 Rebotes",
-     "player": "Donovan Clingan",
-     "team": "POR",
-     "line": 12.5,
-     "odds": -122,
-     "dec": 1.821,
-     "odds_assumed": false,
-     "p": 0.548,
-     "implied": 0.549,
-     "edge": -0.001,
-     "ev": -0.002,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.64,
-     "p_mkt": 0.509,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 6,
-       "value": 13.1,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 11.2,
-     "streak": 0,
-     "open": [
-      12.5,
-      1.821
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jrue Holiday Over 3.5 Rebotes",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 3.5,
-     "odds": -182,
-     "dec": 1.55,
-     "odds_assumed": false,
-     "p": 0.638,
-     "implied": 0.645,
-     "edge": -0.007,
-     "ev": -0.011,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -162,
-     "dec_ref": 1.617,
-     "p_model": 0.638,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 23,
-       "value": 5.9,
-       "lg": 5.6,
-       "n": 30
-      }
-     },
-     "mean": 4.8,
-     "streak": 0,
-     "open": [
-      3.5,
-      1.55
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Ayo Dosunmu Under 19.5 Puntos",
      "player": "Ayo Dosunmu",
      "team": "MIN",
@@ -284977,13 +285242,13 @@
      "p": 0.546,
      "implied": 0.557,
      "edge": -0.011,
-     "ev": -0.019,
+     "ev": -0.02,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.618,
+     "p_model": 0.616,
      "p_mkt": 0.516,
      "cand": false,
      "hr": {
@@ -285019,16 +285284,16 @@
      "odds": -121,
      "dec": 1.83,
      "odds_assumed": false,
-     "p": 0.533,
+     "p": 0.532,
      "implied": 0.547,
      "edge": -0.014,
-     "ev": -0.025,
+     "ev": -0.026,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.595,
+     "p_model": 0.593,
      "p_mkt": 0.506,
      "cand": false,
      "hr": {
@@ -285057,28 +285322,73 @@
     },
     {
      "kind": "prop",
-     "label": "Ja Morant Under 3.5 Rebotes",
-     "player": "Ja Morant",
+     "label": "Jrue Holiday Over 2.5 Triples",
+     "player": "Jrue Holiday",
      "team": "POR",
-     "line": 3.5,
-     "odds": -183,
-     "dec": 1.546,
+     "line": 2.5,
+     "odds": -101,
+     "dec": 1.992,
      "odds_assumed": false,
-     "p": 0.628,
-     "implied": 0.647,
-     "edge": -0.019,
-     "ev": -0.029,
+     "p": 0.489,
+     "implied": 0.502,
+     "edge": -0.013,
+     "ev": -0.026,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -163,
-     "dec_ref": 1.613,
-     "p_model": 0.628,
-     "p_mkt": null,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 108,
+     "dec_ref": 2.08,
+     "p_model": 0.545,
+     "p_mkt": 0.465,
      "cand": false,
      "hr": {
       "l10": [
-       8,
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       5
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 18,
+       "value": 3.7,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 3.1,
+     "streak": 0,
+     "open": [
+      2.5,
+      1.992
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ja Morant Over 6.5 Asistencias",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 6.5,
+     "odds": -112,
+     "dec": 1.896,
+     "odds_assumed": false,
+     "p": 0.512,
+     "implied": 0.527,
+     "edge": -0.015,
+     "ev": -0.029,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.568,
+     "p_mkt": 0.488,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
        10
       ],
       "h2h": [
@@ -285087,62 +285397,17 @@
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 23,
-       "value": 5.9,
-       "lg": 5.6,
+       "rank": 6,
+       "value": 7.2,
+       "lg": 7.9,
        "n": 30
       }
      },
-     "mean": 3.1,
-     "streak": 4,
+     "mean": 7.6,
+     "streak": 1,
      "open": [
-      3.5,
-      1.546
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jaden McDaniels Over 17.5 Puntos",
-     "player": "Jaden McDaniels",
-     "team": "MIN",
-     "line": 17.5,
-     "odds": -123,
-     "dec": 1.813,
-     "odds_assumed": false,
-     "p": 0.532,
-     "implied": 0.552,
-     "edge": -0.02,
-     "ev": -0.035,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.582,
-     "p_mkt": 0.511,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 22.7,
-       "lg": 23.2,
-       "n": 30
-      }
-     },
-     "mean": 20.9,
-     "streak": 0,
-     "open": [
-      17.5,
-      1.813
+      6.5,
+      1.896
      ]
     },
     {
@@ -285154,16 +285419,16 @@
      "odds": 105,
      "dec": 2.051,
      "odds_assumed": false,
-     "p": 0.469,
+     "p": 0.472,
      "implied": 0.488,
-     "edge": -0.019,
-     "ev": -0.038,
+     "edge": -0.016,
+     "ev": -0.033,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.51,
+     "p_model": 0.519,
      "p_mkt": 0.451,
      "cand": false,
      "hr": {
@@ -285192,33 +285457,33 @@
     },
     {
      "kind": "prop",
-     "label": "Ja Morant Under 19.5 Puntos",
-     "player": "Ja Morant",
+     "label": "Jrue Holiday Over 16.5 Puntos",
+     "player": "Jrue Holiday",
      "team": "POR",
-     "line": 19.5,
-     "odds": -118,
-     "dec": 1.844,
+     "line": 16.5,
+     "odds": -120,
+     "dec": 1.833,
      "odds_assumed": false,
-     "p": 0.52,
-     "implied": 0.542,
-     "edge": -0.022,
-     "ev": -0.041,
+     "p": 0.526,
+     "implied": 0.546,
+     "edge": -0.019,
+     "ev": -0.036,
      "value": false,
      "stat": "pts",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.561,
-     "p_mkt": 0.502,
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.575,
+     "p_mkt": 0.505,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       3,
        10
       ],
       "h2h": [
-       0,
-       0
+       2,
+       5
       ],
       "dvp": {
        "pos": "PG",
@@ -285228,11 +285493,56 @@
        "n": 30
       }
      },
-     "mean": 19.5,
+     "mean": 19.7,
+     "streak": 1,
+     "open": [
+      16.5,
+      1.833
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jaden McDaniels Over 17.5 Puntos",
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "line": 17.5,
+     "odds": -123,
+     "dec": 1.813,
+     "odds_assumed": false,
+     "p": 0.532,
+     "implied": 0.552,
+     "edge": -0.02,
+     "ev": -0.036,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.581,
+     "p_mkt": 0.511,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 14,
+       "value": 22.7,
+       "lg": 23.2,
+       "n": 30
+      }
+     },
+     "mean": 21.0,
      "streak": 0,
      "open": [
-      19.5,
-      1.844
+      17.5,
+      1.813
      ]
     },
     {
@@ -285244,16 +285554,16 @@
      "odds": -137,
      "dec": 1.731,
      "odds_assumed": false,
-     "p": 0.553,
+     "p": 0.552,
      "implied": 0.578,
-     "edge": -0.024,
-     "ev": -0.042,
+     "edge": -0.026,
+     "ev": -0.045,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.596,
+     "p_model": 0.591,
      "p_mkt": 0.535,
      "cand": false,
      "err": {
@@ -285292,141 +285602,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jrue Holiday Over 2.5 Triples",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 2.5,
-     "odds": -101,
-     "dec": 1.992,
-     "odds_assumed": false,
-     "p": 0.48,
-     "implied": 0.502,
-     "edge": -0.022,
-     "ev": -0.043,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 108,
-     "dec_ref": 2.08,
-     "p_model": 0.517,
-     "p_mkt": 0.465,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       1,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
-       "n": 30
-      }
-     },
-     "mean": 2.9,
-     "streak": 0,
-     "open": [
-      2.5,
-      1.992
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ja Morant Over 6.5 Asistencias",
-     "player": "Ja Morant",
-     "team": "POR",
-     "line": 6.5,
-     "odds": -112,
-     "dec": 1.896,
-     "odds_assumed": false,
-     "p": 0.503,
-     "implied": 0.527,
-     "edge": -0.024,
-     "ev": -0.046,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.538,
-     "p_mkt": 0.488,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 6,
-       "value": 7.2,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 7.3,
-     "streak": 1,
-     "open": [
-      6.5,
-      1.896
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Donovan Clingan Over 0.5 Triples",
-     "player": "Donovan Clingan",
-     "team": "POR",
-     "line": 0.5,
-     "odds": -163,
-     "dec": 1.612,
-     "odds_assumed": false,
-     "p": 0.59,
-     "implied": 0.62,
-     "edge": -0.03,
-     "ev": -0.049,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
-     "p_model": 0.626,
-     "p_mkt": 0.574,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 18,
-       "value": 1.2,
-       "lg": 1.3,
-       "n": 30
-      }
-     },
-     "mean": 1.1,
-     "streak": 2,
-     "open": [
-      0.5,
-      1.612
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Terrence Shannon Jr Under 14.5 Puntos",
      "player": "Terrence Shannon Jr",
      "team": "MIN",
@@ -285434,16 +285609,16 @@
      "odds": -115,
      "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.508,
+     "p": 0.507,
      "implied": 0.534,
      "edge": -0.027,
-     "ev": -0.05,
+     "ev": -0.051,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -110,
      "dec_ref": 1.909,
-     "p_model": 0.537,
+     "p_model": 0.536,
      "p_mkt": 0.495,
      "cand": false,
      "hr": {
@@ -285463,56 +285638,11 @@
        "n": 30
       }
      },
-     "mean": 15.1,
+     "mean": 15.0,
      "streak": 3,
      "open": [
       14.5,
       1.871
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jrue Holiday Over 16.5 Puntos",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 16.5,
-     "odds": -120,
-     "dec": 1.833,
-     "odds_assumed": false,
-     "p": 0.517,
-     "implied": 0.546,
-     "edge": -0.029,
-     "ev": -0.053,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.544,
-     "p_mkt": 0.505,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       2,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 27.5,
-       "lg": 26.6,
-       "n": 30
-      }
-     },
-     "mean": 19.0,
-     "streak": 1,
-     "open": [
-      16.5,
-      1.833
      ]
     },
     {
@@ -285526,14 +285656,14 @@
      "odds_assumed": false,
      "p": 0.484,
      "implied": 0.512,
-     "edge": -0.028,
-     "ev": -0.055,
+     "edge": -0.027,
+     "ev": -0.053,
      "value": false,
      "stat": "pts",
      "side": "over",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.507,
+     "p_model": 0.509,
      "p_mkt": 0.474,
      "cand": false,
      "hr": {
@@ -285562,92 +285692,47 @@
     },
     {
      "kind": "prop",
-     "label": "Toumani Camara Over 4.5 Rebotes",
-     "player": "Toumani Camara",
+     "label": "Donovan Clingan Over 0.5 Triples",
+     "player": "Donovan Clingan",
      "team": "POR",
-     "line": 4.5,
-     "odds": -121,
-     "dec": 1.83,
+     "line": 0.5,
+     "odds": -163,
+     "dec": 1.612,
      "odds_assumed": false,
-     "p": 0.515,
-     "implied": 0.547,
-     "edge": -0.031,
-     "ev": -0.057,
+     "p": 0.588,
+     "implied": 0.62,
+     "edge": -0.033,
+     "ev": -0.053,
      "value": false,
-     "stat": "reb",
+     "stat": "fg3m",
      "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.537,
-     "p_mkt": 0.506,
+     "odds_ref": -150,
+     "dec_ref": 1.667,
+     "p_model": 0.618,
+     "p_mkt": 0.574,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       6,
        10
       ],
       "h2h": [
-       2,
+       4,
        5
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 7,
-       "value": 9.4,
-       "lg": 10.1,
+       "pos": "C",
+       "rank": 18,
+       "value": 1.2,
+       "lg": 1.3,
        "n": 30
       }
      },
-     "mean": 5.1,
+     "mean": 1.1,
      "streak": 2,
      "open": [
-      4.5,
-      1.83
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jonathan Kuminga Under 1.5 Triples",
-     "player": "Jonathan Kuminga",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": -171,
-     "dec": 1.584,
-     "odds_assumed": false,
-     "p": 0.594,
-     "implied": 0.631,
-     "edge": -0.037,
-     "ev": -0.059,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.617,
-     "p_mkt": 0.584,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 4,
-       "value": 2.3,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 1.4,
-     "streak": 0,
-     "open": [
-      1.5,
-      1.584
+      0.5,
+      1.612
      ]
     },
     {
@@ -285659,16 +285744,16 @@
      "odds": -130,
      "dec": 1.766,
      "odds_assumed": false,
-     "p": 0.532,
+     "p": 0.533,
      "implied": 0.566,
      "edge": -0.034,
-     "ev": -0.06,
+     "ev": -0.059,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.551,
+     "p_model": 0.552,
      "p_mkt": 0.524,
      "cand": false,
      "hr": {
@@ -285697,6 +285782,141 @@
     },
     {
      "kind": "prop",
+     "label": "Ja Morant Under 19.5 Puntos",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 19.5,
+     "odds": -118,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.509,
+     "implied": 0.542,
+     "edge": -0.033,
+     "ev": -0.061,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.526,
+     "p_mkt": 0.502,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 20,
+       "value": 27.5,
+       "lg": 26.6,
+       "n": 30
+      }
+     },
+     "mean": 20.4,
+     "streak": 0,
+     "open": [
+      19.5,
+      1.844
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jonathan Kuminga Under 1.5 Triples",
+     "player": "Jonathan Kuminga",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -171,
+     "dec": 1.584,
+     "odds_assumed": false,
+     "p": 0.592,
+     "implied": 0.631,
+     "edge": -0.039,
+     "ev": -0.062,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.611,
+     "p_mkt": 0.584,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 4,
+       "value": 2.3,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 1.4,
+     "streak": 0,
+     "open": [
+      1.5,
+      1.584
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Toumani Camara Over 4.5 Rebotes",
+     "player": "Toumani Camara",
+     "team": "POR",
+     "line": 4.5,
+     "odds": -121,
+     "dec": 1.83,
+     "odds_assumed": false,
+     "p": 0.512,
+     "implied": 0.547,
+     "edge": -0.035,
+     "ev": -0.063,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.525,
+     "p_mkt": 0.506,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       5
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 7,
+       "value": 9.4,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.0,
+     "streak": 2,
+     "open": [
+      4.5,
+      1.83
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Rudy Gobert Over 10.5 Rebotes",
      "player": "Rudy Gobert",
      "team": "MIN",
@@ -285713,7 +285933,7 @@
      "side": "over",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.512,
+     "p_model": 0.511,
      "p_mkt": 0.494,
      "cand": false,
      "hr": {
@@ -285733,146 +285953,11 @@
        "n": 30
       }
      },
-     "mean": 11.3,
+     "mean": 11.2,
      "streak": 1,
      "open": [
       10.5,
       1.875
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jaden McDaniels Under 5.5 Rebotes",
-     "player": "Jaden McDaniels",
-     "team": "MIN",
-     "line": 5.5,
-     "odds": -110,
-     "dec": 1.913,
-     "odds_assumed": false,
-     "p": 0.489,
-     "implied": 0.523,
-     "edge": -0.034,
-     "ev": -0.065,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.499,
-     "p_mkt": 0.484,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       5
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 4,
-       "value": 9.3,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 5.9,
-     "streak": 1,
-     "open": [
-      5.5,
-      1.913
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ja Morant Under 1.5 Triples",
-     "player": "Ja Morant",
-     "team": "POR",
-     "line": 1.5,
-     "odds": -194,
-     "dec": 1.516,
-     "odds_assumed": false,
-     "p": 0.616,
-     "implied": 0.659,
-     "edge": -0.044,
-     "ev": -0.066,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -180,
-     "dec_ref": 1.556,
-     "p_model": 0.628,
-     "p_mkt": 0.611,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
-       "n": 30
-      }
-     },
-     "mean": 1.3,
-     "streak": 0,
-     "open": [
-      1.5,
-      1.516
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Bones Hyland Over 13.5 Puntos",
-     "player": "Bones Hyland",
-     "team": "MIN",
-     "line": 13.5,
-     "odds": -105,
-     "dec": 1.955,
-     "odds_assumed": false,
-     "p": 0.477,
-     "implied": 0.512,
-     "edge": -0.034,
-     "ev": -0.067,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.486,
-     "p_mkt": 0.474,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 17,
-       "value": 27.1,
-       "lg": 26.6,
-       "n": 30
-      }
-     },
-     "mean": 14.7,
-     "streak": 2,
-     "open": [
-      13.5,
-      1.955
      ]
     },
     {
@@ -285884,16 +285969,16 @@
      "odds": 130,
      "dec": 2.296,
      "odds_assumed": false,
-     "p": 0.406,
+     "p": 0.407,
      "implied": 0.436,
-     "edge": -0.03,
-     "ev": -0.068,
+     "edge": -0.028,
+     "ev": -0.065,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 135,
      "dec_ref": 2.35,
-     "p_model": 0.412,
+     "p_model": 0.417,
      "p_mkt": 0.403,
      "cand": false,
      "hr": {
@@ -285922,47 +286007,137 @@
     },
     {
      "kind": "prop",
-     "label": "Ayo Dosunmu Under 4.5 Rebotes",
-     "player": "Ayo Dosunmu",
+     "label": "Jaden McDaniels Under 5.5 Rebotes",
+     "player": "Jaden McDaniels",
      "team": "MIN",
-     "line": 4.5,
-     "odds": -157,
-     "dec": 1.638,
+     "line": 5.5,
+     "odds": -110,
+     "dec": 1.913,
      "odds_assumed": false,
-     "p": 0.565,
-     "implied": 0.611,
-     "edge": -0.046,
-     "ev": -0.075,
+     "p": 0.488,
+     "implied": 0.523,
+     "edge": -0.034,
+     "ev": -0.066,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -141,
-     "dec_ref": 1.709,
-     "p_model": 0.565,
-     "p_mkt": null,
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.498,
+     "p_mkt": 0.484,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       4,
        10
       ],
       "h2h": [
-       3,
+       1,
        5
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 2,
-       "value": 5.8,
-       "lg": 6.8,
+       "pos": "PF",
+       "rank": 4,
+       "value": 9.3,
+       "lg": 10.1,
        "n": 30
       }
      },
-     "mean": 4.4,
+     "mean": 5.9,
+     "streak": 1,
+     "open": [
+      5.5,
+      1.913
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Bones Hyland Over 13.5 Puntos",
+     "player": "Bones Hyland",
+     "team": "MIN",
+     "line": 13.5,
+     "odds": -105,
+     "dec": 1.955,
+     "odds_assumed": false,
+     "p": 0.476,
+     "implied": 0.512,
+     "edge": -0.035,
+     "ev": -0.069,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.482,
+     "p_mkt": 0.474,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       5
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 17,
+       "value": 27.1,
+       "lg": 26.6,
+       "n": 30
+      }
+     },
+     "mean": 14.6,
+     "streak": 2,
+     "open": [
+      13.5,
+      1.955
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ja Morant Under 1.5 Triples",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 1.5,
+     "odds": -194,
+     "dec": 1.516,
+     "odds_assumed": false,
+     "p": 0.612,
+     "implied": 0.659,
+     "edge": -0.048,
+     "ev": -0.072,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -180,
+     "dec_ref": 1.556,
+     "p_model": 0.615,
+     "p_mkt": 0.611,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 18,
+       "value": 3.7,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 1.4,
      "streak": 0,
      "open": [
-      4.5,
-      1.638
+      1.5,
+      1.516
      ]
     },
     {
@@ -285974,16 +286149,16 @@
      "odds": -173,
      "dec": 1.576,
      "odds_assumed": false,
-     "p": 0.587,
+     "p": 0.589,
      "implied": 0.634,
-     "edge": -0.048,
-     "ev": -0.075,
+     "edge": -0.046,
+     "ev": -0.072,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -155,
      "dec_ref": 1.645,
-     "p_model": 0.587,
+     "p_model": 0.589,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -286012,6 +286187,96 @@
     },
     {
      "kind": "prop",
+     "label": "Ja Morant Under 3.5 Rebotes",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 3.5,
+     "odds": -183,
+     "dec": 1.546,
+     "odds_assumed": false,
+     "p": 0.598,
+     "implied": 0.647,
+     "edge": -0.049,
+     "ev": -0.075,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -163,
+     "dec_ref": 1.613,
+     "p_model": 0.598,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 23,
+       "value": 5.9,
+       "lg": 5.6,
+       "n": 30
+      }
+     },
+     "mean": 3.3,
+     "streak": 4,
+     "open": [
+      3.5,
+      1.546
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ayo Dosunmu Under 4.5 Rebotes",
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "line": 4.5,
+     "odds": -157,
+     "dec": 1.638,
+     "odds_assumed": false,
+     "p": 0.564,
+     "implied": 0.611,
+     "edge": -0.047,
+     "ev": -0.076,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -141,
+     "dec_ref": 1.709,
+     "p_model": 0.564,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 2,
+       "value": 5.8,
+       "lg": 6.8,
+       "n": 30
+      }
+     },
+     "mean": 4.4,
+     "streak": 0,
+     "open": [
+      4.5,
+      1.638
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Ayo Dosunmu Over 3.5 Rebotes",
      "player": "Ayo Dosunmu",
      "team": "MIN",
@@ -286019,16 +286284,16 @@
      "odds": -177,
      "dec": 1.565,
      "odds_assumed": false,
-     "p": 0.589,
+     "p": 0.59,
      "implied": 0.639,
-     "edge": -0.05,
-     "ev": -0.078,
+     "edge": -0.049,
+     "ev": -0.077,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -158,
      "dec_ref": 1.633,
-     "p_model": 0.589,
+     "p_model": 0.59,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -286057,47 +286322,47 @@
     },
     {
      "kind": "prop",
-     "label": "Terrence Shannon Jr Under 1.5 Triples",
-     "player": "Terrence Shannon Jr",
-     "team": "MIN",
+     "label": "Ja Morant Over 1.5 Triples",
+     "player": "Ja Morant",
+     "team": "POR",
      "line": 1.5,
-     "odds": -181,
-     "dec": 1.552,
+     "odds": 138,
+     "dec": 2.378,
      "odds_assumed": false,
-     "p": 0.594,
-     "implied": 0.644,
-     "edge": -0.05,
-     "ev": -0.078,
+     "p": 0.388,
+     "implied": 0.421,
+     "edge": -0.032,
+     "ev": -0.077,
      "value": false,
      "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -170,
-     "dec_ref": 1.588,
-     "p_model": 0.588,
-     "p_mkt": 0.597,
+     "side": "over",
+     "odds_ref": 144,
+     "dec_ref": 2.44,
+     "p_model": 0.385,
+     "p_mkt": 0.389,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       5,
        10
       ],
       "h2h": [
-       2,
-       4
+       0,
+       0
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 8,
-       "value": 3.4,
+       "rank": 18,
+       "value": 3.7,
        "lg": 3.6,
        "n": 30
       }
      },
-     "mean": 1.5,
-     "streak": 3,
+     "mean": 1.4,
+     "streak": 2,
      "open": [
       1.5,
-      1.552
+      2.378
      ]
     },
     {
@@ -286109,16 +286374,16 @@
      "odds": -132,
      "dec": 1.759,
      "odds_assumed": false,
-     "p": 0.523,
+     "p": 0.524,
      "implied": 0.568,
-     "edge": -0.046,
-     "ev": -0.081,
+     "edge": -0.045,
+     "ev": -0.079,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.514,
+     "p_model": 0.518,
      "p_mkt": 0.526,
      "cand": false,
      "err": {
@@ -286148,13 +286413,58 @@
        "n": 30
       }
      },
-     "mean": 14.7,
+     "mean": 14.6,
      "streak": 0,
      "open": [
       13.5,
       1.759
      ],
      "err_pick": true
+    },
+    {
+     "kind": "prop",
+     "label": "Terrence Shannon Jr Under 1.5 Triples",
+     "player": "Terrence Shannon Jr",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -181,
+     "dec": 1.552,
+     "odds_assumed": false,
+     "p": 0.593,
+     "implied": 0.644,
+     "edge": -0.052,
+     "ev": -0.08,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -170,
+     "dec_ref": 1.588,
+     "p_model": 0.583,
+     "p_mkt": 0.597,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 8,
+       "value": 3.4,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 1.5,
+     "streak": 3,
+     "open": [
+      1.5,
+      1.552
+     ]
     },
     {
      "kind": "prop",
@@ -286165,16 +286475,16 @@
      "odds": -126,
      "dec": 1.795,
      "odds_assumed": false,
-     "p": 0.511,
+     "p": 0.512,
      "implied": 0.557,
-     "edge": -0.046,
-     "ev": -0.082,
+     "edge": -0.045,
+     "ev": -0.081,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -114,
      "dec_ref": 1.877,
-     "p_model": 0.501,
+     "p_model": 0.502,
      "p_mkt": 0.516,
      "cand": false,
      "hr": {
@@ -286210,16 +286520,16 @@
      "odds": -190,
      "dec": 1.526,
      "odds_assumed": false,
-     "p": 0.601,
+     "p": 0.602,
      "implied": 0.655,
-     "edge": -0.054,
-     "ev": -0.083,
+     "edge": -0.053,
+     "ev": -0.081,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -169,
      "dec_ref": 1.592,
-     "p_model": 0.601,
+     "p_model": 0.602,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -286257,14 +286567,14 @@
      "odds_assumed": false,
      "p": 0.501,
      "implied": 0.547,
-     "edge": -0.046,
-     "ev": -0.084,
+     "edge": -0.045,
+     "ev": -0.083,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.488,
+     "p_model": 0.489,
      "p_mkt": 0.506,
      "cand": false,
      "hr": {
@@ -286284,7 +286594,7 @@
        "n": 30
       }
      },
-     "mean": 11.3,
+     "mean": 11.2,
      "streak": 0,
      "open": [
       10.5,
@@ -286293,28 +286603,73 @@
     },
     {
      "kind": "prop",
-     "label": "Ja Morant Over 1.5 Triples",
-     "player": "Ja Morant",
+     "label": "Toumani Camara Under 4.5 Rebotes",
+     "player": "Toumani Camara",
      "team": "POR",
-     "line": 1.5,
-     "odds": 138,
-     "dec": 2.378,
+     "line": 4.5,
+     "odds": -114,
+     "dec": 1.875,
      "odds_assumed": false,
-     "p": 0.384,
-     "implied": 0.421,
-     "edge": -0.036,
-     "ev": -0.087,
+     "p": 0.488,
+     "implied": 0.533,
+     "edge": -0.045,
+     "ev": -0.085,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 144,
-     "dec_ref": 2.44,
-     "p_model": 0.372,
-     "p_mkt": 0.389,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 100,
+     "dec_ref": 2.0,
+     "p_model": 0.475,
+     "p_mkt": 0.494,
      "cand": false,
      "hr": {
       "l10": [
        5,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 7,
+       "value": 9.4,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.0,
+     "streak": 0,
+     "open": [
+      4.5,
+      1.875
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ja Morant Over 19.5 Puntos",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 19.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.491,
+     "implied": 0.538,
+     "edge": -0.047,
+     "ev": -0.087,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.474,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
        10
       ],
       "h2h": [
@@ -286323,17 +286678,17 @@
       ],
       "dvp": {
        "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
+       "rank": 20,
+       "value": 27.5,
+       "lg": 26.6,
        "n": 30
       }
      },
-     "mean": 1.3,
-     "streak": 2,
+     "mean": 20.4,
+     "streak": 1,
      "open": [
-      1.5,
-      2.378
+      19.5,
+      1.86
      ]
     },
     {
@@ -286376,7 +286731,7 @@
      "odds": -106,
      "dec": 1.946,
      "odds_assumed": false,
-     "p": 0.468,
+     "p": 0.467,
      "implied": 0.514,
      "edge": -0.046,
      "ev": -0.09,
@@ -286385,7 +286740,7 @@
      "side": "over",
      "odds_ref": 106,
      "dec_ref": 2.06,
-     "p_model": 0.449,
+     "p_model": 0.448,
      "p_mkt": 0.476,
      "cand": false,
      "hr": {
@@ -286414,47 +286769,47 @@
     },
     {
      "kind": "prop",
-     "label": "Toumani Camara Under 4.5 Rebotes",
-     "player": "Toumani Camara",
-     "team": "POR",
-     "line": 4.5,
-     "odds": -114,
-     "dec": 1.875,
+     "label": "Jonathan Kuminga Over 1.5 Triples",
+     "player": "Jonathan Kuminga",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": 123,
+     "dec": 2.228,
      "odds_assumed": false,
-     "p": 0.485,
-     "implied": 0.533,
-     "edge": -0.049,
-     "ev": -0.091,
+     "p": 0.408,
+     "implied": 0.449,
+     "edge": -0.041,
+     "ev": -0.092,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 100,
-     "dec_ref": 2.0,
-     "p_model": 0.463,
-     "p_mkt": 0.494,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": 141,
+     "dec_ref": 2.41,
+     "p_model": 0.389,
+     "p_mkt": 0.416,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       3,
        10
       ],
       "h2h": [
-       3,
-       5
+       0,
+       3
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 7,
-       "value": 9.4,
-       "lg": 10.1,
+       "pos": "SF",
+       "rank": 4,
+       "value": 2.3,
+       "lg": 2.7,
        "n": 30
       }
      },
-     "mean": 5.1,
-     "streak": 0,
+     "mean": 1.4,
+     "streak": 1,
      "open": [
-      4.5,
-      1.875
+      1.5,
+      2.228
      ]
     },
     {
@@ -286468,14 +286823,14 @@
      "odds_assumed": false,
      "p": 0.516,
      "implied": 0.568,
-     "edge": -0.052,
-     "ev": -0.092,
+     "edge": -0.053,
+     "ev": -0.093,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -125,
      "dec_ref": 1.8,
-     "p_model": 0.493,
+     "p_model": 0.491,
      "p_mkt": 0.526,
      "cand": false,
      "hr": {
@@ -286535,107 +286890,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jrue Holiday Under 16.5 Puntos",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 16.5,
-     "odds": -115,
-     "dec": 1.871,
-     "odds_assumed": false,
-     "p": 0.483,
-     "implied": 0.534,
-     "edge": -0.051,
-     "ev": -0.096,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.456,
-     "p_mkt": 0.495,
-     "cand": false,
-     "err": {
-      "r": "S",
-      "why": "suplente: promedia 14.1 puntos en 28 min y la línea es 16.5; la casa paga 1.87 (50% sin margen)",
-      "p": 0.594,
-      "ev": 0.111,
-      "hit": 0.636,
-      "casa": 0.537,
-      "n": 367,
-      "per": "1-30 nov"
-     },
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 27.5,
-       "lg": 26.6,
-       "n": 30
-      }
-     },
-     "mean": 19.0,
-     "streak": 0,
-     "open": [
-      16.5,
-      1.871
-     ],
-     "err_pick": true
-    },
-    {
-     "kind": "prop",
-     "label": "Jonathan Kuminga Over 1.5 Triples",
-     "player": "Jonathan Kuminga",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": 123,
-     "dec": 2.228,
-     "odds_assumed": false,
-     "p": 0.406,
-     "implied": 0.449,
-     "edge": -0.043,
-     "ev": -0.096,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 141,
-     "dec_ref": 2.41,
-     "p_model": 0.383,
-     "p_mkt": 0.416,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 4,
-       "value": 2.3,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 1.4,
-     "streak": 1,
-     "open": [
-      1.5,
-      2.228
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Terrence Shannon Jr Over 14.5 Puntos",
      "player": "Terrence Shannon Jr",
      "team": "MIN",
@@ -286643,7 +286897,7 @@
      "odds": -120,
      "dec": 1.833,
      "odds_assumed": false,
-     "p": 0.492,
+     "p": 0.493,
      "implied": 0.546,
      "edge": -0.053,
      "ev": -0.097,
@@ -286652,7 +286906,7 @@
      "side": "over",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.463,
+     "p_model": 0.464,
      "p_mkt": 0.505,
      "cand": false,
      "hr": {
@@ -286672,7 +286926,7 @@
        "n": 30
       }
      },
-     "mean": 15.1,
+     "mean": 15.0,
      "streak": 0,
      "open": [
       14.5,
@@ -286712,196 +286966,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jrue Holiday Under 2.5 Triples",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 2.5,
-     "odds": -137,
-     "dec": 1.73,
-     "odds_assumed": false,
-     "p": 0.52,
-     "implied": 0.578,
-     "edge": -0.058,
-     "ev": -0.101,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -124,
-     "dec_ref": 1.806,
-     "p_model": 0.483,
-     "p_mkt": 0.535,
-     "cand": false,
-     "err": {
-      "r": "S",
-      "why": "suplente: promedia 2.5 triples en 28 min y la línea es 2.5; la casa paga 1.73 (54% sin margen)",
-      "p": 0.634,
-      "ev": 0.097,
-      "hit": 0.636,
-      "casa": 0.537,
-      "n": 367,
-      "per": "1-30 nov"
-     },
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       4,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
-       "n": 30
-      }
-     },
-     "mean": 2.9,
-     "streak": 2,
-     "open": [
-      2.5,
-      1.73
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ja Morant Under 6.5 Asistencias",
-     "player": "Ja Morant",
-     "team": "POR",
-     "line": 6.5,
-     "odds": -123,
-     "dec": 1.81,
-     "odds_assumed": false,
-     "p": 0.497,
-     "implied": 0.553,
-     "edge": -0.056,
-     "ev": -0.101,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.462,
-     "p_mkt": 0.512,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 6,
-       "value": 7.2,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 7.3,
-     "streak": 0,
-     "open": [
-      6.5,
-      1.81
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jaden McDaniels Under 1.5 Triples",
-     "player": "Jaden McDaniels",
-     "team": "MIN",
-     "line": 1.5,
-     "odds": -145,
-     "dec": 1.688,
-     "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.592,
-     "edge": -0.061,
-     "ev": -0.104,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.49,
-     "p_mkt": 0.549,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       5
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 16,
-       "value": 2.6,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.8,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.688
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ja Morant Over 19.5 Puntos",
-     "player": "Ja Morant",
-     "team": "POR",
-     "line": 19.5,
-     "odds": -116,
-     "dec": 1.86,
-     "odds_assumed": false,
-     "p": 0.48,
-     "implied": 0.538,
-     "edge": -0.057,
-     "ev": -0.107,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.439,
-     "p_mkt": 0.498,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 20,
-       "value": 27.5,
-       "lg": 26.6,
-       "n": 30
-      }
-     },
-     "mean": 19.5,
-     "streak": 1,
-     "open": [
-      19.5,
-      1.86
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Donovan Clingan Under 0.5 Triples",
      "player": "Donovan Clingan",
      "team": "POR",
@@ -286909,16 +286973,16 @@
      "odds": 118,
      "dec": 2.176,
      "odds_assumed": false,
-     "p": 0.41,
+     "p": 0.412,
      "implied": 0.46,
-     "edge": -0.049,
-     "ev": -0.108,
+     "edge": -0.047,
+     "ev": -0.102,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": 125,
      "dec_ref": 2.25,
-     "p_model": 0.374,
+     "p_model": 0.382,
      "p_mkt": 0.426,
      "cand": false,
      "hr": {
@@ -286954,16 +287018,16 @@
      "odds": -101,
      "dec": 1.991,
      "odds_assumed": false,
-     "p": 0.447,
+     "p": 0.448,
      "implied": 0.502,
-     "edge": -0.056,
-     "ev": -0.111,
+     "edge": -0.054,
+     "ev": -0.108,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 107,
      "dec_ref": 2.07,
-     "p_model": 0.404,
+     "p_model": 0.409,
      "p_mkt": 0.465,
      "cand": false,
      "hr": {
@@ -286992,6 +287056,107 @@
     },
     {
      "kind": "prop",
+     "label": "Jaden McDaniels Under 1.5 Triples",
+     "player": "Jaden McDaniels",
+     "team": "MIN",
+     "line": 1.5,
+     "odds": -145,
+     "dec": 1.688,
+     "odds_assumed": false,
+     "p": 0.528,
+     "implied": 0.592,
+     "edge": -0.064,
+     "ev": -0.108,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.481,
+     "p_mkt": 0.549,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       5
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 16,
+       "value": 2.6,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 1.8,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.688
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jrue Holiday Under 16.5 Puntos",
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "line": 16.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.474,
+     "implied": 0.534,
+     "edge": -0.061,
+     "ev": -0.113,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.425,
+     "p_mkt": 0.495,
+     "cand": false,
+     "err": {
+      "r": "S",
+      "why": "suplente: promedia 14.1 puntos en 28 min y la línea es 16.5; la casa paga 1.87 (50% sin margen)",
+      "p": 0.594,
+      "ev": 0.111,
+      "hit": 0.636,
+      "casa": 0.537,
+      "n": 367,
+      "per": "1-30 nov"
+     },
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 20,
+       "value": 27.5,
+       "lg": 26.6,
+       "n": 30
+      }
+     },
+     "mean": 19.7,
+     "streak": 0,
+     "open": [
+      16.5,
+      1.871
+     ],
+     "err_pick": true
+    },
+    {
+     "kind": "prop",
      "label": "Jaden McDaniels Under 17.5 Puntos",
      "player": "Jaden McDaniels",
      "team": "MIN",
@@ -287001,14 +287166,14 @@
      "odds_assumed": false,
      "p": 0.468,
      "implied": 0.528,
-     "edge": -0.061,
-     "ev": -0.115,
+     "edge": -0.06,
+     "ev": -0.114,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.418,
+     "p_model": 0.419,
      "p_mkt": 0.489,
      "cand": false,
      "hr": {
@@ -287028,11 +287193,111 @@
        "n": 30
       }
      },
-     "mean": 20.9,
+     "mean": 21.0,
      "streak": 2,
      "open": [
       17.5,
       1.892
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jrue Holiday Under 2.5 Triples",
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "line": 2.5,
+     "odds": -137,
+     "dec": 1.73,
+     "odds_assumed": false,
+     "p": 0.511,
+     "implied": 0.578,
+     "edge": -0.067,
+     "ev": -0.116,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -124,
+     "dec_ref": 1.806,
+     "p_model": 0.455,
+     "p_mkt": 0.535,
+     "cand": false,
+     "err": {
+      "r": "S",
+      "why": "suplente: promedia 2.5 triples en 28 min y la línea es 2.5; la casa paga 1.73 (54% sin margen)",
+      "p": 0.634,
+      "ev": 0.097,
+      "hit": 0.636,
+      "casa": 0.537,
+      "n": 367,
+      "per": "1-30 nov"
+     },
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       4,
+       5
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 18,
+       "value": 3.7,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 3.1,
+     "streak": 2,
+     "open": [
+      2.5,
+      1.73
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ja Morant Under 6.5 Asistencias",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 6.5,
+     "odds": -123,
+     "dec": 1.81,
+     "odds_assumed": false,
+     "p": 0.488,
+     "implied": 0.553,
+     "edge": -0.065,
+     "ev": -0.117,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.432,
+     "p_mkt": 0.512,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 6,
+       "value": 7.2,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 7.6,
+     "streak": 0,
+     "open": [
+      6.5,
+      1.81
      ]
     },
     {
@@ -287044,16 +287309,16 @@
      "odds": -114,
      "dec": 1.875,
      "odds_assumed": false,
-     "p": 0.467,
+     "p": 0.468,
      "implied": 0.533,
-     "edge": -0.066,
-     "ev": -0.124,
+     "edge": -0.065,
+     "ev": -0.123,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.405,
+     "p_model": 0.407,
      "p_mkt": 0.494,
      "cand": false,
      "hr": {
@@ -287078,6 +287343,96 @@
      "open": [
       2.5,
       1.875
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ja Morant Over 2.5 Rebotes",
+     "player": "Ja Morant",
+     "team": "POR",
+     "line": 2.5,
+     "odds": -204,
+     "dec": 1.491,
+     "odds_assumed": false,
+     "p": 0.584,
+     "implied": 0.671,
+     "edge": -0.087,
+     "ev": -0.129,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -180,
+     "dec_ref": 1.556,
+     "p_model": 0.584,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 23,
+       "value": 5.9,
+       "lg": 5.6,
+       "n": 30
+      }
+     },
+     "mean": 3.3,
+     "streak": 1,
+     "open": [
+      2.5,
+      1.491
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ayo Dosunmu Over 19.5 Puntos",
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "line": 19.5,
+     "odds": -110,
+     "dec": 1.912,
+     "odds_assumed": false,
+     "p": 0.454,
+     "implied": 0.523,
+     "edge": -0.069,
+     "ev": -0.132,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.384,
+     "p_mkt": 0.484,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       5
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 1,
+       "value": 20.3,
+       "lg": 23.9,
+       "n": 30
+      }
+     },
+     "mean": 18.1,
+     "streak": 2,
+     "open": [
+      19.5,
+      1.912
      ]
     },
     {
@@ -287127,51 +287482,6 @@
     },
     {
      "kind": "prop",
-     "label": "Ayo Dosunmu Over 19.5 Puntos",
-     "player": "Ayo Dosunmu",
-     "team": "MIN",
-     "line": 19.5,
-     "odds": -110,
-     "dec": 1.912,
-     "odds_assumed": false,
-     "p": 0.454,
-     "implied": 0.523,
-     "edge": -0.069,
-     "ev": -0.133,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.382,
-     "p_mkt": 0.484,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       5
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 1,
-       "value": 20.3,
-       "lg": 23.9,
-       "n": 30
-      }
-     },
-     "mean": 18.1,
-     "streak": 2,
-     "open": [
-      19.5,
-      1.912
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Bones Hyland Over 3.5 Asistencias",
      "player": "Bones Hyland",
      "team": "MIN",
@@ -287179,16 +287489,16 @@
      "odds": -145,
      "dec": 1.691,
      "odds_assumed": false,
-     "p": 0.507,
+     "p": 0.508,
      "implied": 0.591,
-     "edge": -0.085,
-     "ev": -0.143,
+     "edge": -0.083,
+     "ev": -0.14,
      "value": false,
      "stat": "ast",
      "side": "over",
      "odds_ref": -130,
      "dec_ref": 1.769,
-     "p_model": 0.411,
+     "p_model": 0.417,
      "p_mkt": 0.547,
      "cand": false,
      "hr": {
@@ -287208,56 +287518,11 @@
        "n": 30
       }
      },
-     "mean": 3.3,
+     "mean": 3.4,
      "streak": 2,
      "open": [
       3.5,
       1.691
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Donovan Clingan Over 12.5 Rebotes",
-     "player": "Donovan Clingan",
-     "team": "POR",
-     "line": 12.5,
-     "odds": -113,
-     "dec": 1.884,
-     "odds_assumed": false,
-     "p": 0.452,
-     "implied": 0.531,
-     "edge": -0.079,
-     "ev": -0.148,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": 107,
-     "dec_ref": 2.07,
-     "p_model": 0.36,
-     "p_mkt": 0.491,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       5
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 6,
-       "value": 13.1,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 11.2,
-     "streak": 1,
-     "open": [
-      12.5,
-      1.884
      ]
     },
     {
@@ -287269,16 +287534,16 @@
      "odds": -235,
      "dec": 1.425,
      "odds_assumed": false,
-     "p": 0.597,
+     "p": 0.598,
      "implied": 0.702,
-     "edge": -0.105,
-     "ev": -0.149,
+     "edge": -0.104,
+     "ev": -0.148,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -220,
      "dec_ref": 1.455,
-     "p_model": 0.474,
+     "p_model": 0.477,
      "p_mkt": 0.65,
      "cand": false,
      "err": {
@@ -287328,16 +287593,16 @@
      "odds": -123,
      "dec": 1.816,
      "odds_assumed": false,
-     "p": 0.467,
+     "p": 0.466,
      "implied": 0.551,
-     "edge": -0.083,
-     "ev": -0.151,
+     "edge": -0.084,
+     "ev": -0.153,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 100,
      "dec_ref": 2.0,
-     "p_model": 0.368,
+     "p_model": 0.365,
      "p_mkt": 0.51,
      "cand": false,
      "hr": {
@@ -287375,14 +287640,14 @@
      "odds_assumed": false,
      "p": 0.429,
      "implied": 0.509,
-     "edge": -0.079,
-     "ev": -0.156,
+     "edge": -0.08,
+     "ev": -0.157,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 110,
      "dec_ref": 2.1,
-     "p_model": 0.332,
+     "p_model": 0.33,
      "p_mkt": 0.471,
      "cand": false,
      "hr": {
@@ -287411,6 +287676,96 @@
     },
     {
      "kind": "prop",
+     "label": "Donovan Clingan Over 12.5 Rebotes",
+     "player": "Donovan Clingan",
+     "team": "POR",
+     "line": 12.5,
+     "odds": -113,
+     "dec": 1.884,
+     "odds_assumed": false,
+     "p": 0.445,
+     "implied": 0.531,
+     "edge": -0.085,
+     "ev": -0.161,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": 107,
+     "dec_ref": 2.07,
+     "p_model": 0.338,
+     "p_mkt": 0.491,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       5
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 6,
+       "value": 13.1,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 10.9,
+     "streak": 1,
+     "open": [
+      12.5,
+      1.884
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Scoot Henderson Over 1.5 Triples",
+     "player": "Scoot Henderson",
+     "team": "POR",
+     "line": 1.5,
+     "odds": -125,
+     "dec": 1.8,
+     "odds_assumed": false,
+     "p": 0.466,
+     "implied": 0.555,
+     "edge": -0.089,
+     "ev": -0.161,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.354,
+     "p_mkt": 0.514,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       4
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 18,
+       "value": 3.7,
+       "lg": 3.6,
+       "n": 30
+      }
+     },
+     "mean": 1.3,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.8
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jonathan Kuminga Under 5.5 Rebotes",
      "player": "Jonathan Kuminga",
      "team": "MIN",
@@ -287418,16 +287773,16 @@
      "odds": -136,
      "dec": 1.737,
      "odds_assumed": false,
-     "p": 0.479,
+     "p": 0.48,
      "implied": 0.576,
-     "edge": -0.097,
-     "ev": -0.168,
+     "edge": -0.096,
+     "ev": -0.167,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -119,
      "dec_ref": 1.84,
-     "p_model": 0.353,
+     "p_model": 0.355,
      "p_mkt": 0.533,
      "cand": false,
      "hr": {
@@ -287456,141 +287811,6 @@
     },
     {
      "kind": "prop",
-     "label": "Ja Morant Over 2.5 Rebotes",
-     "player": "Ja Morant",
-     "team": "POR",
-     "line": 2.5,
-     "odds": -204,
-     "dec": 1.491,
-     "odds_assumed": false,
-     "p": 0.556,
-     "implied": 0.671,
-     "edge": -0.115,
-     "ev": -0.171,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -180,
-     "dec_ref": 1.556,
-     "p_model": 0.556,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 23,
-       "value": 5.9,
-       "lg": 5.6,
-       "n": 30
-      }
-     },
-     "mean": 3.1,
-     "streak": 1,
-     "open": [
-      2.5,
-      1.491
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ayo Dosunmu Over 3.5 Asistencias",
-     "player": "Ayo Dosunmu",
-     "team": "MIN",
-     "line": 3.5,
-     "odds": -201,
-     "dec": 1.497,
-     "odds_assumed": false,
-     "p": 0.553,
-     "implied": 0.668,
-     "edge": -0.115,
-     "ev": -0.172,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -178,
-     "dec_ref": 1.562,
-     "p_model": 0.553,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       5
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 7,
-       "value": 5.2,
-       "lg": 5.8,
-       "n": 30
-      }
-     },
-     "mean": 4.1,
-     "streak": 4,
-     "open": [
-      3.5,
-      1.497
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jrue Holiday Under 4.5 Rebotes",
-     "player": "Jrue Holiday",
-     "team": "POR",
-     "line": 4.5,
-     "odds": -161,
-     "dec": 1.62,
-     "odds_assumed": false,
-     "p": 0.511,
-     "implied": 0.617,
-     "edge": -0.106,
-     "ev": -0.172,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -145,
-     "dec_ref": 1.69,
-     "p_model": 0.511,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 23,
-       "value": 5.9,
-       "lg": 5.6,
-       "n": 30
-      }
-     },
-     "mean": 4.8,
-     "streak": 2,
-     "open": [
-      4.5,
-      1.62
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Trey Lyles Under 4.5 Rebotes",
      "player": "Trey Lyles",
      "team": "MIN",
@@ -287598,16 +287818,16 @@
      "odds": -135,
      "dec": 1.743,
      "odds_assumed": false,
-     "p": 0.474,
+     "p": 0.475,
      "implied": 0.574,
-     "edge": -0.1,
-     "ev": -0.174,
+     "edge": -0.098,
+     "ev": -0.171,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": -115,
      "dec_ref": 1.87,
-     "p_model": 0.339,
+     "p_model": 0.345,
      "p_mkt": 0.531,
      "cand": false,
      "hr": {
@@ -287640,92 +287860,47 @@
     },
     {
      "kind": "prop",
-     "label": "Scoot Henderson Over 1.5 Triples",
-     "player": "Scoot Henderson",
-     "team": "POR",
-     "line": 1.5,
-     "odds": -125,
-     "dec": 1.8,
+     "label": "Ayo Dosunmu Over 3.5 Asistencias",
+     "player": "Ayo Dosunmu",
+     "team": "MIN",
+     "line": 3.5,
+     "odds": -201,
+     "dec": 1.497,
      "odds_assumed": false,
-     "p": 0.459,
-     "implied": 0.555,
-     "edge": -0.097,
+     "p": 0.552,
+     "implied": 0.668,
+     "edge": -0.116,
      "ev": -0.174,
      "value": false,
-     "stat": "fg3m",
+     "stat": "ast",
      "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.33,
-     "p_mkt": 0.514,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       4
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 18,
-       "value": 3.7,
-       "lg": 3.6,
-       "n": 30
-      }
-     },
-     "mean": 1.2,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.8
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Deni Avdija Over 6.5 Rebotes",
-     "player": "Deni Avdija",
-     "team": "POR",
-     "line": 6.5,
-     "odds": -167,
-     "dec": 1.598,
-     "odds_assumed": false,
-     "p": 0.514,
-     "implied": 0.626,
-     "edge": -0.112,
-     "ev": -0.179,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
-     "p_model": 0.514,
+     "odds_ref": -178,
+     "dec_ref": 1.562,
+     "p_model": 0.552,
      "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       5,
        10
       ],
       "h2h": [
-       3,
-       4
+       2,
+       5
       ],
       "dvp": {
        "pos": "SG",
-       "rank": 15,
-       "value": 6.7,
-       "lg": 6.8,
+       "rank": 7,
+       "value": 5.2,
+       "lg": 5.8,
        "n": 30
       }
      },
-     "mean": 7.0,
-     "streak": 3,
+     "mean": 4.1,
+     "streak": 4,
      "open": [
-      6.5,
-      1.598
+      3.5,
+      1.497
      ]
     },
     {
@@ -287737,16 +287912,16 @@
      "odds": -117,
      "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.439,
+     "p": 0.441,
      "implied": 0.54,
-     "edge": -0.101,
-     "ev": -0.187,
+     "edge": -0.099,
+     "ev": -0.184,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -112,
      "dec_ref": 1.893,
-     "p_model": 0.296,
+     "p_model": 0.302,
      "p_mkt": 0.5,
      "cand": false,
      "err": {
@@ -287790,47 +287965,47 @@
     },
     {
      "kind": "prop",
-     "label": "Toumani Camara Over 2.5 Triples",
-     "player": "Toumani Camara",
+     "label": "Deni Avdija Over 6.5 Rebotes",
+     "player": "Deni Avdija",
      "team": "POR",
-     "line": 2.5,
-     "odds": 122,
-     "dec": 2.222,
+     "line": 6.5,
+     "odds": -167,
+     "dec": 1.598,
      "odds_assumed": false,
-     "p": 0.359,
-     "implied": 0.45,
-     "edge": -0.091,
-     "ev": -0.202,
+     "p": 0.497,
+     "implied": 0.626,
+     "edge": -0.129,
+     "ev": -0.206,
      "value": false,
-     "stat": "fg3m",
+     "stat": "reb",
      "side": "over",
-     "odds_ref": 140,
-     "dec_ref": 2.4,
-     "p_model": 0.225,
-     "p_mkt": 0.417,
+     "odds_ref": -150,
+     "dec_ref": 1.667,
+     "p_model": 0.497,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       2,
+       6,
        10
       ],
       "h2h": [
-       0,
-       5
+       3,
+       4
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 3,
-       "value": 2.1,
-       "lg": 2.6,
+       "pos": "SG",
+       "rank": 15,
+       "value": 6.7,
+       "lg": 6.8,
        "n": 30
       }
      },
-     "mean": 1.6,
-     "streak": 0,
+     "mean": 6.9,
+     "streak": 3,
      "open": [
-      2.5,
-      2.222
+      6.5,
+      1.598
      ]
     },
     {
@@ -287842,16 +288017,16 @@
      "odds": -173,
      "dec": 1.576,
      "odds_assumed": false,
-     "p": 0.505,
+     "p": 0.503,
      "implied": 0.634,
-     "edge": -0.13,
-     "ev": -0.204,
+     "edge": -0.132,
+     "ev": -0.207,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": -155,
      "dec_ref": 1.645,
-     "p_model": 0.505,
+     "p_model": 0.503,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -287880,47 +288055,92 @@
     },
     {
      "kind": "prop",
-     "label": "Deni Avdija Over 22.5 Puntos",
-     "player": "Deni Avdija",
+     "label": "Toumani Camara Over 2.5 Triples",
+     "player": "Toumani Camara",
      "team": "POR",
-     "line": 22.5,
-     "odds": -133,
-     "dec": 1.75,
+     "line": 2.5,
+     "odds": 122,
+     "dec": 2.222,
      "odds_assumed": false,
-     "p": 0.442,
-     "implied": 0.571,
-     "edge": -0.129,
-     "ev": -0.227,
+     "p": 0.356,
+     "implied": 0.45,
+     "edge": -0.094,
+     "ev": -0.208,
      "value": false,
-     "stat": "pts",
+     "stat": "fg3m",
      "side": "over",
-     "odds_ref": -121,
-     "dec_ref": 1.826,
-     "p_model": 0.442,
+     "odds_ref": 140,
+     "dec_ref": 2.4,
+     "p_model": 0.216,
+     "p_mkt": 0.417,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       0,
+       5
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 3,
+       "value": 2.1,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 1.6,
+     "streak": 0,
+     "open": [
+      2.5,
+      2.222
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jrue Holiday Under 4.5 Rebotes",
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "line": 4.5,
+     "odds": -161,
+     "dec": 1.62,
+     "odds_assumed": false,
+     "p": 0.481,
+     "implied": 0.617,
+     "edge": -0.136,
+     "ev": -0.221,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -145,
+     "dec_ref": 1.69,
+     "p_model": 0.481,
      "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       7,
        10
       ],
       "h2h": [
-       2,
-       4
+       3,
+       5
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 15,
-       "value": 23.8,
-       "lg": 23.9,
+       "pos": "PG",
+       "rank": 23,
+       "value": 5.9,
+       "lg": 5.6,
        "n": 30
       }
      },
-     "mean": 22.6,
-     "streak": 0,
+     "mean": 5.0,
+     "streak": 2,
      "open": [
-      24.5,
-      1.813
+      4.5,
+      1.62
      ]
     },
     {
@@ -287932,16 +288152,16 @@
      "odds": 110,
      "dec": 2.104,
      "odds_assumed": false,
-     "p": 0.365,
+     "p": 0.364,
      "implied": 0.475,
-     "edge": -0.11,
-     "ev": -0.232,
+     "edge": -0.111,
+     "ev": -0.234,
      "value": false,
      "stat": "reb",
      "side": "under",
      "odds_ref": 115,
      "dec_ref": 2.15,
-     "p_model": 0.189,
+     "p_model": 0.186,
      "p_mkt": 0.44,
      "cand": false,
      "hr": {
@@ -287970,6 +288190,51 @@
     },
     {
      "kind": "prop",
+     "label": "Deni Avdija Over 22.5 Puntos",
+     "player": "Deni Avdija",
+     "team": "POR",
+     "line": 22.5,
+     "odds": -133,
+     "dec": 1.75,
+     "odds_assumed": false,
+     "p": 0.421,
+     "implied": 0.571,
+     "edge": -0.15,
+     "ev": -0.263,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -121,
+     "dec_ref": 1.826,
+     "p_model": 0.421,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 15,
+       "value": 23.8,
+       "lg": 23.9,
+       "n": 30
+      }
+     },
+     "mean": 22.0,
+     "streak": 0,
+     "open": [
+      24.5,
+      1.813
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jrue Holiday Under 5.5 Asistencias",
      "player": "Jrue Holiday",
      "team": "POR",
@@ -287977,16 +288242,16 @@
      "odds": -179,
      "dec": 1.557,
      "odds_assumed": false,
-     "p": 0.444,
+     "p": 0.414,
      "implied": 0.642,
-     "edge": -0.198,
-     "ev": -0.309,
+     "edge": -0.228,
+     "ev": -0.355,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": -160,
      "dec_ref": 1.625,
-     "p_model": 0.444,
+     "p_model": 0.414,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -288006,7 +288271,7 @@
        "n": 30
       }
      },
-     "mean": 6.4,
+     "mean": 6.6,
      "streak": 1,
      "open": [
       5.5,
@@ -288020,7 +288285,7 @@
       "Jaden McDaniels": [
        [
         "Terrence Shannon Jr",
-        4.1,
+        4.2,
         5.7
        ],
        [
@@ -288031,23 +288296,6 @@
        [
         "Jonathan Kuminga",
         3.3,
-        5.2
-       ]
-      ],
-      "Jonathan Kuminga": [
-       [
-        "Terrence Shannon Jr",
-        3.4,
-        5.5
-       ],
-       [
-        "Jaden McDaniels",
-        3.0,
-        4.7
-       ],
-       [
-        "Ayo Dosunmu",
-        2.9,
         5.2
        ]
       ],
@@ -288068,6 +288316,23 @@
         5.1
        ]
       ],
+      "Jonathan Kuminga": [
+       [
+        "Terrence Shannon Jr",
+        3.4,
+        5.5
+       ],
+       [
+        "Ayo Dosunmu",
+        3.0,
+        5.2
+       ],
+       [
+        "Jaden McDaniels",
+        2.9,
+        4.7
+       ]
+      ],
       "Rudy Gobert": [
        [
         "Terrence Shannon Jr",
@@ -288082,7 +288347,7 @@
        [
         "Ayo Dosunmu",
         2.3,
-        4.9
+        4.8
        ]
       ],
       "Trey Lyles": [
@@ -288093,24 +288358,24 @@
        ],
        [
         "Bones Hyland",
-        1.7,
+        1.8,
         3.2
        ],
        [
-        "Jaden McDaniels",
-        1.6,
-        3.4
+        "Ayo Dosunmu",
+        1.7,
+        3.7
        ]
       ],
       "Terrence Shannon Jr": [
        [
         "Jaden McDaniels",
         3.0,
-        3.8
+        3.9
        ],
        [
         "Ayo Dosunmu",
-        2.8,
+        2.9,
         4.2
        ],
        [
@@ -288121,19 +288386,19 @@
       ],
       "Joan Beringer": [
        [
-        "Bones Hyland",
-        0.9,
-        2.5
-       ],
-       [
         "Terrence Shannon Jr",
-        0.8,
+        1.0,
         2.7
        ],
        [
-        "Jaden McDaniels",
-        0.7,
-        2.8
+        "Bones Hyland",
+        1.0,
+        2.4
+       ],
+       [
+        "Ayo Dosunmu",
+        0.8,
+        3.0
        ]
       ]
      },
@@ -288194,9 +288459,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.983,
-         "p": 0.595,
-         "base_p": 0.521,
-         "ev": 0.179,
+         "p": 0.597,
+         "base_p": 0.52,
+         "ev": 0.183,
          "if_out": "Jaden McDaniels",
          "mean": 8.4,
          "mean0": 7.2
@@ -288210,9 +288475,9 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.955,
-         "p": 0.6,
+         "p": 0.599,
          "base_p": 0.484,
-         "ev": 0.172,
+         "ev": 0.171,
          "if_out": "Jaden McDaniels",
          "mean": 14.4,
          "mean0": 11.6
@@ -288226,12 +288491,12 @@
          "side": "over",
          "line": 14.5,
          "dec": 1.833,
-         "p": 0.623,
-         "base_p": 0.492,
-         "ev": 0.142,
+         "p": 0.624,
+         "base_p": 0.493,
+         "ev": 0.144,
          "if_out": "Jaden McDaniels",
          "mean": 19.2,
-         "mean0": 15.1
+         "mean0": 15.0
         },
         {
          "kind": "prop",
@@ -288247,83 +288512,13 @@
          "ev": 0.138,
          "if_out": "Jaden McDaniels",
          "mean": 13.3,
-         "mean0": 11.3
-        }
-       ]
-      },
-      "Jonathan Kuminga": {
-       "p_play": 1.0,
-       "min": 34.3,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Rudy Gobert Over 10.5 Puntos",
-         "player": "Rudy Gobert",
-         "team": "MIN",
-         "stat": "pts",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.955,
-         "p": 0.582,
-         "base_p": 0.484,
-         "ev": 0.138,
-         "if_out": "Jonathan Kuminga",
-         "mean": 13.9,
-         "mean0": 11.6
-        },
-        {
-         "kind": "prop",
-         "label": "Rudy Gobert Over 10.5 Rebotes",
-         "player": "Rudy Gobert",
-         "team": "MIN",
-         "stat": "reb",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.875,
-         "p": 0.606,
-         "base_p": 0.499,
-         "ev": 0.137,
-         "if_out": "Jonathan Kuminga",
-         "mean": 13.3,
-         "mean0": 11.3
-        },
-        {
-         "kind": "prop",
-         "label": "Terrence Shannon Jr Over 14.5 Puntos",
-         "player": "Terrence Shannon Jr",
-         "team": "MIN",
-         "stat": "pts",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.833,
-         "p": 0.604,
-         "base_p": 0.492,
-         "ev": 0.107,
-         "if_out": "Jonathan Kuminga",
-         "mean": 18.5,
-         "mean0": 15.1
-        },
-        {
-         "kind": "prop",
-         "label": "Jaden McDaniels Over 17.5 Puntos",
-         "player": "Jaden McDaniels",
-         "team": "MIN",
-         "stat": "pts",
-         "side": "over",
-         "line": 17.5,
-         "dec": 1.813,
-         "p": 0.609,
-         "base_p": 0.532,
-         "ev": 0.103,
-         "if_out": "Jonathan Kuminga",
-         "mean": 23.9,
-         "mean0": 20.9
+         "mean0": 11.2
         }
        ]
       },
       "Ayo Dosunmu": {
        "p_play": 1.0,
-       "min": 34.2,
+       "min": 34.3,
        "picks": [
         {
          "kind": "prop",
@@ -288334,9 +288529,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.983,
-         "p": 0.593,
-         "base_p": 0.521,
-         "ev": 0.176,
+         "p": 0.595,
+         "base_p": 0.52,
+         "ev": 0.18,
          "if_out": "Ayo Dosunmu",
          "mean": 8.3,
          "mean0": 7.2
@@ -288354,7 +288549,7 @@
          "base_p": 0.484,
          "ev": 0.15,
          "if_out": "Ayo Dosunmu",
-         "mean": 14.0,
+         "mean": 14.1,
          "mean0": 11.6
         },
         {
@@ -288366,12 +288561,12 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.875,
-         "p": 0.603,
+         "p": 0.606,
          "base_p": 0.499,
-         "ev": 0.13,
+         "ev": 0.137,
          "if_out": "Ayo Dosunmu",
          "mean": 13.2,
-         "mean0": 11.3
+         "mean0": 11.2
         },
         {
          "kind": "prop",
@@ -288384,10 +288579,80 @@
          "dec": 1.813,
          "p": 0.618,
          "base_p": 0.532,
-         "ev": 0.121,
+         "ev": 0.12,
          "if_out": "Ayo Dosunmu",
-         "mean": 24.3,
-         "mean0": 20.9
+         "mean": 24.4,
+         "mean0": 21.0
+        }
+       ]
+      },
+      "Jonathan Kuminga": {
+       "p_play": 1.0,
+       "min": 34.3,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Rudy Gobert Over 10.5 Rebotes",
+         "player": "Rudy Gobert",
+         "team": "MIN",
+         "stat": "reb",
+         "side": "over",
+         "line": 10.5,
+         "dec": 1.875,
+         "p": 0.603,
+         "base_p": 0.499,
+         "ev": 0.131,
+         "if_out": "Jonathan Kuminga",
+         "mean": 13.2,
+         "mean0": 11.2
+        },
+        {
+         "kind": "prop",
+         "label": "Rudy Gobert Over 10.5 Puntos",
+         "player": "Rudy Gobert",
+         "team": "MIN",
+         "stat": "pts",
+         "side": "over",
+         "line": 10.5,
+         "dec": 1.955,
+         "p": 0.578,
+         "base_p": 0.484,
+         "ev": 0.13,
+         "if_out": "Jonathan Kuminga",
+         "mean": 13.8,
+         "mean0": 11.6
+        },
+        {
+         "kind": "prop",
+         "label": "Jaden McDaniels Over 17.5 Puntos",
+         "player": "Jaden McDaniels",
+         "team": "MIN",
+         "stat": "pts",
+         "side": "over",
+         "line": 17.5,
+         "dec": 1.813,
+         "p": 0.612,
+         "base_p": 0.532,
+         "ev": 0.109,
+         "if_out": "Jonathan Kuminga",
+         "mean": 23.9,
+         "mean0": 21.0
+        },
+        {
+         "kind": "prop",
+         "label": "Terrence Shannon Jr Over 14.5 Puntos",
+         "player": "Terrence Shannon Jr",
+         "team": "MIN",
+         "stat": "pts",
+         "side": "over",
+         "line": 14.5,
+         "dec": 1.833,
+         "p": 0.602,
+         "base_p": 0.493,
+         "ev": 0.103,
+         "if_out": "Jonathan Kuminga",
+         "mean": 18.4,
+         "mean0": 15.0
         }
        ]
       },
@@ -288404,11 +288669,11 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.983,
-         "p": 0.588,
-         "base_p": 0.521,
-         "ev": 0.166,
+         "p": 0.589,
+         "base_p": 0.52,
+         "ev": 0.168,
          "if_out": "Rudy Gobert",
-         "mean": 8.2,
+         "mean": 8.3,
          "mean0": 7.2
         },
         {
@@ -288420,12 +288685,12 @@
          "side": "over",
          "line": 17.5,
          "dec": 1.813,
-         "p": 0.593,
+         "p": 0.595,
          "base_p": 0.532,
-         "ev": 0.075,
+         "ev": 0.079,
          "if_out": "Rudy Gobert",
-         "mean": 23.2,
-         "mean0": 20.9
+         "mean": 23.3,
+         "mean0": 21.0
         },
         {
          "kind": "prop",
@@ -288436,12 +288701,12 @@
          "side": "over",
          "line": 14.5,
          "dec": 1.833,
-         "p": 0.584,
-         "base_p": 0.492,
-         "ev": 0.071,
+         "p": 0.581,
+         "base_p": 0.493,
+         "ev": 0.066,
          "if_out": "Rudy Gobert",
-         "mean": 17.8,
-         "mean0": 15.1
+         "mean": 17.7,
+         "mean0": 15.0
         },
         {
          "kind": "prop",
@@ -288453,8 +288718,8 @@
          "line": 5.5,
          "dec": 1.795,
          "p": 0.579,
-         "base_p": 0.511,
-         "ev": 0.038,
+         "base_p": 0.512,
+         "ev": 0.039,
          "if_out": "Rudy Gobert",
          "mean": 6.6,
          "mean0": 5.9
@@ -288474,9 +288739,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.983,
-         "p": 0.576,
-         "base_p": 0.521,
-         "ev": 0.142,
+         "p": 0.575,
+         "base_p": 0.52,
+         "ev": 0.14,
          "if_out": "Trey Lyles",
          "mean": 8.0,
          "mean0": 7.2
@@ -288492,10 +288757,10 @@
          "dec": 1.875,
          "p": 0.573,
          "base_p": 0.499,
-         "ev": 0.075,
+         "ev": 0.073,
          "if_out": "Trey Lyles",
          "mean": 12.6,
-         "mean0": 11.3
+         "mean0": 11.2
         },
         {
          "kind": "prop",
@@ -288508,10 +288773,10 @@
          "dec": 1.813,
          "p": 0.579,
          "base_p": 0.532,
-         "ev": 0.049,
+         "ev": 0.05,
          "if_out": "Trey Lyles",
-         "mean": 22.5,
-         "mean0": 20.9
+         "mean": 22.6,
+         "mean0": 21.0
         },
         {
          "kind": "prop",
@@ -288522,12 +288787,12 @@
          "side": "over",
          "line": 14.5,
          "dec": 1.833,
-         "p": 0.554,
-         "base_p": 0.492,
-         "ev": 0.016,
+         "p": 0.552,
+         "base_p": 0.493,
+         "ev": 0.012,
          "if_out": "Trey Lyles",
-         "mean": 16.9,
-         "mean0": 15.1
+         "mean": 16.8,
+         "mean0": 15.0
         }
        ]
       },
@@ -288545,10 +288810,10 @@
          "line": 5.5,
          "dec": 1.983,
          "p": 0.581,
-         "base_p": 0.521,
+         "base_p": 0.52,
          "ev": 0.152,
          "if_out": "Terrence Shannon Jr",
-         "mean": 8.2,
+         "mean": 8.1,
          "mean0": 7.2
         },
         {
@@ -288560,9 +288825,9 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.955,
-         "p": 0.573,
+         "p": 0.574,
          "base_p": 0.484,
-         "ev": 0.121,
+         "ev": 0.122,
          "if_out": "Terrence Shannon Jr",
          "mean": 13.7,
          "mean0": 11.6
@@ -288576,12 +288841,12 @@
          "side": "over",
          "line": 17.5,
          "dec": 1.813,
-         "p": 0.609,
+         "p": 0.606,
          "base_p": 0.532,
-         "ev": 0.103,
+         "ev": 0.099,
          "if_out": "Terrence Shannon Jr",
-         "mean": 23.9,
-         "mean0": 20.9
+         "mean": 24.0,
+         "mean0": 21.0
         },
         {
          "kind": "prop",
@@ -288592,18 +288857,18 @@
          "side": "over",
          "line": 10.5,
          "dec": 1.875,
-         "p": 0.583,
+         "p": 0.582,
          "base_p": 0.499,
-         "ev": 0.093,
+         "ev": 0.09,
          "if_out": "Terrence Shannon Jr",
          "mean": 12.8,
-         "mean0": 11.3
+         "mean0": 11.2
         }
        ]
       },
       "Joan Beringer": {
        "p_play": 1.0,
-       "min": 24.1,
+       "min": 24.0,
        "picks": [
         {
          "kind": "prop",
@@ -288614,11 +288879,11 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.976,
-         "p": 0.57,
-         "base_p": 0.526,
-         "ev": 0.127,
+         "p": 0.572,
+         "base_p": 0.525,
+         "ev": 0.131,
          "if_out": "Joan Beringer",
-         "mean": 7.0,
+         "mean": 6.9,
          "mean0": 6.3
         },
         {
@@ -288630,9 +288895,9 @@
          "side": "over",
          "line": 5.5,
          "dec": 1.983,
-         "p": 0.562,
-         "base_p": 0.521,
-         "ev": 0.115,
+         "p": 0.563,
+         "base_p": 0.52,
+         "ev": 0.116,
          "if_out": "Joan Beringer",
          "mean": 7.9,
          "mean0": 7.2
@@ -288648,10 +288913,10 @@
          "dec": 1.875,
          "p": 0.557,
          "base_p": 0.499,
-         "ev": 0.045,
+         "ev": 0.044,
          "if_out": "Joan Beringer",
          "mean": 12.3,
-         "mean0": 11.3
+         "mean0": 11.2
         }
        ]
       }
@@ -288661,121 +288926,121 @@
      "model": {
       "Jrue Holiday": [
        [
-        "Ja Morant",
-        4.0,
-        4.3
+        "Deni Avdija",
+        4.2,
+        4.6
        ],
        [
-        "Deni Avdija",
-        3.8,
-        4.2
+        "Ja Morant",
+        4.1,
+        4.6
        ],
        [
         "Scoot Henderson",
-        3.0,
-        4.5
+        3.2,
+        4.8
        ]
       ],
       "Toumani Camara": [
        [
-        "Ja Morant",
-        1.9,
-        4.3
+        "Deni Avdija",
+        2.0,
+        4.7
        ],
        [
-        "Deni Avdija",
-        1.8,
-        4.5
+        "Ja Morant",
+        1.7,
+        4.2
        ],
        [
         "Scoot Henderson",
-        1.5,
-        4.4
+        1.3,
+        4.3
        ]
       ],
       "Deni Avdija": [
        [
         "Ja Morant",
-        4.5,
-        4.2
+        4.3,
+        4.0
        ],
        [
         "Jrue Holiday",
         3.8,
-        4.5
+        4.2
        ],
        [
         "Scoot Henderson",
+        3.4,
+        4.2
+       ]
+      ],
+      "Ja Morant": [
+       [
+        "Deni Avdija",
+        4.3,
+        4.0
+       ],
+       [
+        "Jrue Holiday",
         3.5,
-        4.4
+        4.1
+       ],
+       [
+        "Scoot Henderson",
+        3.1,
+        4.2
+       ]
+      ],
+      "Scoot Henderson": [
+       [
+        "Deni Avdija",
+        3.2,
+        3.7
+       ],
+       [
+        "Ja Morant",
+        3.1,
+        3.7
+       ],
+       [
+        "Jrue Holiday",
+        2.6,
+        3.8
        ]
       ],
       "Donovan Clingan": [
        [
         "Deni Avdija",
         2.5,
-        4.0
+        4.1
        ],
        [
         "Ja Morant",
-        2.3,
-        3.7
+        2.1,
+        3.6
        ],
        [
         "Jrue Holiday",
-        1.8,
-        3.9
-       ]
-      ],
-      "Ja Morant": [
-       [
-        "Deni Avdija",
-        4.0,
+        1.6,
         3.7
-       ],
-       [
-        "Jrue Holiday",
-        3.3,
-        4.0
-       ],
-       [
-        "Scoot Henderson",
-        2.9,
-        3.9
        ]
       ],
       "Sidy Cissoko": [
        [
-        "Ja Morant",
-        1.5,
-        3.7
+        "Deni Avdija",
+        1.3,
+        4.0
        ],
        [
-        "Deni Avdija",
-        1.1,
-        3.7
+        "Ja Morant",
+        1.2,
+        3.6
        ],
        [
         "Scoot Henderson",
-        1.1,
-        3.8
-       ]
-      ],
-      "Scoot Henderson": [
-       [
-        "Deni Avdija",
-        3.0,
-        3.4
-       ],
-       [
-        "Ja Morant",
-        2.9,
-        3.4
-       ],
-       [
-        "Jrue Holiday",
-        2.4,
-        3.6
+        0.9,
+        3.7
        ]
       ]
      },
@@ -288822,12 +289087,6 @@
       ],
       "Vít Krejčí": [
        [
-        "Chris Youngblood",
-        5.4,
-        3,
-        3
-       ],
-       [
         "Sidy Cissoko",
         4.6,
         13,
@@ -288859,13 +289118,33 @@
         4,
         14
        ]
+      ],
+      "Chris Youngblood": [
+       [
+        "Deni Avdija",
+        3.0,
+        10,
+        6
+       ],
+       [
+        "Scoot Henderson",
+        2.3,
+        12,
+        6
+       ],
+       [
+        "Jrue Holiday",
+        1.9,
+        12,
+        6
+       ]
       ]
      },
      "doubt": [],
      "planb": {
       "Jrue Holiday": {
        "p_play": 1.0,
-       "min": 35.1,
+       "min": 36.6,
        "picks": [
         {
          "kind": "prop",
@@ -288876,104 +289155,12 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.896,
-         "p": 0.578,
-         "base_p": 0.503,
-         "ev": 0.096,
+         "p": 0.59,
+         "base_p": 0.512,
+         "ev": 0.119,
          "if_out": "Jrue Holiday",
-         "mean": 8.4,
-         "mean0": 7.3
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 19.5 Puntos",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 19.5,
-         "dec": 1.86,
-         "p": 0.585,
-         "base_p": 0.48,
-         "ev": 0.088,
-         "if_out": "Jrue Holiday",
-         "mean": 23.5,
-         "mean0": 19.5
-        },
-        {
-         "kind": "prop",
-         "label": "Toumani Camara Over 4.5 Rebotes",
-         "player": "Toumani Camara",
-         "team": "POR",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.83,
-         "p": 0.578,
-         "base_p": 0.515,
-         "ev": 0.058,
-         "if_out": "Jrue Holiday",
-         "mean": 5.8,
-         "mean0": 5.1
-        }
-       ]
-      },
-      "Toumani Camara": {
-       "p_play": 1.0,
-       "min": 33.8,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 6.5 Asistencias",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "ast",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.896,
-         "p": 0.578,
-         "base_p": 0.503,
-         "ev": 0.096,
-         "if_out": "Toumani Camara",
-         "mean": 8.4,
-         "mean0": 7.3
-        },
-        {
-         "kind": "prop",
-         "label": "Jrue Holiday Over 16.5 Puntos",
-         "player": "Jrue Holiday",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.833,
-         "p": 0.557,
-         "base_p": 0.517,
-         "ev": 0.022,
-         "if_out": "Toumani Camara",
-         "mean": 20.3,
-         "mean0": 19.0
-        }
-       ]
-      },
-      "Deni Avdija": {
-       "p_play": 1.0,
-       "min": 33.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Jrue Holiday Over 16.5 Puntos",
-         "player": "Jrue Holiday",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.833,
-         "p": 0.616,
-         "base_p": 0.517,
-         "ev": 0.129,
-         "if_out": "Deni Avdija",
-         "mean": 22.8,
-         "mean0": 19.0
+         "mean": 8.7,
+         "mean0": 7.6
         },
         {
          "kind": "prop",
@@ -288985,27 +289172,11 @@
          "line": 19.5,
          "dec": 1.86,
          "p": 0.595,
-         "base_p": 0.48,
-         "ev": 0.108,
-         "if_out": "Deni Avdija",
-         "mean": 24.0,
-         "mean0": 19.5
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 6.5 Asistencias",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "ast",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.896,
-         "p": 0.574,
-         "base_p": 0.503,
-         "ev": 0.089,
-         "if_out": "Deni Avdija",
-         "mean": 8.3,
-         "mean0": 7.3
+         "base_p": 0.491,
+         "ev": 0.106,
+         "if_out": "Jrue Holiday",
+         "mean": 24.5,
+         "mean0": 20.4
         },
         {
          "kind": "prop",
@@ -289016,18 +289187,18 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.83,
-         "p": 0.583,
-         "base_p": 0.515,
-         "ev": 0.067,
-         "if_out": "Deni Avdija",
-         "mean": 5.8,
-         "mean0": 5.1
+         "p": 0.579,
+         "base_p": 0.512,
+         "ev": 0.059,
+         "if_out": "Jrue Holiday",
+         "mean": 5.7,
+         "mean0": 5.0
         }
        ]
       },
-      "Donovan Clingan": {
+      "Toumani Camara": {
        "p_play": 1.0,
-       "min": 29.6,
+       "min": 33.0,
        "picks": [
         {
          "kind": "prop",
@@ -289038,12 +289209,82 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.896,
-         "p": 0.568,
-         "base_p": 0.503,
-         "ev": 0.076,
-         "if_out": "Donovan Clingan",
-         "mean": 8.2,
-         "mean0": 7.3
+         "p": 0.583,
+         "base_p": 0.512,
+         "ev": 0.106,
+         "if_out": "Toumani Camara",
+         "mean": 8.7,
+         "mean0": 7.6
+        },
+        {
+         "kind": "prop",
+         "label": "Donovan Clingan Over 0.5 Triples",
+         "player": "Donovan Clingan",
+         "team": "POR",
+         "stat": "fg3m",
+         "side": "over",
+         "line": 0.5,
+         "dec": 1.612,
+         "p": 0.629,
+         "base_p": 0.588,
+         "ev": 0.013,
+         "if_out": "Toumani Camara",
+         "mean": 1.2,
+         "mean0": 1.1
+        }
+       ]
+      },
+      "Deni Avdija": {
+       "p_play": 1.0,
+       "min": 32.3,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Jrue Holiday Over 16.5 Puntos",
+         "player": "Jrue Holiday",
+         "team": "POR",
+         "stat": "pts",
+         "side": "over",
+         "line": 16.5,
+         "dec": 1.833,
+         "p": 0.621,
+         "base_p": 0.526,
+         "ev": 0.139,
+         "if_out": "Deni Avdija",
+         "mean": 23.5,
+         "mean0": 19.7
+        },
+        {
+         "kind": "prop",
+         "label": "Ja Morant Over 19.5 Puntos",
+         "player": "Ja Morant",
+         "team": "POR",
+         "stat": "pts",
+         "side": "over",
+         "line": 19.5,
+         "dec": 1.86,
+         "p": 0.598,
+         "base_p": 0.491,
+         "ev": 0.111,
+         "if_out": "Deni Avdija",
+         "mean": 24.7,
+         "mean0": 20.4
+        },
+        {
+         "kind": "prop",
+         "label": "Ja Morant Over 6.5 Asistencias",
+         "player": "Ja Morant",
+         "team": "POR",
+         "stat": "ast",
+         "side": "over",
+         "line": 6.5,
+         "dec": 1.896,
+         "p": 0.58,
+         "base_p": 0.512,
+         "ev": 0.099,
+         "if_out": "Deni Avdija",
+         "mean": 8.6,
+         "mean0": 7.6
         },
         {
          "kind": "prop",
@@ -289054,34 +289295,18 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.83,
-         "p": 0.574,
-         "base_p": 0.515,
-         "ev": 0.051,
-         "if_out": "Donovan Clingan",
+         "p": 0.577,
+         "base_p": 0.512,
+         "ev": 0.056,
+         "if_out": "Deni Avdija",
          "mean": 5.7,
-         "mean0": 5.1
-        },
-        {
-         "kind": "prop",
-         "label": "Jrue Holiday Over 16.5 Puntos",
-         "player": "Jrue Holiday",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.833,
-         "p": 0.567,
-         "base_p": 0.517,
-         "ev": 0.04,
-         "if_out": "Donovan Clingan",
-         "mean": 20.8,
-         "mean0": 19.0
+         "mean0": 5.0
         }
        ]
       },
       "Ja Morant": {
        "p_play": 1.0,
-       "min": 28.6,
+       "min": 29.9,
        "picks": [
         {
          "kind": "prop",
@@ -289092,12 +289317,12 @@
          "side": "over",
          "line": 16.5,
          "dec": 1.833,
-         "p": 0.605,
-         "base_p": 0.517,
-         "ev": 0.109,
+         "p": 0.616,
+         "base_p": 0.526,
+         "ev": 0.129,
          "if_out": "Ja Morant",
-         "mean": 22.3,
-         "mean0": 19.0
+         "mean": 23.2,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -289108,18 +289333,88 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.83,
-         "p": 0.57,
-         "base_p": 0.515,
-         "ev": 0.043,
+         "p": 0.568,
+         "base_p": 0.512,
+         "ev": 0.04,
          "if_out": "Ja Morant",
-         "mean": 5.7,
-         "mean0": 5.1
+         "mean": 5.6,
+         "mean0": 5.0
         }
        ]
       },
-      "Sidy Cissoko": {
+      "Scoot Henderson": {
        "p_play": 1.0,
-       "min": 28.5,
+       "min": 29.4,
+       "picks": [
+        {
+         "kind": "prop",
+         "label": "Jrue Holiday Over 16.5 Puntos",
+         "player": "Jrue Holiday",
+         "team": "POR",
+         "stat": "pts",
+         "side": "over",
+         "line": 16.5,
+         "dec": 1.833,
+         "p": 0.594,
+         "base_p": 0.526,
+         "ev": 0.089,
+         "if_out": "Scoot Henderson",
+         "mean": 22.3,
+         "mean0": 19.7
+        },
+        {
+         "kind": "prop",
+         "label": "Ja Morant Over 6.5 Asistencias",
+         "player": "Ja Morant",
+         "team": "POR",
+         "stat": "ast",
+         "side": "over",
+         "line": 6.5,
+         "dec": 1.896,
+         "p": 0.574,
+         "base_p": 0.512,
+         "ev": 0.087,
+         "if_out": "Scoot Henderson",
+         "mean": 8.5,
+         "mean0": 7.6
+        },
+        {
+         "kind": "prop",
+         "label": "Ja Morant Over 19.5 Puntos",
+         "player": "Ja Morant",
+         "team": "POR",
+         "stat": "pts",
+         "side": "over",
+         "line": 19.5,
+         "dec": 1.86,
+         "p": 0.573,
+         "base_p": 0.491,
+         "ev": 0.065,
+         "if_out": "Scoot Henderson",
+         "mean": 23.5,
+         "mean0": 20.4
+        },
+        {
+         "kind": "prop",
+         "label": "Toumani Camara Over 4.5 Rebotes",
+         "player": "Toumani Camara",
+         "team": "POR",
+         "stat": "reb",
+         "side": "over",
+         "line": 4.5,
+         "dec": 1.83,
+         "p": 0.564,
+         "base_p": 0.512,
+         "ev": 0.032,
+         "if_out": "Scoot Henderson",
+         "mean": 5.6,
+         "mean0": 5.0
+        }
+       ]
+      },
+      "Donovan Clingan": {
+       "p_play": 1.0,
+       "min": 28.8,
        "picks": [
         {
          "kind": "prop",
@@ -289130,12 +289425,28 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.896,
+         "p": 0.574,
+         "base_p": 0.512,
+         "ev": 0.089,
+         "if_out": "Donovan Clingan",
+         "mean": 8.5,
+         "mean0": 7.6
+        },
+        {
+         "kind": "prop",
+         "label": "Jrue Holiday Over 16.5 Puntos",
+         "player": "Jrue Holiday",
+         "team": "POR",
+         "stat": "pts",
+         "side": "over",
+         "line": 16.5,
+         "dec": 1.833,
          "p": 0.57,
-         "base_p": 0.503,
-         "ev": 0.08,
-         "if_out": "Sidy Cissoko",
-         "mean": 8.2,
-         "mean0": 7.3
+         "base_p": 0.526,
+         "ev": 0.045,
+         "if_out": "Donovan Clingan",
+         "mean": 21.3,
+         "mean0": 19.7
         },
         {
          "kind": "prop",
@@ -289147,34 +289458,18 @@
          "line": 4.5,
          "dec": 1.83,
          "p": 0.571,
-         "base_p": 0.515,
-         "ev": 0.045,
-         "if_out": "Sidy Cissoko",
-         "mean": 5.7,
-         "mean0": 5.1
+         "base_p": 0.512,
+         "ev": 0.044,
+         "if_out": "Donovan Clingan",
+         "mean": 5.6,
+         "mean0": 5.0
         }
        ]
       },
-      "Scoot Henderson": {
+      "Sidy Cissoko": {
        "p_play": 1.0,
-       "min": 28.1,
+       "min": 28.4,
        "picks": [
-        {
-         "kind": "prop",
-         "label": "Jrue Holiday Over 16.5 Puntos",
-         "player": "Jrue Holiday",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.833,
-         "p": 0.585,
-         "base_p": 0.517,
-         "ev": 0.073,
-         "if_out": "Scoot Henderson",
-         "mean": 21.4,
-         "mean0": 19.0
-        },
         {
          "kind": "prop",
          "label": "Ja Morant Over 6.5 Asistencias",
@@ -289184,28 +289479,12 @@
          "side": "over",
          "line": 6.5,
          "dec": 1.896,
-         "p": 0.562,
-         "base_p": 0.503,
-         "ev": 0.066,
-         "if_out": "Scoot Henderson",
-         "mean": 8.2,
-         "mean0": 7.3
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 19.5 Puntos",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 19.5,
-         "dec": 1.86,
-         "p": 0.562,
-         "base_p": 0.48,
-         "ev": 0.045,
-         "if_out": "Scoot Henderson",
-         "mean": 22.4,
-         "mean0": 19.5
+         "p": 0.574,
+         "base_p": 0.512,
+         "ev": 0.087,
+         "if_out": "Sidy Cissoko",
+         "mean": 8.5,
+         "mean0": 7.6
         },
         {
          "kind": "prop",
@@ -289216,12 +289495,12 @@
          "side": "over",
          "line": 4.5,
          "dec": 1.83,
-         "p": 0.567,
-         "base_p": 0.515,
-         "ev": 0.037,
-         "if_out": "Scoot Henderson",
+         "p": 0.571,
+         "base_p": 0.512,
+         "ev": 0.045,
+         "if_out": "Sidy Cissoko",
          "mean": 5.6,
-         "mean0": 5.1
+         "mean0": 5.0
         }
        ]
       }
