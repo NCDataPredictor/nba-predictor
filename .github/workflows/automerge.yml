@@ -1,0 +1,75 @@
+# Merge automático de las rutinas (2-dic, pedido de Nicolas).
+# Las tareas programadas (resultados, picks de la mañana, revisiones de bajas y cuotas, jornadas) abren su PR a main
+# con la etiqueta "auto-merge" y esta acción lo mergea con squash en cuanto se abre, se etiqueta o recibe commits
+# nuevos, sin que la sesión tenga que hacer el merge (el filtro de permisos de las sesiones lo bloqueaba a menudo).
+# Los cambios de modelo o de la web que Nicolas debe revisar NO llevan la etiqueta.
+# Solo PRs de ramas de este mismo repo (no forks); el código del PR no se ejecuta aquí.
+# El merge con el token de Actions no dispara otras acciones: el redespliegue de Cloudflare y los avisos se piden aquí.
+name: Merge automático (rutinas)
+on:
+  pull_request_target:
+    types: [opened, labeled, synchronize, reopened, ready_for_review]
+    branches: [main]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: automerge-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  merge:
+    if: >-
+      contains(github.event.pull_request.labels.*.name, 'auto-merge') &&
+      !github.event.pull_request.draft &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mergear con squash
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          API="repos/$GITHUB_REPOSITORY/pulls/$PR"
+          M=null
+          for i in $(seq 1 12); do              # GitHub tarda unos segundos en calcular si se puede mergear
+            read -r STATE M HEAD < <(gh api "$API" --jq '"\(.state) \(.mergeable) \(.head.sha)"')
+            if [ "$STATE" != "open" ]; then echo "El PR ya no está abierto ($STATE)."; exit 0; fi
+            if [ "$HEAD" != "$HEAD_SHA" ]; then echo "El PR recibió commits nuevos: los mergea la corrida de ese push."; exit 0; fi
+            [ "$M" != "null" ] && break
+            sleep 5
+          done
+          if [ "$M" = "false" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -f body="Merge automático: el PR choca con main. Rebasa la rama sobre origin/main y haz push; esta acción lo mergea sola después." > /dev/null
+            echo "::error::El PR choca con main: hay que rebasar."; exit 1
+          fi
+          SHA=$(gh api -X PUT "$API/merge" -f merge_method=squash -f sha="$HEAD_SHA" --jq .sha)
+          BEFORE=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA" --jq '.parents[0].sha')
+          echo "Mergeado: $SHA (main antes: $BEFORE)"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "before=$BEFORE" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.merge.outputs.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Redesplegar y avisar
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          BEFORE: ${{ steps.merge.outputs.before }}
+          SHA: ${{ steps.merge.outputs.sha }}
+        run: |
+          if git diff --quiet "$BEFORE" "$SHA" -- docs; then
+            echo "El PR no cambió docs/: no hace falta redesplegar."
+          elif [ -n "$HOOK" ]; then
+            if curl -fsS -X POST "$HOOK" > /dev/null; then echo "Redespliegue pedido (/nba)."; else echo "::warning::El deploy hook de Cloudflare falló"; fi
+          fi
+          if git diff --quiet "$BEFORE" "$SHA" -- docs/data/avisos.json; then
+            echo "Sin avisos nuevos."
+          else
+            python avisos.py send --before "$BEFORE"
+          fi
