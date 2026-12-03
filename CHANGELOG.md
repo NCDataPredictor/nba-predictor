@@ -1,6 +1,19 @@
 # Cambios del modelo
 
 
+## Modelo 1.8.2 — 2026-12-04: asistencias y rebotes con tracking (aprobado por Nicolas el 3-dic)
+- Idea de Nicolas (gráfico de rotobot.ai): las asistencias potenciales y las oportunidades de rebote de nba.com se
+  repiten de un partido a otro (~0,9) mucho más que las asistencias y rebotes finales.
+- `tracking.py`: tasa por minuto de asistencias y rebotes = 50% la del modelo (después de DvP y H2H) + 50%
+  potenciales (u oportunidades) por minuto en los últimos 10 × conversión de la temporada encogida a la de la liga
+  (K 30 asistencias, 60 rebotes). Necesita 5+ partidos en los últimos 10; si no, o si no hay archivo, sigue igual.
+- Datos: `tracking/<fecha>.csv`, bajado a diario de stats.nba.com (leaguedashptstats Passing/Rebounding, Totals,
+  LastNGames 10 y 0) desde el PC; se usa el más reciente con fecha <= la del partido.
+- Backtest 1-30 nov (2.303 props de asistencias y rebotes con línea; por quincenas): error medio asistencias
+  1,777 -> 1,729 y 1,776 -> 1,733; rebotes 2,109 -> 2,068 y 2,207 -> 2,160. Log loss mezclado con la casa:
+  asistencias mejora en las dos (0,6774 -> 0,6753; 0,6662 -> 0,6654), rebotes mejora en la 1.ª y empata en la 2.ª.
+  Re-medir el 15-dic.
+
 ## Soñadora mixta — 2026-12-02 (pedido de Nicolas, 1-dic)
 - Fin de la prueba de 2 semanas (17-nov a 1-dic): normal 0-10 (patas 63%) y escalonada 0-10 (patas 67%); con 7-10
   patas la combinada entera sale ~2-3% de los días.

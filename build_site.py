@@ -91,6 +91,7 @@ MODEL_VERSIONS = [
     ("1.7.1", "2026-11-26", "minutos según qué compañeros clave juegan hoy (cambio de rol por bajas)"),
     ("1.8", "2026-12-01", "picks más probables: p >= 55%, EV >= 0, ordenados por probabilidad, 30% modelo"),
     ("1.8.1", "2026-12-02", "minutos de los titulares: mitad proyección, mitad media de sus últimos partidos"),
+    ("1.8.2", "2026-12-04", "asistencias y rebotes: mitad modelo, mitad asistencias potenciales y oportunidades de rebote (tracking)"),
 ]
 MODEL = MODEL_VERSIONS[-1][0]
 
