@@ -1,0 +1,17 @@
+# Temporal: prueba los scripts de auto/ contra datos ya publicados (se borra antes del merge).
+name: Prueba autopiloto
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["auto/**", ".github/workflows/auto-prueba.yml"]
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas
+      - name: Resultados ESPN vs results/ guardados
+        run: |
+          for d in 2026-11-28 2026-11-29 2026-11-30 2026-12-01; do echo "== $d"; python auto/fetch_results.py $d --compare || true; done
