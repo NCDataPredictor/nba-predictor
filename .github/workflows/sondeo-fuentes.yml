@@ -1,0 +1,36 @@
+# Sondeo de fuentes (3-dic): comprueba qué fuentes de datos responden desde un runner de GitHub Actions,
+# para decidir qué pasos de las rutinas diarias pueden correr solos sin sesiones de Claude. Solo lectura.
+name: Sondeo de fuentes
+on:
+  workflow_dispatch:
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probar fuentes
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          D=$(date -u -d '-1 day' +%Y%m%d)
+          probe() { # nombre url [cabeceras extra]
+            n="$1"; u="$2"; shift 2
+            r=$(curl -s -m 25 -o /tmp/b -w '%{http_code} %{size_download} %{time_total}' -A "$UA" "$@" "$u" || echo "ERR")
+            printf '%-34s %s  %s\n' "$n" "$r" "$(head -c 160 /tmp/b | tr -d '\n\r' )"
+          }
+          probe espn-scoreboard "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$D"
+          EID=$(curl -s "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$D" | python3 -c "import json,sys;print(json.load(sys.stdin)['events'][0]['id'])" 2>/dev/null)
+          probe espn-summary "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=$EID"
+          probe espn-injuries "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
+          probe espn-core-odds "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/$EID/competitions/$EID/odds"
+          probe nba-cdn-schedule "https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json"
+          probe nba-cdn-scoreboard "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json"
+          probe nba-stats-gamelog "https://stats.nba.com/stats/leaguegamelog?Counter=0&Direction=DESC&LeagueID=00&PlayerOrTeam=P&Season=2026-27&SeasonType=Regular%20Season&Sorter=DATE" -H "Referer: https://www.nba.com/" -H "Origin: https://www.nba.com" -H "x-nba-stats-origin: stats" -H "x-nba-stats-token: true"
+          probe nba-injury-report "https://official.nba.com/nba-injury-report-2026-27-season/"
+          probe bref-team "https://www.basketball-reference.com/teams/BOS/2027.html"
+          probe scoresandodds "https://www.scoresandodds.com/nba"
+          probe scoresandodds-props "https://www.scoresandodds.com/nba/props/points"
+          probe covers-odds "https://www.covers.com/sport/basketball/nba/odds"
+          probe kambi-rushbet "https://us1.offering-api.kambicdn.com/offering/v2018/rsico/listView/basketball/nba/all/all/matches.json?lang=es_CO&market=CO"
+          probe betano-co "https://www.betano.co/api/sport/baloncesto/ee-uu/nba/441g/"
+          probe statpick "https://statpick.com/nba/defense-vs-position"
+          probe fanduel-sportsbook "https://sbapi.nj.sportsbook.fanduel.com/api/content-managed-page?page=CUSTOM&customPageId=nba&_ak=FhMFpcPWXMeyZxOx"
+          probe draftkings "https://sportsbook-nash.draftkings.com/api/sportscontent/dkusnj/v1/leagues/42648"

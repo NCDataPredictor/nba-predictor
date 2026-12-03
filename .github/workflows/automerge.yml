@@ -4,10 +4,12 @@
 # nuevos, sin que la sesión tenga que hacer el merge (el filtro de permisos de las sesiones lo bloqueaba a menudo).
 # Los cambios de modelo o de la web que Nicolas debe revisar NO llevan la etiqueta.
 # Solo PRs de ramas de este mismo repo (no forks); el código del PR no se ejecuta aquí.
+# 3-dic: GitHub ya no deja correr pull_request_target en repos públicos sin una política de Actions
+# ("startup failure"), así que se usa pull_request: en ramas del mismo repo el token sí puede escribir.
 # El merge con el token de Actions no dispara otras acciones: el redespliegue de Cloudflare y los avisos se piden aquí.
 name: Merge automático (rutinas)
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, labeled, synchronize, reopened, ready_for_review]
     branches: [main]
 permissions:
