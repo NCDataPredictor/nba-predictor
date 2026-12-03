@@ -138,3 +138,9 @@ justo (sin margen) del mercado de EE. UU. Si una fuente no tiene props ese día,
 suplentes; A/B/C apagadas; `price_errors` añade P = Betano paga más que lo justo de EE. UU.) y `err_cap` elige
 hasta 10 por jornada (2 por jugador). Aparte, `streak_obs`/`obs_cap` marcan hasta 8 "rachas en observación"
 (`obs_bets`, récord `obs_*`; no son picks). Van en `err_bets` del índice y la portada los muestra con su récord propio.
+
+### Tracking de asistencias y rebotes (modelo 1.8.2, desde el 4-dic)
+`tracking/<fecha>.csv` (player_id,player,team,g10,min10,ast10,pa10,reb10,rc10,g,min,ast,pa,reb,rc) con asistencias
+potenciales y oportunidades de rebote de nba.com (leaguedashptstats Passing/Rebounding, PerMode=Totals, LastNGames=10
+y 0). Solo responde desde el PC: se baja cada mañana antes de las 10:30 (Bogotá). `tracking.py` mezcla 50/50 las
+tasas de asistencias y rebotes del modelo con las de tracking; si falta el archivo del día usa el último que haya.

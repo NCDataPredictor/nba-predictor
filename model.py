@@ -77,6 +77,8 @@ MIN_L10_W = 0.5  # 1.8.1 (backtest 1-30 nov: log loss props 0.7124 -> 0.7087, MA
 USE_CTX, RECENT_W, RECENT_MW, CTX_K, CTX_RK = True, 0.0, 0.0, 4.0, 1e9
 # USE_MIN2: proyección de minutos 1.7 (minutes.py: últimos partidos del equipo, fuera de rotación, cambios de rol)
 USE_MIN2 = True
+# USE_TRACK (1.8.2, 3-dic): tracking.py mezcla las tasas de asistencias y rebotes con las de tracking de nba.com
+USE_TRACK = True
 # 1.6.2 (13-nov, props de tiros, pérdidas y faltas): puntos y triples se simulan por separado, y en las simulaciones
 # con 3 x triples > puntos lo que queda para dobles y libres se cortaba en 0, así que en promedio dobles + libres
 # sumaban más puntos que los proyectados (+3,6% de los puntos desde el 8-nov): dobles anotados real/simulado 0.89,
@@ -328,6 +330,10 @@ def simulate(cfg, n=20000, seed=7):
             p["rate"] = {s: (1 - wh) * p["rate"][s] + wh * hh[s] / hh["min"] for s in STAT_R}
             if wm > 0:  # con otro rol (suplente que ahora es titular...) sus minutos H2H pesan un tercio
                 base_min[p["name"]] = (1 - wm) * p["min"] + wm * mh2h
+        tk = p.get("tracking")
+        if tk:  # 1.8.2 (tracking.py): asistencias y rebotes, mitad modelo y mitad tracking de nba.com
+            p["rate"] = {s: (tk["w"] * v + (1 - tk["w"]) * tk[s]) if s in ("ast", "reb") else v
+                         for s, v in p["rate"].items()}
     for p in players:  # tasas por minuto de las props secundarias (sin DvP ni H2H: no hay datos por rival)
         if all(k in p["cur"] for k in EXTRA):
             w = player_weight(p)
@@ -547,6 +553,12 @@ def load_game(path, use_db=None, use_h2h=None):
             cfg = add_context(cfg, cfg["game"]["date"])
         except Exception as e:  # sin logs no hay contexto: el modelo sigue con las medias de temporada
             print("contexto no disponible:", e, file=sys.stderr)
+    if USE_TRACK and cfg.get("tracking", True):
+        try:  # 1.8.2: asistencias y rebotes mezclados con asistencias potenciales / oportunidades de rebote
+            from tracking import apply_tracking
+            cfg = apply_tracking(cfg, cfg["game"]["date"])
+        except Exception as e:
+            print("tracking no disponible:", e, file=sys.stderr)
     return cfg
 
 
