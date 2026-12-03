@@ -93,7 +93,9 @@ def box(event_id, date, key):
         for a in st["athletes"]:
             n = a["athlete"]["displayName"]
             v = parse_stats(labels, a.get("stats") or [])
-            if v is None:
+            if v is None:  # no jugó: solo se guarda (en ceros) si estaba en el partido publicado, como antes
+                if norm(n) not in names:
+                    continue
                 v = {k: 0 for k in COLS}
             for k in COLS:
                 tot[k] += v[k]

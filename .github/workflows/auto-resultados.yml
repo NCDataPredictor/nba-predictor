@@ -1,0 +1,46 @@
+# Autopiloto NBA (3-dic): resultados de la jornada anterior sin sesiones de Claude.
+# Box scores de la API JSON de ESPN (auto/fetch_results.py) -> evaluate.py -> build_site.py --stage results,
+# y sube a main. Corre de madrugada y reintenta por la mañana mientras falte algún partido; si ya están todos,
+# no hace nada. "Run workflow" acepta una fecha (AAAA-MM-DD, jornada de EE. UU.).
+name: Autopiloto NBA - resultados
+on:
+  schedule:
+    - cron: "30 7 * * *"    # 2:30 Bogotá
+    - cron: "40 9 * * *"    # 4:40 Bogotá (reintento)
+    - cron: "40 13 * * *"   # 8:40 Bogotá (reintento)
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: Jornada (AAAA-MM-DD); vacío = ayer en hora de EE. UU.
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: nba-publicar
+  cancel-in-progress: false
+jobs:
+  resultados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas
+      - name: Bajar box scores y publicar
+        env:
+          FECHA: ${{ inputs.fecha }}
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: |
+          D=${FECHA:-$(TZ=America/New_York date -d yesterday +%F)}
+          echo "Jornada $D"
+          set +e; python auto/fetch_results.py "$D"; rc=$?; set -e
+          [ $rc -ne 0 ] && [ $rc -ne 3 ] && exit $rc
+          if git diff --quiet -- results && [ -z "$(git status --porcelain results)" ]; then
+            echo "Sin resultados nuevos."; exit 0
+          fi
+          python evaluate.py "$D"
+          python build_site.py "$D" --stage results --for "$D"
+          N=$(python -c "import json;print(len(json.load(open('results/$D.json'))['games']))")
+          auto/publicar.sh "Resultados jornada $D ($N partidos, autopiloto)" docs results
