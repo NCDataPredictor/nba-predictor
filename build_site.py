@@ -405,6 +405,133 @@ def obs_cap(rs, max_daily=OBS_DAILY):
     return rs
 
 
+# Ofertas en observación (3-dic, Nicolas aprobó "Si, vamos así"): el detector mira TODAS las ofertas de props, también
+# las líneas cuyo Over y Under vienen en números distintos (sin par: no tienen prob. sin margen, se usa la cuota con
+# margen / WATCH_MARGIN) y las escaleras X+. Una oferta queda en observación, con el porqué, si
+#   - su promedio de temporada está >= 5% del lado de la apuesta, el modelo proyecta del mismo lado y paga >= 1.60
+#     (el caso Quickley 1-dic: Over 6.5 asistencias a 1.73 promediando 6.9), o
+#   - el modelo le da >= WATCH_MOD (12 pp) más que la casa sin margen.
+# Cada oferta lleva un tipo = estadística | lado | titular/suplente | promedio÷línea | línea (par, sin par, X+) y cada tipo
+# lleva récord por quincena (odds/watch_seed.json = 1-nov a 2-dic re-liquidado; desde el 3-dic, lo de la web). Un tipo
+# pasa a "error de cuota" (regla T) solo si le ganó a la casa en las dos últimas quincenas cerradas, cada una con >=
+# WATCH_PROMO["n"] ofertas, ROI >= WATCH_PROMO["roi"] y acierto por encima de lo que pedía la cuota.
+# Backtest (22.614 ofertas, 1-nov a 2-dic): las ofertas en observación en conjunto pierden (−6%), y los tipos que
+# ganaron en una quincena no repitieron en la siguiente (−6 u), por eso van aparte y no cuentan como picks.
+WATCH_MIN_DEC, WATCH_GAP, WATCH_MOD = 1.60, 0.05, 0.12
+WATCH_MARGIN = {"sin": 1.035, "x+": 1.06}
+WATCH_DAILY = 12
+WATCH_PROMO = dict(n=30, roi=0.05)
+WATCH_LIVE_FROM = "2026-12-03"  # antes de esta fecha el récord sale de odds/watch_seed.json
+WATCH_SG = {"pr": "comb", "pa": "comb", "ra": "comb", "pra": "comb"}
+WATCH_LINEA = {"par": "con los dos lados", "sin": "Over y Under en líneas distintas", "x+": "escalera X+"}
+
+
+def _wgap(x):
+    return "<0.8" if x < 0.8 else "0.8-0.95" if x < 0.95 else "0.95-1.05" if x < 1.05 else "1.05-1.2" if x < 1.2 else ">=1.2"
+
+
+def half_of(d):
+    return d[:7] + ("a" if int(d[8:10]) <= 15 else "b")
+
+
+def watch_types(games, upto):
+    """Récord por tipo y quincena: semilla de noviembre + los partidos liquidados desde WATCH_LIVE_FROM."""
+    p = os.path.join(HERE, "odds", "watch_seed.json")
+    T = json.load(open(p)) if os.path.exists(p) else {}
+    T = {k: {h: list(c) for h, c in v.items()} for k, v in T.items()}
+    for g in games:
+        if g["date"] < WATCH_LIVE_FROM or not (g.get("result") or {}).get("watch_t"):
+            continue
+        h = half_of(g["date"])
+        for k, c in g["result"]["watch_t"].items():
+            x = T.setdefault(k, {}).setdefault(h, [0, 0, 0.0, 0.0])
+            for i in range(4):
+                x[i] = round(x[i] + c[i], 2)
+    hs = sorted({h for v in T.values() for h in v})
+    closed = [h for h in hs if h < half_of(upto)][-2:]
+    promo = {}
+    for k, v in T.items():
+        if len(closed) == 2 and all(h in v and v[h][0] >= WATCH_PROMO["n"] and v[h][2] / v[h][0] >= WATCH_PROMO["roi"]
+                                    and v[h][1] > v[h][3] for h in closed):
+            n, w, imp = (sum(v[h][i] for h in closed) for i in (0, 1, 3))
+            promo[k] = dict(n=int(n), hit=round(w / n, 3), casa=round(imp / n / 1.035, 3), per=" y ".join(closed))
+    return T, promo
+
+
+def load_watch_promo():
+    p = os.path.join(OUT, "index.json")
+    return (json.load(open(p)).get("watch_promoted") or {}) if os.path.exists(p) else {}
+
+
+def watch_offers(cfg, bets, promo=None):
+    """Marca b["watch"] = {t: tipo, why, fair, sc} en las ofertas en observación (y b["err"] regla T si el tipo está
+    promovido). bets incluye las X+ (alt) y debe llevar ya "mean" (add_means)."""
+    P = {p["name"]: p for p in cfg["players"]}
+    sides = {}
+    for b in bets:
+        if b["kind"] == "prop" and not b.get("alt") and b.get("side") in ("over", "under"):
+            sides.setdefault((b["player"], b.get("stat"), b["line"]), set()).add(b["side"])
+    for b in bets:
+        b.pop("watch", None)
+        if b["kind"] != "prop" or b.get("side") not in ("over", "under") or b.get("odds_assumed") or not b.get("line"):
+            continue
+        p = P.get(b.get("player"))
+        if not p or p.get("p_play", 1.0) < ERR_MIN_PLAY or p.get("g_cur", 0) < ERR_MIN_G:
+            continue
+        st, ln, cur = b.get("stat"), b["line"], p.get("cur", {})
+        parts = COMBO_PARTS.get(st, (st,))
+        if not all(k in cur for k in parts):
+            continue
+        avg = sum(cur[k] for k in parts)
+        lk = "x+" if b.get("alt") else ("par" if len(sides.get((b["player"], st, ln), ())) == 2 else "sin")
+        fair = b["p_mkt"] if b.get("p_mkt") is not None and lk == "par" else 1 / b["dec"] / WATCH_MARGIN.get(lk, 1.035)
+        ov, x, mean, pm = b["side"] == "over", avg / ln, b.get("mean"), b.get("p_model")
+        by_avg = b["dec"] >= WATCH_MIN_DEC and mean is not None and (
+            (ov and x >= 1 + WATCH_GAP and mean > ln) or (not ov and x <= 1 - WATCH_GAP and mean < ln))
+        by_mod = pm is not None and pm - fair >= WATCH_MOD
+        if not (by_avg or by_mod):
+            continue
+        t = "|".join((WATCH_SG.get(st, st), b["side"], "tit" if p.get("starter") else "sup", _wgap(x), lk))
+        lab = STAT_LABEL.get(st, st).lower()
+        why = [f"{'titular' if p.get('starter') else 'suplente'}: promedia {avg:.1f} {lab} en {cur.get('min', 0):.0f} min "
+               f"y la línea es {ln:g}"]
+        if mean is not None:
+            why.append(f"el modelo proyecta {mean:.1f}")
+        why.append(f"la casa paga {b['dec']:.2f} ({fair:.0%} sin margen" + ("" if lk == "par" else ", estimado") + ")")
+        if by_mod:
+            why.append(f"el modelo le da {pm:.0%}")
+        if lk != "par":
+            why.append(WATCH_LINEA[lk])
+        if p.get("min_note"):
+            why.append(f"minutos: {p['min_note']}")
+        b["watch"] = dict(t=t, why="; ".join(why), fair=round(fair, 3), sc=round((pm if pm is not None else fair) - fair, 3))
+        R = (promo or {}).get(t)
+        if R and not b.get("err") and not b.get("alt"):
+            pe = min(fair + max(R["hit"] - R["casa"], 0), 0.95)
+            ev = pe * b["dec"] - 1
+            if ev >= 0:
+                b["err"] = dict(r="T", why=b["watch"]["why"] + f". Este tipo de oferta le ganó a la casa en {R['per']}",
+                                p=round(pe, 3), ev=round(ev, 3), hit=R["hit"], casa=R["casa"], n=R["n"], per=R["per"])
+    return bets
+
+
+def watch_cap(rs, max_daily=WATCH_DAILY):
+    """Las WATCH_DAILY ofertas en observación de la jornada para la web (b["watch_pick"]), una por jugador."""
+    allb = [(i, b) for i, r in enumerate(rs) for b in r["bets"] + r.get("alt_bets", [])]
+    for _, b in allb:
+        b.pop("watch_pick", None)
+    n, seen = 0, set()
+    for _, b in sorted((x for x in allb if x[1].get("watch") and not x[1].get("err")), key=lambda x: -x[1]["watch"]["sc"]):
+        if n >= max_daily:
+            break
+        if b["player"] in seen:
+            continue
+        seen.add(b["player"])
+        b["watch_pick"] = True
+        n += 1
+    return rs
+
+
 def err_cap(rs, max_player=ERR_PER_PLAYER, max_daily=ERR_DAILY):
     """Elige los errores de cuota de la jornada (b["err_pick"]) entre los partidos sin jugar, por EV."""
     cands = sorted(((b["err"]["ev"], i, b) for i, r in enumerate(rs) for b in r["bets"] if b.get("err")),
@@ -2074,6 +2201,7 @@ def run_game(path, n):
     r["rotation"] = rotation_view(cfg, summ)
     add_means(r)
     streak_obs(g["date"], r["bets"], summ["players"])  # rachas en observación (1-dic)
+    watch_offers(cfg, r["bets"], load_watch_promo())  # todas las ofertas en observación (3-dic)
     base = {bet_key(b): b for b in r["bets"] if b["kind"] == "prop" and not b.get("alt")}
     flags = player_flags(g["date"], path)
     r["without"] = without_view(cfg, s, n, plan_b=lambda a, t, sw: plan_b_bets(cfg, base, flags, a, t, sw))  # "Sin un jugador" + picks plan B
@@ -2147,7 +2275,7 @@ def attach_result(r, res):
     r["result"] = dict(score={a: res["away"], h: res["home"]}, ot=res.get("ot", 0),
                        winner=h if res["home"] > res["away"] else a,
                        winner_ok=(r["summary"]["win_prob"][h] >= 0.5) == (res["home"] > res["away"]))
-    for b in r["bets"]:
+    for b in r["bets"] + r.get("alt_bets", []):  # X+ también (récord de ofertas en observación, 3-dic)
         x = settle(b, g, res)
         b["result"] = "push" if x is None else ("won" if x else "lost")
     for p in r["summary"]["players"]:
@@ -2218,6 +2346,8 @@ def index_entry(r):
              err_bets=[dict({k: v for k, v in b.items() if k not in ("books", "fair")}, dec=b["err"].get("dec", b["dec"]))
                        for b in r["bets"] if b.get("err_pick")],
              obs_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")} for b in r["bets"] if b.get("obs_pick")],
+             watch_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")}
+                         for b in r["bets"] + r.get("alt_bets", []) if b.get("watch_pick")],
              all_bets=[{k: v for k, v in b.items() if k not in ("books", "fair")} for b in r["bets"]])
     if "result" not in r and r.get("without"):
         e["wo"] = wo_index(r)
@@ -2232,6 +2362,19 @@ def index_entry(r):
                                err_lost=sum(b.get("result") == "lost" for b in eb),
                                err_units=round(sum(b["err"].get("dec", b["dec"]) - 1 if b.get("result") == "won" else
                                                    -1 if b.get("result") == "lost" else 0 for b in eb), 2))
+        wb = [b for b in r["bets"] + r.get("alt_bets", []) if b.get("watch") and b.get("result") in ("won", "lost")]
+        if wb:
+            wt = {}
+            for b in wb:
+                c = wt.setdefault(b["watch"]["t"], [0, 0, 0.0, 0.0])
+                c[0] += 1
+                c[1] += b["result"] == "won"
+                c[2] = round(c[2] + (b["dec"] - 1 if b["result"] == "won" else -1), 2)
+                c[3] = round(c[3] + 1 / b["dec"], 3)
+            pk = [b for b in wb if b.get("watch_pick")]
+            e["result"].update(watch_t=wt, watch_won=sum(b["result"] == "won" for b in pk),
+                               watch_lost=sum(b["result"] == "lost" for b in pk),
+                               watch_units=round(sum(b["dec"] - 1 if b["result"] == "won" else -1 for b in pk), 2))
         ob = [b for b in r["bets"] if b.get("obs_pick")]
         if ob:
             e["result"].update(obs_won=sum(b.get("result") == "won" for b in ob),
@@ -2346,7 +2489,7 @@ def main():
               f"{keep[r['id']]['n_value']} apuestas con valor" + (" (resultado real cargado)" if res else ""))
     for date in sorted(sim_dates):  # 1.5: tope de picks por jugador y por jornada, entre todos sus partidos sin jugar
         ps = [os.path.join(OUT, f"{gid}.json") for gid, e in keep.items() if e["date"] == date and "result" not in e]
-        rs = obs_cap(err_cap(daily_cap([json.load(open(x)) for x in ps if os.path.exists(x)])))
+        rs = watch_cap(obs_cap(err_cap(daily_cap([json.load(open(x)) for x in ps if os.path.exists(x)]))))
         for r in rs:
             json.dump(r, open(os.path.join(OUT, f"{r['id']}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
             keep[r["id"]] = index_entry(r)
@@ -2451,6 +2594,7 @@ def main():
                                  sgp_won=sum(x["sgp_won"] for x in hs), sgp_lost=sum(x["sgp_lost"] for x in hs),
                                  cross_won=sum(x["cross_won"] for x in hs), cross_lost=sum(x["cross_lost"] for x in hs),
                                  **{k: sum(x.get(k, 0) for x in hs) for k in ("clv_beat", "clv_same", "clv_lost")}))
+    wtypes, wpromo = watch_types(games, last or "2026-12-03")  # récord por tipo de oferta (3-dic)
     now = datetime.now(timezone.utc).isoformat(timespec="minutes")
     updates = index.get("updates", {})  # las tres actualizaciones diarias: {jornada: {etapa: hora UTC}}
     if stage:
@@ -2458,7 +2602,7 @@ def main():
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
     if stage == "morning":  # aviso "ya están los picks del día" (uno por jornada; avisos.py lo omite si ya existe)
         try:
             import avisos
