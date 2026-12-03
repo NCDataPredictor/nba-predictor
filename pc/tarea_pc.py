@@ -25,6 +25,8 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+with open(os.path.abspath(__file__), "rb") as _f:
+    SELF = _f.read()  # para notar si el git pull trajo una versión nueva de este script
 try:
     from zoneinfo import ZoneInfo
     ET = ZoneInfo("America/New_York")
@@ -397,6 +399,13 @@ def main():
     try:
         if push:
             git("pull", "-q", "--rebase", "origin", "main")
+            with open(os.path.abspath(__file__), "rb") as f:
+                nuevo = f.read() != SELF
+            if nuevo and not os.environ.get("NCDATA_RECARGADO"):
+                # el pull trajo otra versión de este script (p. ej. rutas nuevas): correr esa en vez de la vieja
+                log("tarea_pc.py cambió con el pull: se vuelve a lanzar con la versión nueva.")
+                env = dict(os.environ, NCDATA_RECARGADO="1")
+                return subprocess.run([sys.executable, os.path.abspath(__file__), *sys.argv[1:]], cwd=HERE, env=env).returncode
         if what == "rankings":  # 9:30: tracking primero (lo lee el borrador de las 10:45), luego rankings
             try:
                 tracking(date, push)
