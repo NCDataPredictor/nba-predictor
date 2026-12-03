@@ -211,6 +211,7 @@ def rankings(date, push):
     raw = os.path.join(HERE, "db", "raw")
     snap = os.path.join(raw, date)
     prev = sorted(d for d in os.listdir(raw) if d < date and os.path.isdir(os.path.join(raw, d)))
+    existed = os.path.isdir(snap)
     os.makedirs(snap, exist_ok=True)
     if prev:  # B-Ref (respaldo) y DvP del snapshot anterior; meta.json lo hereda ingest_dump
         for f in ("team_pergame.csv", "opp_pergame.csv", "dvp_statpick.csv"):
@@ -226,8 +227,11 @@ def rankings(date, push):
     meta_p = os.path.join(snap, "meta.json")
     meta = json.load(open(meta_p, encoding="utf-8"))
     meta["cutoff"] = f"NBA.com consultado {date} {datetime.now(ET):%H:%M} ET desde el PC (tarea de Windows, sin Claude)"
-    meta["notes"] = ("Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py). team_pergame/opp_pergame "
-                     f"y DvP heredados de {prev[-1] if prev else '-'} hasta que la sesión de la mañana ponga los del día.")
+    if not existed:
+        meta["notes"] = ("Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py). team_pergame/opp_pergame "
+                         f"y DvP heredados de {prev[-1] if prev else '-'} hasta que la sesión de la mañana ponga los del día.")
+    else:
+        meta["notes"] = (meta.get("notes") or "") + " Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py)."
     json.dump(meta, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for f in os.listdir(snap):  # formato de transporte: no se sube
         if f == "page_dump.txt" or f.startswith(("ptw_", "shw_")) or f == "checksums.json":
@@ -283,6 +287,8 @@ def tracking(date, push):
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
 STATS = [
+    ("robos + bloqueos", "stocks"), ("bloqueos", "blk"), ("perdidas de balon", "tov"),
+    ("total de tiros de tres puntos anotados", "fg3m"),
     ("puntos + rebotes + asistencias", "pra"), ("puntos + rebotes", "pr"), ("puntos + asistencias", "pa"),
     ("rebotes + asistencias", "ra"), ("robos + tapones", "stocks"), ("puntos", "pts"), ("rebotes", "reb"),
     ("asistencias", "ast"), ("triples", "fg3m"), ("tiros de 3", "fg3m"), ("robos", "stl"), ("tapones", "blk"),
