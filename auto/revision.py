@@ -23,8 +23,11 @@ import manana as M  # noqa: E402
 PY = sys.executable
 
 
-def run(*a):
+def run(*a, soft=False):
     r = subprocess.run([PY, *a], cwd=HERE, capture_output=True, text=True)
+    if r.returncode and soft:  # p. ej. bajas.py con un jugador que no estaba en la rotación publicada
+        print("  (aviso)", (r.stdout + r.stderr).strip()[-300:])
+        return ""
     if r.returncode:
         print(r.stdout[-2000:], r.stderr[-2000:])
         raise SystemExit(f"falló: {' '.join(a)}")
@@ -123,9 +126,9 @@ def main():
         return 4
     print("\n".join(changes))
     for n, key in new_out:
-        run("bajas.py", "add", date, n, "--note", "parte de ESPN", "--source", f"ESPN {stamp} (autopiloto)")
+        run("bajas.py", "add", date, n, "--note", "parte de ESPN", "--source", f"ESPN {stamp} (autopiloto)", soft=True)
     for n in back:
-        run("bajas.py", "rm", date, n)
+        run("bajas.py", "rm", date, n, soft=True)
     json.dump(sl, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     op = os.path.join(HERE, "odds", f"{date}.json")
     od = json.load(open(op, encoding="utf-8")) if os.path.exists(op) else {"date": date, "games": {}}
