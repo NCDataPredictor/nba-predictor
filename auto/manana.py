@@ -321,20 +321,28 @@ def main():
     src["players_cur"] = f"basketball-reference leagues/NBA_2027_per_game.html ({stamp}, autopiloto)"
     src["players_prior"] = f"copia de {os.path.relpath(pp, HERE)}"
 
-    # BD: snapshot nuevo = último snapshot + per game de equipos de B-Ref
+    # BD: snapshot nuevo = último snapshot + per game de equipos de B-Ref (en --borrador lo hace la sesión de Claude)
+    borrador = "--borrador" in sys.argv
     snap = os.path.join(HERE, "db", "raw", date)
+    if borrador:
+        snap = None
     last = latest_before(os.path.join(HERE, "db", "raw", "*"), date)
-    if not os.path.exists(snap):
+    if snap and not os.path.exists(snap):
         shutil.copytree(last, snap)
     tp, op = bref_teams()
-    write_csv(os.path.join(snap, "team_pergame.csv"), sorted(tp, key=lambda r: -float(r["PTS"] or 0)))
-    write_csv(os.path.join(snap, "opp_pergame.csv"), sorted(op, key=lambda r: float(r["PTS"] or 0)))
-    mp = os.path.join(snap, "meta.json")
-    meta = json.load(open(mp)) if os.path.exists(mp) else {"season": "2026-27", "prior_season": "2025-26", "sources": {}}
-    meta["cutoff"] = (f"Autopiloto {stamp}: per game de equipos y rivales de basketball-reference; play types, zonas y DvP "
-                      f"heredados del snapshot {os.path.basename(last)}.")
-    json.dump(meta, open(mp, "w"), ensure_ascii=False)
-    src["db"] = f"snapshot {date} = {os.path.basename(last)} + basketball-reference NBA_2027.html"
+    if snap:
+        write_csv(os.path.join(snap, "team_pergame.csv"), sorted(tp, key=lambda r: -float(r["PTS"] or 0)))
+        write_csv(os.path.join(snap, "opp_pergame.csv"), sorted(op, key=lambda r: float(r["PTS"] or 0)))
+        mp = os.path.join(snap, "meta.json")
+        meta = json.load(open(mp)) if os.path.exists(mp) else {"season": "2026-27", "prior_season": "2025-26", "sources": {}}
+        meta["cutoff"] = (f"Autopiloto {stamp}: per game de equipos y rivales de basketball-reference; play types, zonas y "
+                          f"DvP heredados del snapshot {os.path.basename(last)}.")
+        json.dump(meta, open(mp, "w"), ensure_ascii=False)
+        src["db"] = f"snapshot {date} = {os.path.basename(last)} + basketball-reference NBA_2027.html"
+    else:  # borrador: los per game de equipos quedan al lado del borrador para que la sesión los copie si le sirven
+        bd = os.path.join(HERE, "slates", "borrador", date)
+        write_csv(os.path.join(bd, "team_pergame.csv"), sorted(tp, key=lambda r: -float(r["PTS"] or 0)))
+        write_csv(os.path.join(bd, "opp_pergame.csv"), sorted(op, key=lambda r: float(r["PTS"] or 0)))
 
     # H2H de la temporada pasada (game logs 2025-26 del repo)
     from gamelogs import build_raw as BR
@@ -419,6 +427,10 @@ def main():
     if co:  # props de Rushbet/BetPlay que no traiga scoresandodds (combinadas, robos...) y escalonadas X+
         from odds import fetch_co
         fetch_co.merge_props(date, co)
+    if borrador:  # la sesión de Claude lo revisa (adj, bajas de otras fuentes) y lo copia a slates/<fecha>.json
+        os.makedirs(os.path.join(HERE, "slates", "borrador"), exist_ok=True)
+        os.replace(sp, os.path.join(HERE, "slates", "borrador", f"{date}.json"))
+        print(f"borrador en slates/borrador/{date}.json")
     print(f"slate: {len(sl_games)} partidos, {sum(len(g['out']) for g in sl_games)} OUT, "
           f"{sum(len(g['gtd']) for g in sl_games)} en duda, props de {len(pl)} jugadores")
     return 0

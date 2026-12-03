@@ -1,8 +1,8 @@
 # Autopiloto NBA (3-dic): revisión de bajas y cuotas cada hora mientras queden partidos de HOY por empezar,
 # sin sesiones de Claude (auto/revision.py: parte de ESPN, cuotas DraftKings vía ESPN, props de scoresandodds).
 # Re-simula y publica solo si algo cambió; si no quedan partidos por empezar, no hace nada.
-# Modo (variable de repositorio AUTOPILOTO_REVISION): "ensayo" (por defecto) trabaja sobre la rama autopiloto-ensayo;
-# "publicar" sobre main.
+# Modo (variable de repositorio AUTOPILOTO_REVISION): "publicar" (por defecto desde el 3-dic, pedido de Nicolas) trabaja
+# sobre main y reemplaza la cadena de revisiones de Claude; "ensayo" sobre la rama autopiloto-ensayo.
 name: Autopiloto NBA - revisión de bajas y cuotas
 on:
   schedule:
@@ -26,7 +26,7 @@ jobs:
       - name: Elegir rama
         id: modo
         env:
-          MODO: ${{ inputs.modo || vars.AUTOPILOTO_REVISION || 'ensayo' }}
+          MODO: ${{ inputs.modo || vars.AUTOPILOTO_REVISION || 'publicar' }}
         run: |
           echo "modo=$MODO" >> "$GITHUB_OUTPUT"
           if [ "$MODO" = publicar ]; then echo "ref=main" >> "$GITHUB_OUTPUT"; else echo "ref=autopiloto-ensayo" >> "$GITHUB_OUTPUT"; fi
