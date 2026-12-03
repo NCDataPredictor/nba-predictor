@@ -51,10 +51,10 @@ def slate_names(date, key):
     """Nombres de jugadores del partido publicado (y de cur.csv), para guardar los resultados con el mismo nombre."""
     import csv
     names = set()
-    path = os.path.join(HERE, "games", f"{date}_{key}.json")
+    path = os.path.join(HERE, "datos", "games", f"{date}_{key}.json")
     if os.path.exists(path):
         names.update(p["name"] for p in json.load(open(path)).get("players") or [] if p.get("name"))
-    cur = os.path.join(HERE, "raw", date, "cur.csv")
+    cur = os.path.join(HERE, "datos", "raw", date, "cur.csv")
     if os.path.exists(cur):
         names.update(r["Player"] for r in csv.DictReader(open(cur, encoding="utf-8")) if r.get("Player"))
     return {norm(n): n for n in names}
@@ -144,16 +144,16 @@ def compare(date, keys, res):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     date = args[0]
-    keys = sorted(os.path.basename(p)[len(date) + 1:-5] for p in glob.glob(os.path.join(HERE, "games", f"{date}_*.json"))
+    keys = sorted(os.path.basename(p)[len(date) + 1:-5] for p in glob.glob(os.path.join(HERE, "datos", "games", f"{date}_*.json"))
                   if not p.endswith("_results.json"))
     if not keys:
         print(f"No hay partidos publicados del {date} (games/{date}_*.json).")
         return 0
-    path = os.path.join(HERE, "results", f"{date}.json")
+    path = os.path.join(HERE, "datos", "results", f"{date}.json")
     res = json.load(open(path)) if os.path.exists(path) else {"date": date, "source": "", "games": {}}
     missing = [k for k in keys if k not in res["games"]]
     if not missing and "--compare" not in sys.argv:
-        print(f"results/{date}.json ya tiene los {len(keys)} partidos.")
+        print(f"datos/results/{date}.json ya tiene los {len(keys)} partidos.")
         return 0
     if "--compare" in sys.argv:  # prueba: baja todo y compara con el results/ ya guardado (no escribe nada)
         return compare(date, keys, res)

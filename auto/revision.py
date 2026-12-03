@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "auto"))
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "nba"))
 import manana as M  # noqa: E402
 
 PY = sys.executable
@@ -42,7 +42,7 @@ def main():
     label = sys.argv[sys.argv.index("--label") + 1] if "--label" in sys.argv else f"Revisión {now:%H:%M} ET"
     if label in args:
         args.remove(label)
-    sp = os.path.join(HERE, "slates", f"{date}.json")
+    sp = os.path.join(HERE, "datos", "slates", f"{date}.json")
     if not os.path.exists(sp):
         print(f"No hay slates/{date}.json")
         return 5
@@ -53,10 +53,10 @@ def main():
         print("Sin partidos por empezar.")
         return 5
     print(f"{label}: {len(pend)} partidos pendientes: " + ", ".join(f"{g['away']}@{g['home']}" for g in pend))
-    run("avisos.py", "snap", date)
+    run("nba/avisos.py", "snap", date)
 
     import csv
-    cur = list(csv.DictReader(open(os.path.join(HERE, "raw", date, "cur.csv"), encoding="utf-8")))
+    cur = list(csv.DictReader(open(os.path.join(HERE, "datos", "raw", date, "cur.csv"), encoding="utf-8")))
     cur_names = {M.norm(r["Player"]): r["Player"] for r in cur}
     teams = {t for g in pend for t in (g["away"], g["home"])}
     out, gtd, notes = M.injuries(date, teams, cur_names)
@@ -139,20 +139,20 @@ def main():
         return 4
     print("\n".join(changes))
     for n, key in new_out:
-        run("bajas.py", "add", date, n, "--note", "parte de ESPN", "--source", f"ESPN {stamp} (autopiloto)", soft=True)
+        run("nba/bajas.py", "add", date, n, "--note", "parte de ESPN", "--source", f"ESPN {stamp} (autopiloto)", soft=True)
     json.dump(sl, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    op = os.path.join(HERE, "odds", f"{date}.json")
+    op = os.path.join(HERE, "datos", "odds", f"{date}.json")
     od = json.load(open(op, encoding="utf-8")) if os.path.exists(op) else {"date": date, "games": {}}
     for key, g in live.items():
         if g.get("_book"):
             books = [b for b in od["games"].get(key, {}).get("books", []) if not b["book"].endswith("(ESPN)")]
             od["games"].setdefault(key, {})["books"] = [g["_book"]] + books
     json.dump(od, open(op, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    run("db/build_db.py")
-    run("build_slate.py", f"slates/{date}.json", "40000")
+    run("nba/fuentes/build_db.py")
+    run("nba/build_slate.py", f"datos/slates/{date}.json", "40000")
     ids = [f"{date}_{g['away']}@{g['home']}" for g in resim]
-    print(run("build_site.py", *ids, "--sims", "40000", "--stage", "pregame", "--for", date)[-1500:])
-    print(run("avisos.py", "diff", date, "--label", label)[-800:])
+    print(run("nba/build_site.py", *ids, "--sims", "40000", "--stage", "pregame", "--for", date)[-1500:])
+    print(run("nba/avisos.py", "diff", date, "--label", label)[-800:])
     return 0
 
 

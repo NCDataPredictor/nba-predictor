@@ -26,10 +26,10 @@ jobs:
         if: github.event_name == 'push'
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
-        run: python avisos.py send --before "${{ github.event.before }}"
+        run: python nba/avisos.py send --before "${{ github.event.before }}"
       - name: Aviso de prueba
         if: github.event_name == 'workflow_dispatch'
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
           MENSAJE: ${{ inputs.mensaje }}
-        run: python avisos.py test "$MENSAJE"
+        run: python nba/avisos.py test "$MENSAJE"

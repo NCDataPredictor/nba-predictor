@@ -29,5 +29,5 @@ if ! git diff --quiet "$BEFORE" HEAD -- docs; then
   fi
 fi
 if ! git diff --quiet "$BEFORE" HEAD -- docs/data/avisos.json; then
-  python avisos.py send --before "$BEFORE" || echo "::warning::Falló el envío de avisos"
+  python nba/avisos.py send --before "$BEFORE" || echo "::warning::Falló el envío de avisos"
 fi
