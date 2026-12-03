@@ -5,6 +5,7 @@ Tarea del PC de Nicolas (Programador de tareas de Windows), SIN Claude: baja lo 
 Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_api):
     python pc/tarea_pc.py rankings [--fecha 2026-12-04] [--sin-push]
     python pc/tarea_pc.py betano   [--fecha 2026-12-04] [--sin-push]
+    python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
 
 rankings: las 54 peticiones de db/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
           recibe ráfagas) -> db/raw/<fecha>/page_dump.txt -> `python db/ingest_dump.py <fecha> --no-build` (sumas de
@@ -14,6 +15,8 @@ betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) de
           LECTURA (sin cookies ni cuenta) -> odds/props/<fecha>_CO.json {jugador: {stat: [línea, over, under]}} con
           cuotas americanas y la línea principal (cuotas más parejas), el formato que usan compare_books.py y la
           regla P de build_site.py.
+tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
+          modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
 import json, math, os, shutil, subprocess, sys, time
@@ -233,6 +236,49 @@ def rankings(date, push):
         publish([f"db/raw/{date}"], f"Rankings NBA.com {date} (tarea del PC, sin Claude)")
 
 
+# ---------------------------------------------------------------- tracking (modelo 1.8.2)
+def pts_url(mt, last_n):
+    return (f"{BASE}leaguedashptstats?College=&Conference=&Country=&DateFrom=&DateTo=&Division=&DraftPick=&DraftYear="
+            f"&GameScope=&Height=&LastNGames={last_n}&LeagueID=00&Location=&Month=0&OpponentTeamID=0&Outcome=&PORound=0"
+            f"&PerMode=Totals&PlayerExperience=&PlayerOrTeam=Player&PlayerPosition=&PtMeasureType={mt}"
+            f"&Season={SEASONS[0]}&SeasonSegment=&SeasonType=Regular%20Season&StarterBench=&TeamID=0&VsConference="
+            f"&VsDivision=&Weight=")
+
+
+def tracking(date, push):
+    """tracking/<fecha>.csv: asistencias potenciales y oportunidades de rebote (últ. 10 y temporada), 4 consultas."""
+    H, ses, R = stats_headers(), requests.Session(), {}
+    for k, mt, n in (("a", "Passing", 10), ("b", "Rebounding", 10), ("c", "Passing", 0), ("d", "Rebounding", 0)):
+        for a in range(2):
+            try:
+                r = ses.get(pts_url(mt, n), headers=H, timeout=30)
+                r.raise_for_status()
+                rs = r.json()["resultSets"]
+                rs = rs[0] if isinstance(rs, list) else rs
+                R[k] = {row[rs["headers"].index("PLAYER_ID")]: dict(zip(rs["headers"], row)) for row in rs["rowSet"]}
+                break
+            except Exception as e:  # noqa: BLE001
+                if a == 1:
+                    raise SystemExit(f"tracking {mt} {n}: {e}")
+                time.sleep(5)
+        time.sleep(2)
+    cols = "player_id,player,team,g10,min10,ast10,pa10,reb10,rc10,g,min,ast,pa,reb,rc".split(",")
+    g = lambda k, pid, c: fmt((R[k].get(pid) or {}).get(c) or 0)  # noqa: E731
+    lines = [",".join(cols)]
+    for pid, x in R["a"].items():
+        name = str(x.get("PLAYER_NAME", "")).replace(",", " ")
+        lines.append(",".join([str(pid), name, str(x.get("TEAM_ABBREVIATION", "")), g("a", pid, "GP"), g("a", pid, "MIN"),
+                               g("a", pid, "AST"), g("a", pid, "POTENTIAL_AST"), g("b", pid, "REB"),
+                               g("b", pid, "REB_CHANCES"), g("c", pid, "GP"), g("c", pid, "MIN"), g("c", pid, "AST"),
+                               g("c", pid, "POTENTIAL_AST"), g("d", pid, "REB"), g("d", pid, "REB_CHANCES")]))
+    p = os.path.join(HERE, "tracking", f"{date}.csv")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+    log(f"tracking: {len(lines) - 1} jugadores -> tracking/{date}.csv")
+    if push:
+        publish([f"tracking/{date}.csv"], f"Tracking NBA.com {date} (tarea del PC, sin Claude)")
+
+
 # ---------------------------------------------------------------- Betano (solo lectura)
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
@@ -345,8 +391,16 @@ def main():
     try:
         if push:
             git("pull", "-q", "--rebase", "origin", "main")
-        if what == "rankings":
+        if what == "rankings":  # 9:30: tracking primero (lo lee el borrador de las 10:45), luego rankings
+            try:
+                tracking(date, push)
+            except SystemExit as e:
+                log("ERROR tracking:", e.code)
+                code = 1
+            time.sleep(5)
             rankings(date, push)
+        elif what == "tracking":
+            tracking(date, push)
         elif what == "betano":
             betano(date, push)
         else:
