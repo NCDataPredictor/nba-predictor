@@ -20,9 +20,9 @@ jobs:
           python db/build_db.py > /dev/null
           python build_slate.py slates/$D.json 40000 > /dev/null
           python build_site.py $D --sims 40000 --stage morning --for $D | tail -2
-          python auto/revision.py $D; echo "rc sin cambios = $?"
+          python auto/revision.py $D || echo "rc sin cambios = $?"
           python -c "
           import json; p='slates/$D.json'; s=json.load(open(p)); g=s['games'][0]; print('quito', g['out'][-1]); g['out']=g['out'][:-1]; g['market']['total']-=2; json.dump(s,open(p,'w'),ensure_ascii=False,indent=1)"
-          python auto/revision.py $D --label "Revisión prueba"; echo "rc con cambios = $?"
+          python auto/revision.py $D --label "Revisión prueba" && echo "rc con cambios = 0"
           python bajas.py list $D
           git status --short | head -20
