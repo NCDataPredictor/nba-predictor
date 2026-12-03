@@ -1,0 +1,26 @@
+# Reloj de respaldo del autopiloto NBA (3-dic): el 3-dic ningún cron (schedule) de este repo se disparó, ni tras
+# desactivar y reactivar las acciones. auto/reloj.py corre ~5 h 40 min, lanza a su hora las acciones del autopiloto
+# (si no corrieron solas) y al terminar se relanza. Para pararlo: desactivar esta acción en la pestaña Actions.
+# El schedule de abajo solo sirve para re-arrancarlo si la cadena se corta y algún día los cron funcionan.
+name: Reloj del autopiloto
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5 */6 * * *"
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: auto}
+      - name: Lanzar las acciones a su hora
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 auto/reloj.py --minutos 340
