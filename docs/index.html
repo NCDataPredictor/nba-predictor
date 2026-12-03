@@ -1200,6 +1200,7 @@ table.sortable thead th[aria-sort="ascending"]::after { content: " ▲"; font-si
 .pb-h .tag { font: 600 10.5px var(--mono); text-transform: uppercase; letter-spacing: .04em; padding: 3px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent) }
 .pb-h .tag.on { background: var(--good-soft); color: var(--good) }
 .pb-h .muted { font: 500 11.5px var(--mono) } .pb-h .muted a { color: inherit }
+.wt b.pos { color: var(--good) } .wt b.neg { color: var(--bad) } .wt td { font-size: 12px }
 .pcd-pb { font-size: 12px; padding: 6px 8px; border-radius: 8px; background: var(--accent-soft); color: var(--ink, inherit) }
 .mup-pick { font: 600 15px var(--body) }
 .mup-dvp { display: flex; align-items: center; gap: 10px; font-size: 13px }
@@ -4692,7 +4693,7 @@ function pickCard(b, thr, big) {
     <div class="pcd-pick">${m ? `<span class="pcd-side ${m[1] === "Over" ? "o" : "u"}">${m[1] === "Over" ? "Más de" : "Menos de"}</span><b class="pcd-ln num">${m[2]}</b><span class="pcd-st">${sti(stOf(b))}${esc(m[3])}</span>` : `<span class="pcd-st">${sti(stOf(b))}${esc(rest)}</span>`}
       <span class="pcd-odd"><small>Cuota</small><b class="num">${dc}</b>${mvTxt(b)}</span></div>
     ${bajaWarn(b, gid)}
-    ${b.err ? `<div class="pcd-pb"><b>Error de ${b.err.r === "P" ? "precio" : "cuota"}</b>: ${esc(b.err.why)}.${b.err.hit != null ? ` Con esta regla acertaron ${pct(b.err.hit, 0)} cuando la casa pedía ${pct(b.err.casa, 0)} (${b.err.n} líneas, ${esc(b.err.per || "1-19 nov")}).` : ""}</div>` : ""}${b.obs ? `<div class="pcd-pb"><b>Racha en observación</b>: ${esc(b.obs.why)}.</div>` : ""}
+    ${b.err ? `<div class="pcd-pb"><b>Error de ${b.err.r === "P" ? "precio" : "cuota"}</b>: ${esc(b.err.why)}.${b.err.hit != null ? ` Con esta regla acertaron ${pct(b.err.hit, 0)} cuando la casa pedía ${pct(b.err.casa, 0)} (${b.err.n} líneas, ${esc(b.err.per || "1-19 nov")}).` : ""}</div>` : ""}${b.obs ? `<div class="pcd-pb"><b>Racha en observación</b>: ${esc(b.obs.why)}.</div>` : ""}${b.watch && !b.err ? `<div class="pcd-pb"><b>Oferta en observación</b>: ${esc(b.watch.why)}. <span class="muted">Tipo: ${esc(watchLabel(b.watch.t))}</span></div>` : ""}
     ${b.if_out ? `<div class="pcd-pb">Si no juega <b>${esc(b.if_out)}</b>: prob. ${pct(b.base_p, 0)} → <b>${pct(b.p, 0)}</b>${b.mean0 != null && b.mean != null ? `, proyección ${b.mean0} → <b>${b.mean}</b>` : ""}${g && (g.value_bets || []).some(v => v.label === b.label) ? " (ya es pick del día)" : ""}</div>` : ""}
     ${vizOr(b, "pcd-viz")}
     ${mvc(b.p, impOf(b), b.ev, thr)}
@@ -4814,15 +4815,47 @@ function errSection(todays, thr) {
   const obs = todays.flatMap(g => (g.obs_bets || []).filter(notOut(g.id)).map(b => ({ ...b, _gid: g.id, _game: `${g.away} @ ${g.home}` })))
     .sort((a, b) => b.p - a.p);
   const orec = INDEX.games.reduce((t, g) => g.result && g.result.obs_won != null ? { w: t.w + g.result.obs_won, l: t.l + g.result.obs_lost, u: t.u + g.result.obs_units } : t, { w: 0, l: 0, u: 0 });
-  if (!list.length && !(rec.w + rec.l) && !obs.length && !(orec.w + orec.l)) return "";
+  const wb = watchBlock(todays, thr);
+  if (!list.length && !(rec.w + rec.l) && !obs.length && !(orec.w + orec.l) && !wb) return "";
   return `<section class="section">
     <h2>Errores de cuota</h2>
-    <p class="lede">Líneas que la casa suele poner mal, elegidas por reglas que ganaron en las dos mitades de noviembre (16.682 líneas de todas las estadísticas): Under de robos cuando el jugador promedia la línea o menos, y Under de suplentes en rebotes, triples y puntos cuando su promedio está por debajo de la línea. Cada una dice por qué. También errores de precio: la misma línea en Betano paga más de lo justo según las casas de EE. UU. Probabilidad = la de la casa sin margen más lo que esa regla acertó de más (en los de precio, la justa de EE. UU.).${rec.w + rec.l ? ` Récord con las reglas de diciembre: <b>${rec.w}–${rec.l}</b> (${rec.u >= 0 ? "+" : ""}${rec.u.toFixed(2)} u).` : ""}</p>
+    <p class="lede">Líneas que la casa suele poner mal, elegidas por reglas que ganaron en las dos mitades de noviembre (16.682 líneas de todas las estadísticas): Under de robos cuando el jugador promedia la línea o menos, y Under de suplentes en rebotes, triples y puntos cuando su promedio está por debajo de la línea. Cada una dice por qué. Más abajo, todas las ofertas en observación por tipo: un tipo entra aquí solo si le gana a la casa dos quincenas seguidas. También errores de precio: la misma línea en Betano paga más de lo justo según las casas de EE. UU. Probabilidad = la de la casa sin margen más lo que esa regla acertó de más (en los de precio, la justa de EE. UU.).${rec.w + rec.l ? ` Récord con las reglas de diciembre: <b>${rec.w}–${rec.l}</b> (${rec.u >= 0 ? "+" : ""}${rec.u.toFixed(2)} u).` : ""}</p>
     ${list.length ? pickCards(list, thr) : `<div class="panel empty">Hoy ninguna línea cumple las reglas.</div>`}
     ${obs.length || orec.w + orec.l ? `<h3>Rachas en observación</h3>
     <p class="muted">Jugadores que pasaron la línea de hoy en sus últimos 3 a 5 partidos seguidos, con cuota de 1.70 o más, la proyección del modelo del mismo lado y sin perder minutos. En noviembre las rachas solas no le ganaron a la casa, así que van aparte para medirlas: no cuentan como picks.${orec.w + orec.l ? ` Récord: <b>${orec.w}–${orec.l}</b> (${orec.u >= 0 ? "+" : ""}${orec.u.toFixed(2)} u).` : ""}</p>
     ${obs.length ? pickCards(obs, thr) : `<div class="panel empty">Hoy ninguna racha cumple las condiciones.</div>`}` : ""}
+    ${wb}
   </section>`;
+}
+// Ofertas en observación (3-dic, pedido de Nicolas): el detector mira todas las ofertas (líneas con los dos lados,
+// Over y Under en líneas distintas y escaleras X+). Cada tipo lleva récord por quincena; pasa a "error de cuota"
+// (regla T) solo si le ganó a la casa en las dos últimas quincenas cerradas (build_site.watch_types).
+const WATCH_GAP_TXT = { "<0.8": "promedio < 80% de la línea", "0.8-0.95": "promedio 80-95% de la línea", "0.95-1.05": "promedio ≈ línea",
+  "1.05-1.2": "promedio 105-120% de la línea", ">=1.2": "promedio ≥ 120% de la línea" };
+const WATCH_LINEA_TXT = { par: "con los dos lados", sin: "Over y Under en líneas distintas", "x+": "escalera X+" };
+function watchLabel(t) {
+  const [st, side, rol, gap, lk] = t.split("|");
+  return `${side === "over" ? "Más de" : "Menos de"} ${st === "comb" ? "combinadas" : (STAT_LABEL[st] || st).toLowerCase()}, ${rol === "tit" ? "titular" : "suplente"}, ${WATCH_GAP_TXT[gap] || gap}, ${WATCH_LINEA_TXT[lk] || lk}`;
+}
+const WATCH_HALF = h => `${h.endsWith("a") ? "1-15" : "16-fin"} ${["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"][+h.slice(5, 7) - 1]}`;
+function watchBlock(todays, thr) {
+  const list = todays.flatMap(g => (g.watch_bets || []).filter(notOut(g.id)).map(b => ({ ...b, _gid: g.id, _game: `${g.away} @ ${g.home}` })))
+    .sort((a, b) => b.watch.sc - a.watch.sc);
+  const T = INDEX.watch_types || {}, promo = INDEX.watch_promoted || {};
+  const hs = [...new Set(Object.values(T).flatMap(v => Object.keys(v)))].sort().slice(-3);
+  const rows = Object.entries(T).map(([t, v]) => ({ t, v, n: hs.reduce((s, h) => s + ((v[h] || [0])[0]), 0) }))
+    .filter(x => x.n >= 20).sort((a, b) => (promo[b.t] ? 1 : 0) - (promo[a.t] ? 1 : 0) || b.n - a.n).slice(0, 30);
+  const wrec = INDEX.games.reduce((t, g) => g.result && g.result.watch_won != null ? { w: t.w + g.result.watch_won, l: t.l + g.result.watch_lost, u: t.u + g.result.watch_units } : t, { w: 0, l: 0, u: 0 });
+  if (!list.length && !rows.length) return "";
+  const cell = c => !c || !c[0] ? `<td class="muted">–</td>` : `<td class="num">${c[0]} · ${pct(c[1] / c[0], 0)}<small class="muted"> vs ${pct(c[3] / c[0], 0)}</small> · <b class="${c[2] >= 0 ? "pos" : "neg"}">${c[2] >= 0 ? "+" : ""}${(100 * c[2] / c[0]).toFixed(0)}%</b></td>`;
+  return `<h3>Ofertas en observación</h3>
+    <p class="muted">El detector revisa todas las ofertas de props, también las que traen el Más y el Menos en líneas distintas y las escaleras X+. Quedan en observación las que su promedio de temporada pasa la línea por 5% o más del lado de la apuesta (con el modelo de acuerdo y cuota de 1.60 o más) o en las que el modelo ve 12 puntos más que la casa. Cada tipo de oferta lleva su récord por quincena y solo pasa a error de cuota si le gana a la casa dos quincenas seguidas. No cuentan como picks.${wrec.w + wrec.l ? ` Récord de las que se muestran: <b>${wrec.w}–${wrec.l}</b> (${wrec.u >= 0 ? "+" : ""}${wrec.u.toFixed(2)} u).` : ""}</p>
+    ${list.length ? pickCards(list, thr) : `<div class="panel empty">Hoy ninguna oferta quedó en observación.</div>`}
+    ${rows.length ? `<details class="howto"><summary>Récord por tipo de oferta (${Object.keys(T).length} tipos)</summary>
+      <p class="muted">Ofertas · acierto vs lo que pedía la cuota · ROI. Noviembre y 1-2 dic se re-liquidaron con los datos guardados; desde el 3-dic es lo publicado.</p>
+      <div class="tbl-wrap"><table class="swipe wt"><thead><tr><th>Tipo</th>${hs.map(h => `<th>${WATCH_HALF(h)}</th>`).join("")}<th></th></tr></thead><tbody>
+      ${rows.map(x => `<tr><td>${esc(watchLabel(x.t))}</td>${hs.map(h => cell(x.v[h])).join("")}<td>${promo[x.t] ? "<b>Error de cuota</b>" : `<span class="muted">observación</span>`}</td></tr>`).join("")}
+      </tbody></table></div></details>` : ""}`;
 }
 
 function planBSection(todays, thr) {

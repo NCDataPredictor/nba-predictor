@@ -1,0 +1,427 @@
+"""
+Tarea del PC de Nicolas (Programador de tareas de Windows), SIN Claude: baja lo que solo se puede bajar desde ese PC
+(GitHub Actions recibe 403 de stats.nba.com y de Betano CO) y lo sube a main.
+
+Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_api):
+    python pc/tarea_pc.py rankings [--fecha 2026-12-04] [--sin-push]
+    python pc/tarea_pc.py betano   [--fecha 2026-12-04] [--sin-push]
+    python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
+
+rankings: las 54 peticiones de db/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
+          recibe ráfagas) -> db/raw/<fecha>/page_dump.txt -> `python db/ingest_dump.py <fecha> --no-build` (sumas de
+          control) -> commit de db/raw/<fecha>/ (sin page_dump.txt ni ptw/shw). team_pergame/opp_pergame (B-Ref) y el
+          DvP se heredan del snapshot anterior; la sesión de la mañana pone los de B-Ref del día.
+betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) desde la API pública de betano.co, SOLO
+          LECTURA (sin cookies ni cuenta) -> odds/props/<fecha>_CO.json {jugador: {stat: [línea, over, under]}} con
+          cuotas americanas y la línea principal (cuotas más parejas), el formato que usan compare_books.py y la
+          regla P de build_site.py.
+tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
+          modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
+Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
+"""
+import json, math, os, shutil, subprocess, sys, time
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+try:
+    from zoneinfo import ZoneInfo
+    ET = ZoneInfo("America/New_York")
+except Exception:  # noqa: BLE001  (Windows sin tzdata: aproximación EST)
+    ET = timezone(timedelta(hours=-5))
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0.0.0 Safari/537.36")
+LOG = []
+
+
+def log(*a):
+    s = " ".join(str(x) for x in a)
+    print(s, flush=True)
+    LOG.append(f"{datetime.now():%H:%M:%S} {s}")
+
+
+def git(*a, check=True):
+    r = subprocess.run(["git", *a], cwd=HERE, capture_output=True, text=True)
+    if check and r.returncode:
+        raise SystemExit(f"git {' '.join(a)} falló: {r.stdout}{r.stderr}")
+    return r
+
+
+def publish(paths, msg):
+    git("add", "-A", "--", *paths)
+    if not git("diff", "--cached", "--quiet", check=False).returncode:
+        log("Sin cambios que subir.")
+        return
+    git("-c", "user.name=NCData PC", "-c", "user.email=pc@ncdatapredictor.local", "commit", "-q", "-m", msg)
+    for i in range(4):
+        if not git("push", "-q", "origin", "HEAD:main", check=False).returncode:
+            log("Subido a main:", msg)
+            return
+        time.sleep(5 * (i + 1))
+        git("pull", "-q", "--rebase", "origin", "main", check=False)
+    raise SystemExit("No se pudo hacer push a main.")
+
+
+# ---------------------------------------------------------------- rankings (port de db/fetch_nbacom.js)
+SEASONS = ["2026-27", "2025-26"]
+PT = ["Isolation", "Transition", "PRBallHandler", "PRRollman", "Postup", "Spotup", "Handoff", "Cut", "OffScreen",
+      "OffRebound"]
+Z = ["Restricted Area", "In The Paint (Non-RA)", "Mid-Range", "Corner 3", "Above the Break 3"]
+ZS = ["RA", "PaintNonRA", "MidRange", "Corner3", "ATB3"]
+BASE = "https://stats.nba.com/stats/"
+
+
+def dash(s, mt):
+    return (f"{BASE}leaguedashteamstats?Conference=&DateFrom=&DateTo=&Division=&GameScope=&GameSegment=&Height="
+            f"&ISTRound=&LastNGames=0&LeagueID=00&Location=&MeasureType={mt}&Month=0&OpponentTeamID=0&Outcome="
+            f"&PORound=0&PaceAdjust=N&PerMode=PerGame&Period=0&PlayerExperience=&PlayerPosition=&PlusMinus=N&Rank=N"
+            f"&Season={s}&SeasonSegment=&SeasonType=Regular%20Season&ShotClockRange=&StarterBench=&TeamID=0&TwoWay=0"
+            f"&VsConference=&VsDivision=")
+
+
+def shots(s, mt):
+    return (f"{BASE}leaguedashteamshotlocations?Conference=&DateFrom=&DateTo=&DistanceRange=By%20Zone&Division="
+            f"&GameScope=&GameSegment=&LastNGames=0&LeagueID=00&Location=&MeasureType={mt}&Month=0&OpponentTeamID=0"
+            f"&Outcome=&PORound=0&PaceAdjust=N&PerMode=PerGame&Period=0&PlayerExperience=&PlayerPosition=&PlusMinus=N"
+            f"&Rank=N&Season={s}&SeasonSegment=&SeasonType=Regular%20Season&ShotClockRange=&StarterBench=&TeamID=0"
+            f"&VsConference=&VsDivision=")
+
+
+def pt(s, t, g):
+    return (f"{BASE}synergyplaytypes?LeagueID=00&PerMode=PerGame&PlayType={t}&PlayerOrTeam=T"
+            f"&SeasonType=Regular%20Season&SeasonYear={s}&TypeGrouping={g}")
+
+
+def stats_headers():
+    try:  # las mismas cabeceras que usa la librería nba_api
+        from nba_api.stats.library.http import STATS_HEADERS
+        return dict(STATS_HEADERS)
+    except Exception:  # noqa: BLE001
+        return {"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Referer": "https://www.nba.com/",
+                "Origin": "https://www.nba.com", "x-nba-stats-origin": "stats", "x-nba-stats-token": "true"}
+
+
+def fmt(v):
+    if isinstance(v, float):
+        v = round(v, 4)
+        return str(int(v)) if v == int(v) else repr(v)
+    return "" if v is None else str(v)
+
+
+def num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def csum(lines, i):
+    return round(sum(num(l.split(",")[i]) for l in lines), 3)
+
+
+def fetch_rankings(date):
+    jobs = []
+    for s in SEASONS:
+        for mt in ("Base", "Advanced", "Misc", "Opponent", "Scoring"):
+            jobs.append((f"{s}|dash|{mt}", dash(s, mt)))
+        jobs += [(f"{s}|shots|Base", shots(s, "Base")), (f"{s}|shots|Opponent", shots(s, "Opponent"))]
+        for t in PT:
+            for g in ("offensive", "defensive"):
+                jobs.append((f"{s}|pt|{t}|{g}", pt(s, t, g)))
+    H, R, errs = stats_headers(), {}, []
+    ses = requests.Session()
+    for n, (k, u) in enumerate(jobs, 1):
+        for a in range(2):
+            try:
+                r = ses.get(u, headers=H, timeout=30)
+                r.raise_for_status()
+                j = r.json()
+                R[k] = j["resultSets"][0] if isinstance(j["resultSets"], list) else j["resultSets"]
+                break
+            except Exception as e:  # noqa: BLE001
+                if a == 1:
+                    errs.append(f"{k}: {e}")
+                time.sleep(5)
+        if errs and n <= 2:  # si la primera falla, no seguir (evita el bloqueo de 15 min)
+            raise SystemExit("stats.nba.com no responde: " + "; ".join(errs))
+        time.sleep(1.5)
+    if errs:
+        raise SystemExit(f"{len(errs)} peticiones fallaron: " + "; ".join(errs[:5]))
+    log(f"stats.nba.com: {len(R)} de {len(jobs)} respuestas")
+
+    n2a = {"LA Clippers": "LAC"}
+    for k, rs in R.items():
+        if "|pt|" in k:
+            h = rs["headers"]
+            for r in rs["rowSet"]:
+                n2a[r[h.index("TEAM_NAME")]] = r[h.index("TEAM_ABBREVIATION")]
+    out, cks = {}, {}
+    skip = {"TEAM_ID", "TEAM_NAME", "GP", "W", "L", "W_PCT", "MIN", "CFID", "CFPARAMS"}
+    for s in SEASONS:
+        cols, rows = ["TEAM_ABBREVIATION", "GP"], {}
+        for mt in ("Base", "Advanced", "Misc", "Opponent", "Scoring"):
+            rs = R[f"{s}|dash|{mt}"]
+            h = rs["headers"]
+            for r in rs["rowSet"]:
+                a = n2a.get(r[h.index("TEAM_NAME")], r[h.index("TEAM_NAME")])
+                row = rows.setdefault(a, {"TEAM_ABBREVIATION": a, "GP": r[h.index("GP")]})
+                for i, c in enumerate(h):
+                    if c.endswith("_RANK") or c in skip or c.startswith("E_") or c.startswith("SP_WORK"):
+                        continue
+                    if c not in row:
+                        row[c] = r[i]
+                        if c not in cols:
+                            cols.append(c)
+        tl = [",".join(fmt(o.get(c)) for c in cols) for o in rows.values()]
+        out[f"nbacom_team_{s}"] = "\n".join([",".join(cols)] + tl)
+        cks[f"nbacom_team_{s}"] = [csum(tl, i + 1) for i in range(len(cols) - 1)]
+        pr = {}
+        for t in PT:
+            for g in ("offensive", "defensive"):
+                rs = R[f"{s}|pt|{t}|{g}"]
+                h = rs["headers"]
+                side = "off" if g == "offensive" else "def"
+                for r in rs["rowSet"]:
+                    d = pr.setdefault(f"{r[h.index('TEAM_ABBREVIATION')]},{side}", {})
+                    d[t + "_f"], d[t + "_p"] = r[h.index("POSS_PCT")], r[h.index("PPP")]
+        pc = [c for t in PT for c in (t + "_f", t + "_p")]
+        pl = [k + "," + ",".join(fmt(pr[k].get(c)) for c in pc) for k in sorted(pr)]
+        out[f"ptw_{s}"] = "\n".join(["team,side," + ",".join(pc)] + pl)
+        cks[f"ptw_{s}"] = [csum(pl, i + 2) for i in range(len(pc))]
+        sl = []
+        for mt, side in (("Base", "off"), ("Opponent", "def")):
+            rs = R[f"{s}|shots|{mt}"]
+            zones = rs["headers"][0]["columnNames"]
+            for r in rs["rowSet"]:
+                a = n2a.get(r[1], r[1])
+                vals = []
+                for z in Z:
+                    b = 2 + zones.index(z) * 3
+                    vals += [r[b + 1], r[b + 2]]
+                sl.append(a + "," + side + "," + ",".join(fmt(v) for v in vals))
+        sl.sort()
+        out[f"shw_{s}"] = "\n".join(["team,side," + ",".join(f"{z}_{x}" for z in ZS for x in ("fga", "pct"))] + sl)
+        cks[f"shw_{s}"] = [csum(sl, 2 + i) for i in range(len(ZS) * 2)]
+    return "\n".join(f"### {k}\n{v}" for k, v in out.items()) + "\n### CHECKSUMS\n" + json.dumps(cks) + "\n### END\n"
+
+
+def rankings(date, push):
+    raw = os.path.join(HERE, "db", "raw")
+    snap = os.path.join(raw, date)
+    prev = sorted(d for d in os.listdir(raw) if d < date and os.path.isdir(os.path.join(raw, d)))
+    existed = os.path.isdir(snap)
+    os.makedirs(snap, exist_ok=True)
+    if prev:  # B-Ref (respaldo) y DvP del snapshot anterior; meta.json lo hereda ingest_dump
+        for f in ("team_pergame.csv", "opp_pergame.csv", "dvp_statpick.csv"):
+            src = os.path.join(raw, prev[-1], f)
+            if os.path.exists(src) and not os.path.exists(os.path.join(snap, f)):
+                shutil.copy(src, snap)
+    open(os.path.join(snap, "page_dump.txt"), "w", encoding="utf-8").write(fetch_rankings(date))
+    r = subprocess.run([sys.executable, os.path.join(HERE, "db", "ingest_dump.py"), date, "--no-build"], cwd=HERE,
+                       capture_output=True, text=True)
+    log(r.stdout.strip(), r.stderr.strip()[-500:])
+    if r.returncode:
+        raise SystemExit("ingest_dump.py falló")
+    meta_p = os.path.join(snap, "meta.json")
+    meta = json.load(open(meta_p, encoding="utf-8"))
+    meta["cutoff"] = f"NBA.com consultado {date} {datetime.now(ET):%H:%M} ET desde el PC (tarea de Windows, sin Claude)"
+    if not existed:
+        meta["notes"] = ("Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py). team_pergame/opp_pergame "
+                         f"y DvP heredados de {prev[-1] if prev else '-'} hasta que la sesión de la mañana ponga los del día.")
+    else:
+        meta["notes"] = (meta.get("notes") or "") + " Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py)."
+    json.dump(meta, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for f in os.listdir(snap):  # formato de transporte: no se sube
+        if f == "page_dump.txt" or f.startswith(("ptw_", "shw_")) or f == "checksums.json":
+            os.remove(os.path.join(snap, f))
+    if push:
+        publish([f"db/raw/{date}"], f"Rankings NBA.com {date} (tarea del PC, sin Claude)")
+
+
+# ---------------------------------------------------------------- tracking (modelo 1.8.2)
+def pts_url(mt, last_n):
+    return (f"{BASE}leaguedashptstats?College=&Conference=&Country=&DateFrom=&DateTo=&Division=&DraftPick=&DraftYear="
+            f"&GameScope=&Height=&LastNGames={last_n}&LeagueID=00&Location=&Month=0&OpponentTeamID=0&Outcome=&PORound=0"
+            f"&PerMode=Totals&PlayerExperience=&PlayerOrTeam=Player&PlayerPosition=&PtMeasureType={mt}"
+            f"&Season={SEASONS[0]}&SeasonSegment=&SeasonType=Regular%20Season&StarterBench=&TeamID=0&VsConference="
+            f"&VsDivision=&Weight=")
+
+
+def tracking(date, push):
+    """tracking/<fecha>.csv: asistencias potenciales y oportunidades de rebote (últ. 10 y temporada), 4 consultas."""
+    H, ses, R = stats_headers(), requests.Session(), {}
+    for k, mt, n in (("a", "Passing", 10), ("b", "Rebounding", 10), ("c", "Passing", 0), ("d", "Rebounding", 0)):
+        for a in range(2):
+            try:
+                r = ses.get(pts_url(mt, n), headers=H, timeout=30)
+                r.raise_for_status()
+                rs = r.json()["resultSets"]
+                rs = rs[0] if isinstance(rs, list) else rs
+                R[k] = {row[rs["headers"].index("PLAYER_ID")]: dict(zip(rs["headers"], row)) for row in rs["rowSet"]}
+                break
+            except Exception as e:  # noqa: BLE001
+                if a == 1:
+                    raise SystemExit(f"tracking {mt} {n}: {e}")
+                time.sleep(5)
+        time.sleep(2)
+    cols = "player_id,player,team,g10,min10,ast10,pa10,reb10,rc10,g,min,ast,pa,reb,rc".split(",")
+    g = lambda k, pid, c: fmt((R[k].get(pid) or {}).get(c) or 0)  # noqa: E731
+    lines = [",".join(cols)]
+    for pid, x in R["a"].items():
+        name = str(x.get("PLAYER_NAME", "")).replace(",", " ")
+        lines.append(",".join([str(pid), name, str(x.get("TEAM_ABBREVIATION", "")), g("a", pid, "GP"), g("a", pid, "MIN"),
+                               g("a", pid, "AST"), g("a", pid, "POTENTIAL_AST"), g("b", pid, "REB"),
+                               g("b", pid, "REB_CHANCES"), g("c", pid, "GP"), g("c", pid, "MIN"), g("c", pid, "AST"),
+                               g("c", pid, "POTENTIAL_AST"), g("d", pid, "REB"), g("d", pid, "REB_CHANCES")]))
+    p = os.path.join(HERE, "tracking", f"{date}.csv")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+    log(f"tracking: {len(lines) - 1} jugadores -> tracking/{date}.csv")
+    if push:
+        publish([f"tracking/{date}.csv"], f"Tracking NBA.com {date} (tarea del PC, sin Claude)")
+
+
+# ---------------------------------------------------------------- Betano (solo lectura)
+BETANO = "https://www.betano.co"
+# título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
+STATS = [
+    ("robos + bloqueos", "stocks"), ("bloqueos", "blk"), ("perdidas de balon", "tov"),
+    ("total de tiros de tres puntos anotados", "fg3m"),
+    ("puntos + rebotes + asistencias", "pra"), ("puntos + rebotes", "pr"), ("puntos + asistencias", "pa"),
+    ("rebotes + asistencias", "ra"), ("robos + tapones", "stocks"), ("puntos", "pts"), ("rebotes", "reb"),
+    ("asistencias", "ast"), ("triples", "fg3m"), ("tiros de 3", "fg3m"), ("robos", "stl"), ("tapones", "blk"),
+    ("perdidas", "tov"),
+]
+
+
+def plain(s):
+    import unicodedata
+    return " ".join(unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().split())
+
+
+def stat_of(title):
+    t = plain(title)
+    if "mas/menos" not in t and "mas / menos" not in t:
+        return None  # escalonadas X+, primera canasta, etc.
+    t = t.replace("mas/menos", "").replace("mas / menos", "").strip(" -")
+    t = t.replace(" y ", " + ").replace("+", " + ")
+    t = " ".join(t.split())
+    for k, v in STATS:
+        if t == k or t == k + " anotados" or t.startswith(k + " ("):
+            return v
+    return None
+
+
+def amer(d):
+    d = float(d)
+    return round((d - 1) * 100, 1) if d >= 2 else round(-100 / (d - 1), 1)
+
+
+def bget(path):
+    r = requests.get(BETANO + path, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def betano(date, push):
+    lg = bget("/api/sport/baloncesto/ee-uu/nba/441g/")
+    evs = [e for b in lg["data"].get("blocks", []) for e in b.get("events", [])]
+    day = datetime.fromisoformat(date).date()
+    todays = []
+    for e in evs:
+        st = e.get("startTime")
+        if st:
+            when = datetime.fromtimestamp(st / 1000, timezone.utc).astimezone(ET).date()
+            if when != day:
+                continue
+        todays.append(e)
+    log(f"Betano: {len(evs)} partidos NBA en la lista, {len(todays)} del {date}")
+    props, unknown = {}, set()
+    for e in todays:
+        time.sleep(2)
+        try:
+            ev = bget(f"/api{e['url']}?bt=1")["data"]["event"]
+        except Exception as ex:  # noqa: BLE001
+            log("  error en", e.get("name"), ex)
+            continue
+        n0 = sum(len(v) for v in props.values())
+        for m in ev.get("markets", []):
+            tl = m.get("tableLayout") or {}
+            title = tl.get("title") or m.get("name") or ""
+            st = stat_of(title)
+            if not st:
+                if "mas/menos" in plain(title):
+                    unknown.add(title)
+                continue
+            for row in tl.get("rows", []):
+                player = (row.get("title") or "").strip()
+                best = None
+                for gs in row.get("groupSelections", []):
+                    o = u = None
+                    for sel in gs.get("selections", []):
+                        nm = plain(sel.get("name") or "")
+                        if nm.startswith("mas"):
+                            o = sel.get("price")
+                        elif nm.startswith("menos"):
+                            u = sel.get("price")
+                    line = gs.get("handicap")
+                    if not (player and o and u and line is not None and o > 1 and u > 1):
+                        continue
+                    gap = abs(math.log(o - 1) + math.log(u - 1))
+                    if best is None or gap < best[0]:
+                        best = (gap, float(line), amer(o), amer(u))
+                if best:
+                    props.setdefault(player, {})[st] = list(best[1:])
+        log(f"  {e.get('name')}: {sum(len(v) for v in props.values()) - n0} props")
+    if unknown:
+        log("  mercados O/U sin estadística conocida:", "; ".join(sorted(unknown)))
+    if not props:
+        raise SystemExit("Betano: 0 props (¿aún no publica los mercados de jugadores?)")
+    p = os.path.join(HERE, "odds", "props", f"{date}_CO.json")
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(props, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log(f"Betano: {len(props)} jugadores, {sum(len(v) for v in props.values())} props -> odds/props/{date}_CO.json")
+    if push:
+        publish([f"odds/props/{date}_CO.json"], f"Props Betano {date} (tarea del PC, sin Claude)")
+
+
+def main():
+    a = sys.argv[1:]
+    what = a[0] if a else ""
+    date = a[a.index("--fecha") + 1] if "--fecha" in a else f"{datetime.now(ET):%Y-%m-%d}"
+    push = "--sin-push" not in a
+    os.makedirs(os.path.join(HERE, "pc", "logs"), exist_ok=True)
+    code = 0
+    try:
+        if push:
+            git("pull", "-q", "--rebase", "origin", "main")
+        if what == "rankings":  # 9:30: tracking primero (lo lee el borrador de las 10:45), luego rankings
+            try:
+                tracking(date, push)
+            except SystemExit as e:
+                log("ERROR tracking:", e.code)
+                code = 1
+            time.sleep(5)
+            rankings(date, push)
+        elif what == "tracking":
+            tracking(date, push)
+        elif what == "betano":
+            betano(date, push)
+        else:
+            raise SystemExit(__doc__)
+    except SystemExit as e:
+        if e.code not in (None, 0):
+            log("ERROR:", e.code)
+            code = 1
+    except Exception as e:  # noqa: BLE001
+        log("ERROR:", repr(e))
+        code = 1
+    with open(os.path.join(HERE, "pc", "logs", f"{date}_{what}.log"), "a", encoding="utf-8") as f:
+        f.write("\n".join(LOG) + "\n")
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main())

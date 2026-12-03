@@ -28,3 +28,17 @@ questionable 0.5, doubtful 0.2) y no lee Betano ni noticias sueltas (X, Rotoworl
 
 Si `results/AYER.json` ya tiene todos los partidos, no hace nada (así no choca con la tarea de Claude de las 3:10).
 A mano: Actions → "Autopiloto NBA - resultados" → Run workflow (fecha opcional).
+
+## Tarea de Windows del PC (sin Claude, desde el 3-dic)
+
+Lo que GitHub Actions no puede bajar (stats.nba.com y Betano CO dan 403 desde sus servidores) lo baja el PC de Nicolas
+con `pc/tarea_pc.py`, en una copia del repo aparte (`Documents\NCDataPredictor\nba-auto`, venv `..\.venv-auto` con
+requests, nba_api, pandas y numpy), y lo sube directo a main:
+
+| Hora (Bogotá) | Modo | Sube |
+|---|---|---|
+| 9:30 | `rankings` | `tracking/HOY.csv` (modelo 1.8.2) y `db/raw/HOY/` (stats.nba.com: métricas, play types, zonas) |
+| 10:50 y 16:30 | `betano` | `odds/props/HOY_CO.json` (props O/U de Betano, solo lectura) |
+
+Se instalan con `pc\instalar_tareas.bat` (carpeta "NCData" del Programador de tareas). Registro en `pc/logs/`.
+Si el PC está apagado no pasa nada: la sesión de la mañana usa el snapshot anterior y Betano por Chrome si falta.
