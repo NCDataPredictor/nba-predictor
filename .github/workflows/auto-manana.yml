@@ -3,13 +3,16 @@
 # medias de jugadores y equipos; scoresandodds: props; Kambi: Rushbet/BetPlay) -> build_db -> build_slate -> build_site.
 #
 # Modo (variable de repositorio AUTOPILOTO_MANANA, Settings -> Secrets and variables -> Actions -> Variables):
-#   "ensayo" (o sin variable): NO publica; sube todo a la rama autopiloto-ensayo para comparar con lo de Claude.
+#   "borrador" (o sin variable, desde el 3-dic): sube a main SOLO los insumos (slates/borrador/HOY.json, raw/HOY/,
+#      odds/HOY.json, odds/co/, h2h) para que la sesión de Claude de las 11:20 no tenga que bajar nada: ella revisa
+#      bajas y el adj, simula y publica. Además deja el ensayo completo en la rama autopiloto-ensayo.
+#   "ensayo": NO sube nada a main; todo a la rama autopiloto-ensayo para comparar con lo de Claude.
 #   "publicar": sube a main y la web lo muestra (si main ya tiene slates/HOY.json, no lo pisa).
 # "Run workflow" deja elegir fecha y modo para una corrida.
 name: Autopiloto NBA - picks de la mañana
 on:
   schedule:
-    - cron: "30 16 * * *"   # 11:30 Bogotá
+    - cron: "45 15 * * *"   # 10:45 Bogotá (antes de la sesión de Claude de las 11:20)
     - cron: "30 18 * * *"   # 13:30 Bogotá: rehace si la de las 11:30 salió sin props
   workflow_dispatch:
     inputs:
@@ -17,7 +20,7 @@ on:
         description: Jornada (AAAA-MM-DD); vacío = hoy en hora de EE. UU.
         required: false
       modo:
-        description: ensayo o publicar (vacío = variable AUTOPILOTO_MANANA)
+        description: borrador, ensayo o publicar (vacío = variable AUTOPILOTO_MANANA)
         required: false
 permissions:
   contents: write
@@ -37,7 +40,7 @@ jobs:
         id: run
         env:
           FECHA: ${{ inputs.fecha }}
-          MODO: ${{ inputs.modo || vars.AUTOPILOTO_MANANA || 'ensayo' }}
+          MODO: ${{ inputs.modo || vars.AUTOPILOTO_MANANA || 'borrador' }}
           EVENTO: ${{ github.event.schedule }}
         run: |
           D=${FECHA:-$(TZ=America/New_York date +%F)}
@@ -51,9 +54,19 @@ jobs:
               echo "main ya tiene slates/$D.json (publicado antes): no se pisa."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
             fi
           fi
-          set +e; python auto/manana.py "$D"; rc=$?; set -e
-          if [ $rc = 2 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
-          [ $rc != 0 ] && exit $rc
+          if [ "$MODO" = borrador ] && [ "$EVENTO" = "30 18 * * *" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$MODO" = borrador ]; then
+            if [ -f "slates/$D.json" ]; then echo "main ya tiene slates/$D.json: no hace falta borrador."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            set +e; python auto/manana.py "$D" --borrador; rc=$?; set -e
+            if [ $rc = 2 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            [ $rc != 0 ] && exit $rc
+            HOOK= ONESIGNAL_REST_API_KEY= auto/publicar.sh "Insumos jornada $D para la sesión de la mañana (autopiloto)" slates/borrador raw/$D odds h2h
+            cp "slates/borrador/$D.json" "slates/$D.json"   # el ensayo sigue con el mismo borrador
+          else
+            set +e; python auto/manana.py "$D"; rc=$?; set -e
+            if [ $rc = 2 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            [ $rc != 0 ] && exit $rc
+          fi
           python db/build_db.py > /dev/null
           python build_slate.py "slates/$D.json" 40000 | tail -3
           python build_site.py "$D" --sims 40000 --stage morning --for "$D" | tail -12 | tee /tmp/site.log
@@ -74,6 +87,7 @@ jobs:
           auto/publicar.sh "Picks jornada $D (autopiloto)" docs slates games raw db/raw odds h2h
       - name: Guardar ensayo (sin publicar)
         if: steps.run.outputs.skip != '1' && steps.run.outputs.modo != 'publicar'
+        # en borrador el ensayo parte del commit de insumos que ya está en main
         env:
           D: ${{ steps.run.outputs.fecha }}
         run: |

@@ -5,7 +5,8 @@ Uso:
     python auto/revision.py 2026-12-03 [--label "Revisión 18:15 ET"]
 
 Compara slates/<fecha>.json con lo actual:
-  - parte de ESPN (OUT nuevo, vuelve a jugar, duda nueva o que cambió >= 0.2)
+  - parte de ESPN (OUT nuevo, duda nueva o que cambió >= 0.2; quien no figura en ESPN conserva lo del slate)
+  - el adj del slate se mueve solo por lo nuevo, con la regla de auto/manana.py (no se recalcula entero)
   - cuotas de DraftKings vía ESPN (spread o total >= 1 punto, ML >= 15 céntimos americanos)
   - props de scoresandodds: línea movida de un jugador con pick publicado
 Si algo cambió: anota las bajas en docs/data/bajas.json (bajas.py), actualiza el slate y las cuotas, re-simula solo
@@ -60,26 +61,33 @@ def main():
     teams = {t for g in pend for t in (g["away"], g["home"])}
     out, gtd, notes = M.injuries(date, teams, cur_names)
     live = {f"{g['away']}@{g['home']}": g for g in M.schedule(date)}
-    changes, resim, new_out, back = [], [], [], []
+    changes, resim, new_out = [], [], []
     stamp = f"{now:%H:%M} ET"
+    ppg = {r["Player"]: (r["Team"], float(r["PTS"]) if int(r["G"] or 0) >= 3 else 0.0) for r in cur}
+    who = lambda n: ppg.get(n, ("", 0.0))  # noqa: E731
     for g in pend:
         key = f"{g['away']}@{g['home']}"
         ch = []
         o_new = set(out.get(g["away"], []) + out.get(g["home"], []))
         o_old = set(g.get("out", []))
+        gt_old = g.get("gtd") or {}
+        gt_new = {**gtd.get(g["away"], {}), **gtd.get(g["home"], {})}
+        lost = {}  # puntos por partido que se pierden de más por equipo (para mover el adj que ya tenía el slate)
         for n in sorted(o_new - o_old):
             ch.append(f"{n} OUT")
             new_out.append((n, key))
-        for n in sorted(o_old - o_new):
-            if n not in (g.get("gtd") or {}):  # ya no figura como baja en ESPN
-                ch.append(f"{n} vuelve")
-                back.append(n)
-        gt_new = {**gtd.get(g["away"], {}), **gtd.get(g["home"], {})}
-        gt_old = g.get("gtd") or {}
-        for n in set(gt_new) | set(gt_old):
-            a, b = gt_old.get(n, 1.0), gt_new.get(n, 0.0 if n in o_new else 1.0)
-            if abs(a - b) >= 0.2 and not (n in o_new and n not in o_old):
-                ch.append(f"{n} duda {a:.2f}→{b:.2f}")
+            t, ppg = who(n)
+            lost[t] = lost.get(t, 0) + ppg * gt_old.get(n, 1.0)
+        # Solo se tocan las dudas de jugadores que figuran en el parte de ESPN; quien no figura conserva lo del slate
+        # (la sesión de la mañana pudo sacarlo de otra fuente) y nadie "vuelve" por no aparecer en ESPN.
+        for n, b_ in gt_new.items():
+            if n in o_old:
+                continue
+            a_ = gt_old.get(n, 1.0)
+            if abs(a_ - b_) >= 0.2:
+                ch.append(f"{n} duda {a_:.2f}→{b_:.2f}")
+                t, ppg = who(n)
+                lost[t] = lost.get(t, 0) + ppg * (a_ - b_)
         mk_new, mk_old = (live.get(key) or {}).get("market") or {}, g.get("market") or {}
         for k, thr in (("spread_home", 1.0), ("total", 1.0)):
             if k in mk_new and k in mk_old and abs(mk_new[k] - mk_old[k]) >= thr:
@@ -88,11 +96,16 @@ def main():
             if k in mk_new and k in mk_old and abs(mk_new[k] - mk_old[k]) >= 15:
                 ch.append(f"{k} {mk_old[k]}→{mk_new[k]}")
         if ch:
-            g["out"] = sorted(o_new | (o_old - set(back)))
-            g["gtd"] = {n: p for n, p in gt_new.items() if n not in g["out"]}
-            g["adj"] = {t: a for t in (g["away"], g["home"])
-                        if (a := M.roster_adj(t, [n for n in g["out"] if any(r["Player"] == n and r["Team"] == t for r in cur)],
-                                              gtd.get(t, {}), cur))}
+            g["out"] = sorted(o_new | o_old)
+            g["gtd"] = {n: p for n, p in {**gt_old, **gt_new}.items() if n not in g["out"]}
+            adj = g.setdefault("adj", {})
+            for t, l in lost.items():
+                if not t or abs(l) < 1:
+                    continue
+                x = adj.setdefault(t, {"o": 0.0, "d": 0.0, "why": ""})
+                x["o"] = max(M.ADJ_O_MIN, round((x.get("o", 0) + M.ADJ_O_PER_PPG * l) * 4) / 4)
+                x["d"] = min(M.ADJ_D_MAX, round((x.get("d", 0) + M.ADJ_D_PER_PPG * l) * 4) / 4)
+                x["why"] = (x.get("why", "") + f"; {label}: {l:+.1f} ppg (regla)").lstrip("; ")
             if all(k in mk_new for k in ("ml_home", "spread_home", "total")):
                 g["market"] = mk_new
             g.setdefault("notes", []).append(f"{label}: " + "; ".join(ch))
@@ -127,8 +140,6 @@ def main():
     print("\n".join(changes))
     for n, key in new_out:
         run("bajas.py", "add", date, n, "--note", "parte de ESPN", "--source", f"ESPN {stamp} (autopiloto)", soft=True)
-    for n in back:
-        run("bajas.py", "rm", date, n, soft=True)
     json.dump(sl, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     op = os.path.join(HERE, "odds", f"{date}.json")
     od = json.load(open(op, encoding="utf-8")) if os.path.exists(op) else {"date": date, "games": {}}

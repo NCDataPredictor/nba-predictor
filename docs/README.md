@@ -21,6 +21,15 @@ Cada jornada se publica tres veces (tareas programadas en la nube, hora de Colom
 | `pregame` | 30-60 min antes del primer partido | bajas de última hora (ESPN injuries); re-simula solo si algo cambió | `python build_site.py HOY --sims 40000 --stage pregame --for HOY` |
 | `pregame` (horaria) | cada hora después, mientras queden partidos por empezar | bajas y cuotas de los partidos aún sin empezar; re-simula y publica solo si algo cambió; se detiene sola | `python build_site.py HOY_<AWAY>@<HOME> ... --sims 40000 --stage pregame --for HOY` |
 
+**Mañana con borrador del autopiloto (desde el 3-dic):** a las 10:45 la acción `auto-manana.yml` sube a main
+`slates/borrador/HOY.json` (calendario, horas, cuotas DraftKings, b2b, bajas y dudas del parte de ESPN, `adj` por regla,
+props de scoresandodds y de Rushbet/BetPlay), `raw/HOY/cur.csv` y `prior.csv` (basketball-reference), `odds/HOY.json`
+(DraftKings + Rushbet/BetPlay), `odds/co/HOY.json`, los H2H 2025-26 que faltaban y `slates/borrador/HOY/team_pergame.csv`
+/ `opp_pergame.csv`. La sesión de las 11:20 NO vuelve a bajar nada de eso: copia el borrador a `slates/HOY.json`, revisa
+bajas con otras fuentes y el `adj` (es cálculo de la sesión), añade Betano, simula y publica.
+**Revisiones de bajas y cuotas (desde el 3-dic):** las hace `auto-revision.yml` cada hora (sin Claude). La sesión de la
+mañana ya no programa la cadena de revisiones.
+
 **Mañana: segunda fuente de props (obligatorio desde el 2-dic).** Además de las props del slate, la tarea de la
 mañana guarda SIEMPRE las de la otra fuente en `odds/props/HOY_CO.json` (Betano, leído desde el Chrome del PC: memoria
 nba-betano-chrome; todos los O/U, también robos, tapones y robos+tapones) o `odds/props/HOY_US.json` (scoresandodds,
