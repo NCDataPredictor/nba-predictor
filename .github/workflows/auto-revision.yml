@@ -1,0 +1,63 @@
+# Autopiloto NBA (3-dic): revisión de bajas y cuotas cada hora mientras queden partidos de HOY por empezar,
+# sin sesiones de Claude (auto/revision.py: parte de ESPN, cuotas DraftKings vía ESPN, props de scoresandodds).
+# Re-simula y publica solo si algo cambió; si no quedan partidos por empezar, no hace nada.
+# Modo (variable de repositorio AUTOPILOTO_REVISION): "ensayo" (por defecto) trabaja sobre la rama autopiloto-ensayo;
+# "publicar" sobre main.
+name: Autopiloto NBA - revisión de bajas y cuotas
+on:
+  schedule:
+    - cron: "15 16-23 * * *"   # 11:15 a 18:15 Bogotá (domingos y festivos hay partidos temprano)
+    - cron: "15 0-3 * * *"     # 19:15 a 22:15 Bogotá
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: ensayo o publicar (vacío = variable AUTOPILOTO_REVISION)
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: nba-publicar
+  cancel-in-progress: false
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Elegir rama
+        id: modo
+        env:
+          MODO: ${{ inputs.modo || vars.AUTOPILOTO_REVISION || 'ensayo' }}
+        run: |
+          echo "modo=$MODO" >> "$GITHUB_OUTPUT"
+          if [ "$MODO" = publicar ]; then echo "ref=main" >> "$GITHUB_OUTPUT"; else echo "ref=autopiloto-ensayo" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.modo.outputs.ref }}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas
+      - name: Revisar
+        id: run
+        run: |
+          D=$(TZ=America/New_York date +%F)
+          echo "fecha=$D" >> "$GITHUB_OUTPUT"
+          [ -f "slates/$D.json" ] || { echo "Sin slates/$D.json en ${{ steps.modo.outputs.ref }}"; exit 0; }
+          set +e; python auto/revision.py "$D" | tee /tmp/rev.log; rc=${PIPESTATUS[0]}; set -e
+          { echo "### $D (${{ steps.modo.outputs.modo }})"; echo '```'; cat /tmp/rev.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          [ $rc = 0 ] && echo "cambio=1" >> "$GITHUB_OUTPUT"
+          [ $rc = 0 ] || [ $rc = 4 ] || [ $rc = 5 ]
+      - name: Publicar
+        if: steps.run.outputs.cambio == '1'
+        env:
+          HOOK: ${{ steps.modo.outputs.modo == 'publicar' && secrets.CF_DEPLOY_HOOK_NCDATA || '' }}
+          ONESIGNAL_REST_API_KEY: ${{ steps.modo.outputs.modo == 'publicar' && secrets.ONESIGNAL_REST_API_KEY || '' }}
+          D: ${{ steps.run.outputs.fecha }}
+          REF: ${{ steps.modo.outputs.ref }}
+        run: |
+          if [ "$REF" = main ]; then
+            auto/publicar.sh "Revisión $D $(TZ=America/New_York date +%H:%M) ET: bajas/cuotas (autopiloto)" docs slates games odds
+          else
+            git config user.name "NCData autopiloto"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A docs slates games odds && git commit -qm "Ensayo revisión $D (no publicado)" && git push -q origin HEAD:autopiloto-ensayo
+          fi
