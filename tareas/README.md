@@ -42,3 +42,9 @@ requests, nba_api, pandas y numpy), y lo sube directo a main:
 
 Se instalan con `pc\instalar_tareas.bat` (carpeta "NCData" del Programador de tareas). Registro en `pc/logs/`.
 Si el PC está apagado no pasa nada: la sesión de la mañana usa el snapshot anterior y Betano por Chrome si falta.
+
+## Reloj de respaldo (desde el 3-dic)
+
+El 3-dic ningún cron (schedule) de GitHub se disparó en este repo. `reloj.yml` corre `auto/reloj.py` ~5 h 40 min: a la
+hora de cada cron del autopiloto (resultados, borrador de la mañana, revisiones) lanza esa acción con workflow_dispatch
+si no corrió sola en ese turno, y al terminar se relanza. Para pararlo, desactivar "Reloj del autopiloto" en Actions.
