@@ -1,37 +1,27 @@
-# Temporal: baja muestras de las fuentes a fixtures/ en esta rama para desarrollar los parsers (se borra antes del merge).
+# Temporal: prueba auto/manana.py de punta a punta en esta rama, sin subir nada (se borra antes del merge).
 name: Prueba autopiloto
 on:
   push:
     branches: ["claude/**"]
-    paths: [".github/workflows/auto-prueba.yml"]
-permissions:
-  contents: write
+    paths: ["auto/**", ".github/workflows/auto-prueba.yml"]
 jobs:
-  muestras:
+  prueba:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Bajar muestras
+      - run: pip install -q numpy pandas
+      - name: Mañana de punta a punta (sin subir)
         run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          mkdir -p fixtures; cd fixtures
-          D=2026-12-03; DD=20261203
-          c() { curl -s -m 40 -A "$UA" -o "$1" "$2"; echo "$1 $(wc -c < $1)"; }
-          c espn_scoreboard.json "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$DD"
-          c espn_scoreboard_prev.json "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202"
-          c espn_injuries.json "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
-          EID=$(python3 -c "import json;print(json.load(open('espn_scoreboard.json'))['events'][0]['id'])")
-          c espn_summary_pre.json "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=$EID"
-          c bref_per_game.html "https://www.basketball-reference.com/leagues/NBA_2027_per_game.html"
-          sleep 4
-          c bref_league.html "https://www.basketball-reference.com/leagues/NBA_2027.html"
-          c sao_nba.html "https://www.scoresandodds.com/nba?date=$D"
-          for s in points rebounds assists 3-pointers; do c sao_$s.html "https://www.scoresandodds.com/nba/props/$s?date=$D"; sleep 2; done
-          c sao_pra.html "https://www.scoresandodds.com/nba/props/points,-rebounds,-&-assists?date=$D"
-          cd ..; python odds/fetch_co.py $D --no-merge > fixtures/fetch_co.log 2>&1 || true; tail -3 fixtures/fetch_co.log
-          ls odds/co odds/co_raw 2>/dev/null | tail -3; cp odds/co/$D.json fixtures/co_$D.json 2>/dev/null || true
-          gzip -9 fixtures/*.html fixtures/*.json
-          git config user.name autopiloto; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fixtures && git commit -qm "muestras de fuentes" && git push -q origin HEAD:${GITHUB_REF_NAME}
+          D=2026-12-03
+          time python auto/manana.py $D
+          python db/build_db.py > /dev/null
+          time python build_slate.py slates/$D.json 40000 | tail -3
+          time python build_site.py $D --sims 40000 --stage morning --for $D | tail -12
+          python -c "
+          import json; s=json.load(open('slates/$D.json'))
+          for g in s['games']: print(json.dumps(g, ensure_ascii=False)[:600])
+          print(len(s['prop_lines']), 'jugadores con props;', s['sources'].get('props'), s['sources'].get('props_co'))"
+          git status --short | head -30
