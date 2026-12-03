@@ -63,8 +63,8 @@ def main():
     live = {f"{g['away']}@{g['home']}": g for g in M.schedule(date)}
     changes, resim, new_out = [], [], []
     stamp = f"{now:%H:%M} ET"
-    ppg = {r["Player"]: (r["Team"], float(r["PTS"]) if int(r["G"] or 0) >= 3 else 0.0) for r in cur}
-    who = lambda n: ppg.get(n, ("", 0.0))  # noqa: E731
+    PPG = {r["Player"]: (r["Team"], float(r["PTS"]) if int(r["G"] or 0) >= 3 else 0.0) for r in cur}
+    who = lambda n: PPG.get(n, ("", 0.0))  # noqa: E731
     for g in pend:
         key = f"{g['away']}@{g['home']}"
         ch = []
