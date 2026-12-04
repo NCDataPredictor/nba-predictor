@@ -2625,6 +2625,11 @@ def main():
         defmatch.build({os.path.basename(p)[:10] for p in paths} | sim_dates)
     except Exception as e:
         print(f"ERROR defmatch: {e}")
+    try:  # roles y estilos (solo web): docs/data/roles/<id>.json con roles/<fecha>.json del PC
+        import roles_view
+        roles_view.build({os.path.basename(p)[:10] for p in paths} | sim_dates)
+    except Exception as e:
+        print(f"ERROR roles: {e}")
     if sim_dates:  # bajas de última hora (bajas.py): las que ya entraron en la simulación quedan marcadas "sim"
         import bajas
         bajas.sync(sim_dates)

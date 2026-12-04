@@ -6,6 +6,7 @@ Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_
     python pc/tarea_pc.py rankings [--fecha 2026-12-04] [--sin-push]
     python pc/tarea_pc.py betano   [--fecha 2026-12-04] [--sin-push]
     python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
+    python pc/tarea_pc.py roles    [--fecha 2026-12-04] [--sin-push] [--hist 2026-11-09,2026-11-16]  (también en "rankings")
 
 rankings: las 54 peticiones de nba/fuentes/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
           recibe ráfagas) -> datos/db/raw/<fecha>/page_dump.txt -> `python nba/fuentes/ingest_dump.py <fecha> --no-build` (sumas de
@@ -17,6 +18,8 @@ betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) de
           regla P de build_site.py.
 tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
           modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
+roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> roles/<fecha>.json
+          (sección "Roles y estilos" del Análisis y backtest de posición funcional); ~17 consultas.
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
 import json, math, os, shutil, subprocess, sys, time
@@ -285,6 +288,84 @@ def tracking(date, push):
         publish([f"datos/tracking/{date}.csv"], f"Tracking NBA.com {date} (tarea del PC, sin Claude)")
 
 
+# ---------------------------------------------------------------- roles (uso y rol real en cancha, 4-dic)
+def pdash_url(mt, last_n="0", date_to="", season=None):
+    return (f"{BASE}leaguedashplayerstats?College=&Conference=&Country=&DateFrom=&DateTo={date_to}&Division="
+            f"&DraftPick=&DraftYear=&GameScope=&GameSegment=&Height=&ISTRound=&LastNGames={last_n}&LeagueID=00"
+            f"&Location=&MeasureType={mt}&Month=0&OpponentTeamID=0&Outcome=&PORound=0&PaceAdjust=N&PerMode=Totals"
+            f"&Period=0&PlayerExperience=&PlayerPosition=&PlusMinus=N&Rank=N&Season={season or SEASONS[0]}"
+            f"&SeasonSegment=&SeasonType=Regular%20Season&ShotClockRange=&StarterBench=&TeamID=0&TwoWay=0"
+            f"&VsConference=&VsDivision=&Weight=")
+
+
+def ppt_url(t, season=None):
+    return (f"{BASE}synergyplaytypes?LeagueID=00&PerMode=Totals&PlayType={t}&PlayerOrTeam=P"
+            f"&SeasonType=Regular%20Season&SeasonYear={season or SEASONS[0]}&TypeGrouping=offensive")
+
+
+ADV = ("GP", "MIN", "USG_PCT", "AST_PCT", "AST_TO", "OREB_PCT", "DREB_PCT", "REB_PCT", "TS_PCT", "PACE", "POSS")
+
+
+def _rs(ses, H, u, what):
+    for a in range(2):
+        try:
+            r = ses.get(u, headers=H, timeout=30)
+            r.raise_for_status()
+            rs = r.json()["resultSets"]
+            rs = rs[0] if isinstance(rs, list) else rs
+            time.sleep(1.5)
+            return [dict(zip(rs["headers"], row)) for row in rs["rowSet"]]
+        except Exception as e:  # noqa: BLE001
+            if a == 1:
+                raise SystemExit(f"roles {what}: {e}")
+            time.sleep(5)
+
+
+def roles(date, push, hist=()):
+    """roles/<fecha>.json: uso (USG%), % de asistencias, rebotes, penetraciones, toques y play types por jugador
+    (temporada y últimos 10), para la sección "Roles y estilos" y el backtest de posición funcional. ~17 consultas.
+    hist: fechas YYYY-MM-DD para guardar además roles/hist/<fecha>.csv (Advanced hasta ese día, para backtests)."""
+    H, ses = stats_headers(), requests.Session()
+    P = {}
+
+    def put(rows, keys, suffix=""):
+        for x in rows:
+            p = P.setdefault(x["PLAYER_ID"], {"name": x.get("PLAYER_NAME"), "team": x.get("TEAM_ABBREVIATION")})
+            for k in keys:
+                v = x.get(k)
+                if v is not None:
+                    p[k.lower() + suffix] = round(v, 4) if isinstance(v, float) else v
+
+    put(_rs(ses, H, pdash_url("Advanced"), "advanced"), ADV)
+    put(_rs(ses, H, pdash_url("Advanced", "10"), "advanced10"), ("GP", "MIN", "USG_PCT", "AST_PCT", "REB_PCT"), "10")
+    put(_rs(ses, H, pdash_url("Base"), "base"), ("FGA", "FG3A", "FTA", "TOV", "AST", "PTS", "REB"))
+    put(_rs(ses, H, pts_url("Drives", 0), "drives"), ("DRIVES", "DRIVE_PTS", "DRIVE_PASSES", "DRIVE_AST", "DRIVE_FGA"))
+    put(_rs(ses, H, pts_url("Possessions", 0), "possessions"),
+        ("TOUCHES", "FRONT_CT_TOUCHES", "TIME_OF_POSS", "ELBOW_TOUCHES", "POST_TOUCHES", "PAINT_TOUCHES"))
+    put(_rs(ses, H, pts_url("Passing", 0), "passing"), ("PASSES_MADE", "POTENTIAL_AST"))
+    for t in PT:
+        for x in _rs(ses, H, ppt_url(t), f"pt {t}"):
+            p = P.setdefault(x["PLAYER_ID"], {"name": x.get("PLAYER_NAME"), "team": x.get("TEAM_ABBREVIATION")})
+            p.setdefault("pt", {})[t] = [x.get("POSS") or 0, round(x.get("PPP") or 0, 3), round(x.get("POSS_PCT") or 0, 4)]
+    P = {str(k): v for k, v in P.items() if v.get("min")}
+    out = {"date": date, "season": SEASONS[0], "fetched": f"{datetime.now(ET):%Y-%m-%d %H:%M} ET", "players": P}
+    p = os.path.join(HERE, "roles", f"{date}.json")
+    os.makedirs(os.path.join(HERE, "roles", "hist"), exist_ok=True)
+    json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    paths = [f"roles/{date}.json"]
+    for d in hist:
+        mdy = f"{d[5:7]}%2F{d[8:10]}%2F{d[:4]}"
+        rows = _rs(ses, H, pdash_url("Advanced", date_to=mdy), f"hist {d}")
+        cols = ["PLAYER_ID", "PLAYER_NAME", "TEAM_ABBREVIATION", *ADV]
+        lines = [",".join(c.lower() for c in cols)] + [
+            ",".join(fmt(x.get(c)).replace(",", " ") for c in cols) for x in rows]
+        open(os.path.join(HERE, "roles", "hist", f"{d}.csv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+        paths.append(f"roles/hist/{d}.csv")
+    log(f"roles: {len(P)} jugadores -> roles/{date}.json" + (f" + {len(hist)} históricos" if hist else ""))
+    if push:
+        publish(paths, f"Roles y uso NBA.com {date} (tarea del PC, sin Claude)")
+
+
 # ---------------------------------------------------------------- Betano (solo lectura)
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
@@ -413,9 +494,17 @@ def main():
                 log("ERROR tracking:", e.code)
                 code = 1
             time.sleep(5)
+            try:
+                roles(date, push)
+            except SystemExit as e:
+                log("ERROR roles:", e.code)
+                code = 1
+            time.sleep(5)
             rankings(date, push)
         elif what == "tracking":
             tracking(date, push)
+        elif what == "roles":
+            roles(date, push, a[a.index("--hist") + 1].split(",") if "--hist" in a else ())
         elif what == "betano":
             betano(date, push)
         else:
