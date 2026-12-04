@@ -3,7 +3,7 @@
 rotación, más sus tipos de jugada (Synergy) frente a lo que concede la defensa rival en cada uno. Solo web: no
 cambia la simulación ni los picks.
 
-Entrada: roles/<fecha>.json (pc/tarea_pc.py roles, desde el PC; se usa el más reciente <= fecha del partido),
+Entrada: datos/roles/<fecha>.json (pc/tarea_pc.py roles, desde el PC; se usa el más reciente <= fecha del partido),
 docs/data/<id>.json (rotación proyectada) y db/rankings_latest.json (play types defensivos de cada equipo).
 Salida: docs/data/roles/<id>.json.
 
@@ -13,13 +13,13 @@ Posición en cancha (fpos, 1 = base ... 5 = pívot): 3 − manejo + interior, co
 (z contra los jugadores de la liga con 150+ minutos). Entre los cinco titulares, el de fpos más baja hace de base,
 el siguiente de escolta, etc. (fslot). Así LeBron (PF en la lista) sale como armador si es quien más crea.
 
-    python roles_view.py [fecha ...]     (sin fechas: todas las jornadas con roles disponibles)
+    python nba/roles_view.py [fecha ...]     (sin fechas: todas las jornadas con roles disponibles)
 """
 import glob, json, os, sys, unicodedata, re
 
 import numpy as np
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del repo
 OUT = os.path.join(HERE, "docs", "data", "roles")
 SLOTS = ("PG", "SG", "SF", "PF", "C")
 PT = ["Isolation", "Transition", "PRBallHandler", "PRRollman", "Postup", "Spotup", "Handoff", "Cut", "OffScreen",
@@ -35,7 +35,7 @@ def _key(n):
 
 
 def roles_file(date):
-    fs = sorted(f for f in glob.glob(os.path.join(HERE, "roles", "????-??-??.json")) if os.path.basename(f)[:10] <= date)
+    fs = sorted(f for f in glob.glob(os.path.join(HERE, "datos", "roles", "????-??-??.json")) if os.path.basename(f)[:10] <= date)
     return fs[-1] if fs else None
 
 
@@ -145,7 +145,7 @@ def view(gid, L, R, lg_def):
 
 
 def build(dates=None):
-    rk = os.path.join(HERE, "db", "rankings_latest.json")
+    rk = os.path.join(HERE, "datos", "db", "rankings_latest.json")
     R = json.load(open(rk)) if os.path.exists(rk) else None
     lg_def = {}
     if R:

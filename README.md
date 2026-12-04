@@ -28,7 +28,7 @@ guias/            notas: tareas programadas, fútbol, migración
 - `evaluate.py`: compara lo publicado con lo real (`python nba/evaluate.py <fecha>` → `datos/results/<fecha>_eval.json`)
 - `without.py`: sección "Si no juega…" y picks plan B (simulación sin cada titular); `build_site.py` la llama sola
 - `db_link.py`, `context.py`, `minutes.py`, `tracking.py`: ajustes del modelo (BD de rankings, contexto, minutos, tracking)
-- `player_cards.py`, `league_view.py`, `line_moves.py`: vistas extra de la web
+- `player_cards.py`, `league_view.py`, `roles_view.py`, `line_moves.py`: vistas extra de la web
 - `bajas.py`, `avisos.py`, `injuries.py`: bajas de última hora, avisos al celular y parte de lesiones de la liga
 - `fuentes/build_db.py`: BD de rankings de los 30 equipos (ver `datos/db/README.md`)
 
@@ -38,7 +38,7 @@ guias/            notas: tareas programadas, fútbol, migración
 - `raw/<fecha>/`: stats por jugador (cur.csv / prior.csv) · `db/raw/<fecha>/`: snapshots de rankings
 - `results/`: box scores reales y su evaluación · `odds/`: cuotas por casa, props US/CO, combinadas
 - `h2h/<temporada>.json`: cruces de la temporada anterior · `gamelogs/nba/`: game logs oficiales de nba.com
-- `players/`: rookies / sin temporada previa · `tracking/`: tracking ast/reb de nba.com
+- `players/`: rookies / sin temporada previa · `tracking/`: tracking ast/reb de nba.com · `roles/`: uso y rol real (USG%, toques, play types) del PC
 - `matchups/nba/`: emparejamientos defensivos · `cup/`: NBA Cup (partidos de Copa e historia)
 
 ## Detalles

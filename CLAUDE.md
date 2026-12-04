@@ -8,10 +8,10 @@ etiqueta `auto-merge` (la acción `.github/workflows/automerge.yml` los mergea; 
 
 | Carpeta | Qué hay |
 |---|---|
-| `nba/` | código del modelo y la web: `model.py`, `build_slate.py`, `build_site.py`, `evaluate.py`, `bajas.py`, `avisos.py`, `without.py`, `minutes.py`, `tracking.py`, `context.py`, `db_link.py`, `player_cards.py`, `league_view.py`, `line_moves.py`, `injuries.py` |
+| `nba/` | código del modelo y la web: `model.py`, `build_slate.py`, `build_site.py`, `evaluate.py`, `bajas.py`, `avisos.py`, `without.py`, `minutes.py`, `tracking.py`, `context.py`, `db_link.py`, `player_cards.py`, `league_view.py`, `roles_view.py`, `line_moves.py`, `injuries.py` |
 | `nba/fuentes/` | bajan o arman datos: `build_db.py` (BD de rankings), `ingest_dump.py`, `build_raw.py` (game logs → raw/h2h), `fetch_co.py` (Rushbet/BetPlay, solo PC), `merge_combos.py`, `compare_books.py`, `defmatch.py`, `cup_stats.py`, `fetch_nbacom.js` y `fetch_matchups.js` (consola de Chrome) |
 | `nba/backtests/` | `backtest_h2h.py` (corre cada madrugada), `backtest_market.py`, `bt_shots.py`, `bt_stars.py`, `bt_defmatch.py` |
-| `datos/` | `games/` `slates/` (+`borrador/`) `raw/` `results/` `odds/` (`props/`, `co/`, `combos/`) `h2h/` `players/` `gamelogs/nba/` `tracking/` `matchups/nba/` `cup/` `db/` (`raw/` + sqlite/json generados, ignorados) |
+| `datos/` | `games/` `slates/` (+`borrador/`) `raw/` `results/` `odds/` (`props/`, `co/`, `combos/`) `h2h/` `players/` `gamelogs/nba/` `tracking/` `roles/` `matchups/nba/` `cup/` `db/` (`raw/` + sqlite/json generados, ignorados) |
 | `auto/` | autopiloto en GitHub Actions: `manana.py`, `revision.py`, `fetch_results.py`, `reloj.py`, `publicar.sh` |
 | `pc/` | tareas de Windows del PC (`correr.bat rankings|betano|tracking` → `tarea_pc.py`); no mover: las tareas instaladas apuntan aquí |
 | `docs/` | la web (Cloudflare Pages); `docs/data/` lo escribe `build_site.py`. `docs/README.md` = guía de publicación y rutinas |

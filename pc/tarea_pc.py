@@ -18,7 +18,7 @@ betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) de
           regla P de build_site.py.
 tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
           modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
-roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> roles/<fecha>.json
+roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> datos/roles/<fecha>.json
           (sección "Roles y estilos" del Análisis y backtest de posición funcional); ~17 consultas.
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
@@ -322,7 +322,7 @@ def _rs(ses, H, u, what):
 
 
 def roles(date, push, hist=()):
-    """roles/<fecha>.json: uso (USG%), % de asistencias, rebotes, penetraciones, toques y play types por jugador
+    """datos/roles/<fecha>.json: uso (USG%), % de asistencias, rebotes, penetraciones, toques y play types por jugador
     (temporada y últimos 10), para la sección "Roles y estilos" y el backtest de posición funcional. ~17 consultas.
     hist: fechas YYYY-MM-DD para guardar además roles/hist/<fecha>.csv (Advanced hasta ese día, para backtests)."""
     H, ses = stats_headers(), requests.Session()
@@ -349,19 +349,19 @@ def roles(date, push, hist=()):
             p.setdefault("pt", {})[t] = [x.get("POSS") or 0, round(x.get("PPP") or 0, 3), round(x.get("POSS_PCT") or 0, 4)]
     P = {str(k): v for k, v in P.items() if v.get("min")}
     out = {"date": date, "season": SEASONS[0], "fetched": f"{datetime.now(ET):%Y-%m-%d %H:%M} ET", "players": P}
-    p = os.path.join(HERE, "roles", f"{date}.json")
-    os.makedirs(os.path.join(HERE, "roles", "hist"), exist_ok=True)
+    p = os.path.join(HERE, "datos", "roles", f"{date}.json")
+    os.makedirs(os.path.join(HERE, "datos", "roles", "hist"), exist_ok=True)
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    paths = [f"roles/{date}.json"]
+    paths = [f"datos/roles/{date}.json"]
     for d in hist:
         mdy = f"{d[5:7]}%2F{d[8:10]}%2F{d[:4]}"
         rows = _rs(ses, H, pdash_url("Advanced", date_to=mdy), f"hist {d}")
         cols = ["PLAYER_ID", "PLAYER_NAME", "TEAM_ABBREVIATION", *ADV]
         lines = [",".join(c.lower() for c in cols)] + [
             ",".join(fmt(x.get(c)).replace(",", " ") for c in cols) for x in rows]
-        open(os.path.join(HERE, "roles", "hist", f"{d}.csv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
-        paths.append(f"roles/hist/{d}.csv")
-    log(f"roles: {len(P)} jugadores -> roles/{date}.json" + (f" + {len(hist)} históricos" if hist else ""))
+        open(os.path.join(HERE, "datos", "roles", "hist", f"{d}.csv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+        paths.append(f"datos/roles/hist/{d}.csv")
+    log(f"roles: {len(P)} jugadores -> datos/roles/{date}.json" + (f" + {len(hist)} históricos" if hist else ""))
     if push:
         publish(paths, f"Roles y uso NBA.com {date} (tarea del PC, sin Claude)")
 
