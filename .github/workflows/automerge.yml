@@ -73,5 +73,5 @@ jobs:
           if git diff --quiet "$BEFORE" "$SHA" -- docs/data/avisos.json; then
             echo "Sin avisos nuevos."
           else
-            python avisos.py send --before "$BEFORE"
+            python nba/avisos.py send --before "$BEFORE"
           fi

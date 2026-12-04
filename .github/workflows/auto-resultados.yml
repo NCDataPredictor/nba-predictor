@@ -37,11 +37,11 @@ jobs:
           echo "Jornada $D"
           set +e; python auto/fetch_results.py "$D"; rc=$?; set -e
           [ $rc -ne 0 ] && [ $rc -ne 3 ] && exit $rc
-          if git diff --quiet -- results && [ -z "$(git status --porcelain results)" ]; then
+          if git diff --quiet -- datos/results && [ -z "$(git status --porcelain datos/results)" ]; then
             echo "Sin resultados nuevos."; exit 0
           fi
-          python evaluate.py "$D"
-          { echo "### Backtest H2H $D (K = 3 y 6)"; echo '```'; python backtest_h2h.py "$D" 3 6 2>&1 | tail -20; echo '```'; } | tee "results/${D}_bt_h2h.txt" >> "$GITHUB_STEP_SUMMARY" || true
-          python build_site.py "$D" --stage results --for "$D"
-          N=$(python -c "import json;print(len(json.load(open('results/$D.json'))['games']))")
-          auto/publicar.sh "Resultados jornada $D ($N partidos, autopiloto)" docs results
+          python nba/evaluate.py "$D"
+          { echo "### Backtest H2H $D (K = 3 y 6)"; echo '```'; python nba/backtests/backtest_h2h.py "$D" 3 6 2>&1 | tail -20; echo '```'; } | tee "datos/results/${D}_bt_h2h.txt" >> "$GITHUB_STEP_SUMMARY" || true
+          python nba/build_site.py "$D" --stage results --for "$D"
+          N=$(python -c "import json;print(len(json.load(open('datos/results/$D.json'))['games']))")
+          auto/publicar.sh "Resultados jornada $D ($N partidos, autopiloto)" docs datos/results

@@ -5,7 +5,7 @@ Uso:
     python auto/manana.py 2026-12-03 [--sin-props-us] [--sin-co] [--fixtures DIR]
 
 Escribe lo mismo que armaba a mano la tarea de la mañana y deja todo listo para
-`build_slate.py slates/<fecha>.json 40000` y `build_site.py <fecha> --sims 40000 --stage morning --for <fecha>`:
+`nba/build_slate.py slates/<fecha>.json 40000` y `nba/build_site.py <fecha> --sims 40000 --stage morning --for <fecha>`:
 
   slates/<fecha>.json         partidos y hora (ESPN), cuotas de equipo (DraftKings vía ESPN), back-to-back, bajas y dudas
                               (parte de ESPN), ajuste de roster por bajas (regla fija, ver ADJ_*), props (scoresandodds)
@@ -24,7 +24,7 @@ from datetime import date as D, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, "nba"))
 ET = ZoneInfo("America/New_York")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -213,7 +213,7 @@ def injuries(date, teams, cur_names):
             team = ESPN_AB.get(((a.get("team") or {}).get("abbreviation")) or "", "")
             n = a.get("displayName", "")
             names[norm(n)] = (n, i, team, t.get("displayName", ""))
-    from db.build_db import ABBR
+    from fuentes.build_db import ABBR
     for k, (n, i, team, tname) in names.items():
         team = team or ABBR.get(tname, "")
         if team not in teams:
@@ -313,9 +313,9 @@ def main():
 
     # jugadores
     cur = bref_cur(date)
-    write_csv(os.path.join(HERE, "raw", date, "cur.csv"), cur)
-    pp = latest_before(os.path.join(HERE, "raw", "*", "prior.csv"), date)
-    shutil.copy(pp, os.path.join(HERE, "raw", date, "prior.csv"))
+    write_csv(os.path.join(HERE, "datos", "raw", date, "cur.csv"), cur)
+    pp = latest_before(os.path.join(HERE, "datos", "raw", "*", "prior.csv"), date)
+    shutil.copy(pp, os.path.join(HERE, "datos", "raw", date, "prior.csv"))
     cur_names = {norm(r["Player"]): r["Player"] for r in cur}
     stamp = datetime.now(timezone.utc).astimezone(ET).strftime("%Y-%m-%d %H:%M ET")
     src["players_cur"] = f"basketball-reference leagues/NBA_2027_per_game.html ({stamp}, autopiloto)"
@@ -323,10 +323,10 @@ def main():
 
     # BD: snapshot nuevo = último snapshot + per game de equipos de B-Ref (en --borrador lo hace la sesión de Claude)
     borrador = "--borrador" in sys.argv
-    snap = os.path.join(HERE, "db", "raw", date)
+    snap = os.path.join(HERE, "datos", "db", "raw", date)
     if borrador:
         snap = None
-    last = latest_before(os.path.join(HERE, "db", "raw", "*"), date)
+    last = latest_before(os.path.join(HERE, "datos", "db", "raw", "*"), date)
     if snap and not os.path.exists(snap):
         shutil.copytree(last, snap)
     tp, op = bref_teams()
@@ -340,13 +340,13 @@ def main():
         json.dump(meta, open(mp, "w"), ensure_ascii=False)
         src["db"] = f"snapshot {date} = {os.path.basename(last)} + basketball-reference NBA_2027.html"
     else:  # borrador: los per game de equipos quedan al lado del borrador para que la sesión los copie si le sirven
-        bd = os.path.join(HERE, "slates", "borrador", date)
+        bd = os.path.join(HERE, "datos", "slates", "borrador", date)
         write_csv(os.path.join(bd, "team_pergame.csv"), sorted(tp, key=lambda r: -float(r["PTS"] or 0)))
         write_csv(os.path.join(bd, "opp_pergame.csv"), sorted(op, key=lambda r: float(r["PTS"] or 0)))
 
     # H2H de la temporada pasada (game logs 2025-26 del repo)
-    from gamelogs import build_raw as BR
-    hp = os.path.join(HERE, "h2h", "2025-26.json")
+    from fuentes import build_raw as BR
+    hp = os.path.join(HERE, "datos", "h2h", "2025-26.json")
     H = json.load(open(hp))
     have = {frozenset((x["away"], x["home"])) for x in H["games"]}
     pairs = {frozenset((g["away"], g["home"])) for g in games}
@@ -355,14 +355,14 @@ def main():
         H["games"] = sorted(H["games"] + new, key=lambda x: x["date"])
         json.dump(H, open(hp, "w"), ensure_ascii=False, indent=1)
         print(f"  h2h: {len(new)} partidos nuevos")
-    src["h2h"] = f"h2h/2025-26.json ({len(pairs - have)} cruces añadidos desde gamelogs/nba 2025-26)"
+    src["h2h"] = f"datos/h2h/2025-26.json ({len(pairs - have)} cruces añadidos desde gamelogs/nba 2025-26)"
 
     # bajas
     out, gtd, notes = injuries(date, teams, cur_names)
     src["injuries"] = f"ESPN injuries API ({stamp}); dudas: probable 0.85, questionable 0.5, doubtful 0.2"
     b2b = played_on(prev)
     b2b_adj = {"o": -1.0, "d": 1.0, "pace": -0.5}
-    for p in sorted(glob.glob(os.path.join(HERE, "slates", "20*.json")))[::-1]:
+    for p in sorted(glob.glob(os.path.join(HERE, "datos", "slates", "20*.json")))[::-1]:
         if "_results" not in p and os.path.basename(p)[:10] < date:
             b2b_adj = json.load(open(p)).get("b2b_adj", b2b_adj)
             break
@@ -387,14 +387,14 @@ def main():
             books[key] = {"books": [g["_book"]]}
 
     # cuotas de equipo: DraftKings (ESPN) + Rushbet/BetPlay (Kambi, odds/fetch_co.py las mezcla en odds/<fecha>.json)
-    op_ = os.path.join(HERE, "odds", f"{date}.json")
+    op_ = os.path.join(HERE, "datos", "odds", f"{date}.json")
     json.dump({"date": date, "source": f"DraftKings vía ESPN scoreboard ({stamp})", "games": books},
               open(op_, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     co = {}
     if "--sin-co" not in sys.argv and not FIX:
-        r = subprocess.run([sys.executable, os.path.join(HERE, "odds", "fetch_co.py"), date], capture_output=True, text=True)
+        r = subprocess.run([sys.executable, os.path.join(HERE, "nba", "fuentes", "fetch_co.py"), date], capture_output=True, text=True)
         print("  kambi:", (r.stdout.strip().splitlines() or ["(sin salida)"])[-1], r.stderr.strip()[-300:])
-        cop = os.path.join(HERE, "odds", "co", f"{date}.json")
+        cop = os.path.join(HERE, "datos", "odds", "co", f"{date}.json")
         if r.returncode == 0 and os.path.exists(cop):
             co = json.load(open(cop, encoding="utf-8"))["games"]
     keep = []
@@ -422,15 +422,15 @@ def main():
     src["props"] = f"scoresandodds /nba/props/<stat> sin ?date= ({stamp}; mejor cuota por lado): " + \
         ", ".join(f"{k} {v}" for k, v in cnt.items())
     slate = {"date": date, "sources": src, "b2b_adj": b2b_adj, "games": sl_games, "prop_lines": pl}
-    sp = os.path.join(HERE, "slates", f"{date}.json")
+    sp = os.path.join(HERE, "datos", "slates", f"{date}.json")
     json.dump(slate, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if co:  # props de Rushbet/BetPlay que no traiga scoresandodds (combinadas, robos...) y escalonadas X+
-        from odds import fetch_co
+        from fuentes import fetch_co
         fetch_co.merge_props(date, co)
     if borrador:  # la sesión de Claude lo revisa (adj, bajas de otras fuentes) y lo copia a slates/<fecha>.json
-        os.makedirs(os.path.join(HERE, "slates", "borrador"), exist_ok=True)
-        os.replace(sp, os.path.join(HERE, "slates", "borrador", f"{date}.json"))
-        print(f"borrador en slates/borrador/{date}.json")
+        os.makedirs(os.path.join(HERE, "datos", "slates", "borrador"), exist_ok=True)
+        os.replace(sp, os.path.join(HERE, "datos", "slates", "borrador", f"{date}.json"))
+        print(f"borrador en datos/slates/borrador/{date}.json")
     print(f"slate: {len(sl_games)} partidos, {sum(len(g['out']) for g in sl_games)} OUT, "
           f"{sum(len(g['gtd']) for g in sl_games)} en duda, props de {len(pl)} jugadores")
     return 0

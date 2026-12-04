@@ -8,8 +8,8 @@ Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_
     python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
     python pc/tarea_pc.py roles    [--fecha 2026-12-04] [--sin-push] [--hist 2026-11-09,2026-11-16]  (también en "rankings")
 
-rankings: las 54 peticiones de db/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
-          recibe ráfagas) -> db/raw/<fecha>/page_dump.txt -> `python db/ingest_dump.py <fecha> --no-build` (sumas de
+rankings: las 54 peticiones de nba/fuentes/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
+          recibe ráfagas) -> datos/db/raw/<fecha>/page_dump.txt -> `python nba/fuentes/ingest_dump.py <fecha> --no-build` (sumas de
           control) -> commit de db/raw/<fecha>/ (sin page_dump.txt ni ptw/shw). team_pergame/opp_pergame (B-Ref) y el
           DvP se heredan del snapshot anterior; la sesión de la mañana pone los de B-Ref del día.
 betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) desde la API pública de betano.co, SOLO
@@ -18,7 +18,7 @@ betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) de
           regla P de build_site.py.
 tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
           modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
-roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> roles/<fecha>.json
+roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> datos/roles/<fecha>.json
           (sección "Roles y estilos" del Análisis y backtest de posición funcional); ~17 consultas.
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
@@ -69,7 +69,7 @@ def publish(paths, msg):
     raise SystemExit("No se pudo hacer push a main.")
 
 
-# ---------------------------------------------------------------- rankings (port de db/fetch_nbacom.js)
+# ---------------------------------------------------------------- rankings (port de nba/fuentes/fetch_nbacom.js)
 SEASONS = ["2026-27", "2025-26"]
 PT = ["Isolation", "Transition", "PRBallHandler", "PRRollman", "Postup", "Spotup", "Handoff", "Cut", "OffScreen",
       "OffRebound"]
@@ -213,7 +213,7 @@ def fetch_rankings(date):
 
 
 def rankings(date, push):
-    raw = os.path.join(HERE, "db", "raw")
+    raw = os.path.join(HERE, "datos", "db", "raw")
     snap = os.path.join(raw, date)
     prev = sorted(d for d in os.listdir(raw) if d < date and os.path.isdir(os.path.join(raw, d)))
     existed = os.path.isdir(snap)
@@ -224,7 +224,7 @@ def rankings(date, push):
             if os.path.exists(src) and not os.path.exists(os.path.join(snap, f)):
                 shutil.copy(src, snap)
     open(os.path.join(snap, "page_dump.txt"), "w", encoding="utf-8").write(fetch_rankings(date))
-    r = subprocess.run([sys.executable, os.path.join(HERE, "db", "ingest_dump.py"), date, "--no-build"], cwd=HERE,
+    r = subprocess.run([sys.executable, os.path.join(HERE, "nba", "fuentes", "ingest_dump.py"), date, "--no-build"], cwd=HERE,
                        capture_output=True, text=True)
     log(r.stdout.strip(), r.stderr.strip()[-500:])
     if r.returncode:
@@ -242,7 +242,7 @@ def rankings(date, push):
         if f == "page_dump.txt" or f.startswith(("ptw_", "shw_")) or f == "checksums.json":
             os.remove(os.path.join(snap, f))
     if push:
-        publish([f"db/raw/{date}"], f"Rankings NBA.com {date} (tarea del PC, sin Claude)")
+        publish([f"datos/db/raw/{date}"], f"Rankings NBA.com {date} (tarea del PC, sin Claude)")
 
 
 # ---------------------------------------------------------------- tracking (modelo 1.8.2)
@@ -280,12 +280,12 @@ def tracking(date, push):
                                g("a", pid, "AST"), g("a", pid, "POTENTIAL_AST"), g("b", pid, "REB"),
                                g("b", pid, "REB_CHANCES"), g("c", pid, "GP"), g("c", pid, "MIN"), g("c", pid, "AST"),
                                g("c", pid, "POTENTIAL_AST"), g("d", pid, "REB"), g("d", pid, "REB_CHANCES")]))
-    p = os.path.join(HERE, "tracking", f"{date}.csv")
+    p = os.path.join(HERE, "datos", "tracking", f"{date}.csv")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
     log(f"tracking: {len(lines) - 1} jugadores -> tracking/{date}.csv")
     if push:
-        publish([f"tracking/{date}.csv"], f"Tracking NBA.com {date} (tarea del PC, sin Claude)")
+        publish([f"datos/tracking/{date}.csv"], f"Tracking NBA.com {date} (tarea del PC, sin Claude)")
 
 
 # ---------------------------------------------------------------- roles (uso y rol real en cancha, 4-dic)
@@ -322,7 +322,7 @@ def _rs(ses, H, u, what):
 
 
 def roles(date, push, hist=()):
-    """roles/<fecha>.json: uso (USG%), % de asistencias, rebotes, penetraciones, toques y play types por jugador
+    """datos/roles/<fecha>.json: uso (USG%), % de asistencias, rebotes, penetraciones, toques y play types por jugador
     (temporada y últimos 10), para la sección "Roles y estilos" y el backtest de posición funcional. ~17 consultas.
     hist: fechas YYYY-MM-DD para guardar además roles/hist/<fecha>.csv (Advanced hasta ese día, para backtests)."""
     H, ses = stats_headers(), requests.Session()
@@ -349,19 +349,19 @@ def roles(date, push, hist=()):
             p.setdefault("pt", {})[t] = [x.get("POSS") or 0, round(x.get("PPP") or 0, 3), round(x.get("POSS_PCT") or 0, 4)]
     P = {str(k): v for k, v in P.items() if v.get("min")}
     out = {"date": date, "season": SEASONS[0], "fetched": f"{datetime.now(ET):%Y-%m-%d %H:%M} ET", "players": P}
-    p = os.path.join(HERE, "roles", f"{date}.json")
-    os.makedirs(os.path.join(HERE, "roles", "hist"), exist_ok=True)
+    p = os.path.join(HERE, "datos", "roles", f"{date}.json")
+    os.makedirs(os.path.join(HERE, "datos", "roles", "hist"), exist_ok=True)
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    paths = [f"roles/{date}.json"]
+    paths = [f"datos/roles/{date}.json"]
     for d in hist:
         mdy = f"{d[5:7]}%2F{d[8:10]}%2F{d[:4]}"
         rows = _rs(ses, H, pdash_url("Advanced", date_to=mdy), f"hist {d}")
         cols = ["PLAYER_ID", "PLAYER_NAME", "TEAM_ABBREVIATION", *ADV]
         lines = [",".join(c.lower() for c in cols)] + [
             ",".join(fmt(x.get(c)).replace(",", " ") for c in cols) for x in rows]
-        open(os.path.join(HERE, "roles", "hist", f"{d}.csv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
-        paths.append(f"roles/hist/{d}.csv")
-    log(f"roles: {len(P)} jugadores -> roles/{date}.json" + (f" + {len(hist)} históricos" if hist else ""))
+        open(os.path.join(HERE, "datos", "roles", "hist", f"{d}.csv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
+        paths.append(f"datos/roles/hist/{d}.csv")
+    log(f"roles: {len(P)} jugadores -> datos/roles/{date}.json" + (f" + {len(hist)} históricos" if hist else ""))
     if push:
         publish(paths, f"Roles y uso NBA.com {date} (tarea del PC, sin Claude)")
 
@@ -462,12 +462,12 @@ def betano(date, push):
         log("  mercados O/U sin estadística conocida:", "; ".join(sorted(unknown)))
     if not props:
         raise SystemExit("Betano: 0 props (¿aún no publica los mercados de jugadores?)")
-    p = os.path.join(HERE, "odds", "props", f"{date}_CO.json")
+    p = os.path.join(HERE, "datos", "odds", "props", f"{date}_CO.json")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(props, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"Betano: {len(props)} jugadores, {sum(len(v) for v in props.values())} props -> odds/props/{date}_CO.json")
     if push:
-        publish([f"odds/props/{date}_CO.json"], f"Props Betano {date} (tarea del PC, sin Claude)")
+        publish([f"datos/odds/props/{date}_CO.json"], f"Props Betano {date} (tarea del PC, sin Claude)")
 
 
 def main():
