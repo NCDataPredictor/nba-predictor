@@ -208,6 +208,45 @@ main.wrap { padding-block: 28px 64px }
 main .inner { display: grid; gap: 30px }
 .section > h2, .section > header > h2 { display: flex; align-items: center; gap: 10px }
 .rot-wrap{display:grid;gap:20px}
+/* Roles de los jugadores (roles_view.py -> data/roles/<id>.json) */
+.mv-views{margin-top:-4px}
+.rl-use{display:grid;gap:8px}
+.rl-urow{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 44px minmax(0,110px);gap:10px;align-items:center}
+.rl-un{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rl-ubar,.rl-pbar{position:relative;height:12px;border-radius:6px;background:var(--line);overflow:visible}
+.rl-ubar i,.rl-pbar i{display:block;height:100%;border-radius:6px;background:var(--tc,var(--accent));transform-origin:left;animation:rlgrow .5s ease-out both}
+.rl-lg{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.55}
+.rl-uv{text-align:right;font-weight:700}
+.rl-tr{font-size:12px;white-space:nowrap}.rl-tr.up{color:var(--good)}.rl-tr.dn{color:var(--bad)}
+.rl-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.rl-card{min-width:0;border:1px solid var(--line);border-left:4px solid var(--tc);border-radius:12px;background:var(--surface);padding:12px;display:grid;gap:10px;animation:rlin .45s ease-out both}
+.rl-card header{display:grid;gap:6px}
+.rl-sub{font-size:12.5px;color:var(--muted);margin-top:2px}.rl-sub b{color:var(--ink)}
+.rl-tags{display:flex;flex-wrap:wrap;gap:4px}
+.rl-tag{font:600 11px var(--body);padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.rl-track{padding:2px 6px 0}
+.rl-line{position:relative;display:flex;justify-content:space-between;border-top:2px solid var(--line);padding-top:12px;font:600 10.5px var(--mono);color:var(--muted)}
+.rl-line span{width:0;display:flex;justify-content:center}
+.rl-line i{position:absolute;top:-8px;width:14px;height:14px;border-radius:50%;transform:translateX(-50%)}
+.rl-listed{border:2px solid var(--muted);background:var(--surface)}
+.rl-real{background:var(--tc,var(--accent));box-shadow:0 0 0 2px var(--surface);transition:left .5s ease-out}
+.rl-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted)}
+.rl-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:5px}
+.rl-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0}
+.rl-kpi div{background:var(--bg);border-radius:8px;padding:5px 8px;min-width:0}
+.rl-kpi dt{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rl-kpi dd{margin:0;font-weight:700}
+.rl-plays{display:grid;gap:6px}
+.rl-more{margin-top:4px}.rl-more summary{cursor:pointer;font-weight:600;padding:6px 0;color:var(--accent)}.rl-more .rl-cards{margin-top:8px}
+.rl-plays .k{font:600 11px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rl-play{display:grid;grid-template-columns:minmax(0,1fr) 70px 36px;gap:2px 8px;align-items:center;font-size:13px}
+.rl-pn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rl-pbar{height:8px}.rl-play .num{text-align:right}
+.rl-pd{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.rl-dv{font-weight:600;color:var(--ink)}.rl-dv.good{color:var(--good)}.rl-dv.bad{color:var(--bad)}
+@keyframes rlgrow{from{transform:scaleX(0)}}
+@keyframes rlin{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.rl-ubar i,.rl-pbar i,.rl-card{animation:none}.rl-real{transition:none}}
+@media (max-width:640px){.rl-urow{grid-template-columns:minmax(0,1fr) 44px;grid-template-areas:"n v" "b b" "s s";gap:4px 8px}.rl-un{grid-area:n}.rl-uv{grid-area:v}.rl-ubar{grid-area:b}.rl-us{grid-area:s}.rl-us:empty{display:none}}
 /* Emparejamientos defensivos (matchups/defmatch.py -> data/defmatch/<id>.json) */
 .dm-list{display:grid;gap:10px}
 .dm-row{display:grid;grid-template-columns:minmax(150px,1.1fr) minmax(200px,1.6fr) minmax(170px,1.2fr);gap:12px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
@@ -2612,17 +2651,27 @@ function mvSection(d) {
   const mv = d.matchup_view; if (!mv) return "";
   const g = d.game, after = mv.snapshot > g.date;
   return `<section class="section" id="mv">
-    <h2>Enfrentamiento según los rankings ${qh("rankings", "rankings")}</h2>
-    <p class="lede">Qué concede cada defensa por posición y cómo encajan los estilos de juego, para contrastar con los picks y los props. Rankings 1–30 de la BD del ${esc(mv.snapshot)}, mezclando ${esc(mv.season)} con ${esc(mv.prior_season || "la temporada anterior")} (${g.away} ${mv.gp[g.away]} PJ, ${g.home} ${mv.gp[g.home]} PJ: con pocos partidos pesa más la temporada pasada).${after ? " Ojo: datos posteriores al partido." : ""}</p>
+    <h2>Roles, estilos y emparejamientos ${qh("rankings", "rankings")}</h2>
+    <p class="lede">Cómo juega cada equipo y cada jugador frente a esta defensa: quién usa el balón y qué papel cumple de verdad en cancha, qué jugadas usa y cuánto las concede el rival, qué concede por posición y quién lo marcará. Rankings 1–30 de la BD del ${esc(mv.snapshot)}, mezclando ${esc(mv.season)} con ${esc(mv.prior_season || "la temporada anterior")} (${g.away} ${mv.gp[g.away]} PJ, ${g.home} ${mv.gp[g.home]} PJ: con pocos partidos pesa más la temporada pasada).${after ? " Ojo: datos posteriores al partido." : ""}</p>
     <div class="filters" role="group" aria-label="Equipo que ataca" id="mv-teams"><span class="lbl">Ataca</span>${[g.away, g.home].map(t =>
       `<button type="button" data-t="${esc(t)}">${esc(t)} vs defensa ${esc(mv.attack[t].vs)}</button>`).join("")}</div>
+    <div class="filters mv-views" role="group" aria-label="Qué ver" id="mv-views"><span class="lbl">Ver</span>${MV_VIEWS.map(([k, x]) =>
+      `<button type="button" data-v="${k}"${k === "jug" || k === "dm" ? " hidden" : ""}>${x}</button>`).join("")}</div>
     <div class="mv-legend"><span><i style="background:var(--good-soft);outline:1px solid var(--good)"></i>Favorece al que ataca</span><span><i style="background:var(--bad-soft);outline:1px solid var(--bad)"></i>Favorece a la defensa</span><span>#1 = mejor ataque / defensa que menos concede · #30 = peor / la que más concede</span></div>
     <div class="panel" id="mv-body"></div>
   </section>`;
 }
-function mvDraw(d, t) {
+const MV_VIEWS = [["jug", "Roles de los jugadores"], ["sty", "Estilos del equipo"], ["pos", "Por posición"], ["keys", "Claves"], ["dm", "Quién marca a quién"]];
+let MV = { t: null, v: "sty", roles: null, dm: null };
+function mvDraw(d, t, v) {
+  if (t) MV.t = t; if (v) MV.v = v; t = MV.t; v = MV.v;
   const mv = d.matchup_view, A = mv.attack[t], o = A.vs, rep = d.summary.db_report?.teams?.[t]?.matchup_db;
   document.querySelectorAll("#mv-teams button").forEach(b => b.setAttribute("aria-pressed", b.dataset.t === t));
+  document.querySelectorAll("#mv-views button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === v);
+    if (b.dataset.v === "jug") b.hidden = !MV.roles; if (b.dataset.v === "dm") b.hidden = !MV.dm; });
+  $(".mv-legend").hidden = v === "jug" || v === "dm";
+  if (v === "jug" && MV.roles) { $("#mv-body").innerHTML = rolesHtml(d, t); return; }
+  if (v === "dm" && MV.dm) { $("#mv-body").innerHTML = dmHtml(d, t); return; }
   const pos = Object.entries(A.dvp);
   const dvp = pos.length ? `<div class="mv-block"><h3>Lo que ${esc(o)} concede por posición <small>· por 48 min, ajustado por calendario</small></h3>
     <div class="mv-rows">${pos.map(([p, r]) => `<div class="dvp-row"><div class="dvp-pos"><b>${p}</b><span>${r.players.length ? r.players.slice(0, 3).map(x => esc(x.name)).join(" · ") : "sin jugadores de " + esc(t) + " en la rotación"}</span></div>
@@ -2645,7 +2694,7 @@ function mvDraw(d, t) {
         <div class="pt-cell"><span class="k">${esc(o)} concede</span><span class="num ${rankCls(k.def_rank, true)}">${fmtV(k.deff)} · #${k.def_rank}</span></div>
         ${ad ? `<span class="pill value">Ventaja ${esc(t)}</span>` : dd ? `<span class="pill neg">Ventaja ${esc(o)}</span>` : '<span class="pill flat">Sin ventaja clara</span>'}</div>`; }).join("")}</div>
     <p class="foot">Promedios por partido (rebote en %). Ventaja = un lado está entre los 10 mejores y el otro entre los 10 peores.</p></div>` : "";
-  $("#mv-body").innerHTML = dvp + styles + keys || `<div class="empty">Sin datos de rankings para este partido.</div>`;
+  $("#mv-body").innerHTML = ({ sty: styles, pos: dvp, keys }[v]) || `<div class="empty">Sin datos de rankings para esta vista.</div>`;
 }
 
 // Enfrentamientos de esta temporada y la anterior, de liga y de Copa (d.h2h, de results/ y h2h/<temporada>.json vía build_site.py)
@@ -2941,7 +2990,6 @@ async function renderGame(id) {
       <tr><td>Total de puntos (rango 10–90%)</td><td class="r num">${s.total_pcts[10]} – ${s.total_pcts[90]}</td></tr></table></section>
   </div>
   ${rotSection(d)}
-  <section class="section" id="dm" hidden></section>
   ${mvSection(d)}
   ${cupSection(d)}
   ${h2hSection(d)}
@@ -3038,19 +3086,73 @@ async function renderGame(id) {
   woBind(d);
   aaBind(d);
   if (d.matchup_view) {
+    MV = { t: a, v: "sty", roles: null, dm: null };
     document.querySelectorAll("#mv-teams button").forEach(b => b.addEventListener("click", () => mvDraw(d, b.dataset.t)));
+    document.querySelectorAll("#mv-views button").forEach(b => b.addEventListener("click", () => mvDraw(d, null, b.dataset.v)));
     mvDraw(d, a);
+    mvLoad(id, d);
   }
-  dmLoad(id, d);
 }
 
 // Emparejamientos defensivos (pedido de Nicolas, 22-nov): quién marca a quién según nba.com (matchups de cada
 // partido) y quién marcaría probablemente a cada titular. Solo análisis: no cambia la simulación ni los picks.
-async function dmLoad(id, d) {
-  let m; try { m = await getJSON(`data/defmatch/${id}.json`); } catch (e) { return; }
-  const el = $("#dm"); if (!el || CUR_GAME.id !== id || !m || (!Object.keys(m.teams || {}).length && !m.actual)) return;
-  const g = d.game, teams = [g.away, g.home], L = m.league;
-  let t = g.away;
+// Roles de los jugadores (pedido de Nicolas, 4-dic; roles_view.py -> data/roles/<id>.json): uso del balón (USG%),
+// posición real en cancha frente a la listada y sus jugadas (Synergy) frente a lo que concede el rival. Solo análisis.
+const FPOS_TXT = x => x < 1.8 ? "Base / armador" : x < 2.6 ? "Escolta" : x < 3.4 ? "Alero" : x < 4.2 ? "Ala-pívot" : "Pívot";
+const TAG_TIP = { "Armador": "Asiste en el 25%+ de las canastas de su equipo mientras está en cancha", "Crea su tiro": "35%+ de sus jugadas son pick & roll con balón o 1 vs 1",
+  "Juega de espaldas": "15%+ de sus jugadas al poste", "Finalizador": "40%+ de sus jugadas terminan como rodador, corte o rebote ofensivo",
+  "Tirador": "40%+ de sus jugadas son tiros tras pase, bloqueo indirecto o mano a mano", "Penetrador": "11+ penetraciones por 36 min",
+  "Reboteador": "Captura el 15%+ de los rebotes disponibles", "Complemento": "Sin una función dominante" };
+function posTrack(r, col) {
+  const x = v => ((v - 1) / 4 * 100).toFixed(1);
+  return `<div class="rl-track" role="img" aria-label="Posición listada ${esc(r.pos || "")}, en cancha ${FPOS_TXT(r.fpos)}">
+    <div class="rl-line">${["PG", "SG", "SF", "PF", "C"].map(p => `<span>${p}</span>`).join("")}<i class="rl-listed" style="left:${x(r.listed)}%" title="Posición listada"></i><i class="rl-real" style="left:${x(r.fpos)}%;--tc:${col}" title="Cómo juega en cancha"></i></div></div>`;
+}
+function rolesHtml(d, t) {
+  const R = MV.roles, T = R.teams[t]; if (!T || !T.rows.length) return `<div class="empty">Sin datos de roles para ${esc(t)}.</div>`;
+  const o = T.vs, col = tc(t), lg = R.league, id = d.id;
+  const umax = Math.max(0.36, ...T.rows.map(r => Math.max(r.usg || 0, r.usg10 || 0)));
+  const w = v => Math.min(100, (v || 0) / umax * 100).toFixed(1);
+  const trend = r => r.usg10 == null || r.usg == null ? "" : Math.abs(r.usg10 - r.usg) < 0.02 ? "" :
+    `<span class="rl-tr ${r.usg10 > r.usg ? "up" : "dn"}" title="Uso en sus últimos 10 partidos">${r.usg10 > r.usg ? "▲" : "▼"} ${pct(r.usg10, 0)} últ. 10</span>`;
+  const use = `<div class="mv-block"><h3>¿Quién usa el balón en ${esc(t)}? <small>· % de uso (USG%) con él en cancha</small></h3>
+    <div class="rl-use">${T.rows.map(r => `<div class="rl-urow"><span class="rl-un">${pn(r.name, id)}${r.starter ? "" : ' <small class="muted">banca</small>'}</span>
+      <span class="rl-ubar" style="--tc:${col}"><i style="width:${w(r.usg)}%"></i><b class="rl-lg" style="left:${w(lg.usg)}%" title="Media de la liga ${pct(lg.usg, 0)}"></b></span>
+      <span class="num rl-uv">${pct(r.usg, 0)}</span><span class="rl-us">${trend(r)}</span></div>`).join("")}</div>
+    <p class="foot">USG% = parte de las jugadas del equipo que termina ese jugador (tiro, tiros libres o pérdida) mientras está en cancha. La rayita marca la media de la liga (${pct(lg.usg, 0)}). Una baja de un jugador de uso alto deja muchas jugadas libres para los demás.</p></div>`;
+  const play = (r, x) => { const dl = x.def_ppp != null && x.lg_def != null ? x.def_ppp - x.lg_def : 0;
+    const cls = dl >= 0.04 ? "good" : dl <= -0.04 ? "bad" : "";
+    return `<div class="rl-play"><span class="rl-pn">${esc(PLAY[x.play] || x.play)}</span><span class="rl-pbar" style="--tc:${col}"><i style="width:${Math.min(100, x.share * 100 / 0.6).toFixed(1)}%"></i></span><span class="num">${pct(x.share, 0)}</span>
+      <span class="rl-pd"><span class="num">${x.ppp.toFixed(2)}</span> pts/jugada${x.def_ppp != null ? ` · <span class="rl-dv ${cls}" title="Lo que ${esc(o)} concede en esta jugada (media de la liga ${x.lg_def?.toFixed(2)})">${esc(o)} concede ${x.def_ppp.toFixed(2)}${x.def_rank ? ` (#${x.def_rank})` : ""}</span>` : ""}</span></div>`; };
+  const card = r => { const moved = r.fslot && r.slot && r.fslot !== r.slot;
+    return `<article class="rl-card" style="--tc:${col}">
+    <header><div>${pn(r.name, id)}<div class="rl-sub">Listado ${esc(r.pos || "—")} · en cancha <b>${FPOS_TXT(r.fpos)}</b>${r.fslot ? ` · en el quinteto hace de <b>${esc(SLOT_TXT[r.fslot])}</b>` : ""}${moved ? ` <span class="pill flat" title="El modelo hoy le aplica la defensa por posición de ${esc(SLOT_TXT[r.slot])}">el modelo lo trata de ${esc(r.slot)}</span>` : ""}</div></div>
+      <div class="rl-tags">${r.tags.map(x => `<span class="rl-tag" title="${esc(TAG_TIP[x] || "")}">${esc(x)}</span>`).join("")}</div></header>
+    ${posTrack(r, col)}
+    <dl class="rl-kpi"><div><dt>Uso</dt><dd class="num">${pct(r.usg, 0)}</dd></div><div><dt>% asistencias</dt><dd class="num">${pct(r.ast_pct, 0)}</dd></div>
+      <div><dt>Penetraciones</dt><dd class="num">${r.drives}</dd></div><div><dt>Con el balón</dt><dd class="num">${Math.round(r.poss_sec / 60 * 10) / 10} min</dd></div>
+      <div><dt>Toques pintura</dt><dd class="num">${r.paint}</dd></div><div><dt>% rebotes</dt><dd class="num">${pct(r.reb_pct, 0)}</dd></div></dl>
+    ${r.plays.length ? `<div class="rl-plays"><span class="k">Sus jugadas más usadas</span>${r.plays.map(x => play(r, x)).join("")}</div>` : ""}
+  </article>`; };
+  const main = T.rows.filter(r => r.starter || r.min >= 18), rest = T.rows.filter(r => !main.includes(r));
+  const roles = `<div class="mv-block"><h3>Cómo juega cada uno en cancha</h3>
+    <div class="rl-legend"><span><i class="rl-listed"></i>Posición listada</span><span><i class="rl-real" style="--tc:${col}"></i>Cómo juega (según asistencias, tiempo con el balón, penetraciones, rebotes y toques en la pintura)</span>
+      <span><span class="rl-dv good">verde</span> = ${esc(o)} concede más que la media en esa jugada · <span class="rl-dv bad">rojo</span> = la defiende bien</span></div>
+    <div class="rl-cards">${main.map(card).join("")}</div>
+    ${rest.length ? `<details class="rl-more"><summary>Ver ${rest.length} más de la banca (${rest.map(r => esc(r.name.split(" ").slice(-1)[0])).join(", ")})</summary><div class="rl-cards">${rest.map(card).join("")}</div></details>` : ""}
+    <p class="foot">Datos de nba.com de la temporada ${esc(R.season || "")} hasta el ${esc(R.src)} (penetraciones, toques y tiempo con el balón por partido; jugadas Synergy con 8%+ de las suyas). Solo análisis: no cambia la simulación ni los picks.</p></div>`;
+  return use + roles;
+}
+async function mvLoad(id, d) {
+  const [r, m] = await Promise.all([getJSON(`data/roles/${id}.json`).catch(() => null), getJSON(`data/defmatch/${id}.json`).catch(() => null)]);
+  if (CUR_GAME.id !== id || !$("#mv-body")) return;
+  MV.roles = r && Object.values(r.teams || {}).some(T => T.rows.length) ? r : null;
+  MV.dm = m && (Object.keys(m.teams || {}).length || m.actual) ? m : null;
+  mvDraw(d, null, MV.roles && MV.v === "sty" ? "jug" : null);
+}
+function dmHtml(d, t) {
+  const m = MV.dm, id = d.id;
+  const g = d.game, L = m.league;
   const opp = x => x === g.away ? g.home : g.away;
   const many = n => L && n >= L.ndef_p80;
   const markTag = o => !o || o.ndef == null ? "" : `<span class="dm-mark${many(o.ndef) ? " hi" : ""}" title="Por partido: defensores distintos que lo marcaron 1+ minuto y parte del tiempo con su defensor principal. Liga: ${L ? `${L.ndef} defensores, ${pct(L.conc, 0)}` : "—"}">${o.ndef} defensores/PJ · principal ${pct(o.conc, 0)}${many(o.ndef) ? " · le rotan la marca" : ""}</span>`;
@@ -3069,18 +3171,13 @@ async function dmLoad(id, d) {
       <div><span class="k">Quién lo marcó</span>${r.defs.map(x => `<div class="dm-def" style="--tc:${tc(opp(tt))}"><b>${esc(x.name)}</b><span class="num">${pct(x.share, 0)}</span>
         <span class="bar"><i style="width:${Math.min(100, x.share * 100).toFixed(0)}%"></i></span><small style="grid-column:1/-1">${x.min} min · ${x.poss} pos. · ${x.pts} pts (${x.fg} TC)</small></div>`).join("")}</div>
       </div>`;
-  const draw = () => {
-    const P = m.teams[t], R = m.actual && m.actual[t];
-    el.innerHTML = `<h2>Emparejamientos defensivos</h2>
-      <p class="lede">Quién marca a cada titular según los datos de emparejamientos de nba.com (tiempo en que cada defensor fue el marcador directo). La predicción usa a quién suele marcar cada defensor (puesto y si se encarga de la 1.ª opción rival) y los cruces previos entre ellos. Es una herramienta de contexto: no cambia la simulación ni los picks.</p>
-      <div class="filters" role="group" aria-label="Equipo que ataca">${teams.map(x => `<button type="button" data-dt="${esc(x)}" aria-pressed="${x === t}">${esc(x)} ataca vs ${esc(opp(x))}</button>`).join("")}</div>
+  const P = m.teams[t], R = m.actual && m.actual[t];
+  return `<div class="mv-block"><h3>Quién marca a quién</h3>
+      <p class="foot" style="margin-top:0">Quién marca a cada titular según los datos de emparejamientos de nba.com (tiempo en que cada defensor fue el marcador directo). La predicción usa a quién suele marcar cada defensor (puesto y si se encarga de la 1.ª opción rival) y los cruces previos entre ellos. Es una herramienta de contexto: no cambia la simulación ni los picks.</p>
       ${R ? `<h3 class="dm-sub">Lo que pasó en el partido</h3><div class="dm-list">${R.map(r => realRow(r, t)).join("")}</div>` : ""}
       ${P ? (R ? `<details class="dm-sub"><summary><b>Emparejamientos que se esperaban antes del partido</b></summary><div class="dm-list">${P.rows.map(r => predRow(r, t)).join("")}</div></details>`
         : `<h3 class="dm-sub">Emparejamientos probables</h3><div class="dm-list">${P.rows.map(r => predRow(r, t)).join("")}</div>`) : ""}
-      <p class="foot">Con ${m.n_games} partidos de ${esc(m.season)} antes de esta fecha. nba.com no publica las dobles marcas (su dato de "ayuda" viene vacío): como pista se muestra cuántos defensores distintos lo marcaron 1+ minuto por partido y qué parte del tiempo lo marcó el principal; en rojo si está en el 20% de jugadores a los que más les rotan la marca. Pts/100 pos. = puntos del atacante por cada 100 posesiones emparejado con ese defensor. Los minutos son solo los de sus posesiones en ataque (por eso suman menos que sus minutos jugados). Los rebotes no se cuentan por emparejamiento.</p>`;
-    el.querySelectorAll("button[data-dt]").forEach(b => b.addEventListener("click", () => { t = b.dataset.dt; draw(); }));
-  };
-  el.hidden = false; draw();
+      <p class="foot">Con ${m.n_games} partidos de ${esc(m.season)} antes de esta fecha. nba.com no publica las dobles marcas (su dato de "ayuda" viene vacío): como pista se muestra cuántos defensores distintos lo marcaron 1+ minuto por partido y qué parte del tiempo lo marcó el principal; en rojo si está en el 20% de jugadores a los que más les rotan la marca. Pts/100 pos. = puntos del atacante por cada 100 posesiones emparejado con ese defensor. Los minutos son solo los de sus posesiones en ataque (por eso suman menos que sus minutos jugados). Los rebotes no se cuentan por emparejamiento.</p></div>`;
 }
 
 // "Sin un jugador" (d.without, de without.py): cómo cambian los compañeros si un jugador no juega.
