@@ -1,19 +1,40 @@
-# Cada push a main redepliega ncdatapredictor.pages.dev (que copia esta web en /nba/ durante su build).
-# Necesita el secreto CF_DEPLOY_HOOK_NCDATA (deploy hook del proyecto "ncdatapredictor" en Cloudflare Pages);
-# sin el secreto no hace nada.
+# Publica en ncdatapredictor.pages.dev (/nba) y comprueba que el cambio quedó publicado.
+# Cloudflare Pages hace un build a la vez en toda la cuenta y descarta builds en cola cuando llega uno más nuevo,
+# así que cuando varios repos publican a la vez alguno puede no salir. Esta acción mira version.json en el sitio
+# (lo escribe scripts/pages_build.sh del repo de la Serie A) y, si este repo aún no está, vuelve a pedir el build
+# con el deploy hook (secreto CF_DEPLOY_HOOK_NCDATA) hasta que salga.
+# Corre tras cada push a main que toque docs/ y al terminar las rutinas que publican (esas hacen push con el token
+# de Actions, que no dispara push).
 name: Actualizar NCData Predictor (/nba)
 on:
   push:
     branches: [main]
     paths: [docs/**]
+  workflow_run:
+    workflows:
+      - "Autopiloto NBA - picks de la mañana"
+      - "Autopiloto NBA - resultados"
+      - "Autopiloto NBA - revisión de bajas y cuotas"
+      - "Merge automático (rutinas)"
+    types: [completed]
   workflow_dispatch:
+concurrency:
+  group: ncdata-publicar
+  cancel-in-progress: false   # uno corre y el último que llegó espera (los intermedios se descartan solos)
+permissions:
+  contents: read
 jobs:
-  redeploy:
+  verificar:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - name: Llamar al deploy hook
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Esperar a que el sitio publique este repo (y reintentar el build si no sale)
         env:
           HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
+          PEDIR_YA: ${{ (github.event_name == 'push' && '1') || (github.event_name == 'workflow_dispatch' && '1') || '0' }}
         run: |
-          if [ -z "$HOOK" ]; then echo "Sin CF_DEPLOY_HOOK_NCDATA: no se redepliega."; exit 0; fi
-          curl -fsS -X POST "$HOOK" > /dev/null && echo "Redespliegue pedido."
+          curl -fsSL --retry 3 -o /tmp/verificar.sh https://raw.githubusercontent.com/NCDataPredictor/serieA-predictor/main/scripts/verificar_publicacion.sh
+          bash /tmp/verificar.sh nba docs
