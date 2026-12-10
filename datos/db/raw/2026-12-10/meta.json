@@ -1,0 +1,13 @@
+{
+ "season": "2026-27",
+ "prior_season": "2025-26",
+ "cutoff": "NBA.com consultado 2026-12-10 10:00 ET desde el PC (tarea de Windows, sin Claude)",
+ "sources": {
+  "nbacom_team": "stats.nba.com leaguedashteamstats (Base, Advanced, Misc, Opponent, Scoring)",
+  "nbacom_shots": "stats.nba.com leaguedashteamshotlocations (By Zone, Base y Opponent)",
+  "nbacom_playtypes": "stats.nba.com synergyplaytypes (equipo, ofensivo y defensivo)",
+  "dvp_statpick": "https://www.statpick.ai/nba/defense-vs-position",
+  "team_pergame/opp_pergame": "https://www.basketball-reference.com/leagues/NBA_2027.html (respaldo)"
+ },
+ "notes": "Métricas, play types y zonas de tiro de stats.nba.com (pc/tarea_pc.py). team_pergame/opp_pergame y DvP heredados de 2026-12-08 hasta que la sesión de la mañana ponga los del día."
+}
