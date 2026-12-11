@@ -8,13 +8,13 @@
   "neutral": true,
   "notes": [
    "SAS: Keldon Johnson OUT (isquiotibial, hasta ~1-ene); Tobias Harris OUT (gemelo); Luke Kornet OUT (personal); Jayden Quaintance OUT (rodilla)",
-   "SAS: Wembanyama questionable (contusión rodilla izq., quiere jugar; p 0.75); Dylan Harper questionable (esguince tobillo der. en la semifinal, RX negativas; p 0.4). Fuentes: ESPN, CBS, FanSided/BasketNews 11-dic",
    "BOS: sin bajas en el parte",
    "Final de la NBA Cup en sede neutral (Hinkle Fieldhouse, Indianápolis)",
-   "Revisión 12:15 ET: Victor Wembanyama duda 0.75→0.50; spread_home 2.5→1.5; total 213.5→214.5",
    "Revisión 13:15 ET: spread_home 1.5→2.5",
    "Revisión 14:15 ET: spread_home 2.5→1.5; total 214.5→213.5",
-   "Revisión 16:15 ET: spread_home 1.5→2.5"
+   "Revisión 16:15 ET: spread_home 1.5→2.5",
+   "SAS: Wembanyama (contusión rodilla) y Harper (esguince tobillo) questionable pero se espera que jueguen (Shams Charania/ESPN, 11-dic tarde; Heavy: Harper \"headed toward suiting up\"); p 0.95 y 0.9",
+   "Criterio: se quitaron las líneas de Julian Champagnie (el modelo le daba ~40 min, muy por encima de su máximo reciente de 37 y media ~30)"
   ],
   "out": [
    "Jayden Quaintance",
@@ -23,8 +23,8 @@
    "Tobias Harris"
   ],
   "gtd": {
-   "Victor Wembanyama": 0.6,
-   "Dylan Harper": 0.6
+   "Victor Wembanyama": 0.95,
+   "Dylan Harper": 0.9
   },
   "reserves": {
    "SAS": [
@@ -116,13 +116,13 @@
     "pace": 101.0
    },
    "adj": {
-    "o": -1.0,
-    "d": 0.5,
+    "o": -0.45,
+    "d": 0.2,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "criterio: K. Johnson OUT reciente (isquio, jugó los 25 PJ, ~1-ene) y Kornet (personal) pesan; Wembanyama (contusión rodilla, se espera que juegue, p 0.75) y Harper (esguince tobillo en la semifinal, no volvió, p 0.4) por esperanza de minutos; T. Harris y Quaintance ya fuera de los últ.10; Revisión 12:15 ET: +7.9 ppg (regla)"
+    "roster_note": "criterio 17:10 ET: Wembanyama y Harper se esperan en la final (Shams/ESPN), siguen en duda en el parte; pesan K. Johnson OUT reciente (isquio, ~1-ene) y Kornet (personal), y un poco que Wemby (rodilla) y Harper (tobillo) no estén al 100%; T. Harris y Quaintance ya fuera de los últ.10"
    }
   }
  },
@@ -717,7 +717,7 @@
    "starter": true,
    "min": 34.4,
    "g_cur": 23,
-   "p_play": 0.6,
+   "p_play": 0.95,
    "cur": {
     "min": 31.3,
     "pts": 31.6,
@@ -843,7 +843,7 @@
    "starter": true,
    "min": 33.0,
    "g_cur": 20,
-   "p_play": 0.6,
+   "p_play": 0.9,
    "cur": {
     "min": 30.0,
     "pts": 18.9,
@@ -1623,60 +1623,6 @@
     1.5,
     -125.0,
     -107.53
-   ]
-  },
-  "Julian Champagnie": {
-   "pts": [
-    8.5,
-    -130,
-    -102,
-    9.5
-   ],
-   "reb": [
-    4.5,
-    -110,
-    105
-   ],
-   "ast": [
-    1.5,
-    115,
-    -145
-   ],
-   "stl": [
-    0.5,
-    -175,
-    132
-   ],
-   "blk": [
-    0.5,
-    155,
-    -210
-   ],
-   "pr": [
-    14.5,
-    105,
-    -110
-   ],
-   "pa": [
-    10.5,
-    -112,
-    -112
-   ],
-   "ra": [
-    6.5,
-    -112,
-    -112
-   ],
-   "pra": [
-    15.5,
-    -135,
-    -121,
-    16.5
-   ],
-   "fg3m": [
-    2.5,
-    125,
-    -131
    ]
   },
   "Neemias Queta": {
