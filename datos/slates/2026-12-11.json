@@ -34,9 +34,9 @@
    "b2b": [],
    "adj": {
     "SAS": {
-     "o": -1.0,
-     "d": 0.25,
-     "why": "criterio 17:10 ET: Wembanyama y Harper se esperan en la final (Shams/ESPN), siguen en duda en el parte; pesan K. Johnson OUT reciente (isquio, ~1-ene) y Kornet (personal), y un poco que Wemby (rodilla) y Harper (tobillo) no estén al 100%; T. Harris y Quaintance ya fuera de los últ.10; Revisión 17:15 ET: +16.7 ppg (regla)"
+     "o": -0.45,
+     "d": 0.2,
+     "why": "criterio 17:10 ET: Wembanyama y Harper se esperan en la final (Shams/ESPN), siguen en duda en el parte; pesan K. Johnson OUT reciente (isquio, ~1-ene) y Kornet (personal), y un poco que Wemby (rodilla) y Harper (tobillo) no estén al 100%; T. Harris y Quaintance ya fuera de los últ.10"
     }
    },
    "out": [
@@ -46,8 +46,8 @@
     "Tobias Harris"
    ],
    "gtd": {
-    "Victor Wembanyama": 0.6,
-    "Dylan Harper": 0.6
+    "Victor Wembanyama": 0.95,
+    "Dylan Harper": 0.9
    },
    "notes": [
     "SAS: Keldon Johnson OUT (isquiotibial, hasta ~1-ene); Tobias Harris OUT (gemelo); Luke Kornet OUT (personal); Jayden Quaintance OUT (rodilla)",
@@ -58,7 +58,11 @@
     "Revisión 16:15 ET: spread_home 1.5→2.5",
     "SAS: Wembanyama (contusión rodilla) y Harper (esguince tobillo) questionable pero se espera que jueguen (Shams Charania/ESPN, 11-dic tarde; Heavy: Harper \"headed toward suiting up\"); p 0.95 y 0.9",
     "Criterio: se quitaron las líneas de Julian Champagnie (el modelo le daba ~40 min, muy por encima de su máximo reciente de 37 y media ~30)",
-    "Revisión 17:15 ET: Dylan Harper duda 0.90→0.60; Victor Wembanyama duda 0.95→0.60"
+    "18:05 ET: restauradas las dudas de Wemby/Harper (la revisión de las 17:15 ET las devolvió a 0.6 por el parte de ESPN) y fijadas con gtd_fijo"
+   ],
+   "gtd_fijo": [
+    "Victor Wembanyama",
+    "Dylan Harper"
    ]
   }
  ],
@@ -930,49 +934,6 @@
     8.5,
     -120,
     -105
-   ]
-  },
-  "Julian Champagnie": {
-   "ast": [
-    1.5,
-    122,
-    -155
-   ],
-   "fg3m": [
-    2.5,
-    125,
-    -131
-   ],
-   "stl": [
-    0.5,
-    -165,
-    125
-   ],
-   "blk": [
-    0.5,
-    155,
-    -210
-   ],
-   "pr": [
-    14.5,
-    -105,
-    -107
-   ],
-   "pa": [
-    10.5,
-    -105,
-    -120
-   ],
-   "ra": [
-    6.5,
-    -112,
-    -112
-   ],
-   "pra": [
-    15.5,
-    -135,
-    -122,
-    16.5
    ]
   }
  },
@@ -3845,5 +3806,8 @@
     ]
    ]
   }
- }
+ },
+ "sin_props": [
+  "Julian Champagnie"
+ ]
 }

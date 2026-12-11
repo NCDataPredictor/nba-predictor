@@ -80,8 +80,10 @@ def main():
             lost[t] = lost.get(t, 0) + ppg * gt_old.get(n, 1.0)
         # Solo se tocan las dudas de jugadores que figuran en el parte de ESPN; quien no figura conserva lo del slate
         # (la sesión de la mañana pudo sacarlo de otra fuente) y nadie "vuelve" por no aparecer en ESPN.
+        # "gtd_fijo": dudas que la sesión fijó a criterio con otra fuente (p. ej. "se espera que juegue"): ESPN no las mueve.
+        fijo = set(g.get("gtd_fijo") or [])
         for n, b_ in gt_new.items():
-            if n in o_old:
+            if n in o_old or n in fijo:
                 continue
             a_ = gt_old.get(n, 1.0)
             if abs(a_ - b_) >= 0.2:
@@ -97,7 +99,8 @@ def main():
                 ch.append(f"{k} {mk_old[k]}→{mk_new[k]}")
         if ch:
             g["out"] = sorted(o_new | o_old)
-            g["gtd"] = {n: p for n, p in {**gt_old, **gt_new}.items() if n not in g["out"]}
+            g["gtd"] = {n: p for n, p in {**gt_old, **{k: v for k, v in gt_new.items() if k not in fijo}}.items()
+                        if n not in g["out"]}
             adj = g.setdefault("adj", {})
             for t, l in lost.items():
                 if not t or abs(l) < 1:
@@ -126,7 +129,10 @@ def main():
         a, b = (sl["prop_lines"].get(n) or {}).get(st), (pl_new.get(n) or {}).get(st)
         if a and b and a[0] != b[0]:
             moved.append(f"{n} {st} {a[0]}→{b[0]}")
+    sin_props = set(sl.get("sin_props") or [])  # jugadores a los que la sesión les quitó las líneas a criterio
     for n, stats in pl_new.items():  # refresca todas las líneas de los pendientes
+        if n in sin_props:
+            continue
         sl["prop_lines"].setdefault(n, {}).update(stats)
     if moved:
         changes.append("props: " + "; ".join(moved))
