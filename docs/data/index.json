@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:23+00:00",
+ "generated": "2026-12-13T07:31+00:00",
  "value_ev": 0.0,
  "min_p": 0.55,
  "model": "1.8.2",
@@ -75,7 +75,7 @@
   "2026-12-12": {
    "morning": "2026-12-12T16:25+00:00",
    "pregame": "2026-12-13T02:17+00:00",
-   "results": "2026-12-13T05:23+00:00"
+   "results": "2026-12-13T07:31+00:00"
   }
  },
  "history": [
@@ -770,15 +770,15 @@
   {
    "date": "2026-12-12",
    "model": "1.8.2",
-   "games": 7,
+   "games": 8,
    "winners_ok": 5,
-   "clv_beat": 4,
-   "clv_same": 5,
-   "clv_lost": 2,
-   "picks_won": 7,
+   "clv_beat": 8,
+   "clv_same": 6,
+   "clv_lost": 3,
+   "picks_won": 13,
    "picks_lost": 4,
-   "units": -0.05,
-   "sgp_won": 8,
+   "units": 4.13,
+   "sgp_won": 10,
    "sgp_lost": 7,
    "cross_won": 0,
    "cross_lost": 0
@@ -991,19 +991,19 @@
    "first": "2026-12-04",
    "last": "2026-12-12",
    "days": 8,
-   "games": 38,
+   "games": 39,
    "winners_ok": 23,
-   "picks_won": 57,
+   "picks_won": 63,
    "picks_lost": 36,
-   "units": 1.55,
-   "roi": 0.0167,
-   "sgp_won": 29,
+   "units": 5.73,
+   "roi": 0.0579,
+   "sgp_won": 31,
    "sgp_lost": 63,
    "cross_won": 6,
    "cross_lost": 0,
-   "clv_beat": 30,
-   "clv_same": 31,
-   "clv_lost": 32
+   "clv_beat": 34,
+   "clv_same": 32,
+   "clv_lost": 33
   }
  ],
  "parlays": {
@@ -36661,7 +36661,9 @@
        "key": "Devin Booker|blk|under|0.5"
       }
      ],
-     "key": "Dyson Daniels|fg3m|under|0.5"
+     "key": "Dyson Daniels|fg3m|under|0.5",
+     "result": "won",
+     "actual": 0
     },
     {
      "kind": "prop",
@@ -36825,7 +36827,9 @@
        "key": "Collin Gillespie|pa|over|10.5"
       }
      ],
-     "key": "Dennis Schröder|ast|over|1.5"
+     "key": "Dennis Schröder|ast|over|1.5",
+     "result": "won",
+     "actual": 2
     },
     {
      "kind": "prop",
@@ -36976,7 +36980,9 @@
        "key": "Klay Thompson|ast|over|1.5"
       }
      ],
-     "key": "Ace Bailey|ast|under|2.5"
+     "key": "Ace Bailey|ast|under|2.5",
+     "result": "won",
+     "actual": 0
     },
     {
      "kind": "prop",
@@ -37131,7 +37137,9 @@
        "key": "Lauri Markkanen|ra|under|8.5"
       }
      ],
-     "key": "Kel'el Ware|reb|under|10.5"
+     "key": "Kel'el Ware|reb|under|10.5",
+     "result": "won",
+     "actual": 9
     },
     {
      "kind": "prop",
@@ -37293,7 +37301,9 @@
        "key": "Jamal Murray|pra|over|29.5"
       }
      ],
-     "key": "Zach Edey|pts|under|10.5"
+     "key": "Zach Edey|pts|under|10.5",
+     "result": "lost",
+     "actual": 19
     },
     {
      "kind": "prop",
@@ -37455,7 +37465,9 @@
        "key": "Donovan Clingan|pr|over|19.5"
       }
      ],
-     "key": "Dejounte Murray|pra|over|14.5"
+     "key": "Dejounte Murray|pra|over|14.5",
+     "result": "won",
+     "actual": 18
     },
     {
      "kind": "prop",
@@ -37617,7 +37629,9 @@
        "key": "Tre Johnson|ra|over|1.5"
       }
      ],
-     "key": "Anthony Black|pra|over|12.5"
+     "key": "Anthony Black|pra|over|12.5",
+     "result": "won",
+     "actual": 24
     },
     {
      "kind": "prop",
@@ -37777,7 +37791,9 @@
        "key": "Brandon Miller|pra|over|24.5"
       }
      ],
-     "key": "Anfernee Simons|pra|over|9.5"
+     "key": "Anfernee Simons|pra|over|9.5",
+     "result": "won",
+     "actual": 11
     }
    ],
    "n": 8,
@@ -37791,8 +37807,8 @@
    "style": "mix",
    "games": 6,
    "max_under": 0.5,
-   "result": null,
-   "units": null
+   "result": "lost",
+   "units": -1.0
   }
  },
  "dream_ceil": {
@@ -46971,7 +46987,9 @@
     "mpg": 31.2,
     "opp_out": [],
     "noline": false,
-    "tip_et": "22:00"
+    "tip_et": "22:00",
+    "actual": 5,
+    "result": "lost"
    },
    {
     "kind": "prop",
@@ -47070,7 +47088,9 @@
     "mpg": 34.3,
     "opp_out": [],
     "noline": false,
-    "tip_et": "22:00"
+    "tip_et": "22:00",
+    "actual": 1,
+    "result": "lost"
    },
    {
     "kind": "prop",
@@ -48105,10 +48125,10 @@
     26.6
    ],
    "2026-12a": [
-    44,
+    45,
     24,
-    -1.24,
-    24.59
+    -2.24,
+    25.14
    ]
   },
   "ast|over|tit|1.05-1.2|sin": {
@@ -48125,10 +48145,10 @@
     6.09
    ],
    "2026-12a": [
-    11,
+    12,
     5,
-    -2.46,
-    6.54
+    -3.46,
+    7.11
    ]
   },
   "ast|over|tit|<0.8|par": {
@@ -48153,10 +48173,10 @@
     0.36
    ],
    "2026-12a": [
-    30,
+    31,
     8,
-    3.2,
-    6.8
+    2.2,
+    6.99
    ]
   },
   "ast|over|tit|>=1.2|par": {
@@ -48303,10 +48323,10 @@
     5.12
    ],
    "2026-12a": [
-    14,
-    9,
-    0.14,
-    8.74
+    15,
+    10,
+    0.85,
+    9.33
    ]
   },
   "ast|under|sup|<0.8|sin": {
@@ -48363,10 +48383,10 @@
     29.22
    ],
    "2026-12a": [
-    29,
+    30,
     19,
-    4.37,
-    16.65
+    3.37,
+    17.23
    ]
   },
   "ast|under|tit|0.8-0.95|sin": {
@@ -48563,10 +48583,10 @@
     32.54
    ],
    "2026-12a": [
-    99,
-    47,
-    -10.09,
-    51.93
+    100,
+    48,
+    -9.14,
+    52.44
    ]
   },
   "blk|under|sup|0.95-1.05|par": {
@@ -48855,10 +48875,10 @@
     10.02
    ],
    "2026-12a": [
-    124,
-    41,
-    -8.66,
-    44.07
+    127,
+    44,
+    -3.68,
+    45.21
    ]
   },
   "comb|over|tit|0.95-1.05|par": {
@@ -48875,10 +48895,10 @@
     26.83
    ],
    "2026-12a": [
-    20,
-    7,
-    -6.96,
-    10.73
+    22,
+    9,
+    -5.25,
+    11.81
    ]
   },
   "comb|over|tit|0.95-1.05|x+": {
@@ -48923,10 +48943,10 @@
     5.36
    ],
    "2026-12a": [
-    182,
-    99,
-    -6.06,
-    102.87
+    186,
+    101,
+    -7.06,
+    105.43
    ]
   },
   "comb|over|tit|<0.8|par": {
@@ -48951,10 +48971,10 @@
     4.18
    ],
    "2026-12a": [
-    65,
+    66,
     13,
-    -14.55,
-    16.03
+    -15.55,
+    16.27
    ]
   },
   "comb|over|tit|>=1.2|par": {
@@ -48985,10 +49005,10 @@
     5.78
    ],
    "2026-12a": [
-    58,
-    38,
-    1.33,
-    37.63
+    60,
+    40,
+    2.22,
+    39.03
    ]
   },
   "comb|under|sup|0.8-0.95|par": {
@@ -49005,10 +49025,10 @@
     22.68
    ],
    "2026-12a": [
-    45,
-    33,
-    15.9,
-    24.6
+    52,
+    35,
+    12.59,
+    28.43
    ]
   },
   "comb|under|sup|0.95-1.05|par": {
@@ -49099,10 +49119,10 @@
     82.34
    ],
    "2026-12a": [
-    65,
-    25,
-    -19.38,
-    35.35
+    70,
+    27,
+    -20.69,
+    38.06
    ]
   },
   "comb|under|tit|0.95-1.05|par": {
@@ -49159,10 +49179,10 @@
     16.71
    ],
    "2026-12a": [
-    13,
-    7,
-    0.22,
-    7.1
+    14,
+    8,
+    1.03,
+    7.65
    ]
   },
   "comb|under|tit|>=1.2|par": {
@@ -49327,10 +49347,10 @@
     3.62
    ],
    "2026-12a": [
-    4,
+    5,
     3,
-    1.58,
-    2.17
+    0.58,
+    2.72
    ]
   },
   "fg3m|over|sup|1.05-1.2|sin": {
@@ -49389,10 +49409,10 @@
     32.09
    ],
    "2026-12a": [
-    34,
-    15,
-    -7.87,
-    19.04
+    35,
+    16,
+    -7.25,
+    19.66
    ]
   },
   "fg3m|over|sup|>=1.2|sin": {
@@ -49477,10 +49497,10 @@
     38.82
    ],
    "2026-12a": [
-    39,
-    20,
-    -1.87,
-    21.05
+    40,
+    21,
+    -1.31,
+    21.69
    ]
   },
   "fg3m|over|tit|1.05-1.2|sin": {
@@ -49537,10 +49557,10 @@
     55.97
    ],
    "2026-12a": [
-    59,
+    60,
     27,
-    -12.5,
-    34.08
+    -13.5,
+    34.66
    ]
   },
   "fg3m|over|tit|>=1.2|sin": {
@@ -49557,10 +49577,10 @@
     3.24
    ],
    "2026-12a": [
+    4,
     3,
-    2,
-    -0.13,
-    1.99
+    0.51,
+    2.6
    ]
   },
   "fg3m|under|sup|0.8-0.95|par": {
@@ -49693,10 +49713,10 @@
     19.79
    ],
    "2026-12a": [
-    25,
-    16,
-    2.86,
-    14.09
+    26,
+    17,
+    3.38,
+    14.75
    ]
   },
   "fg3m|under|tit|0.8-0.95|sin": {
@@ -49789,10 +49809,10 @@
     32.44
    ],
    "2026-12a": [
-    14,
-    6,
-    -5.05,
-    9.17
+    15,
+    7,
+    -4.44,
+    9.79
    ]
   },
   "fg3m|under|tit|<0.8|sin": {
@@ -50221,10 +50241,10 @@
     5.12
    ],
    "2026-12a": [
-    5,
+    6,
     4,
-    1.95,
-    2.88
+    0.95,
+    3.48
    ]
   },
   "pts|over|sup|1.05-1.2|x+": {
@@ -50371,10 +50391,10 @@
     5.68
    ],
    "2026-12a": [
-    76,
-    24,
-    -3.27,
-    26.0
+    77,
+    25,
+    -2.07,
+    26.45
    ]
   },
   "pts|over|tit|0.95-1.05|par": {
@@ -50411,10 +50431,10 @@
     2.26
    ],
    "2026-12a": [
-    7,
-    5,
-    2.02,
-    3.92
+    8,
+    6,
+    2.78,
+    4.49
    ]
   },
   "pts|over|tit|0.95-1.05|x+": {
@@ -50445,10 +50465,10 @@
     37.27
    ],
    "2026-12a": [
-    28,
+    29,
     16,
-    1.91,
-    15.02
+    0.91,
+    15.58
    ]
   },
   "pts|over|tit|1.05-1.2|sin": {
@@ -50479,10 +50499,10 @@
     5.5
    ],
    "2026-12a": [
-    103,
-    45,
-    -24.74,
-    58.05
+    104,
+    46,
+    -24.09,
+    58.66
    ]
   },
   "pts|over|tit|<0.8|par": {
@@ -50521,10 +50541,10 @@
     3.2
    ],
    "2026-12a": [
-    107,
-    8,
-    -65.05,
-    21.78
+    111,
+    11,
+    -57.05,
+    22.72
    ]
   },
   "pts|over|tit|>=1.2|par": {
@@ -50575,10 +50595,10 @@
     15.82
    ],
    "2026-12a": [
-    54,
-    31,
-    -6.6,
-    35.07
+    56,
+    33,
+    -5.94,
+    36.58
    ]
   },
   "pts|under|sup|0.8-0.95|par": {
@@ -50595,10 +50615,10 @@
     7.13
    ],
    "2026-12a": [
-    10,
+    11,
     8,
-    4.77,
-    5.43
+    3.77,
+    6.0
    ]
   },
   "pts|under|sup|0.8-0.95|sin": {
@@ -50615,10 +50635,10 @@
     4.68
    ],
    "2026-12a": [
-    11,
-    4,
-    -4.02,
-    6.42
+    13,
+    6,
+    -2.55,
+    7.57
    ]
   },
   "pts|under|sup|0.95-1.05|par": {
@@ -50783,10 +50803,10 @@
     34.96
    ],
    "2026-12a": [
-    16,
-    9,
-    0.41,
-    8.73
+    17,
+    10,
+    1.22,
+    9.28
    ]
   },
   "pts|under|tit|0.8-0.95|sin": {
@@ -50803,10 +50823,10 @@
     16.34
    ],
    "2026-12a": [
-    40,
+    44,
     21,
-    -3.17,
-    22.88
+    -7.17,
+    25.18
    ]
   },
   "pts|under|tit|0.95-1.05|par": {
@@ -51047,10 +51067,10 @@
     11.38
    ],
    "2026-12a": [
-    14,
-    6,
-    -3.04,
-    7.36
+    15,
+    7,
+    -2.39,
+    7.96
    ]
   },
   "reb|over|sup|1.05-1.2|sin": {
@@ -51245,10 +51265,10 @@
     59.48
    ],
    "2026-12a": [
-    77,
-    41,
-    -1.83,
-    42.44
+    78,
+    42,
+    -0.8,
+    42.93
    ]
   },
   "reb|over|tit|1.05-1.2|sin": {
@@ -51265,10 +51285,10 @@
     25.07
    ],
    "2026-12a": [
-    32,
+    35,
     22,
-    5.36,
-    19.06
+    2.36,
+    20.82
    ]
   },
   "reb|over|tit|<0.8|par": {
@@ -51501,10 +51521,10 @@
     25.16
    ],
    "2026-12a": [
-    24,
+    25,
     11,
-    -4.68,
-    13.55
+    -5.68,
+    14.17
    ]
   },
   "reb|under|tit|0.8-0.95|sin": {
@@ -51609,10 +51629,10 @@
     6.56
    ],
    "2026-12a": [
-    9,
-    7,
-    2.73,
-    5.4
+    10,
+    8,
+    3.4,
+    6.0
    ]
   },
   "reb|under|tit|<0.8|sin": {
@@ -51663,10 +51683,10 @@
     2.81
    ],
    "2026-12a": [
-    47,
+    48,
     27,
-    1.47,
-    25.98
+    0.47,
+    26.49
    ]
   },
   "stl|over|sup|>=1.2|x+": {
@@ -51699,10 +51719,10 @@
     2.04
    ],
    "2026-12a": [
-    4,
-    1,
-    -1.83,
-    1.96
+    5,
+    2,
+    -0.88,
+    2.47
    ]
   },
   "stl|over|tit|>=1.2|par": {
@@ -51755,10 +51775,10 @@
     2.51
    ],
    "2026-12a": [
-    16,
-    10,
-    -0.94,
-    10.73
+    17,
+    11,
+    -0.28,
+    11.33
    ]
   },
   "stl|under|sup|>=1.2|par": {
@@ -51797,10 +51817,10 @@
     1.45
    ],
    "2026-12a": [
-    5,
-    3,
-    1.18,
-    2.51
+    6,
+    4,
+    2.33,
+    2.97
    ]
   },
   "stl|under|tit|<0.8|par": {
@@ -52115,18 +52135,18 @@
   },
   "comb|under|sup|0.8-0.95|sin": {
    "2026-12a": [
-    36,
+    37,
     18,
-    -4.45,
-    20.42
+    -5.45,
+    21.02
    ]
   },
   "comb|over|tit|0.95-1.05|sin": {
    "2026-12a": [
-    20,
-    12,
-    1.55,
-    11.12
+    21,
+    13,
+    2.34,
+    11.68
    ]
   },
   "comb|over|tit|>=1.2|sin": {
@@ -52155,42 +52175,42 @@
   },
   "comb|over|tit|1.05-1.2|sin": {
    "2026-12a": [
-    242,
+    243,
     142,
-    7.69,
-    137.69
+    6.69,
+    138.3
    ]
   },
   "comb|under|tit|0.8-0.95|sin": {
    "2026-12a": [
-    137,
-    78,
-    -0.99,
-    78.35
+    146,
+    82,
+    -2.96,
+    83.54
    ]
   },
   "fg3m|over|tit|<0.8|x+": {
    "2026-12a": [
-    29,
+    32,
     7,
-    -0.85,
-    6.37
+    -3.85,
+    7.12
    ]
   },
   "comb|under|sup|0.8-0.95|x+": {
    "2026-12a": [
-    26,
+    27,
     12,
-    -4.63,
-    14.56
+    -5.63,
+    15.14
    ]
   },
   "ast|over|tit|0.8-0.95|x+": {
    "2026-12a": [
-    16,
+    17,
     4,
-    -4.0,
-    5.32
+    -5.0,
+    5.65
    ]
   },
   "fg3m|over|tit|>=1.2|x+": {
@@ -52203,10 +52223,10 @@
   },
   "comb|under|tit|0.95-1.05|x+": {
    "2026-12a": [
-    40,
-    26,
-    6.6,
-    22.25
+    41,
+    27,
+    7.48,
+    22.78
    ]
   },
   "reb|over|tit|>=1.2|x+": {
@@ -52219,10 +52239,10 @@
   },
   "comb|under|tit|0.8-0.95|x+": {
    "2026-12a": [
-    100,
+    105,
     58,
-    2.91,
-    56.31
+    -2.09,
+    59.19
    ]
   },
   "comb|under|sup|0.95-1.05|sin": {
@@ -52259,10 +52279,10 @@
   },
   "pts|under|sup|0.8-0.95|x+": {
    "2026-12a": [
-    8,
-    2,
-    -4.11,
-    4.34
+    10,
+    4,
+    -2.53,
+    5.46
    ]
   },
   "ast|under|sup|0.95-1.05|x+": {
@@ -52291,10 +52311,10 @@
   },
   "pts|under|tit|0.8-0.95|x+": {
    "2026-12a": [
-    13,
+    14,
     6,
-    -1.91,
-    7.15
+    -2.91,
+    7.74
    ]
   },
   "comb|over|sup|0.95-1.05|sin": {
@@ -52307,10 +52327,10 @@
   },
   "comb|under|sup|<0.8|sin": {
    "2026-12a": [
-    39,
+    40,
     25,
-    4.06,
-    22.51
+    3.06,
+    23.09
    ]
   },
   "ast|over|sup|0.8-0.95|x+": {
@@ -52379,10 +52399,10 @@
   },
   "pts|under|tit|0.95-1.05|x+": {
    "2026-12a": [
+    10,
     9,
-    8,
-    6.14,
-    4.78
+    7.01,
+    5.32
    ]
   },
   "comb|under|sup|0.95-1.05|x+": {
@@ -445088,7 +445108,8 @@
      "open": [
       24.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445141,7 +445162,8 @@
      "open": [
       13.5,
       1.799
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445180,7 +445202,8 @@
      "open": [
       0.5,
       2.971
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "value_bets": [
@@ -445227,7 +445250,8 @@
      "open": [
       15.5,
       1.719
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445280,7 +445304,8 @@
       1.5,
       1.61
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445343,7 +445368,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445395,7 +445421,8 @@
      "open": [
       21.5,
       1.857
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445447,7 +445474,8 @@
      "open": [
       1.5,
       1.582
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445505,7 +445533,8 @@
       1.795
      ],
      "obs_pick": true,
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     }
    ],
    "parlays": [
@@ -445523,7 +445552,9 @@
        "dec": 1.47,
        "ev": 0.015,
        "gid": "2026-12-12-ATL-at-POR",
-       "game": "ATL @ POR"
+       "game": "ATL @ POR",
+       "result": "won",
+       "actual": 27
       },
       {
        "kind": "prop",
@@ -445537,7 +445568,9 @@
        "dec": 1.516,
        "ev": -0.0,
        "gid": "2026-12-12-ATL-at-POR",
-       "game": "ATL @ POR"
+       "game": "ATL @ POR",
+       "result": "won",
+       "actual": 0
       }
      ],
      "n": 2,
@@ -445547,7 +445580,8 @@
      "dec": 2.23,
      "fair": 2.21,
      "ev": 0.01,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "won"
     },
     {
      "legs": [
@@ -445563,7 +445597,9 @@
        "dec": 1.53,
        "ev": 0.026,
        "gid": "2026-12-12-ATL-at-POR",
-       "game": "ATL @ POR"
+       "game": "ATL @ POR",
+       "result": "won",
+       "actual": 25
       },
       {
        "kind": "prop",
@@ -445577,7 +445613,9 @@
        "dec": 1.615,
        "ev": 0.045,
        "gid": "2026-12-12-ATL-at-POR",
-       "game": "ATL @ POR"
+       "game": "ATL @ POR",
+       "result": "won",
+       "actual": 0
       },
       {
        "kind": "prop",
@@ -445591,7 +445629,9 @@
        "dec": 1.661,
        "ev": 0.042,
        "gid": "2026-12-12-ATL-at-POR",
-       "game": "ATL @ POR"
+       "game": "ATL @ POR",
+       "result": "won",
+       "actual": 0
       }
      ],
      "n": 3,
@@ -445601,7 +445641,8 @@
      "dec": 4.1,
      "fair": 3.65,
      "ev": 0.124,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "won"
     }
    ],
    "model_picks": [
@@ -445629,7 +445670,8 @@
        2
       ]
      },
-     "mean": 8.0
+     "mean": 8.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445655,7 +445697,8 @@
        2
       ]
      },
-     "mean": 14.5
+     "mean": 14.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445681,7 +445724,8 @@
        2
       ]
      },
-     "mean": 7.9
+     "mean": 7.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -445707,7 +445751,8 @@
        2
       ]
      },
-     "mean": 7.0
+     "mean": 7.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445733,7 +445778,8 @@
        3
       ]
      },
-     "mean": 2.1
+     "mean": 2.1,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445759,7 +445805,8 @@
        3
       ]
      },
-     "mean": 15.3
+     "mean": 15.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445785,7 +445832,8 @@
        1
       ]
      },
-     "mean": 6.8
+     "mean": 6.8,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -445811,7 +445859,8 @@
        3
       ]
      },
-     "mean": 6.8
+     "mean": 6.8,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -445837,7 +445886,8 @@
        2
       ]
      },
-     "mean": 6.2
+     "mean": 6.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445863,7 +445913,8 @@
        0
       ]
      },
-     "mean": 17.2
+     "mean": 17.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445889,7 +445940,8 @@
        2
       ]
      },
-     "mean": 6.4
+     "mean": 6.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -445915,7 +445967,8 @@
        1
       ]
      },
-     "mean": 12.9
+     "mean": 12.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445941,7 +445994,8 @@
        0
       ]
      },
-     "mean": 8.9
+     "mean": 8.9,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -445967,7 +446021,8 @@
        3
       ]
      },
-     "mean": 8.5
+     "mean": 8.5,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -445993,7 +446048,8 @@
        1
       ]
      },
-     "mean": 3.4
+     "mean": 3.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446019,7 +446075,8 @@
        2
       ]
      },
-     "mean": 8.4
+     "mean": 8.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446045,7 +446102,8 @@
        0
       ]
      },
-     "mean": 6.7
+     "mean": 6.7,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446071,7 +446129,8 @@
        3
       ]
      },
-     "mean": 6.8
+     "mean": 6.8,
+     "result": "won"
     }
    ],
    "err_bets": [
@@ -446135,7 +446194,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446198,7 +446258,8 @@
       0.5,
       2.033
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446261,11 +446322,12 @@
       5.5,
       1.791
      ],
+     "err_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -446321,7 +446383,8 @@
       14.5,
       1.906
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446377,7 +446440,8 @@
       1.5,
       1.381
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446434,7 +446498,8 @@
       0.5,
       1.852
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446490,11 +446555,12 @@
       0.5,
       1.565
      ],
+     "err_pick": true,
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     }
    ],
    "obs_bets": [
@@ -446553,7 +446619,8 @@
       20.5,
       1.814
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446603,11 +446670,12 @@
       11.5,
       1.799
      ],
+     "obs_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
-     },
-     "obs_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -446664,7 +446732,8 @@
       1.795
      ],
      "obs_pick": true,
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446721,7 +446790,8 @@
       7.5,
       1.668
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446770,7 +446840,8 @@
       9.5,
       1.75
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446813,7 +446884,8 @@
       7.5,
       1.763
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -446863,7 +446935,8 @@
       7.5,
       1.852
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -446906,7 +446979,8 @@
       6.5,
       1.884
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     }
    ],
    "watch_bets": [
@@ -446961,7 +447035,8 @@
       13.5,
       1.792
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447007,7 +447082,8 @@
       9.5,
       1.873
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447059,7 +447135,8 @@
       1.5,
       1.61
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447116,7 +447193,8 @@
       1.795
      ],
      "obs_pick": true,
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447168,7 +447246,8 @@
       0.5,
       1.516
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447213,11 +447292,12 @@
       6.5,
       1.912
      ],
+     "watch_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "watch_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -447262,7 +447342,8 @@
       25.5,
       1.869
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447314,7 +447395,8 @@
       2.5,
       1.637
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447354,7 +447436,8 @@
       "fair": 0.349,
       "sc": 0.293
      },
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447401,7 +447484,8 @@
       "fair": 0.314,
       "sc": 0.142
      },
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447440,11 +447524,12 @@
       "fair": 0.521,
       "sc": 0.086
      },
+     "watch_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
-     },
-     "watch_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -447490,7 +447575,8 @@
       "fair": 0.516,
       "sc": 0.085
      },
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     }
    ],
    "all_bets": [
@@ -447544,7 +447630,8 @@
      "open": [
       24.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447596,7 +447683,8 @@
      "open": [
       13.5,
       1.799
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447634,7 +447722,8 @@
      "open": [
       0.5,
       2.971
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447686,7 +447775,8 @@
      "open": [
       10.5,
       1.806
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447731,7 +447821,8 @@
      "open": [
       5.5,
       1.638
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447777,7 +447868,8 @@
      "open": [
       3.5,
       1.557
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447830,6 +447922,7 @@
       8.5,
       1.695
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -447890,7 +447983,8 @@
       20.5,
       1.814
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -447942,7 +448036,8 @@
      "open": [
       38.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -447988,7 +448083,8 @@
      "open": [
       2.5,
       1.477
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448040,7 +448136,8 @@
      "open": [
       29.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448086,6 +448183,7 @@
       9.5,
       1.757
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -448142,7 +448240,8 @@
       13.5,
       1.792
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448186,7 +448285,8 @@
      "open": [
       22.5,
       1.871
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448235,7 +448335,8 @@
      "open": [
       23.5,
       1.799
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448274,7 +448375,8 @@
      "open": [
       23.5,
       1.868
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448318,7 +448420,8 @@
      "open": [
       15.5,
       1.719
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448364,7 +448467,8 @@
       9.5,
       1.873
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448416,7 +448520,8 @@
      "open": [
       19.5,
       1.829
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448461,7 +448566,8 @@
      "open": [
       22.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448513,7 +448619,8 @@
      "open": [
       7.5,
       1.668
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448563,11 +448670,12 @@
       11.5,
       1.799
      ],
+     "obs_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
-     },
-     "obs_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -448612,7 +448720,8 @@
      "open": [
       15.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448658,7 +448767,8 @@
      "open": [
       6.5,
       1.643
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448710,7 +448820,8 @@
       1.5,
       1.61
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448762,7 +448873,8 @@
      "open": [
       9.5,
       1.953
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448800,7 +448912,8 @@
      "open": [
       0.5,
       10.542
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448846,7 +448959,8 @@
      "open": [
       20.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -448908,7 +449022,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -448971,7 +449086,8 @@
       0.5,
       2.033
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449009,7 +449125,8 @@
      "open": [
       0.5,
       3.115
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449061,7 +449178,8 @@
      "open": [
       6.5,
       1.695
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449107,7 +449225,8 @@
      "open": [
       24.5,
       1.789
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449146,7 +449265,8 @@
      "open": [
       18.5,
       1.749
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449197,7 +449317,8 @@
      "open": [
       21.5,
       1.857
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449249,7 +449370,8 @@
      "open": [
       5.5,
       1.871
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449295,7 +449417,8 @@
      "open": [
       26.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449346,7 +449469,8 @@
      "open": [
       1.5,
       1.582
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449395,7 +449519,8 @@
      "open": [
       12.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449452,7 +449577,8 @@
       1.795
      ],
      "obs_pick": true,
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449498,7 +449624,8 @@
      "open": [
       14.5,
       1.823
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449555,7 +449682,8 @@
       7.5,
       1.668
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449599,7 +449727,8 @@
      "open": [
       28.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449662,11 +449791,12 @@
       5.5,
       1.791
      ],
+     "err_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -449712,7 +449842,8 @@
      "open": [
       0.5,
       2.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449758,7 +449889,8 @@
      "open": [
       2.5,
       2.183
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449805,6 +449937,7 @@
       0.5,
       2.382
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -449860,7 +449993,8 @@
       0.5,
       1.516
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -449911,7 +450045,8 @@
      "open": [
       2.5,
       1.827
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -449962,7 +450097,8 @@
      "open": [
       15.5,
       1.713
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450006,7 +450142,8 @@
      "open": [
       31.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -450044,7 +450181,8 @@
      "open": [
       32.5,
       1.869
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450089,7 +450227,8 @@
      "open": [
       14.5,
       1.899
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450127,7 +450266,8 @@
      "open": [
       6.5,
       2.006
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -450172,7 +450312,8 @@
      "open": [
       1.5,
       2.262
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450217,7 +450358,8 @@
      "open": [
       0.5,
       2.78
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450262,11 +450404,12 @@
       6.5,
       1.912
      ],
+     "watch_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "watch_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -450310,7 +450453,8 @@
      "open": [
       13.5,
       1.77
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450348,7 +450492,8 @@
      "open": [
       10.5,
       1.881
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450393,7 +450538,8 @@
      "open": [
       0.5,
       2.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450430,7 +450576,8 @@
      "open": [
       0.5,
       2.444
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -450475,7 +450622,8 @@
      "open": [
       0.5,
       2.712
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450520,7 +450668,8 @@
      "open": [
       1.5,
       1.867
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450571,7 +450720,8 @@
      "open": [
       21.5,
       1.814
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450620,7 +450770,8 @@
      "open": [
       6.5,
       1.887
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450658,7 +450809,8 @@
      "open": [
       15.5,
       1.867
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450704,6 +450856,7 @@
       0.5,
       2.057
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -450747,7 +450900,8 @@
      "open": [
       225.5,
       1.906
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450792,7 +450946,8 @@
      "open": [
       3.5,
       2.159
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450844,6 +450999,7 @@
       10.5,
       1.844
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -450891,7 +451047,8 @@
      "open": [
       18.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -450929,7 +451086,8 @@
      "open": [
       18.5,
       1.844
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -450974,7 +451132,8 @@
       25.5,
       1.869
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451019,7 +451178,8 @@
      "open": [
       0.5,
       1.765
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451065,6 +451225,7 @@
       0.5,
       1.356
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -451117,7 +451278,8 @@
       9.5,
       1.75
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451161,7 +451323,8 @@
      "open": [
       7.5,
       1.873
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "ml",
@@ -451201,7 +451364,8 @@
      "open": [
       null,
       1.828
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451246,6 +451410,7 @@
       12.5,
       1.831
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -451294,7 +451459,8 @@
      "open": [
       1.5,
       2.159
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451332,7 +451498,8 @@
      "open": [
       18.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451384,7 +451551,8 @@
       2.5,
       1.637
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451429,7 +451597,8 @@
      "open": [
       1.5,
       1.356
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451474,7 +451643,8 @@
      "open": [
       0.5,
       1.481
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451519,7 +451689,8 @@
      "open": [
       13.5,
       1.745
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451564,7 +451735,8 @@
      "open": [
       0.5,
       1.334
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451620,7 +451792,8 @@
       14.5,
       1.906
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "spread",
@@ -451660,7 +451833,8 @@
      "open": [
       -1.5,
       1.915
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451698,7 +451872,8 @@
      "open": [
       17.5,
       2.09
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451743,7 +451918,8 @@
      "open": [
       0.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451786,7 +451962,8 @@
       7.5,
       1.763
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451831,7 +452008,8 @@
      "open": [
       0.5,
       2.526
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451876,7 +452054,8 @@
      "open": [
       1.5,
       1.395
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -451921,7 +452100,8 @@
      "open": [
       2.5,
       1.936
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -451959,7 +452139,8 @@
      "open": [
       12.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452003,7 +452184,8 @@
      "open": [
       4.5,
       1.737
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452055,6 +452237,7 @@
       16.5,
       1.725
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -452109,7 +452292,8 @@
      "open": [
       2.5,
       1.844
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452154,7 +452338,8 @@
      "open": [
       3.5,
       1.783
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452199,7 +452384,8 @@
      "open": [
       0.5,
       2.625
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452255,7 +452441,8 @@
       1.5,
       1.381
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452300,7 +452487,8 @@
      "open": [
       19.5,
       1.885
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452357,7 +452545,8 @@
       0.5,
       1.852
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452402,7 +452591,8 @@
      "open": [
       11.5,
       1.781
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452440,7 +452630,8 @@
      "open": [
       13.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452485,7 +452676,8 @@
      "open": [
       7.5,
       1.862
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452523,7 +452715,8 @@
      "open": [
       5.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452568,7 +452761,8 @@
      "open": [
       25.5,
       1.877
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452613,7 +452807,8 @@
      "open": [
       0.5,
       1.481
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452658,7 +452853,8 @@
      "open": [
       1.5,
       1.587
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452695,7 +452891,8 @@
      "open": [
       0.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -452746,7 +452943,8 @@
      "open": [
       3.5,
       1.566
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452791,7 +452989,8 @@
      "open": [
       1.5,
       2.108
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -452832,7 +453031,8 @@
      "open": [
       null,
       2.017
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452871,6 +453071,7 @@
       5.5,
       1.62
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -452919,7 +453120,8 @@
      "open": [
       0.5,
       1.61
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -452964,7 +453166,8 @@
      "open": [
       0.5,
       2.324
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453002,7 +453205,8 @@
      "open": [
       5.5,
       1.715
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453058,6 +453262,7 @@
       0.5,
       1.627
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -453117,11 +453322,12 @@
       0.5,
       1.565
      ],
+     "err_pick": true,
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -453167,6 +453373,7 @@
       3.5,
       1.852
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -453211,7 +453418,8 @@
      "open": [
       1.5,
       1.898
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453256,7 +453464,8 @@
      "open": [
       0.5,
       1.231
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453301,7 +453510,8 @@
      "open": [
       2.5,
       1.506
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453346,7 +453556,8 @@
      "open": [
       2.5,
       2.127
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453391,7 +453602,8 @@
      "open": [
       25.5,
       1.814
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453437,6 +453649,7 @@
       0.5,
       1.334
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -453478,7 +453691,8 @@
      "open": [
       18.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453523,7 +453737,8 @@
      "open": [
       2.5,
       1.761
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453561,7 +453776,8 @@
      "open": [
       14.5,
       1.988
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453612,7 +453828,8 @@
      "open": [
       2.5,
       2.02
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453663,7 +453880,8 @@
      "open": [
       6.5,
       1.742
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453708,7 +453926,8 @@
      "open": [
       4.5,
       1.902
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453746,7 +453965,8 @@
      "open": [
       23.5,
       1.822
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453792,6 +454012,7 @@
       1.5,
       2.302
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -453840,7 +454061,8 @@
      "open": [
       2.5,
       2.024
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453878,7 +454100,8 @@
      "open": [
       6.5,
       1.821
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -453923,7 +454146,8 @@
      "open": [
       10.5,
       1.829
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -453968,7 +454192,8 @@
      "open": [
       0.5,
       1.368
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454014,6 +454239,7 @@
       3.5,
       1.557
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -454055,7 +454281,8 @@
      "open": [
       11.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454100,7 +454327,8 @@
      "open": [
       12.5,
       1.77
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454145,7 +454373,8 @@
      "open": [
       7.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -454196,7 +454425,8 @@
      "open": [
       3.5,
       2.022
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454234,7 +454464,8 @@
      "open": [
       33.5,
       1.889
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454279,7 +454510,8 @@
      "open": [
       0.5,
       1.418
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454324,7 +454556,8 @@
      "open": [
       2.5,
       2.132
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454369,7 +454602,8 @@
      "open": [
       5.5,
       1.961
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454414,7 +454648,8 @@
      "open": [
       0.5,
       2.756
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454459,7 +454694,8 @@
      "open": [
       1.5,
       2.384
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454497,7 +454733,8 @@
      "open": [
       14.5,
       1.854
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454535,7 +454772,8 @@
      "open": [
       16.5,
       1.69
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -454574,6 +454812,7 @@
       7.5,
       1.924
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -454622,7 +454861,8 @@
      "open": [
       0.5,
       1.406
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454673,7 +454913,8 @@
      "open": [
       0.5,
       1.815
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454718,7 +454959,8 @@
      "open": [
       39.5,
       1.871
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -454770,6 +455012,7 @@
       3.5,
       1.642
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -454819,6 +455062,7 @@
       3.5,
       2.123
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -454867,7 +455111,8 @@
      "open": [
       0.5,
       1.395
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -454923,7 +455168,8 @@
      "open": [
       0.5,
       1.89
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -454968,7 +455214,8 @@
      "open": [
       40.5,
       1.778
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455013,7 +455260,8 @@
      "open": [
       0.5,
       2.712
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455052,6 +455300,7 @@
       7.5,
       1.785
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -455100,7 +455349,8 @@
      "open": [
       1.5,
       1.514
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455138,7 +455388,8 @@
      "open": [
       13.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455183,7 +455434,8 @@
      "open": [
       2.5,
       1.637
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455221,7 +455473,8 @@
      "open": [
       17.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -455262,7 +455515,8 @@
      "open": [
       225.5,
       1.9
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -455307,7 +455561,8 @@
      "open": [
       5.5,
       1.754
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455352,7 +455607,8 @@
      "open": [
       3.5,
       1.708
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455390,7 +455646,8 @@
      "open": [
       33.5,
       1.816
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455436,6 +455693,7 @@
       4.5,
       1.643
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -455485,6 +455743,7 @@
       1.5,
       1.549
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -455533,7 +455792,8 @@
      "open": [
       2.5,
       1.707
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455578,7 +455838,8 @@
      "open": [
       4.5,
       1.805
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455628,7 +455889,8 @@
       7.5,
       1.852
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -455673,7 +455935,8 @@
      "open": [
       0.5,
       2.668
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455716,7 +455979,8 @@
       6.5,
       1.884
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455761,7 +456025,8 @@
      "open": [
       11.5,
       1.829
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455806,7 +456071,8 @@
      "open": [
       2.5,
       1.64
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -455850,7 +456116,8 @@
      "open": [
       14.5,
       1.695
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455895,7 +456162,8 @@
      "open": [
       0.5,
       1.539
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455933,7 +456201,8 @@
      "open": [
       14.5,
       1.733
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -455971,7 +456240,8 @@
      "open": [
       23.5,
       1.882
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456016,7 +456286,8 @@
      "open": [
       2.5,
       1.71
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456054,7 +456325,8 @@
      "open": [
       10.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456092,7 +456364,8 @@
      "open": [
       17.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456137,7 +456410,8 @@
      "open": [
       2.5,
       1.953
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456182,7 +456456,8 @@
      "open": [
       0.5,
       1.43
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456227,7 +456502,8 @@
      "open": [
       26.5,
       1.822
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456266,6 +456542,7 @@
       4.5,
       1.668
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -456314,7 +456591,8 @@
      "open": [
       6.5,
       1.976
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456359,7 +456637,8 @@
      "open": [
       1.5,
       1.651
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456404,7 +456683,8 @@
      "open": [
       1.5,
       2.756
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456450,6 +456730,7 @@
       3.5,
       1.852
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -456498,7 +456779,8 @@
      "open": [
       0.5,
       1.462
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456543,7 +456825,8 @@
      "open": [
       0.5,
       1.394
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456581,7 +456864,8 @@
      "open": [
       5.5,
       2.012
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456626,7 +456910,8 @@
      "open": [
       0.5,
       2.865
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456677,7 +456962,8 @@
      "open": [
       6.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456722,7 +457008,8 @@
      "open": [
       19.5,
       1.82
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456768,6 +457055,7 @@
       0.5,
       2.149
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -456816,7 +457104,8 @@
      "open": [
       0.5,
       2.179
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456861,7 +457150,8 @@
      "open": [
       3.5,
       2.265
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456899,7 +457189,8 @@
      "open": [
       14.5,
       1.695
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -456944,7 +457235,8 @@
      "open": [
       2.5,
       1.775
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -456990,6 +457282,7 @@
       0.5,
       2.267
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -457031,7 +457324,8 @@
      "open": [
       6.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457082,7 +457376,8 @@
      "open": [
       0.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -457127,7 +457422,8 @@
      "open": [
       3.5,
       1.926
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -457172,7 +457468,8 @@
      "open": [
       2.5,
       1.86
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457218,6 +457515,7 @@
       15.5,
       1.814
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -457259,7 +457557,8 @@
      "open": [
       13.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457304,7 +457603,8 @@
      "open": [
       0.5,
       1.406
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457355,7 +457655,8 @@
      "open": [
       1.5,
       1.621
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457400,7 +457701,8 @@
      "open": [
       1.5,
       2.222
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -457438,7 +457740,8 @@
      "open": [
       8.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457483,7 +457786,8 @@
      "open": [
       0.5,
       2.469
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457529,6 +457833,7 @@
       0.5,
       3.026
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -457577,7 +457882,8 @@
      "open": [
       0.5,
       1.388
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457615,7 +457921,8 @@
      "open": [
       17.5,
       1.662
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457660,7 +457967,8 @@
      "open": [
       11.5,
       1.829
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457705,7 +458013,8 @@
      "open": [
       14.5,
       1.8
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457743,7 +458052,8 @@
      "open": [
       4.5,
       1.983
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457781,7 +458091,8 @@
      "open": [
       17.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457826,7 +458137,8 @@
      "open": [
       13.5,
       1.973
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457871,7 +458183,8 @@
      "open": [
       0.5,
       1.481
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457916,7 +458229,8 @@
      "open": [
       3.5,
       1.621
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -457961,7 +458275,8 @@
      "open": [
       11.5,
       1.929
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458000,6 +458315,7 @@
       12.5,
       1.873
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -458049,6 +458365,7 @@
       0.5,
       1.515
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -458090,7 +458407,8 @@
      "open": [
       25.5,
       1.835
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458128,7 +458446,8 @@
      "open": [
       9.5,
       1.966
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458173,7 +458492,8 @@
      "open": [
       1.5,
       1.568
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458218,7 +458538,8 @@
      "open": [
       0.5,
       1.481
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458256,7 +458577,8 @@
      "open": [
       18.5,
       1.86
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458293,7 +458615,8 @@
      "open": [
       0.5,
       1.821
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458331,7 +458654,8 @@
      "open": [
       7.5,
       1.831
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458369,7 +458693,8 @@
      "open": [
       13.5,
       1.668
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458421,6 +458746,7 @@
       0.5,
       1.684
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -458469,7 +458795,8 @@
      "open": [
       2.5,
       2.132
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458514,7 +458841,8 @@
      "open": [
       26.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458559,7 +458887,8 @@
      "open": [
       6.5,
       1.818
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458597,7 +458926,8 @@
      "open": [
       32.5,
       1.835
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458642,7 +458972,8 @@
      "open": [
       0.5,
       2.324
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458687,7 +459018,8 @@
      "open": [
       0.5,
       1.948
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458725,7 +459057,8 @@
      "open": [
       15.5,
       1.837
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458771,6 +459104,7 @@
       10.5,
       1.86
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -458819,7 +459153,8 @@
      "open": [
       2.5,
       1.608
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458864,7 +459199,8 @@
      "open": [
       1.5,
       2.811
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458909,7 +459245,8 @@
      "open": [
       0.5,
       3.741
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -458947,7 +459284,8 @@
      "open": [
       10.5,
       1.824
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -458985,7 +459323,8 @@
      "open": [
       12.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459030,7 +459369,8 @@
      "open": [
       1.5,
       1.837
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459075,7 +459415,8 @@
      "open": [
       0.5,
       2.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459114,6 +459455,7 @@
       6.5,
       1.795
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -459162,7 +459504,8 @@
      "open": [
       25.5,
       1.827
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459200,7 +459543,8 @@
      "open": [
       6.5,
       1.72
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459238,7 +459582,8 @@
      "open": [
       31.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459283,7 +459628,8 @@
      "open": [
       1.5,
       1.45
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459328,7 +459674,8 @@
      "open": [
       14.5,
       1.829
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459373,7 +459720,8 @@
      "open": [
       2.5,
       1.877
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459418,7 +459766,8 @@
      "open": [
       14.5,
       1.807
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459463,7 +459812,8 @@
      "open": [
       20.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459508,7 +459858,8 @@
      "open": [
       0.5,
       1.7
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459553,7 +459904,8 @@
      "open": [
       0.5,
       3.026
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459591,7 +459943,8 @@
      "open": [
       27.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459637,6 +459990,7 @@
       5.5,
       1.917
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -459678,7 +460032,8 @@
      "open": [
       11.5,
       1.814
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459716,7 +460071,8 @@
      "open": [
       9.5,
       1.831
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459761,7 +460117,8 @@
      "open": [
       6.5,
       1.615
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459807,6 +460164,7 @@
       0.5,
       2.92
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -459855,7 +460213,8 @@
      "open": [
       24.5,
       1.919
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459893,7 +460252,8 @@
      "open": [
       23.5,
       1.908
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -459944,7 +460304,8 @@
      "open": [
       5.5,
       1.695
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -459989,7 +460350,8 @@
      "open": [
       8.5,
       1.647
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460034,7 +460396,8 @@
      "open": [
       1.5,
       1.912
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460072,7 +460435,8 @@
      "open": [
       18.5,
       1.968
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460117,7 +460481,8 @@
      "open": [
       21.5,
       1.847
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460155,7 +460520,8 @@
      "open": [
       17.5,
       1.806
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460193,7 +460559,8 @@
      "open": [
       23.5,
       1.836
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460238,7 +460605,8 @@
      "open": [
       0.5,
       2.379
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460283,7 +460651,8 @@
      "open": [
       8.5,
       1.69
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460321,7 +460690,8 @@
      "open": [
       14.5,
       1.763
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460359,7 +460729,8 @@
      "open": [
       22.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460404,7 +460775,8 @@
      "open": [
       14.5,
       1.882
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460449,7 +460821,8 @@
      "open": [
       12.5,
       1.829
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460494,7 +460867,8 @@
      "open": [
       18.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460532,7 +460906,8 @@
      "open": [
       23.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460571,6 +460946,7 @@
       11.5,
       1.908
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -460612,7 +460988,8 @@
      "open": [
       17.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460649,7 +461026,8 @@
      "open": [
       0.5,
       18.208
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460694,7 +461072,8 @@
      "open": [
       1.5,
       2.233
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460739,7 +461118,8 @@
      "open": [
       0.5,
       2.033
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460784,7 +461164,8 @@
      "open": [
       28.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460821,7 +461202,8 @@
      "open": [
       0.5,
       12.458
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460866,7 +461248,8 @@
      "open": [
       21.5,
       1.77
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -460911,7 +461294,8 @@
      "open": [
       1.5,
       2.179
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -460956,7 +461340,8 @@
      "open": [
       9.5,
       1.761
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461001,7 +461386,8 @@
      "open": [
       19.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461046,7 +461432,8 @@
      "open": [
       5.5,
       1.668
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461091,7 +461478,8 @@
      "open": [
       36.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -461137,6 +461525,7 @@
       7.5,
       1.695
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -461191,7 +461580,8 @@
      "open": [
       2.5,
       1.598
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461228,7 +461618,8 @@
      "open": [
       0.5,
       7.187
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -461265,7 +461656,8 @@
      "open": [
       0.5,
       6.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -461303,7 +461695,8 @@
      "open": [
       6.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461342,6 +461735,7 @@
       8.5,
       1.679
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 17 partidos esta temporada"
@@ -461382,7 +461776,8 @@
      "open": [
       0.5,
       12.458
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -461427,7 +461822,8 @@
      "open": [
       1.5,
       1.522
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461472,7 +461868,8 @@
      "open": [
       9.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -461510,6 +461907,7 @@
       0.5,
       20.125
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 19 partidos esta temporada"
@@ -461558,7 +461956,8 @@
      "open": [
       14.5,
       1.829
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -461603,1148 +462002,356 @@
      "open": [
       25.5,
       1.814
-     ]
+     ],
+     "result": "lost"
     }
    ],
-   "wo": {
-    "ATL": {
-     "model": {
-      "Jalen Johnson": [
-       [
-        "Onyeka Okongwu",
-        4.6,
-        4.9
-       ],
-       [
-        "Nickeil Alexander-Walker",
-        4.3,
-        5.3
-       ],
-       [
-        "Aaron Wiggins",
-        3.0,
-        3.6
-       ]
-      ],
-      "Dyson Daniels": [
-       [
-        "Onyeka Okongwu",
-        2.7,
-        4.7
-       ],
-       [
-        "Nickeil Alexander-Walker",
-        2.6,
-        5.0
-       ],
-       [
-        "Aaron Wiggins",
-        2.0,
-        4.1
-       ]
-      ],
-      "Onyeka Okongwu": [
-       [
-        "Nickeil Alexander-Walker",
-        5.0,
-        4.9
-       ],
-       [
-        "Jalen Johnson",
-        3.7,
-        3.4
-       ],
-       [
-        "Aaron Wiggins",
-        3.7,
-        3.4
-       ]
-      ],
-      "Aaron Wiggins": [
-       [
-        "Onyeka Okongwu",
-        4.0,
-        3.9
-       ],
-       [
-        "Nickeil Alexander-Walker",
-        3.6,
-        4.1
-       ],
-       [
-        "Jalen Johnson",
-        2.7,
-        3.0
-       ]
-      ],
-      "Nickeil Alexander-Walker": [
-       [
-        "Onyeka Okongwu",
-        4.9,
-        4.4
-       ],
-       [
-        "Aaron Wiggins",
-        3.3,
-        3.4
-       ],
-       [
-        "Jalen Johnson",
-        3.2,
-        3.3
-       ]
-      ],
-      "Kingston Flemings": [
-       [
-        "Onyeka Okongwu",
-        1.7,
-        3.3
-       ],
-       [
-        "Nickeil Alexander-Walker",
-        1.5,
-        3.5
-       ],
-       [
-        "Aaron Wiggins",
-        1.5,
-        3.2
-       ]
-      ]
-     },
-     "real": {
-      "Asa Newell": [
-       [
-        "Onyeka Okongwu",
-        4.4,
-        16,
-        3
-       ],
-       [
-        "Aaron Wiggins",
-        3.4,
-        16,
-        3
-       ]
-      ],
-      "CJ McCollum": [
-       [
-        "Jalen Johnson",
-        2.6,
-        8,
-        8
-       ],
-       [
-        "Dyson Daniels",
-        1.9,
-        8,
-        11
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Jalen Johnson": {
-       "p_play": 1.0,
-       "min": 37.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 22.5 PTS+REB",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 22.5,
-         "dec": 1.881,
-         "p": 0.654,
-         "base_p": 0.568,
-         "ev": 0.231,
-         "if_out": "Jalen Johnson",
-         "mean": 36.7,
-         "mean0": 30.8
-        },
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 15.5 PTS+REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "pra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.836,
-         "p": 0.643,
-         "base_p": 0.488,
-         "ev": 0.181,
-         "if_out": "Jalen Johnson",
-         "mean": 19.2,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 10.5 REB+AST",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.881,
-         "p": 0.621,
-         "base_p": 0.525,
-         "ev": 0.168,
-         "if_out": "Jalen Johnson",
-         "mean": 13.9,
-         "mean0": 12.2
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Wiggins Over 17.5 PTS+AST",
-         "player": "Aaron Wiggins",
-         "team": "ATL",
-         "stat": "pa",
-         "side": "over",
-         "line": 17.5,
-         "dec": 1.904,
-         "p": 0.597,
-         "base_p": 0.506,
-         "ev": 0.136,
-         "if_out": "Jalen Johnson",
-         "mean": 23.4,
-         "mean0": 20.1
-        }
-       ]
-      },
-      "Dyson Daniels": {
-       "p_play": 1.0,
-       "min": 37.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 22.5 PTS+REB",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 22.5,
-         "dec": 1.881,
-         "p": 0.632,
-         "base_p": 0.568,
-         "ev": 0.19,
-         "if_out": "Dyson Daniels",
-         "mean": 34.7,
-         "mean0": 30.8
-        },
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 10.5 REB+AST",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.881,
-         "p": 0.613,
-         "base_p": 0.525,
-         "ev": 0.153,
-         "if_out": "Dyson Daniels",
-         "mean": 13.8,
-         "mean0": 12.2
-        },
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 15.5 PTS+REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "pra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.836,
-         "p": 0.62,
-         "base_p": 0.488,
-         "ev": 0.138,
-         "if_out": "Dyson Daniels",
-         "mean": 18.4,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Johnson Over 15.5 REB+AST",
-         "player": "Jalen Johnson",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.92,
-         "p": 0.591,
-         "base_p": 0.512,
-         "ev": 0.134,
-         "if_out": "Dyson Daniels",
-         "mean": 18.6,
-         "mean0": 17.0
-        }
-       ]
-      },
-      "Onyeka Okongwu": {
-       "p_play": 1.0,
-       "min": 35.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 15.5 PTS+REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "pra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.836,
-         "p": 0.645,
-         "base_p": 0.488,
-         "ev": 0.185,
-         "if_out": "Onyeka Okongwu",
-         "mean": 19.3,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Wiggins Over 17.5 PTS+AST",
-         "player": "Aaron Wiggins",
-         "team": "ATL",
-         "stat": "pa",
-         "side": "over",
-         "line": 17.5,
-         "dec": 1.904,
-         "p": 0.61,
-         "base_p": 0.506,
-         "ev": 0.162,
-         "if_out": "Onyeka Okongwu",
-         "mean": 24.1,
-         "mean0": 20.1
-        },
-        {
-         "kind": "prop",
-         "label": "Dyson Daniels Over 16.5 PTS+AST",
-         "player": "Dyson Daniels",
-         "team": "ATL",
-         "stat": "pa",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.766,
-         "p": 0.642,
-         "base_p": 0.527,
-         "ev": 0.133,
-         "if_out": "Onyeka Okongwu",
-         "mean": 21.0,
-         "mean0": 17.8
-        },
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 7.5 REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 7.5,
-         "dec": 1.785,
-         "p": 0.63,
-         "base_p": 0.517,
-         "ev": 0.125,
-         "if_out": "Onyeka Okongwu",
-         "mean": 9.6,
-         "mean0": 8.0
-        }
-       ]
-      },
-      "Aaron Wiggins": {
-       "p_play": 1.0,
-       "min": 34.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 22.5 PTS+REB",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 22.5,
-         "dec": 1.881,
-         "p": 0.642,
-         "base_p": 0.568,
-         "ev": 0.208,
-         "if_out": "Aaron Wiggins",
-         "mean": 35.8,
-         "mean0": 30.8
-        },
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 10.5 REB+AST",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.881,
-         "p": 0.599,
-         "base_p": 0.525,
-         "ev": 0.127,
-         "if_out": "Aaron Wiggins",
-         "mean": 13.5,
-         "mean0": 12.2
-        },
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 15.5 PTS+REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "pra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.836,
-         "p": 0.611,
-         "base_p": 0.488,
-         "ev": 0.122,
-         "if_out": "Aaron Wiggins",
-         "mean": 18.4,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Johnson Over 15.5 REB+AST",
-         "player": "Jalen Johnson",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.92,
-         "p": 0.579,
-         "base_p": 0.512,
-         "ev": 0.111,
-         "if_out": "Aaron Wiggins",
-         "mean": 18.4,
-         "mean0": 17.0
-        }
-       ]
-      },
-      "Nickeil Alexander-Walker": {
-       "p_play": 1.0,
-       "min": 33.9,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 22.5 PTS+REB",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 22.5,
-         "dec": 1.881,
-         "p": 0.653,
-         "base_p": 0.568,
-         "ev": 0.229,
-         "if_out": "Nickeil Alexander-Walker",
-         "mean": 36.8,
-         "mean0": 30.8
-        },
-        {
-         "kind": "prop",
-         "label": "Kingston Flemings Over 15.5 PTS+REB+AST",
-         "player": "Kingston Flemings",
-         "team": "ATL",
-         "stat": "pra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.836,
-         "p": 0.636,
-         "base_p": 0.488,
-         "ev": 0.167,
-         "if_out": "Nickeil Alexander-Walker",
-         "mean": 19.0,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 10.5 REB+AST",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.881,
-         "p": 0.611,
-         "base_p": 0.525,
-         "ev": 0.15,
-         "if_out": "Nickeil Alexander-Walker",
-         "mean": 13.7,
-         "mean0": 12.2
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Wiggins Over 17.5 PTS+AST",
-         "player": "Aaron Wiggins",
-         "team": "ATL",
-         "stat": "pa",
-         "side": "over",
-         "line": 17.5,
-         "dec": 1.904,
-         "p": 0.602,
-         "base_p": 0.506,
-         "ev": 0.146,
-         "if_out": "Nickeil Alexander-Walker",
-         "mean": 23.7,
-         "mean0": 20.1
-        }
-       ]
-      },
-      "Kingston Flemings": {
-       "p_play": 1.0,
-       "min": 26.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 22.5 PTS+REB",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 22.5,
-         "dec": 1.881,
-         "p": 0.611,
-         "base_p": 0.568,
-         "ev": 0.15,
-         "if_out": "Kingston Flemings",
-         "mean": 33.3,
-         "mean0": 30.8
-        },
-        {
-         "kind": "prop",
-         "label": "Onyeka Okongwu Over 10.5 REB+AST",
-         "player": "Onyeka Okongwu",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 10.5,
-         "dec": 1.881,
-         "p": 0.587,
-         "base_p": 0.525,
-         "ev": 0.103,
-         "if_out": "Kingston Flemings",
-         "mean": 13.3,
-         "mean0": 12.2
-        },
-        {
-         "kind": "prop",
-         "label": "Jalen Johnson Over 15.5 REB+AST",
-         "player": "Jalen Johnson",
-         "team": "ATL",
-         "stat": "ra",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.92,
-         "p": 0.568,
-         "base_p": 0.512,
-         "ev": 0.091,
-         "if_out": "Kingston Flemings",
-         "mean": 18.3,
-         "mean0": 17.0
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Wiggins Over 18.5 PTS+REB",
-         "player": "Aaron Wiggins",
-         "team": "ATL",
-         "stat": "pr",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.852,
-         "p": 0.577,
-         "base_p": 0.526,
-         "ev": 0.069,
-         "if_out": "Kingston Flemings",
-         "mean": 23.6,
-         "mean0": 21.7
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "ATL": 121,
+     "POR": 114
     },
-    "POR": {
-     "model": {
-      "Toumani Camara": [
-       [
-        "Deni Avdija",
-        3.1,
-        5.0
-       ],
-       [
-        "Ja Morant",
-        2.5,
-        5.2
-       ],
-       [
-        "Donovan Clingan",
-        1.8,
-        5.2
-       ]
-      ],
-      "Deni Avdija": [
-       [
-        "Ja Morant",
-        5.1,
-        4.7
-       ],
-       [
-        "Scoot Henderson",
-        3.6,
-        4.2
-       ],
-       [
-        "Donovan Clingan",
-        3.4,
-        4.7
-       ]
-      ],
-      "Scoot Henderson": [
-       [
-        "Deni Avdija",
-        3.4,
-        3.8
-       ],
-       [
-        "Ja Morant",
-        2.5,
-        3.9
-       ],
-       [
-        "Donovan Clingan",
-        1.8,
-        3.9
-       ]
-      ],
-      "Ja Morant": [
-       [
-        "Deni Avdija",
-        4.7,
-        4.2
-       ],
-       [
-        "Donovan Clingan",
-        2.5,
-        4.3
-       ],
-       [
-        "Scoot Henderson",
-        2.5,
-        3.7
-       ]
-      ],
-      "Donovan Clingan": [
-       [
-        "Deni Avdija",
-        3.3,
-        4.2
-       ],
-       [
-        "Ja Morant",
-        2.5,
-        4.3
-       ],
-       [
-        "Scoot Henderson",
-        1.7,
-        3.7
-       ]
-      ],
-      "Sidy Cissoko": [
-       [
-        "Deni Avdija",
-        2.0,
-        3.6
-       ],
-       [
-        "Ja Morant",
-        1.6,
-        3.7
-       ],
-       [
-        "Scoot Henderson",
-        1.2,
-        3.4
-       ]
-      ]
-     },
-     "real": {
-      "Damian Lillard": [
-       [
-        "Scoot Henderson",
-        6.5,
-        6,
-        16
-       ],
-       [
-        "Toumani Camara",
-        4.6,
-        6,
-        16
-       ],
-       [
-        "Micah Potter",
-        1.7,
-        6,
-        8
-       ]
-      ],
-      "Jrue Holiday": [
-       [
-        "Ja Morant",
-        1.6,
-        2,
-        5
-       ]
-      ],
-      "Vít Krejčí": [
-       [
-        "Scoot Henderson",
-        4.4,
-        17,
-        5
-       ],
-       [
-        "Sidy Cissoko",
-        3.6,
-        17,
-        5
-       ],
-       [
-        "Chris Youngblood",
-        1.9,
-        6,
-        3
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Toumani Camara": {
-       "p_play": 1.0,
-       "min": 35.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.894,
-         "p": 0.608,
-         "base_p": 0.496,
-         "ev": 0.151,
-         "if_out": "Toumani Camara",
-         "mean": 17.9,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 24.5 PTS+REB",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 24.5,
-         "dec": 1.881,
-         "p": 0.611,
-         "base_p": 0.499,
-         "ev": 0.149,
-         "if_out": "Toumani Camara",
-         "mean": 29.7,
-         "mean0": 25.8
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 39.5 PTS+REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 39.5,
-         "dec": 1.864,
-         "p": 0.604,
-         "base_p": 0.498,
-         "ev": 0.125,
-         "if_out": "Toumani Camara",
-         "mean": 46.3,
-         "mean0": 41.1
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 5.5 REB+AST",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.944,
-         "p": 0.568,
-         "base_p": 0.465,
-         "ev": 0.104,
-         "if_out": "Toumani Camara",
-         "mean": 6.4,
-         "mean0": 5.4
-        }
-       ]
-      },
-      "Deni Avdija": {
-       "p_play": 1.0,
-       "min": 33.1,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 24.5 PTS+REB",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 24.5,
-         "dec": 1.881,
-         "p": 0.641,
-         "base_p": 0.499,
-         "ev": 0.205,
-         "if_out": "Deni Avdija",
-         "mean": 31.2,
-         "mean0": 25.8
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.93,
-         "p": 0.603,
-         "base_p": 0.473,
-         "ev": 0.163,
-         "if_out": "Deni Avdija",
-         "mean": 14.5,
-         "mean0": 11.6
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 25.5 PTS+AST",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "pa",
-         "side": "over",
-         "line": 25.5,
-         "dec": 1.852,
-         "p": 0.624,
-         "base_p": 0.474,
-         "ev": 0.156,
-         "if_out": "Deni Avdija",
-         "mean": 30.6,
-         "mean0": 24.6
-        },
-        {
-         "kind": "prop",
-         "label": "Scoot Henderson Over 17.5 PTS+REB",
-         "player": "Scoot Henderson",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 17.5,
-         "dec": 1.848,
-         "p": 0.617,
-         "base_p": 0.494,
-         "ev": 0.14,
-         "if_out": "Deni Avdija",
-         "mean": 22.3,
-         "mean0": 18.2
-        }
-       ]
-      },
-      "Scoot Henderson": {
-       "p_play": 1.0,
-       "min": 31.0,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 26.5 PTS+REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 26.5,
-         "dec": 1.813,
-         "p": 0.617,
-         "base_p": 0.519,
-         "ev": 0.119,
-         "if_out": "Scoot Henderson",
-         "mean": 32.0,
-         "mean0": 28.3
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 39.5 PTS+REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 39.5,
-         "dec": 1.864,
-         "p": 0.6,
-         "base_p": 0.498,
-         "ev": 0.118,
-         "if_out": "Scoot Henderson",
-         "mean": 46.1,
-         "mean0": 41.1
-        },
-        {
-         "kind": "prop",
-         "label": "Robert Williams Over 6.5 Rebotes",
-         "player": "Robert Williams",
-         "team": "POR",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.951,
-         "p": 0.564,
-         "base_p": 0.503,
-         "ev": 0.1,
-         "if_out": "Scoot Henderson",
-         "mean": 9.1,
-         "mean0": 8.0
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.894,
-         "p": 0.579,
-         "base_p": 0.496,
-         "ev": 0.097,
-         "if_out": "Scoot Henderson",
-         "mean": 17.2,
-         "mean0": 15.3
-        }
-       ]
-      },
-      "Ja Morant": {
-       "p_play": 1.0,
-       "min": 30.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 39.5 PTS+REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 39.5,
-         "dec": 1.864,
-         "p": 0.623,
-         "base_p": 0.498,
-         "ev": 0.16,
-         "if_out": "Ja Morant",
-         "mean": 47.6,
-         "mean0": 41.1
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 24.5 PTS+REB",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 24.5,
-         "dec": 1.881,
-         "p": 0.615,
-         "base_p": 0.499,
-         "ev": 0.156,
-         "if_out": "Ja Morant",
-         "mean": 30.1,
-         "mean0": 25.8
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.894,
-         "p": 0.59,
-         "base_p": 0.496,
-         "ev": 0.117,
-         "if_out": "Ja Morant",
-         "mean": 17.4,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.93,
-         "p": 0.577,
-         "base_p": 0.473,
-         "ev": 0.114,
-         "if_out": "Ja Morant",
-         "mean": 13.8,
-         "mean0": 11.6
-        }
-       ]
-      },
-      "Donovan Clingan": {
-       "p_play": 1.0,
-       "min": 30.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 39.5 PTS+REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 39.5,
-         "dec": 1.864,
-         "p": 0.599,
-         "base_p": 0.498,
-         "ev": 0.117,
-         "if_out": "Donovan Clingan",
-         "mean": 46.2,
-         "mean0": 41.1
-        },
-        {
-         "kind": "prop",
-         "label": "Robert Williams Over 6.5 Rebotes",
-         "player": "Robert Williams",
-         "team": "POR",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.951,
-         "p": 0.556,
-         "base_p": 0.503,
-         "ev": 0.085,
-         "if_out": "Donovan Clingan",
-         "mean": 9.0,
-         "mean0": 8.0
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.93,
-         "p": 0.558,
-         "base_p": 0.473,
-         "ev": 0.078,
-         "if_out": "Donovan Clingan",
-         "mean": 13.4,
-         "mean0": 11.6
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 5.5 REB+AST",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.944,
-         "p": 0.553,
-         "base_p": 0.465,
-         "ev": 0.075,
-         "if_out": "Donovan Clingan",
-         "mean": 6.2,
-         "mean0": 5.4
-        }
-       ]
-      },
-      "Sidy Cissoko": {
-       "p_play": 1.0,
-       "min": 26.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.894,
-         "p": 0.575,
-         "base_p": 0.496,
-         "ev": 0.089,
-         "if_out": "Sidy Cissoko",
-         "mean": 17.1,
-         "mean0": 15.3
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 26.5 PTS+REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 26.5,
-         "dec": 1.813,
-         "p": 0.597,
-         "base_p": 0.519,
-         "ev": 0.082,
-         "if_out": "Sidy Cissoko",
-         "mean": 31.1,
-         "mean0": 28.3
-        },
-        {
-         "kind": "prop",
-         "label": "Robert Williams Over 6.5 Rebotes",
-         "player": "Robert Williams",
-         "team": "POR",
-         "stat": "reb",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.951,
-         "p": 0.553,
-         "base_p": 0.503,
-         "ev": 0.079,
-         "if_out": "Sidy Cissoko",
-         "mean": 8.9,
-         "mean0": 8.0
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 39.5 PTS+REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "pra",
-         "side": "over",
-         "line": 39.5,
-         "dec": 1.864,
-         "p": 0.571,
-         "base_p": 0.498,
-         "ev": 0.064,
-         "if_out": "Sidy Cissoko",
-         "mean": 44.6,
-         "mean0": 41.1
-        }
-       ]
-      }
-     }
-    }
+    "ot": 0,
+    "winner": "ATL",
+    "winner_ok": false,
+    "picks_won": 6,
+    "picks_lost": 0,
+    "units": 4.18,
+    "err_won": 4,
+    "err_lost": 3,
+    "err_units": 0.42,
+    "watch_t": {
+     "comb|over|tit|0.95-1.05|sin": [
+      1,
+      1,
+      0.79,
+      0.558
+     ],
+     "pts|over|tit|0.95-1.05|sin": [
+      1,
+      1,
+      0.76,
+      0.569
+     ],
+     "pts|under|sup|0.8-0.95|sin": [
+      2,
+      2,
+      1.47,
+      1.153
+     ],
+     "comb|over|tit|1.05-1.2|sin": [
+      1,
+      0,
+      -1.0,
+      0.609
+     ],
+     "pts|under|tit|0.8-0.95|sin": [
+      4,
+      0,
+      -4.0,
+      2.3
+     ],
+     "comb|under|tit|0.8-0.95|sin": [
+      9,
+      4,
+      -1.97,
+      5.19
+     ],
+     "comb|under|sup|0.8-0.95|sin": [
+      1,
+      0,
+      -1.0,
+      0.6
+     ],
+     "comb|over|tit|0.95-1.05|par": [
+      2,
+      2,
+      1.71,
+      1.078
+     ],
+     "reb|over|tit|1.05-1.2|sin": [
+      3,
+      0,
+      -3.0,
+      1.76
+     ],
+     "fg3m|under|tit|<0.8|par": [
+      1,
+      1,
+      0.61,
+      0.619
+     ],
+     "stl|under|sup|<0.8|par": [
+      1,
+      1,
+      0.66,
+      0.602
+     ],
+     "stl|under|tit|0.95-1.05|par": [
+      1,
+      1,
+      1.15,
+      0.464
+     ],
+     "pts|under|tit|0.8-0.95|par": [
+      1,
+      1,
+      0.81,
+      0.553
+     ],
+     "ast|over|tit|1.05-1.2|sin": [
+      1,
+      0,
+      -1.0,
+      0.569
+     ],
+     "fg3m|over|tit|1.05-1.2|par": [
+      1,
+      1,
+      0.56,
+      0.642
+     ],
+     "comb|under|sup|0.8-0.95|par": [
+      7,
+      2,
+      -3.31,
+      3.829
+     ],
+     "ast|under|sup|<0.8|par": [
+      1,
+      1,
+      0.71,
+      0.586
+     ],
+     "comb|under|tit|0.8-0.95|par": [
+      5,
+      2,
+      -1.31,
+      2.71
+     ],
+     "pts|under|sup|0.8-0.95|par": [
+      1,
+      0,
+      -1.0,
+      0.569
+     ],
+     "fg3m|under|tit|0.8-0.95|par": [
+      1,
+      1,
+      0.52,
+      0.66
+     ],
+     "ast|over|tit|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.547
+     ],
+     "comb|under|sup|<0.8|sin": [
+      1,
+      0,
+      -1.0,
+      0.58
+     ],
+     "comb|under|tit|<0.8|par": [
+      1,
+      1,
+      0.81,
+      0.552
+     ],
+     "reb|over|sup|1.05-1.2|par": [
+      1,
+      1,
+      0.65,
+      0.605
+     ],
+     "fg3m|over|sup|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.55
+     ],
+     "reb|under|tit|<0.8|par": [
+      1,
+      1,
+      0.67,
+      0.6
+     ],
+     "stl|over|tit|1.05-1.2|par": [
+      1,
+      1,
+      0.95,
+      0.512
+     ],
+     "ast|under|tit|0.8-0.95|par": [
+      1,
+      0,
+      -1.0,
+      0.576
+     ],
+     "reb|over|tit|1.05-1.2|par": [
+      1,
+      1,
+      1.03,
+      0.492
+     ],
+     "blk|over|tit|>=1.2|par": [
+      1,
+      1,
+      0.95,
+      0.513
+     ],
+     "reb|under|tit|0.8-0.95|par": [
+      1,
+      0,
+      -1.0,
+      0.615
+     ],
+     "pts|over|tit|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.56
+     ],
+     "stl|over|sup|>=1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.513
+     ],
+     "fg3m|over|sup|>=1.2|par": [
+      1,
+      1,
+      0.62,
+      0.617
+     ],
+     "fg3m|over|tit|>=1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.575
+     ],
+     "pts|over|sup|1.05-1.2|sin": [
+      1,
+      0,
+      -1.0,
+      0.6
+     ],
+     "fg3m|over|tit|>=1.2|sin": [
+      1,
+      1,
+      0.64,
+      0.609
+     ],
+     "pts|over|tit|<0.8|x+": [
+      4,
+      3,
+      8.0,
+      0.936
+     ],
+     "comb|over|tit|0.8-0.95|x+": [
+      3,
+      3,
+      4.98,
+      1.142
+     ],
+     "pts|over|tit|0.8-0.95|x+": [
+      1,
+      1,
+      1.2,
+      0.455
+     ],
+     "fg3m|over|tit|<0.8|x+": [
+      3,
+      0,
+      -3.0,
+      0.755
+     ],
+     "comb|over|tit|<0.8|x+": [
+      1,
+      0,
+      -1.0,
+      0.244
+     ],
+     "pts|over|tit|>=1.2|x+": [
+      2,
+      2,
+      0.66,
+      1.512
+     ],
+     "comb|over|tit|>=1.2|x+": [
+      2,
+      2,
+      0.89,
+      1.402
+     ],
+     "ast|over|tit|<0.8|x+": [
+      1,
+      0,
+      -1.0,
+      0.189
+     ],
+     "ast|over|tit|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.333
+     ],
+     "pts|under|tit|0.95-1.05|x+": [
+      1,
+      1,
+      0.87,
+      0.535
+     ],
+     "comb|over|tit|1.05-1.2|x+": [
+      4,
+      2,
+      -1.0,
+      2.564
+     ],
+     "comb|under|tit|0.95-1.05|x+": [
+      1,
+      1,
+      0.88,
+      0.532
+     ],
+     "pts|under|sup|0.8-0.95|x+": [
+      2,
+      2,
+      1.58,
+      1.117
+     ],
+     "comb|under|sup|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.578
+     ],
+     "comb|under|tit|0.8-0.95|x+": [
+      5,
+      0,
+      -5.0,
+      2.877
+     ],
+     "pts|under|tit|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.585
+     ],
+     "pts|over|tit|1.05-1.2|x+": [
+      1,
+      1,
+      0.65,
+      0.606
+     ]
+    },
+    "watch_won": 7,
+    "watch_lost": 5,
+    "watch_units": 0.74,
+    "obs_won": 3,
+    "obs_lost": 5,
+    "obs_units": -2.66
    }
   }
  ]
