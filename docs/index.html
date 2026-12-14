@@ -1261,6 +1261,7 @@ table.sortable thead th[aria-sort="ascending"]::after { content: " ▲"; font-si
 .mc-sub { font: 500 11.5px var(--mono) }
 .mc-q { display: flex; gap: 14px } .mc-q > span { display: grid; justify-items: end; line-height: 1.15 } .mc-q small { font: 500 10px var(--mono); color: var(--muted) }
 .ceil-cruce { margin: 0 0 10px }
+#cruces, #techo { scroll-margin-top: 12px }
 @media (max-width: 640px) { .mup-ceil { grid-template-columns: minmax(0, 1fr) auto } .mc-q { grid-column: 1 / -1; justify-content: flex-start; padding-left: 46px } .mc-q > span { justify-items: start } .mc-act { grid-row: 1; grid-column: 2 } }
 .mup-l10 { font-size: 12.5px; display: flex; align-items: baseline; gap: 6px } .mup-l10 .kind { display: inline }
 .mv-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 6px }
@@ -2944,7 +2945,13 @@ function gtShow(k, scroll) {
   GTAB = k;
   document.querySelectorAll(".gtabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.gt === k));
   document.querySelectorAll(".gtab").forEach(x => { x.hidden = x.dataset.gtab !== k; });
-  const n = $(".gtabs"); if (scroll && n && n.getBoundingClientRect().top < 0) n.scrollIntoView({ block: "start" });
+  // 14-dic (pedido de Nicolas): al cambiar de pestaña con la página ya bajada, la nueva arranca en su inicio, justo
+  // bajo la barra de pestañas (que es sticky, así que se mide con el contenido de la pestaña y no con la barra)
+  const n = $(".gtabs"), t = document.querySelector(`.gtab[data-gtab="${k}"]`);
+  if (scroll && n && t) {
+    const y = t.getBoundingClientRect().top + scrollY - n.offsetHeight - 8;
+    if (scrollY > y + 1) scrollTo(0, Math.max(0, y));
+  }
 }
 document.addEventListener("click", e => { const b = e.target.closest(".gtabs button"); if (b) gtShow(b.dataset.gt, true); });
 async function renderGame(id) {
@@ -5127,6 +5134,15 @@ try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; 
 // la altura se toma al tocar (antes de que el navegador salte a un ancla con el mismo nombre)
 document.addEventListener("click", e => { VISTA.yClic = scrollY; if (e.target.closest && e.target.closest('a[href^="#"], [data-go]')) VISTA.clic = Date.now(); else VISTA.clic = 0; }, true);
 const VISTA_CAR = "#app .mcards, #app .pcards, #app .grid";
+// Enlaces a una sección de la misma página (#cruces, #techo; 14-dic, pedido de Nicolas): bajan a esa sección en vez de
+// pasar por el enrutador, que los tomaba como una vista nueva y volvía al inicio de la portada
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
+  const id = a.getAttribute("href").slice(1), el = id && document.getElementById(id);
+  if (!el || !el.closest("#app") || INDEX.games.some(g => g.id === id)) return;
+  e.preventDefault(); VISTA.clic = 0;
+  el.scrollIntoView({ block: "start", behavior: calm.matches ? "auto" : "smooth" });
+});
 function vistaAntes() {   // al empezar route(): guarda la vista que se deja y decide si esto es "volver"
   const h = location.hash === "#" ? "" : location.hash, prev = VISTA.actual, H = VISTA.hist;
   if (h === prev) return { h, misma: true };
