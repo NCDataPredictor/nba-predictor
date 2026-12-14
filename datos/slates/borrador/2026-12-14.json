@@ -1,0 +1,10465 @@
+{
+ "date": "2026-12-14",
+ "sources": {
+  "schedule_odds": "ESPN scoreboard API (11 partidos, ids 401910104, 401910105, 401910106, 401910107, 401910108, 401910109, 401910110, 401910111, 401910112, 401910113, 401910114); cuotas DraftKings vía ESPN",
+  "players_cur": "basketball-reference leagues/NBA_2027_per_game.html (2026-12-14 00:55 ET, autopiloto)",
+  "players_prior": "copia de datos/raw/2026-12-13/prior.csv",
+  "h2h": "datos/h2h/2025-26.json (5 cruces añadidos desde gamelogs/nba 2025-26)",
+  "injuries": "ESPN injuries API (2026-12-14 00:55 ET); dudas: probable 0.85, questionable 0.5, doubtful 0.2",
+  "props": "scoresandodds /nba/props/<stat> sin ?date= (2026-12-14 00:55 ET; mejor cuota por lado): pts 0, reb 0, ast 0, fg3m 0, stl 0, blk 0, pr 0, pa 0, ra 0, pra 0",
+  "props_co": "Rushbet / BetPlay (Kambi): 426 líneas añadidas, 1367 líneas alternativas"
+ },
+ "b2b_adj": {
+  "o": -1.0,
+  "d": 1.0,
+  "pace": -0.5
+ },
+ "games": [
+  {
+   "away": "TOR",
+   "home": "CHA",
+   "tip_et": "19:00",
+   "venue": "Spectrum Center",
+   "market": {
+    "ml_home": 102,
+    "ml_away": -121,
+    "spread_home": 1.5,
+    "spread_odds_home": -112,
+    "spread_odds_away": -108,
+    "total": 210.5,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [
+    "TOR"
+   ],
+   "adj": {
+    "TOR": {
+     "o": -0.5,
+     "d": 0.25,
+     "why": "auto: 13.3 ppg fuera; Collin Murray-Boyles (10.0 ppg), Trayce Jackson-Davis (3.3 ppg)"
+    }
+   },
+   "out": [
+    "Collin Murray-Boyles",
+    "Kon Knueppel",
+    "Trayce Jackson-Davis"
+   ],
+   "gtd": {},
+   "notes": [
+    "TOR: Collin Murray-Boyles OUT (leg); Trayce Jackson-Davis OUT (ankle)",
+    "CHA: Kon Knueppel OUT (hamstring)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "BKN",
+   "home": "DET",
+   "tip_et": "19:00",
+   "venue": "Little Caesars Arena",
+   "market": {
+    "ml_home": -325,
+    "ml_away": 262,
+    "spread_home": -8.5,
+    "spread_odds_home": -110,
+    "spread_odds_away": -110,
+    "total": 212.5,
+    "over_odds": -112,
+    "under_odds": -108
+   },
+   "b2b": [
+    "BKN",
+    "DET"
+   ],
+   "adj": {
+    "BKN": {
+     "o": -0.75,
+     "d": 0.25,
+     "why": "auto: 24.8 ppg fuera; Nolan Traoré (12.9 ppg), Moritz Wagner (9.5 ppg), Grant Nelson (2.4 ppg)"
+    },
+    "DET": {
+     "o": -1.25,
+     "d": 0.5,
+     "why": "auto: 44.5 ppg fuera; Cade Cunningham (24.2 ppg), Paul Reed (11.3 ppg), Javonte Green (7.0 ppg)"
+    }
+   },
+   "out": [
+    "Cade Cunningham",
+    "Grant Nelson",
+    "Jalen Duren",
+    "Javonte Green",
+    "Moritz Wagner",
+    "Nolan Traoré",
+    "Paul Reed",
+    "Taurean Prince"
+   ],
+   "gtd": {},
+   "notes": [
+    "BKN: Grant Nelson OUT (ankle); Moritz Wagner OUT (knee); Nolan Traoré OUT (lesión)",
+    "DET: Paul Reed OUT (ankle); Javonte Green OUT (groin); Jalen Duren OUT (ankle); Cade Cunningham OUT (knee); Taurean Prince OUT (lesión)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "PHI",
+   "home": "ORL",
+   "tip_et": "19:00",
+   "venue": "Kia Center",
+   "market": {
+    "ml_home": 114,
+    "ml_away": -135,
+    "spread_home": 2.5,
+    "spread_odds_home": -114,
+    "spread_odds_away": -106,
+    "total": 210.5,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [],
+   "adj": {
+    "PHI": {
+     "o": -0.75,
+     "d": 0.25,
+     "why": "auto: 27.6 ppg fuera; Jaylen Brown (21.4 ppg), Dean Wade (4.7 ppg)"
+    },
+    "ORL": {
+     "o": -0.75,
+     "d": 0.25,
+     "why": "auto: 24.7 ppg fuera; Franz Wagner (24.7 ppg)"
+    }
+   },
+   "out": [
+    "Ariel Hukporti",
+    "Dean Wade",
+    "Franz Wagner",
+    "Izaiyah Nelson",
+    "Jaylen Brown",
+    "Jonathan Isaac",
+    "Noah Penda",
+    "Paolo Banchero"
+   ],
+   "gtd": {
+    "Dominick Barlow": 0.85
+   },
+   "notes": [
+    "PHI: Dominick Barlow probable; Jaylen Brown OUT (hamstring); Dean Wade OUT (hamstring); Ariel Hukporti OUT (lesión)",
+    "ORL: Franz Wagner OUT (ankle); Izaiyah Nelson OUT (lesión); Noah Penda OUT (hamstring); Jonathan Isaac OUT (knee); Paolo Banchero OUT (ankle)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "WAS",
+   "home": "BOS",
+   "tip_et": "19:30",
+   "venue": "TD Garden",
+   "market": {
+    "ml_home": -452,
+    "ml_away": 350,
+    "spread_home": -10.5,
+    "spread_odds_home": -117,
+    "spread_odds_away": -104,
+    "total": 213.5,
+    "over_odds": -107,
+    "under_odds": -113
+   },
+   "b2b": [
+    "BOS"
+   ],
+   "adj": {
+    "WAS": {
+     "o": -0.5,
+     "d": 0.25,
+     "why": "auto: 16.2 ppg fuera; Justin Champagnie (7.3 ppg)"
+    },
+    "BOS": {
+     "o": -1.25,
+     "d": 0.5,
+     "why": "auto: 42.8 ppg fuera; Paul George (18.6 ppg), Payton Pritchard (13.7 ppg), Neemias Queta (10.5 ppg)"
+    }
+   },
+   "out": [
+    "Jamir Watkins",
+    "Justin Champagnie",
+    "Neemias Queta",
+    "Paul George",
+    "Payton Pritchard",
+    "Tristan Vukcevic"
+   ],
+   "gtd": {
+    "Kyshawn George": 0.5
+   },
+   "notes": [
+    "WAS: Kyshawn George questionable; Tristan Vukcevic OUT (hip); Justin Champagnie OUT (foot); Jamir Watkins OUT (lesión)",
+    "BOS: Neemias Queta OUT (rest); Paul George OUT (rest); Payton Pritchard OUT (personal)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "MIA",
+   "home": "CHI",
+   "tip_et": "20:00",
+   "venue": "United Center",
+   "market": {
+    "ml_home": 242,
+    "ml_away": -298,
+    "spread_home": 7.5,
+    "spread_odds_home": -108,
+    "spread_odds_away": -112,
+    "total": 234.5,
+    "over_odds": -112,
+    "under_odds": -108
+   },
+   "b2b": [
+    "CHI"
+   ],
+   "adj": {
+    "MIA": {
+     "o": -0.25,
+     "d": 0.0,
+     "why": "auto: 5.5 ppg fuera"
+    },
+    "CHI": {
+     "o": -1.25,
+     "d": 0.5,
+     "why": "auto: 44.4 ppg fuera; Norman Powell (20.4 ppg), Caleb Wilson (18.9 ppg), Leonard Miller (5.1 ppg)"
+    }
+   },
+   "out": [
+    "Caleb Wilson",
+    "Leonard Miller",
+    "Norman Powell"
+   ],
+   "gtd": {
+    "Pelle Larsson": 0.5
+   },
+   "notes": [
+    "MIA: Pelle Larsson questionable",
+    "CHI: Leonard Miller OUT (illness); Norman Powell OUT (hamstring management); Caleb Wilson OUT (hand)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "MIL",
+   "home": "DAL",
+   "tip_et": "20:00",
+   "venue": "American Airlines Center",
+   "market": {
+    "ml_home": -283,
+    "ml_away": 231,
+    "spread_home": -7.5,
+    "spread_odds_home": -113,
+    "spread_odds_away": -107,
+    "total": 232.5,
+    "over_odds": -107,
+    "under_odds": -113
+   },
+   "b2b": [],
+   "adj": {
+    "MIL": {
+     "o": -0.5,
+     "d": 0.25,
+     "why": "auto: 14.9 ppg fuera; Myles Turner (7.9 ppg)"
+    },
+    "DAL": {
+     "o": -0.75,
+     "d": 0.25,
+     "why": "auto: 22.7 ppg fuera; Sergio de Larrea (5.3 ppg)"
+    }
+   },
+   "out": [
+    "Dereck Lively II",
+    "Myles Turner",
+    "Sergio de Larrea",
+    "Tarik Biberovic"
+   ],
+   "gtd": {
+    "Gary Trent Jr.": 0.85,
+    "Kyle Kuzma": 0.5,
+    "Kyrie Irving": 0.2,
+    "Moussa Cissé": 0.5,
+    "Jett Howard": 0.6
+   },
+   "notes": [
+    "MIL: Gary Trent Jr. probable; Kyle Kuzma questionable; Myles Turner OUT (lesión)",
+    "DAL: Kyrie Irving doubtful; Moussa Cissé questionable; Sergio de Larrea OUT (knee); Jett Howard day-to-day; Dereck Lively II OUT (foot); Tarik Biberovic OUT (heel)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "GSW",
+   "home": "MEM",
+   "tip_et": "20:00",
+   "venue": "FedExForum",
+   "market": {
+    "ml_home": 101,
+    "ml_away": -119,
+    "spread_home": 1.5,
+    "spread_odds_home": -110,
+    "spread_odds_away": -110,
+    "total": 223.5,
+    "over_odds": -108,
+    "under_odds": -112
+   },
+   "b2b": [],
+   "adj": {
+    "GSW": {
+     "o": -0.25,
+     "d": 0.0,
+     "why": "auto: 4.3 ppg fuera"
+    },
+    "MEM": {
+     "o": -1.25,
+     "d": 0.5,
+     "why": "auto: 45.2 ppg fuera; Ty Jerome (21.9 ppg), Cameron Boozer (16.6 ppg), GG Jackson II (6.7 ppg)"
+    }
+   },
+   "out": [
+    "Cameron Boozer",
+    "GG Jackson II",
+    "Jimmy Butler III",
+    "Kristaps Porzingis",
+    "Moses Moody",
+    "Richie Saunders",
+    "Ty Jerome"
+   ],
+   "gtd": {
+    "Gary Payton II": 0.5,
+    "Draymond Green": 0.5
+   },
+   "notes": [
+    "GSW: Gary Payton II questionable; Draymond Green questionable; Moses Moody OUT (knee); Jimmy Butler III OUT (knee); Kristaps Porzingis OUT (lesión)",
+    "MEM: Ty Jerome OUT (lesión); Cameron Boozer OUT (ankle); GG Jackson II OUT (lesión); Richie Saunders OUT (lesión)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "NYK",
+   "home": "HOU",
+   "tip_et": "20:30",
+   "venue": "Toyota Center (Houston)",
+   "market": {
+    "ml_home": -179,
+    "ml_away": 150,
+    "spread_home": -4.5,
+    "spread_odds_home": -111,
+    "spread_odds_away": -109,
+    "total": 212.5,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [
+    "HOU"
+   ],
+   "adj": {
+    "NYK": {
+     "o": -0.75,
+     "d": 0.25,
+     "why": "auto: 24.4 ppg fuera; Miles McBride (6.7 ppg), Jordan Clarkson (4.9 ppg)"
+    }
+   },
+   "out": [
+    "Jordan Clarkson",
+    "Miles McBride"
+   ],
+   "gtd": {
+    "Jalen Brunson": 0.5
+   },
+   "notes": [
+    "NYK: Jalen Brunson questionable; Miles McBride OUT (groin); Jordan Clarkson OUT (foot)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "ATL",
+   "home": "PHX",
+   "tip_et": "21:00",
+   "venue": "Mortgage Matchup Center",
+   "market": {
+    "ml_home": -142,
+    "ml_away": 120,
+    "spread_home": -2.5,
+    "spread_odds_home": -110,
+    "spread_odds_away": -110,
+    "total": 222.5,
+    "over_odds": -114,
+    "under_odds": -106
+   },
+   "b2b": [],
+   "adj": {
+    "ATL": {
+     "o": -1.5,
+     "d": 0.5,
+     "why": "auto: 47.6 ppg fuera; Jalen Johnson (19.7 ppg), CJ McCollum (14.5 ppg), Luguentz Dort (9.8 ppg)"
+    },
+    "PHX": {
+     "o": -0.25,
+     "d": 0.0,
+     "why": "auto: 11.0 ppg fuera; Luke Kennard (7.3 ppg)"
+    }
+   },
+   "out": [
+    "Asa Newell",
+    "CJ McCollum",
+    "Henri Veesaar",
+    "Jalen Johnson",
+    "Luguentz Dort",
+    "Luke Kennard",
+    "Mark Williams",
+    "Mouhamed Gueye"
+   ],
+   "gtd": {
+    "Khaman Maluach": 0.5
+   },
+   "notes": [
+    "ATL: Luguentz Dort OUT (shoulder); Jalen Johnson OUT (ankle); Mouhamed Gueye OUT (foot); Asa Newell OUT (lesión); CJ McCollum OUT (calf); Henri Veesaar OUT (lesión)",
+    "PHX: Luke Kennard OUT (back); Khaman Maluach questionable; Mark Williams OUT (lesión)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "MIN",
+   "home": "UTA",
+   "tip_et": "21:00",
+   "venue": "Delta Center",
+   "market": {
+    "ml_home": 180,
+    "ml_away": -217,
+    "spread_home": 4.5,
+    "spread_odds_home": -103,
+    "spread_odds_away": -117,
+    "total": 223.5,
+    "over_odds": -107,
+    "under_odds": -113
+   },
+   "b2b": [],
+   "adj": {
+    "MIN": {
+     "o": -2.0,
+     "d": 0.75,
+     "why": "auto: 64.6 ppg fuera; Anthony Edwards (33.3 ppg), LaMelo Ball (17.3 ppg), Jaylen Clark (4.5 ppg)"
+    },
+    "UTA": {
+     "o": -0.5,
+     "d": 0.25,
+     "why": "auto: 20.7 ppg fuera; Jaren Jackson Jr. (16.3 ppg), Josh Green (4.4 ppg)"
+    }
+   },
+   "out": [
+    "Anthony Edwards",
+    "Donte DiVincenzo",
+    "Jaren Jackson Jr.",
+    "Jaylen Clark",
+    "Josh Green",
+    "LaMelo Ball"
+   ],
+   "gtd": {
+    "Terrence Shannon Jr.": 0.5,
+    "Joan Beringer": 0.5
+   },
+   "notes": [
+    "MIN: Terrence Shannon Jr. questionable; Joan Beringer questionable; LaMelo Ball OUT (ankle); Jaylen Clark OUT (hamstring); Donte DiVincenzo OUT (achilles); Anthony Edwards OUT (lesión)",
+    "UTA: Jaren Jackson Jr. OUT (knee); Josh Green OUT (lesión)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  },
+  {
+   "away": "NOP",
+   "home": "LAL",
+   "tip_et": "22:00",
+   "venue": "crypto.com Arena",
+   "market": {
+    "ml_home": -253,
+    "ml_away": 208,
+    "spread_home": -6.5,
+    "spread_odds_home": -110,
+    "spread_odds_away": -110,
+    "total": 228.5,
+    "over_odds": -110,
+    "under_odds": -110
+   },
+   "b2b": [
+    "NOP"
+   ],
+   "adj": {
+    "NOP": {
+     "o": -0.25,
+     "d": 0.0,
+     "why": "auto: 10.7 ppg fuera; Karlo Matković (5.6 ppg), Bennedict Mathurin (5.1 ppg)"
+    },
+    "LAL": {
+     "o": -1.0,
+     "d": 0.25,
+     "why": "auto: 35.9 ppg fuera; Luka Dončić (35.9 ppg)"
+    }
+   },
+   "out": [
+    "Bennedict Mathurin",
+    "Karlo Matković",
+    "Luka Dončić"
+   ],
+   "gtd": {},
+   "notes": [
+    "NOP: Bennedict Mathurin OUT (foot); Karlo Matković OUT (achilles)",
+    "LAL: Luka Dončić OUT (calf)",
+    "Autopiloto 2026-12-14 00:55 ET: parte de ESPN, sin revisión manual"
+   ]
+  }
+ ],
+ "prop_lines": {
+  "LeBron James": {
+   "pts": [
+    16.5,
+    -108.7,
+    -123.46
+   ],
+   "pa": [
+    22.5,
+    -112.36,
+    -119.05
+   ],
+   "pra": [
+    28.5,
+    -117.65,
+    -114.94
+   ],
+   "dd": [
+    0.5,
+    325.0,
+    null
+   ],
+   "fg3m": [
+    1.5,
+    -109.89,
+    -121.95
+   ],
+   "pr": [
+    22.5,
+    -113.64,
+    -117.65
+   ],
+   "ast": [
+    5.5,
+    -140.85,
+    105.0
+   ],
+   "ra": [
+    12.5,
+    107.0,
+    -142.86
+   ],
+   "reb": [
+    5.5,
+    -142.86,
+    106.0
+   ]
+  },
+  "Kentavious Caldwell-Pope": {
+   "pts": [
+    6.5,
+    102.0,
+    -136.99
+   ],
+   "reb": [
+    2.5,
+    143.0,
+    -192.31
+   ],
+   "fg3m": [
+    1.5,
+    138.0,
+    -185.19
+   ],
+   "pr": [
+    8.5,
+    -109.89,
+    -121.95
+   ]
+  },
+  "Joel Embiid": {
+   "ast": [
+    4.5,
+    -109.89,
+    -121.95
+   ],
+   "fg3m": [
+    0.5,
+    -172.41,
+    125.0
+   ],
+   "pra": [
+    35.5,
+    -105.26,
+    -128.21
+   ],
+   "pa": [
+    25.5,
+    -119.05,
+    -112.36
+   ],
+   "pr": [
+    30.5,
+    -109.89,
+    -121.95
+   ],
+   "ra": [
+    13.5,
+    -117.65,
+    -114.94
+   ],
+   "dd": [
+    0.5,
+    112.0,
+    null
+   ],
+   "reb": [
+    9.5,
+    112.0,
+    -151.52
+   ],
+   "pts": [
+    21.5,
+    -103.09,
+    -129.87
+   ]
+  },
+  "Desmond Bane": {
+   "pa": [
+    24.5,
+    -112.36,
+    -119.05
+   ],
+   "ast": [
+    3.5,
+    -129.87,
+    -103.09
+   ],
+   "pr": [
+    24.5,
+    -117.65,
+    -113.64
+   ],
+   "pts": [
+    20.5,
+    -113.64,
+    -117.65
+   ],
+   "fg3m": [
+    3.5,
+    -105.26,
+    -126.58
+   ],
+   "ra": [
+    7.5,
+    -129.87,
+    -103.09
+   ],
+   "reb": [
+    3.5,
+    -156.25,
+    115.0
+   ],
+   "pra": [
+    28.5,
+    -114.94,
+    -116.28
+   ],
+   "dd": [
+    0.5,
+    1900.0,
+    null
+   ]
+  },
+  "Jalen Suggs": {
+   "ast": [
+    4.5,
+    -151.52,
+    112.0
+   ],
+   "fg3m": [
+    1.5,
+    -136.99,
+    102.0
+   ],
+   "ra": [
+    9.5,
+    -107.53,
+    -125.0
+   ],
+   "dd": [
+    0.5,
+    900.0,
+    null
+   ],
+   "pa": [
+    16.5,
+    -116.28,
+    -114.94
+   ],
+   "pts": [
+    11.5,
+    -109.89,
+    -121.95
+   ],
+   "pr": [
+    16.5,
+    100.0,
+    -135.14
+   ],
+   "reb": [
+    4.5,
+    106.0,
+    -142.86
+   ],
+   "pra": [
+    21.5,
+    -103.09,
+    -129.87
+   ]
+  },
+  "Wendell Carter Jr.": {
+   "pa": [
+    14.5,
+    -113.64,
+    -117.65
+   ],
+   "ast": [
+    1.5,
+    -188.68,
+    140.0
+   ],
+   "pr": [
+    21.5,
+    -103.09,
+    -129.87
+   ],
+   "reb": [
+    8.5,
+    -105.26,
+    -126.58
+   ],
+   "ra": [
+    10.5,
+    -113.64,
+    -117.65
+   ],
+   "pts": [
+    12.5,
+    -108.7,
+    -123.46
+   ],
+   "fg3m": [
+    0.5,
+    -147.06,
+    108.0
+   ],
+   "pra": [
+    23.5,
+    -105.26,
+    -126.58
+   ],
+   "dd": [
+    0.5,
+    210.0,
+    null
+   ]
+  },
+  "Tyrese Maxey": {
+   "ast": [
+    4.5,
+    -111.11,
+    -120.48
+   ],
+   "pra": [
+    31.5,
+    -112.36,
+    -119.05
+   ],
+   "pts": [
+    23.5,
+    -108.7,
+    -123.46
+   ],
+   "fg3m": [
+    1.5,
+    -181.82,
+    135.0
+   ],
+   "reb": [
+    3.5,
+    108.0,
+    -147.06
+   ],
+   "dd": [
+    0.5,
+    1600.0,
+    null
+   ],
+   "pr": [
+    26.5,
+    -117.65,
+    -113.64
+   ],
+   "pa": [
+    28.5,
+    -103.09,
+    -129.87
+   ],
+   "ra": [
+    7.5,
+    -140.85,
+    104.0
+   ]
+  },
+  "Dominick Barlow": {
+   "reb": [
+    5.5,
+    102.0,
+    -136.99
+   ],
+   "pr": [
+    13.5,
+    105.0,
+    -140.85
+   ],
+   "pts": [
+    7.5,
+    -112.36,
+    -119.05
+   ],
+   "dd": [
+    0.5,
+    1200.0,
+    null
+   ]
+  },
+  "Anthony Black": {
+   "pa": [
+    18.5,
+    -104.17,
+    -128.21
+   ],
+   "ra": [
+    9.5,
+    -128.21,
+    -105.26
+   ],
+   "reb": [
+    4.5,
+    -140.85,
+    105.0
+   ],
+   "dd": [
+    0.5,
+    800.0,
+    null
+   ],
+   "pts": [
+    13.5,
+    -104.17,
+    -129.87
+   ],
+   "ast": [
+    4.5,
+    -133.33,
+    100.0
+   ],
+   "pra": [
+    23.5,
+    -106.38,
+    -125.0
+   ],
+   "pr": [
+    18.5,
+    -106.38,
+    -126.58
+   ],
+   "fg3m": [
+    1.5,
+    143.0,
+    -200.0
+   ]
+  },
+  "VJ Edgecombe": {
+   "ast": [
+    3.5,
+    -156.25,
+    116.0
+   ],
+   "reb": [
+    5.5,
+    116.0,
+    -156.25
+   ],
+   "pr": [
+    17.5,
+    -116.28,
+    -114.94
+   ],
+   "pts": [
+    12.5,
+    -108.7,
+    -123.46
+   ],
+   "fg3m": [
+    1.5,
+    -112.36,
+    -119.05
+   ],
+   "pra": [
+    22.5,
+    102.0,
+    -136.99
+   ],
+   "pa": [
+    16.5,
+    -113.64,
+    -117.65
+   ],
+   "ra": [
+    9.5,
+    102.0,
+    -138.89
+   ],
+   "dd": [
+    0.5,
+    850.0,
+    null
+   ]
+  },
+  "Goga Bitadze": {
+   "reb": [
+    8.5,
+    115.0,
+    -153.85
+   ],
+   "pts": [
+    7.5,
+    -140.85,
+    105.0
+   ],
+   "pr": [
+    16.5,
+    -102.04,
+    -131.58
+   ]
+  },
+  "Tristan Da Silva": {
+   "reb": [
+    3.5,
+    -147.06,
+    110.0
+   ],
+   "pts": [
+    12.5,
+    -112.36,
+    -119.05
+   ],
+   "pa": [
+    14.5,
+    -107.53,
+    -126.58
+   ],
+   "ra": [
+    5.5,
+    -121.95,
+    -109.89
+   ],
+   "pr": [
+    16.5,
+    -114.94,
+    -116.28
+   ],
+   "ast": [
+    1.5,
+    -121.95,
+    -109.89
+   ],
+   "fg3m": [
+    2.5,
+    -121.95,
+    -109.89
+   ],
+   "pra": [
+    18.5,
+    -109.89,
+    -121.95
+   ]
+  },
+  "Anfernee Simons": {
+   "fg3m": [
+    1.5,
+    -172.41,
+    128.0
+   ],
+   "pts": [
+    9.5,
+    -102.04,
+    -131.58
+   ]
+  },
+  "Kevin Porter Jr.": {
+   "pts": [
+    11.5,
+    -111.11,
+    -120.48
+   ],
+   "fg3m": [
+    1.5,
+    148.0,
+    -200.0
+   ]
+  },
+  "Alex Sarr": {
+   "pts": [
+    7.5,
+    -114.94,
+    -116.28
+   ],
+   "ast": [
+    1.5,
+    102.0,
+    -138.89
+   ],
+   "reb": [
+    5.5,
+    110.0,
+    -149.25
+   ],
+   "pra": [
+    14.5,
+    -113.64,
+    -117.65
+   ],
+   "fg3m": [
+    0.5,
+    -222.22,
+    160.0
+   ],
+   "pr": [
+    13.5,
+    102.0,
+    -136.99
+   ],
+   "ra": [
+    6.5,
+    -123.46,
+    -109.89
+   ],
+   "pa": [
+    9.5,
+    100.0,
+    -135.14
+   ],
+   "dd": [
+    0.5,
+    1300.0,
+    null
+   ]
+  },
+  "Derrick White": {
+   "fg3m": [
+    2.5,
+    -102.04,
+    -131.58
+   ],
+   "pra": [
+    27.5,
+    -114.94,
+    -117.65
+   ],
+   "dd": [
+    0.5,
+    575.0,
+    null
+   ],
+   "reb": [
+    3.5,
+    -117.65,
+    -113.64
+   ],
+   "pa": [
+    23.5,
+    -119.05,
+    -112.36
+   ],
+   "ra": [
+    9.5,
+    -117.65,
+    -114.94
+   ],
+   "pts": [
+    17.5,
+    -114.94,
+    -116.28
+   ],
+   "ast": [
+    5.5,
+    -138.89,
+    104.0
+   ],
+   "pr": [
+    21.5,
+    -111.11,
+    -121.95
+   ]
+  },
+  "Paul George": {
+   "fg3m": [
+    2.5,
+    -166.67,
+    123.0
+   ],
+   "ast": [
+    4.5,
+    -111.11,
+    -120.48
+   ],
+   "reb": [
+    5.5,
+    115.0,
+    -156.25
+   ],
+   "pa": [
+    27.5,
+    -105.26,
+    -128.21
+   ],
+   "ra": [
+    9.5,
+    -125.0,
+    -107.53
+   ],
+   "pra": [
+    32.5,
+    -111.11,
+    -120.48
+   ],
+   "dd": [
+    0.5,
+    650.0,
+    null
+   ],
+   "pts": [
+    22.5,
+    -111.11,
+    -121.95
+   ],
+   "pr": [
+    27.5,
+    -116.28,
+    -114.94
+   ]
+  },
+  "Payton Pritchard": {
+   "pts": [
+    17.5,
+    -108.7,
+    -123.46
+   ],
+   "ra": [
+    9.5,
+    -121.95,
+    -109.89
+   ],
+   "ast": [
+    5.5,
+    -142.86,
+    106.0
+   ],
+   "pa": [
+    23.5,
+    -111.11,
+    -120.48
+   ],
+   "pr": [
+    21.5,
+    -105.26,
+    -128.21
+   ],
+   "pra": [
+    27.5,
+    -108.7,
+    -123.46
+   ],
+   "dd": [
+    0.5,
+    575.0,
+    null
+   ],
+   "fg3m": [
+    2.5,
+    -128.21,
+    -105.26
+   ],
+   "reb": [
+    3.5,
+    -121.95,
+    -111.11
+   ]
+  },
+  "Trae Young": {
+   "pts": [
+    15.5,
+    -111.11,
+    -120.48
+   ],
+   "ast": [
+    8.5,
+    -105.26,
+    -128.21
+   ],
+   "pra": [
+    26.5,
+    -114.94,
+    -116.28
+   ],
+   "pa": [
+    24.5,
+    -104.17,
+    -128.21
+   ],
+   "reb": [
+    2.5,
+    108.0,
+    -147.06
+   ],
+   "fg3m": [
+    2.5,
+    133.0,
+    -181.82
+   ],
+   "pr": [
+    18.5,
+    100.0,
+    -133.33
+   ],
+   "ra": [
+    10.5,
+    -129.87,
+    -103.09
+   ],
+   "dd": [
+    0.5,
+    195.0,
+    null
+   ]
+  },
+  "Bilal Coulibaly": {
+   "pts": [
+    6.5,
+    -107.53,
+    -123.46
+   ],
+   "pr": [
+    10.5,
+    -104.17,
+    -129.87
+   ],
+   "fg3m": [
+    0.5,
+    -153.85,
+    112.0
+   ],
+   "reb": [
+    3.5,
+    -116.28,
+    -114.94
+   ]
+  },
+  "Kyshawn George": {
+   "pts": [
+    14.5,
+    -111.11,
+    -120.48
+   ],
+   "pra": [
+    23.5,
+    -109.89,
+    -121.95
+   ],
+   "reb": [
+    4.5,
+    -128.21,
+    -105.26
+   ],
+   "ra": [
+    8.5,
+    -123.46,
+    -109.89
+   ],
+   "dd": [
+    0.5,
+    1100.0,
+    null
+   ],
+   "fg3m": [
+    2.5,
+    143.0,
+    -200.0
+   ],
+   "ast": [
+    3.5,
+    -147.06,
+    108.0
+   ],
+   "pa": [
+    18.5,
+    -113.64,
+    -117.65
+   ],
+   "pr": [
+    19.5,
+    -108.7,
+    -123.46
+   ]
+  },
+  "Anthony Davis": {
+   "pts": [
+    20.5,
+    -108.7,
+    -123.46
+   ],
+   "pa": [
+    22.5,
+    -120.48,
+    -111.11
+   ],
+   "reb": [
+    10.5,
+    -116.28,
+    -116.28
+   ],
+   "ra": [
+    13.5,
+    104.0,
+    -140.85
+   ],
+   "ast": [
+    2.5,
+    107.0,
+    -147.06
+   ],
+   "pr": [
+    31.5,
+    -106.38,
+    -126.58
+   ],
+   "pra": [
+    33.5,
+    -116.28,
+    -114.94
+   ],
+   "dd": [
+    0.5,
+    -161.29,
+    null
+   ]
+  },
+  "Neemias Queta": {
+   "pr": [
+    20.5,
+    100.0,
+    -135.14
+   ],
+   "reb": [
+    8.5,
+    100.0,
+    -135.14
+   ],
+   "dd": [
+    0.5,
+    215.0,
+    null
+   ],
+   "pts": [
+    11.5,
+    -113.64,
+    -117.65
+   ]
+  },
+  "AJ Dybantsa": {
+   "pra": [
+    26.5,
+    -114.94,
+    -116.28
+   ],
+   "ra": [
+    9.5,
+    -129.87,
+    -103.09
+   ],
+   "dd": [
+    0.5,
+    340.0,
+    null
+   ],
+   "pa": [
+    19.5,
+    -112.36,
+    -119.05
+   ],
+   "fg3m": [
+    1.5,
+    145.0,
+    -200.0
+   ],
+   "ast": [
+    2.5,
+    -149.25,
+    112.0
+   ],
+   "pts": [
+    16.5,
+    -113.64,
+    -117.65
+   ],
+   "pr": [
+    23.5,
+    -114.94,
+    -116.28
+   ],
+   "reb": [
+    6.5,
+    -135.14,
+    100.0
+   ]
+  },
+  "Jaylen Wells": {
+   "pts": [
+    10.5,
+    -121.95,
+    -109.89
+   ],
+   "pa": [
+    12.5,
+    -116.28,
+    -114.94
+   ],
+   "ast": [
+    1.5,
+    -133.33,
+    100.0
+   ],
+   "pr": [
+    14.5,
+    100.0,
+    -135.14
+   ],
+   "ra": [
+    4.5,
+    -131.58,
+    -102.04
+   ],
+   "fg3m": [
+    1.5,
+    -175.44,
+    130.0
+   ],
+   "reb": [
+    2.5,
+    -161.29,
+    120.0
+   ],
+   "pra": [
+    15.5,
+    -120.48,
+    -111.11
+   ]
+  },
+  "Taylor Hendricks": {
+   "pts": [
+    8.5,
+    -114.94,
+    -116.28
+   ],
+   "dd": [
+    0.5,
+    1800.0,
+    null
+   ],
+   "fg3m": [
+    0.5,
+    -243.9,
+    175.0
+   ],
+   "reb": [
+    4.5,
+    102.0,
+    -136.99
+   ],
+   "pr": [
+    12.5,
+    -129.87,
+    -103.09
+   ]
+  },
+  "Cam Spencer": {
+   "pts": [
+    17.5,
+    -123.46,
+    -108.7
+   ],
+   "reb": [
+    3.5,
+    -121.95,
+    -109.89
+   ],
+   "ast": [
+    7.5,
+    -116.28,
+    -114.94
+   ],
+   "pr": [
+    21.5,
+    -119.05,
+    -112.36
+   ],
+   "ra": [
+    11.5,
+    -107.53,
+    -125.0
+   ],
+   "pra": [
+    29.5,
+    -116.28,
+    -114.94
+   ],
+   "dd": [
+    0.5,
+    240.0,
+    null
+   ],
+   "fg3m": [
+    2.5,
+    -109.89,
+    -121.95
+   ],
+   "pa": [
+    25.5,
+    -119.05,
+    -112.36
+   ]
+  },
+  "Zach Edey": {
+   "pts": [
+    9.5,
+    -117.65,
+    -113.64
+   ],
+   "pr": [
+    16.5,
+    -119.05,
+    -112.36
+   ],
+   "reb": [
+    6.5,
+    -136.99,
+    102.0
+   ],
+   "dd": [
+    0.5,
+    430.0,
+    null
+   ]
+  },
+  "Draymond Green": {
+   "fg3m": [
+    0.5,
+    -166.67,
+    123.0
+   ],
+   "ast": [
+    4.5,
+    -151.52,
+    112.0
+   ],
+   "pr": [
+    10.5,
+    -102.04,
+    -131.58
+   ],
+   "dd": [
+    0.5,
+    1800.0,
+    null
+   ],
+   "pts": [
+    5.5,
+    -109.89,
+    -121.95
+   ],
+   "pa": [
+    10.5,
+    -119.05,
+    -112.36
+   ],
+   "reb": [
+    4.5,
+    -106.38,
+    -126.58
+   ],
+   "pra": [
+    15.5,
+    -107.53,
+    -125.0
+   ],
+   "ra": [
+    9.5,
+    -114.94,
+    -116.28
+   ]
+  },
+  "Cedric Coward": {
+   "reb": [
+    7.5,
+    -102.04,
+    -131.58
+   ],
+   "pts": [
+    19.5,
+    -120.48,
+    -111.11
+   ],
+   "fg3m": [
+    2.5,
+    -123.46,
+    -107.53
+   ],
+   "ast": [
+    3.5,
+    -163.93,
+    120.0
+   ],
+   "pra": [
+    31.5,
+    -116.28,
+    -114.94
+   ],
+   "pr": [
+    27.5,
+    -111.11,
+    -120.48
+   ],
+   "ra": [
+    11.5,
+    -112.36,
+    -119.05
+   ],
+   "dd": [
+    0.5,
+    235.0,
+    null
+   ],
+   "pa": [
+    24.5,
+    -105.26,
+    -128.21
+   ]
+  },
+  "Yaxel Lendeborg": {
+   "pa": [
+    23.5,
+    -116.28,
+    -114.94
+   ],
+   "pr": [
+    27.5,
+    -107.53,
+    -125.0
+   ],
+   "pts": [
+    19.5,
+    -111.11,
+    -120.48
+   ],
+   "fg3m": [
+    1.5,
+    -102.04,
+    -133.33
+   ],
+   "reb": [
+    7.5,
+    -111.11,
+    -120.48
+   ],
+   "pra": [
+    31.5,
+    -111.11,
+    -120.48
+   ],
+   "ast": [
+    3.5,
+    -161.29,
+    118.0
+   ],
+   "ra": [
+    11.5,
+    -117.65,
+    -113.64
+   ],
+   "dd": [
+    0.5,
+    220.0,
+    null
+   ]
+  },
+  "Charles Bassey": {
+   "pts": [
+    10.5,
+    -136.99,
+    102.0
+   ],
+   "pr": [
+    18.5,
+    -140.85,
+    105.0
+   ],
+   "reb": [
+    7.5,
+    -140.85,
+    105.0
+   ],
+   "dd": [
+    0.5,
+    210.0,
+    null
+   ]
+  },
+  "Brandin Podziemski": {
+   "reb": [
+    4.5,
+    -119.05,
+    -112.36
+   ],
+   "pra": [
+    24.5,
+    -102.04,
+    -133.33
+   ],
+   "pts": [
+    15.5,
+    -107.53,
+    -125.0
+   ],
+   "fg3m": [
+    2.5,
+    110.0,
+    -147.06
+   ],
+   "ra": [
+    8.5,
+    -107.53,
+    -125.0
+   ],
+   "pa": [
+    19.5,
+    -104.17,
+    -129.87
+   ],
+   "ast": [
+    3.5,
+    -125.0,
+    -107.53
+   ],
+   "pr": [
+    20.5,
+    -103.09,
+    -129.87
+   ],
+   "dd": [
+    0.5,
+    1200.0,
+    null
+   ]
+  },
+  "Kris Murray": {
+   "fg3m": [
+    0.5,
+    -175.44,
+    130.0
+   ],
+   "pra": [
+    13.5,
+    -119.05,
+    -112.36
+   ],
+   "pts": [
+    7.5,
+    -120.48,
+    -111.11
+   ],
+   "reb": [
+    3.5,
+    102.0,
+    -136.99
+   ],
+   "pa": [
+    10.5,
+    -102.04,
+    -131.58
+   ],
+   "ast": [
+    2.5,
+    112.0,
+    -151.52
+   ],
+   "ra": [
+    5.5,
+    -129.87,
+    -103.09
+   ],
+   "pr": [
+    11.5,
+    -105.26,
+    -128.21
+   ]
+  },
+  "Stephen Curry": {
+   "reb": [
+    2.5,
+    -158.73,
+    118.0
+   ],
+   "pr": [
+    25.5,
+    -119.05,
+    -112.36
+   ],
+   "pts": [
+    22.5,
+    -117.65,
+    -113.64
+   ],
+   "fg3m": [
+    4.5,
+    110.0,
+    -149.25
+   ],
+   "pa": [
+    27.5,
+    -107.53,
+    -125.0
+   ],
+   "ast": [
+    4.5,
+    112.0,
+    -151.52
+   ],
+   "ra": [
+    7.5,
+    100.0,
+    -135.14
+   ],
+   "pra": [
+    30.5,
+    -108.7,
+    -123.46
+   ],
+   "dd": [
+    0.5,
+    2000.0,
+    null
+   ]
+  },
+  "Zaccharie Risacher": {
+   "pts": [
+    9.5,
+    -111.11,
+    -120.48
+   ],
+   "reb": [
+    4.5,
+    125.0,
+    -172.41
+   ],
+   "pr": [
+    14.5,
+    108.0,
+    -147.06
+   ],
+   "fg3m": [
+    1.5,
+    133.0,
+    -181.82
+   ]
+  },
+  "Kel'el Ware": {
+   "pts": [
+    13.5,
+    -105.26,
+    -126.58
+   ],
+   "reb": [
+    9.5,
+    -119.05,
+    -112.36
+   ],
+   "fg3m": [
+    1.5,
+    148.0,
+    -204.08
+   ],
+   "pr": [
+    23.5,
+    -104.17,
+    -128.21
+   ],
+   "dd": [
+    0.5,
+    125.0,
+    null
+   ]
+  },
+  "Jaime Jaquez Jr.": {
+   "ast": [
+    3.5,
+    115.0,
+    -153.85
+   ],
+   "reb": [
+    4.5,
+    -140.85,
+    105.0
+   ],
+   "pa": [
+    16.5,
+    -117.65,
+    -113.64
+   ],
+   "pts": [
+    13.5,
+    -108.7,
+    -123.46
+   ],
+   "pr": [
+    18.5,
+    -109.89,
+    -121.95
+   ],
+   "pra": [
+    21.5,
+    -121.95,
+    -109.89
+   ],
+   "dd": [
+    0.5,
+    900.0,
+    null
+   ],
+   "fg3m": [
+    1.5,
+    107.0,
+    -147.06
+   ],
+   "ra": [
+    8.5,
+    100.0,
+    -135.14
+   ]
+  },
+  "Kyle Kuzma": {
+   "fg3m": [
+    1.5,
+    102.0,
+    -136.99
+   ],
+   "pa": [
+    13.5,
+    -117.65,
+    -114.94
+   ],
+   "ra": [
+    6.5,
+    112.0,
+    -151.52
+   ],
+   "dd": [
+    0.5,
+    2200.0,
+    null
+   ],
+   "reb": [
+    4.5,
+    120.0,
+    -163.93
+   ],
+   "ast": [
+    1.5,
+    -172.41,
+    125.0
+   ],
+   "pts": [
+    11.5,
+    -113.64,
+    -117.65
+   ],
+   "pra": [
+    18.5,
+    100.0,
+    -135.14
+   ],
+   "pr": [
+    16.5,
+    102.0,
+    -138.89
+   ]
+  },
+  "P.J. Washington": {
+   "ast": [
+    1.5,
+    -111.11,
+    -120.48
+   ],
+   "reb": [
+    6.5,
+    100.0,
+    -135.14
+   ],
+   "pr": [
+    21.5,
+    -107.53,
+    -125.0
+   ],
+   "dd": [
+    0.5,
+    450.0,
+    null
+   ],
+   "pts": [
+    14.5,
+    -120.48,
+    -111.11
+   ],
+   "pa": [
+    16.5,
+    -113.64,
+    -117.65
+   ],
+   "fg3m": [
+    2.5,
+    112.0,
+    -151.52
+   ],
+   "ra": [
+    8.5,
+    114.0,
+    -153.85
+   ],
+   "pra": [
+    23.5,
+    -102.04,
+    -133.33
+   ]
+  },
+  "Ryan Rollins": {
+   "pts": [
+    12.5,
+    -117.65,
+    -113.64
+   ],
+   "dd": [
+    0.5,
+    950.0,
+    null
+   ],
+   "reb": [
+    4.5,
+    118.0,
+    -158.73
+   ],
+   "pr": [
+    17.5,
+    100.0,
+    -135.14
+   ],
+   "pra": [
+    22.5,
+    -106.38,
+    -125.0
+   ],
+   "ra": [
+    9.5,
+    100.0,
+    -136.99
+   ],
+   "ast": [
+    4.5,
+    -149.25,
+    110.0
+   ],
+   "pa": [
+    17.5,
+    -121.95,
+    -109.89
+   ],
+   "fg3m": [
+    1.5,
+    -188.68,
+    138.0
+   ]
+  },
+  "Cooper Flagg": {
+   "ast": [
+    7.5,
+    -136.99,
+    102.0
+   ],
+   "pa": [
+    36.5,
+    -109.89,
+    -121.95
+   ],
+   "pra": [
+    42.5,
+    -125.0,
+    -107.53
+   ],
+   "td": [
+    0.5,
+    850.0,
+    null
+   ],
+   "dd": [
+    0.5,
+    123.0,
+    null
+   ],
+   "pts": [
+    27.5,
+    -128.21,
+    -105.26
+   ],
+   "reb": [
+    6.5,
+    -125.0,
+    -106.38
+   ],
+   "fg3m": [
+    1.5,
+    -133.33,
+    -102.04
+   ],
+   "pr": [
+    35.5,
+    -106.38,
+    -126.58
+   ],
+   "ra": [
+    14.5,
+    -120.48,
+    -111.11
+   ]
+  },
+  "Caleb Martin": {
+   "fg3m": [
+    0.5,
+    -212.77,
+    155.0
+   ],
+   "ast": [
+    2.5,
+    -111.11,
+    -120.48
+   ],
+   "reb": [
+    3.5,
+    -117.65,
+    -114.94
+   ],
+   "pr": [
+    9.5,
+    -129.87,
+    -104.17
+   ],
+   "ra": [
+    5.5,
+    -161.29,
+    120.0
+   ],
+   "pts": [
+    5.5,
+    -138.89,
+    104.0
+   ],
+   "pa": [
+    8.5,
+    -126.58,
+    -107.53
+   ],
+   "pra": [
+    12.5,
+    -117.65,
+    -113.64
+   ]
+  },
+  "Daniel Gafford": {
+   "pr": [
+    20.5,
+    -119.05,
+    -112.36
+   ],
+   "ra": [
+    10.5,
+    110.0,
+    -149.25
+   ],
+   "pts": [
+    12.5,
+    -114.94,
+    -116.28
+   ],
+   "reb": [
+    7.5,
+    -133.33,
+    100.0
+   ],
+   "dd": [
+    0.5,
+    240.0,
+    null
+   ],
+   "ast": [
+    1.5,
+    -181.82,
+    133.0
+   ],
+   "pa": [
+    14.5,
+    -121.95,
+    -109.89
+   ],
+   "pra": [
+    23.5,
+    100.0,
+    -135.14
+   ]
+  },
+  "Tyler Herro": {
+   "pts": [
+    21.5,
+    -116.28,
+    -114.94
+   ],
+   "pa": [
+    26.5,
+    -125.0,
+    -107.53
+   ],
+   "pr": [
+    26.5,
+    -109.89,
+    -121.95
+   ],
+   "fg3m": [
+    2.5,
+    -102.04,
+    -131.58
+   ],
+   "reb": [
+    4.5,
+    -107.53,
+    -125.0
+   ],
+   "dd": [
+    0.5,
+    750.0,
+    null
+   ],
+   "ast": [
+    5.5,
+    117.0,
+    -158.73
+   ],
+   "ra": [
+    9.5,
+    -120.48,
+    -111.11
+   ],
+   "pra": [
+    31.5,
+    -116.28,
+    -116.28
+   ]
+  },
+  "Devin Booker": {
+   "ast": [
+    4.5,
+    -135.14,
+    100.0
+   ],
+   "pts": [
+    24.5,
+    -120.48,
+    -111.11
+   ],
+   "fg3m": [
+    1.5,
+    -149.25,
+    110.0
+   ],
+   "pa": [
+    29.5,
+    -120.48,
+    -111.11
+   ],
+   "reb": [
+    2.5,
+    -142.86,
+    106.0
+   ],
+   "ra": [
+    7.5,
+    -126.58,
+    -106.38
+   ],
+   "dd": [
+    0.5,
+    1300.0,
+    null
+   ],
+   "pra": [
+    32.5,
+    -119.05,
+    -112.36
+   ],
+   "pr": [
+    27.5,
+    -120.48,
+    -112.36
+   ]
+  },
+  "Kingston Flemings": {
+   "pts": [
+    9.5,
+    -126.58,
+    -105.26
+   ],
+   "ast": [
+    6.5,
+    114.0,
+    -153.85
+   ],
+   "pa": [
+    16.5,
+    -105.26,
+    -128.21
+   ],
+   "reb": [
+    3.5,
+    -133.33,
+    -102.04
+   ],
+   "ra": [
+    10.5,
+    108.0,
+    -147.06
+   ],
+   "dd": [
+    0.5,
+    650.0,
+    null
+   ],
+   "pr": [
+    14.5,
+    105.0,
+    -140.85
+   ],
+   "pra": [
+    20.5,
+    -105.26,
+    -128.21
+   ]
+  },
+  "Collin Gillespie": {
+   "fg3m": [
+    2.5,
+    120.0,
+    -163.93
+   ],
+   "pa": [
+    14.5,
+    102.0,
+    -138.89
+   ],
+   "ra": [
+    6.5,
+    -114.94,
+    -116.28
+   ],
+   "pts": [
+    10.5,
+    -109.89,
+    -121.95
+   ],
+   "reb": [
+    3.5,
+    118.0,
+    -158.73
+   ],
+   "pr": [
+    14.5,
+    106.0,
+    -142.86
+   ],
+   "ast": [
+    3.5,
+    108.0,
+    -147.06
+   ],
+   "pra": [
+    17.5,
+    -105.26,
+    -126.58
+   ]
+  },
+  "Nickeil Alexander-Walker": {
+   "pts": [
+    22.5,
+    -120.48,
+    -111.11
+   ],
+   "pr": [
+    26.5,
+    -108.7,
+    -123.46
+   ],
+   "ra": [
+    6.5,
+    100.0,
+    -135.14
+   ],
+   "fg3m": [
+    3.5,
+    132.0,
+    -178.57
+   ],
+   "pa": [
+    26.5,
+    -102.04,
+    -131.58
+   ],
+   "pra": [
+    29.5,
+    -111.11,
+    -120.48
+   ],
+   "ast": [
+    2.5,
+    -161.29,
+    118.0
+   ],
+   "reb": [
+    3.5,
+    110.0,
+    -147.06
+   ]
+  },
+  "Dillon Brooks": {
+   "pa": [
+    19.5,
+    -113.64,
+    -117.65
+   ],
+   "ra": [
+    5.5,
+    108.0,
+    -147.06
+   ],
+   "pr": [
+    20.5,
+    -119.05,
+    -112.36
+   ],
+   "pts": [
+    17.5,
+    -111.11,
+    -121.95
+   ],
+   "reb": [
+    3.5,
+    120.0,
+    -161.29
+   ],
+   "ast": [
+    1.5,
+    -172.41,
+    128.0
+   ],
+   "fg3m": [
+    1.5,
+    -138.89,
+    102.0
+   ],
+   "pra": [
+    23.5,
+    100.0,
+    -133.33
+   ]
+  },
+  "Dyson Daniels": {
+   "ast": [
+    6.5,
+    106.0,
+    -142.86
+   ],
+   "reb": [
+    7.5,
+    -126.58,
+    -105.26
+   ],
+   "pa": [
+    18.5,
+    100.0,
+    -135.14
+   ],
+   "pra": [
+    26.5,
+    -104.17,
+    -129.87
+   ],
+   "ra": [
+    14.5,
+    -102.04,
+    -131.58
+   ],
+   "td": [
+    0.5,
+    1200.0,
+    null
+   ],
+   "pts": [
+    11.5,
+    -119.05,
+    -112.36
+   ],
+   "pr": [
+    19.5,
+    -116.28,
+    -116.28
+   ],
+   "dd": [
+    0.5,
+    205.0,
+    null
+   ]
+  },
+  "Onyeka Okongwu": {
+   "fg3m": [
+    1.5,
+    -138.89,
+    102.0
+   ],
+   "pa": [
+    17.5,
+    -102.04,
+    -133.33
+   ],
+   "pr": [
+    22.5,
+    -117.65,
+    -113.64
+   ],
+   "ra": [
+    11.5,
+    110.0,
+    -149.25
+   ],
+   "ast": [
+    2.5,
+    -114.94,
+    -116.28
+   ],
+   "pts": [
+    14.5,
+    -106.38,
+    -126.58
+   ],
+   "reb": [
+    8.5,
+    102.0,
+    -136.99
+   ],
+   "pra": [
+    25.5,
+    -111.11,
+    -119.05
+   ],
+   "dd": [
+    0.5,
+    195.0,
+    null
+   ]
+  },
+  "Miles Bridges": {
+   "pr": [
+    19.5,
+    -106.38,
+    -126.58
+   ],
+   "reb": [
+    5.5,
+    -116.28,
+    -114.94
+   ],
+   "ast": [
+    2.5,
+    125.0,
+    -166.67
+   ],
+   "pa": [
+    16.5,
+    104.0,
+    -140.85
+   ],
+   "ra": [
+    7.5,
+    -133.33,
+    100.0
+   ],
+   "pra": [
+    21.5,
+    -114.94,
+    -117.65
+   ],
+   "dd": [
+    0.5,
+    650.0,
+    null
+   ],
+   "pts": [
+    13.5,
+    -111.11,
+    -120.48
+   ],
+   "fg3m": [
+    1.5,
+    -103.09,
+    -129.87
+   ]
+  },
+  "Aaron Wiggins": {
+   "pra": [
+    22.5,
+    -108.7,
+    -123.46
+   ],
+   "pts": [
+    15.5,
+    -117.65,
+    -113.64
+   ],
+   "pr": [
+    20.5,
+    -102.04,
+    -131.58
+   ],
+   "ra": [
+    6.5,
+    -102.04,
+    -131.58
+   ],
+   "dd": [
+    0.5,
+    2200.0,
+    null
+   ],
+   "fg3m": [
+    2.5,
+    -131.58,
+    -102.04
+   ],
+   "ast": [
+    2.5,
+    130.0,
+    -175.44
+   ],
+   "pa": [
+    18.5,
+    -102.04,
+    -131.58
+   ],
+   "reb": [
+    4.5,
+    123.0,
+    -166.67
+   ]
+  },
+  "Jordan Goodwin": {
+   "pra": [
+    13.5,
+    -117.65,
+    -113.64
+   ],
+   "ast": [
+    1.5,
+    -185.19,
+    138.0
+   ],
+   "reb": [
+    3.5,
+    -117.65,
+    -113.64
+   ],
+   "fg3m": [
+    1.5,
+    125.0,
+    -172.41
+   ],
+   "pr": [
+    11.5,
+    -112.36,
+    -119.05
+   ],
+   "pts": [
+    7.5,
+    -117.65,
+    -113.64
+   ],
+   "pa": [
+    10.5,
+    107.0,
+    -147.06
+   ],
+   "ra": [
+    5.5,
+    -128.21,
+    -105.26
+   ]
+  },
+  "Khaman Maluach": {
+   "pr": [
+    15.5,
+    -120.48,
+    -111.11
+   ],
+   "pts": [
+    8.5,
+    -111.11,
+    -121.95
+   ],
+   "dd": [
+    0.5,
+    475.0,
+    null
+   ],
+   "reb": [
+    6.5,
+    -135.14,
+    100.0
+   ]
+  }
+ },
+ "alt_lines": {
+  "LeBron James": {
+   "pts": [
+    [
+     13.5,
+     -222.22,
+     null
+    ],
+    [
+     15.5,
+     -135.14,
+     null
+    ],
+    [
+     16.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     17.5,
+     115.0,
+     null
+    ],
+    [
+     19.5,
+     175.0,
+     null
+    ],
+    [
+     21.5,
+     260.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -212.77,
+     null
+    ],
+    [
+     22.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     24.5,
+     130.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -238.1,
+     null
+    ],
+    [
+     28.5,
+     -117.65,
+     -114.94
+    ],
+    [
+     29.5,
+     102.0,
+     null
+    ],
+    [
+     34.5,
+     235.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -476.19,
+     null
+    ],
+    [
+     1.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     2.5,
+     260.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -303.03,
+     null
+    ],
+    [
+     12.5,
+     107.0,
+     -142.86
+    ],
+    [
+     14.5,
+     210.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -555.56,
+     null
+    ],
+    [
+     5.5,
+     -142.86,
+     106.0
+    ],
+    [
+     7.5,
+     200.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     3.5,
+     -625.0,
+     null
+    ],
+    [
+     4.5,
+     -277.78,
+     null
+    ],
+    [
+     5.5,
+     -140.85,
+     105.0
+    ],
+    [
+     6.5,
+     128.0,
+     null
+    ],
+    [
+     7.5,
+     220.0,
+     null
+    ],
+    [
+     8.5,
+     370.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -208.33,
+     null
+    ],
+    [
+     22.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     24.5,
+     128.0,
+     null
+    ]
+   ]
+  },
+  "Kentavious Caldwell-Pope": {
+   "pts": [
+    [
+     3.5,
+     -303.03,
+     null
+    ],
+    [
+     5.5,
+     -142.86,
+     null
+    ],
+    [
+     6.5,
+     102.0,
+     -136.99
+    ],
+    [
+     7.5,
+     135.0,
+     null
+    ],
+    [
+     9.5,
+     260.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -200.0,
+     null
+    ],
+    [
+     2.5,
+     143.0,
+     -192.31
+    ],
+    [
+     3.5,
+     330.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -312.5,
+     null
+    ],
+    [
+     1.5,
+     138.0,
+     -185.19
+    ],
+    [
+     2.5,
+     390.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     8.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     9.5,
+     125.0,
+     null
+    ]
+   ]
+  },
+  "Joel Embiid": {
+   "ast": [
+    [
+     2.5,
+     -588.24,
+     null
+    ],
+    [
+     3.5,
+     -232.56,
+     null
+    ],
+    [
+     4.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     5.5,
+     175.0,
+     null
+    ],
+    [
+     6.5,
+     320.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -172.41,
+     125.0
+    ],
+    [
+     1.5,
+     260.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -277.78,
+     null
+    ],
+    [
+     34.5,
+     -121.95,
+     null
+    ],
+    [
+     35.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     39.5,
+     170.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     17.5,
+     -243.9,
+     null
+    ],
+    [
+     19.5,
+     -156.25,
+     null
+    ],
+    [
+     21.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     23.5,
+     143.0,
+     null
+    ],
+    [
+     25.5,
+     205.0,
+     null
+    ],
+    [
+     27.5,
+     295.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -147.06,
+     null
+    ],
+    [
+     25.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     29.5,
+     175.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -333.33,
+     null
+    ],
+    [
+     29.5,
+     -128.21,
+     null
+    ],
+    [
+     30.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     34.5,
+     170.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -588.24,
+     null
+    ],
+    [
+     13.5,
+     -117.65,
+     -114.94
+    ],
+    [
+     14.5,
+     120.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -666.67,
+     null
+    ],
+    [
+     7.5,
+     -222.22,
+     null
+    ],
+    [
+     9.5,
+     112.0,
+     -151.52
+    ],
+    [
+     11.5,
+     240.0,
+     null
+    ]
+   ]
+  },
+  "Desmond Bane": {
+   "pa": [
+    [
+     19.5,
+     -333.33,
+     null
+    ],
+    [
+     24.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     29.5,
+     220.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -1111.11,
+     null
+    ],
+    [
+     2.5,
+     -333.33,
+     null
+    ],
+    [
+     3.5,
+     -129.87,
+     -103.09
+    ],
+    [
+     4.5,
+     165.0,
+     null
+    ],
+    [
+     5.5,
+     325.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -333.33,
+     null
+    ],
+    [
+     24.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     29.5,
+     205.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -833.33,
+     null
+    ],
+    [
+     2.5,
+     -243.9,
+     null
+    ],
+    [
+     3.5,
+     -105.26,
+     -126.58
+    ],
+    [
+     4.5,
+     195.0,
+     null
+    ],
+    [
+     5.5,
+     380.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -156.25,
+     115.0
+    ],
+    [
+     5.5,
+     250.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -243.9,
+     null
+    ],
+    [
+     28.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     29.5,
+     104.0,
+     null
+    ],
+    [
+     34.5,
+     235.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     15.5,
+     -344.83,
+     null
+    ],
+    [
+     17.5,
+     -217.39,
+     null
+    ],
+    [
+     19.5,
+     -140.85,
+     null
+    ],
+    [
+     20.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     21.5,
+     106.0,
+     null
+    ],
+    [
+     23.5,
+     155.0,
+     null
+    ],
+    [
+     25.5,
+     220.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -909.09,
+     null
+    ],
+    [
+     7.5,
+     -129.87,
+     -103.09
+    ],
+    [
+     9.5,
+     200.0,
+     null
+    ]
+   ]
+  },
+  "Jalen Suggs": {
+   "ast": [
+    [
+     2.5,
+     -909.09,
+     null
+    ],
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     4.5,
+     -151.52,
+     112.0
+    ],
+    [
+     5.5,
+     125.0,
+     null
+    ],
+    [
+     6.5,
+     225.0,
+     null
+    ],
+    [
+     7.5,
+     380.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -625.0,
+     null
+    ],
+    [
+     1.5,
+     -136.99,
+     102.0
+    ],
+    [
+     2.5,
+     205.0,
+     null
+    ],
+    [
+     3.5,
+     480.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -161.29,
+     null
+    ],
+    [
+     21.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     24.5,
+     175.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -192.31,
+     null
+    ],
+    [
+     11.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     13.5,
+     150.0,
+     null
+    ],
+    [
+     15.5,
+     250.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -192.31,
+     null
+    ],
+    [
+     16.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     19.5,
+     170.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -158.73,
+     null
+    ],
+    [
+     16.5,
+     100.0,
+     -135.14
+    ],
+    [
+     19.5,
+     200.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -188.68,
+     null
+    ],
+    [
+     4.5,
+     106.0,
+     -142.86
+    ],
+    [
+     5.5,
+     195.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -107.53,
+     null
+    ]
+   ]
+  },
+  "Wendell Carter Jr.": {
+   "pa": [
+    [
+     14.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     19.5,
+     285.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -1000.0,
+     null
+    ],
+    [
+     1.5,
+     -188.68,
+     140.0
+    ],
+    [
+     2.5,
+     150.0,
+     null
+    ],
+    [
+     3.5,
+     360.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -158.73,
+     null
+    ],
+    [
+     21.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     24.5,
+     180.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -147.06,
+     108.0
+    ],
+    [
+     1.5,
+     310.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -526.32,
+     null
+    ],
+    [
+     7.5,
+     -172.41,
+     null
+    ],
+    [
+     8.5,
+     -105.26,
+     -126.58
+    ],
+    [
+     9.5,
+     145.0,
+     null
+    ],
+    [
+     11.5,
+     310.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -172.41,
+     null
+    ],
+    [
+     10.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     14.5,
+     370.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -263.16,
+     null
+    ],
+    [
+     23.5,
+     -105.26,
+     -126.58
+    ],
+    [
+     24.5,
+     115.0,
+     null
+    ],
+    [
+     29.5,
+     290.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -263.16,
+     null
+    ],
+    [
+     11.5,
+     -147.06,
+     null
+    ],
+    [
+     12.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     13.5,
+     120.0,
+     null
+    ],
+    [
+     15.5,
+     195.0,
+     null
+    ]
+   ]
+  },
+  "Tyrese Maxey": {
+   "ast": [
+    [
+     2.5,
+     -625.0,
+     null
+    ],
+    [
+     3.5,
+     -238.1,
+     null
+    ],
+    [
+     4.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     5.5,
+     175.0,
+     null
+    ],
+    [
+     6.5,
+     325.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -158.73,
+     null
+    ],
+    [
+     31.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     34.5,
+     145.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -909.09,
+     null
+    ],
+    [
+     1.5,
+     -181.82,
+     135.0
+    ],
+    [
+     2.5,
+     160.0,
+     null
+    ],
+    [
+     3.5,
+     370.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -175.44,
+     null
+    ],
+    [
+     26.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     29.5,
+     143.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     19.5,
+     -250.0,
+     null
+    ],
+    [
+     21.5,
+     -161.29,
+     null
+    ],
+    [
+     23.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     25.5,
+     133.0,
+     null
+    ],
+    [
+     27.5,
+     190.0,
+     null
+    ],
+    [
+     29.5,
+     270.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -222.22,
+     null
+    ],
+    [
+     28.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     29.5,
+     116.0,
+     null
+    ],
+    [
+     34.5,
+     270.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -666.67,
+     null
+    ],
+    [
+     3.5,
+     108.0,
+     -147.06
+    ],
+    [
+     5.5,
+     420.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     7.5,
+     -140.85,
+     104.0
+    ],
+    [
+     9.5,
+     190.0,
+     null
+    ]
+   ]
+  },
+  "Dominick Barlow": {
+   "reb": [
+    [
+     3.5,
+     -370.37,
+     null
+    ],
+    [
+     5.5,
+     102.0,
+     -136.99
+    ],
+    [
+     7.5,
+     290.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -333.33,
+     null
+    ],
+    [
+     13.5,
+     105.0,
+     -140.85
+    ],
+    [
+     14.5,
+     135.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     5.5,
+     -250.0,
+     null
+    ],
+    [
+     7.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     9.5,
+     175.0,
+     null
+    ]
+   ]
+  },
+  "Anthony Black": {
+   "pa": [
+    [
+     14.5,
+     -294.12,
+     null
+    ],
+    [
+     18.5,
+     -104.17,
+     -128.21
+    ],
+    [
+     19.5,
+     120.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -294.12,
+     null
+    ],
+    [
+     4.5,
+     -140.85,
+     105.0
+    ],
+    [
+     5.5,
+     132.0,
+     null
+    ],
+    [
+     7.5,
+     400.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -303.03,
+     null
+    ],
+    [
+     1.5,
+     143.0,
+     -200.0
+    ],
+    [
+     2.5,
+     420.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -263.16,
+     null
+    ],
+    [
+     23.5,
+     -106.38,
+     -125.0
+    ],
+    [
+     24.5,
+     114.0,
+     null
+    ],
+    [
+     29.5,
+     300.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -333.33,
+     null
+    ],
+    [
+     11.5,
+     -178.57,
+     null
+    ],
+    [
+     13.5,
+     -104.17,
+     -129.87
+    ],
+    [
+     15.5,
+     160.0,
+     null
+    ],
+    [
+     17.5,
+     255.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -714.29,
+     null
+    ],
+    [
+     3.5,
+     -285.71,
+     null
+    ],
+    [
+     4.5,
+     -133.33,
+     100.0
+    ],
+    [
+     5.5,
+     145.0,
+     null
+    ],
+    [
+     6.5,
+     265.0,
+     null
+    ],
+    [
+     7.5,
+     460.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -285.71,
+     null
+    ],
+    [
+     18.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     19.5,
+     117.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -128.21,
+     null
+    ]
+   ]
+  },
+  "VJ Edgecombe": {
+   "ast": [
+    [
+     2.5,
+     -384.62,
+     null
+    ],
+    [
+     3.5,
+     -156.25,
+     116.0
+    ],
+    [
+     4.5,
+     135.0,
+     null
+    ],
+    [
+     5.5,
+     260.0,
+     null
+    ],
+    [
+     6.5,
+     475.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     5.5,
+     116.0,
+     -156.25
+    ],
+    [
+     7.5,
+     340.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -526.32,
+     null
+    ],
+    [
+     1.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     2.5,
+     255.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -185.19,
+     null
+    ],
+    [
+     22.5,
+     102.0,
+     -136.99
+    ],
+    [
+     24.5,
+     150.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -263.16,
+     null
+    ],
+    [
+     11.5,
+     -142.86,
+     null
+    ],
+    [
+     12.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     13.5,
+     120.0,
+     null
+    ],
+    [
+     15.5,
+     195.0,
+     null
+    ],
+    [
+     17.5,
+     300.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -243.9,
+     null
+    ],
+    [
+     17.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     19.5,
+     130.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -188.68,
+     null
+    ],
+    [
+     16.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     19.5,
+     175.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     102.0,
+     null
+    ]
+   ]
+  },
+  "Goga Bitadze": {
+   "reb": [
+    [
+     5.5,
+     -400.0,
+     null
+    ],
+    [
+     7.5,
+     -136.99,
+     null
+    ],
+    [
+     8.5,
+     115.0,
+     -153.85
+    ],
+    [
+     9.5,
+     175.0,
+     null
+    ],
+    [
+     11.5,
+     380.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     5.5,
+     -333.33,
+     null
+    ],
+    [
+     7.5,
+     -140.85,
+     105.0
+    ],
+    [
+     9.5,
+     145.0,
+     null
+    ],
+    [
+     11.5,
+     265.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -172.41,
+     null
+    ],
+    [
+     16.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     19.5,
+     200.0,
+     null
+    ]
+   ]
+  },
+  "Tristan Da Silva": {
+   "reb": [
+    [
+     3.5,
+     -147.06,
+     110.0
+    ],
+    [
+     5.5,
+     255.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -232.56,
+     null
+    ],
+    [
+     5.5,
+     -121.95,
+     -109.89
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -285.71,
+     null
+    ],
+    [
+     18.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     19.5,
+     112.0,
+     null
+    ],
+    [
+     24.5,
+     300.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -263.16,
+     null
+    ],
+    [
+     11.5,
+     -147.06,
+     null
+    ],
+    [
+     12.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     13.5,
+     112.0,
+     null
+    ],
+    [
+     15.5,
+     180.0,
+     null
+    ],
+    [
+     17.5,
+     275.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -185.19,
+     null
+    ],
+    [
+     16.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     19.5,
+     163.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -107.53,
+     -126.58
+    ],
+    [
+     19.5,
+     280.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -370.37,
+     null
+    ],
+    [
+     2.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     3.5,
+     190.0,
+     null
+    ],
+    [
+     4.5,
+     390.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -588.24,
+     null
+    ],
+    [
+     1.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     2.5,
+     235.0,
+     null
+    ],
+    [
+     3.5,
+     575.0,
+     null
+    ]
+   ]
+  },
+  "Anfernee Simons": {
+   "fg3m": [
+    [
+     0.5,
+     -769.23,
+     null
+    ],
+    [
+     1.5,
+     -172.41,
+     128.0
+    ],
+    [
+     2.5,
+     155.0,
+     null
+    ],
+    [
+     3.5,
+     350.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     7.5,
+     -188.68,
+     null
+    ],
+    [
+     9.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     11.5,
+     165.0,
+     null
+    ],
+    [
+     13.5,
+     270.0,
+     null
+    ]
+   ]
+  },
+  "Kevin Porter Jr.": {
+   "pts": [
+    [
+     9.5,
+     -185.19,
+     null
+    ],
+    [
+     11.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     13.5,
+     143.0,
+     null
+    ],
+    [
+     15.5,
+     220.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -277.78,
+     null
+    ],
+    [
+     1.5,
+     148.0,
+     -200.0
+    ],
+    [
+     2.5,
+     410.0,
+     null
+    ]
+   ]
+  },
+  "Alex Sarr": {
+   "pts": [
+    [
+     5.5,
+     -232.56,
+     null
+    ],
+    [
+     7.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     9.5,
+     163.0,
+     null
+    ],
+    [
+     11.5,
+     290.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -434.78,
+     null
+    ],
+    [
+     1.5,
+     102.0,
+     -138.89
+    ],
+    [
+     2.5,
+     295.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     5.5,
+     110.0,
+     -149.25
+    ],
+    [
+     7.5,
+     310.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     19.5,
+     280.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -222.22,
+     160.0
+    ],
+    [
+     1.5,
+     195.0,
+     null
+    ],
+    [
+     2.5,
+     550.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -333.33,
+     null
+    ],
+    [
+     13.5,
+     102.0,
+     -136.99
+    ],
+    [
+     14.5,
+     132.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -416.67,
+     null
+    ],
+    [
+     6.5,
+     -123.46,
+     -109.89
+    ],
+    [
+     9.5,
+     310.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     100.0,
+     null
+    ]
+   ]
+  },
+  "Derrick White": {
+   "fg3m": [
+    [
+     1.5,
+     -285.71,
+     null
+    ],
+    [
+     2.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     3.5,
+     230.0,
+     null
+    ],
+    [
+     4.5,
+     480.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -833.33,
+     null
+    ],
+    [
+     3.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     5.5,
+     320.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -200.0,
+     null
+    ],
+    [
+     27.5,
+     -114.94,
+     -117.65
+    ],
+    [
+     29.5,
+     125.0,
+     null
+    ],
+    [
+     34.5,
+     280.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -166.67,
+     null
+    ],
+    [
+     21.5,
+     -111.11,
+     -121.95
+    ],
+    [
+     24.5,
+     160.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     3.5,
+     -588.24,
+     null
+    ],
+    [
+     4.5,
+     -270.27,
+     null
+    ],
+    [
+     5.5,
+     -138.89,
+     104.0
+    ],
+    [
+     6.5,
+     128.0,
+     null
+    ],
+    [
+     7.5,
+     220.0,
+     null
+    ],
+    [
+     8.5,
+     370.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     13.5,
+     -294.12,
+     null
+    ],
+    [
+     15.5,
+     -181.82,
+     null
+    ],
+    [
+     17.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     19.5,
+     130.0,
+     null
+    ],
+    [
+     21.5,
+     190.0,
+     null
+    ],
+    [
+     23.5,
+     275.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -277.78,
+     null
+    ],
+    [
+     23.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     24.5,
+     102.0,
+     null
+    ],
+    [
+     29.5,
+     250.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -117.65,
+     null
+    ]
+   ]
+  },
+  "Paul George": {
+   "fg3m": [
+    [
+     1.5,
+     -500.0,
+     null
+    ],
+    [
+     2.5,
+     -166.67,
+     123.0
+    ],
+    [
+     3.5,
+     138.0,
+     null
+    ],
+    [
+     4.5,
+     280.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -625.0,
+     null
+    ],
+    [
+     3.5,
+     -238.1,
+     null
+    ],
+    [
+     4.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     5.5,
+     175.0,
+     null
+    ],
+    [
+     6.5,
+     320.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     5.5,
+     115.0,
+     -156.25
+    ],
+    [
+     7.5,
+     340.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -181.82,
+     null
+    ],
+    [
+     27.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     29.5,
+     135.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -181.82,
+     null
+    ],
+    [
+     32.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     34.5,
+     123.0,
+     null
+    ],
+    [
+     39.5,
+     260.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     17.5,
+     -303.03,
+     null
+    ],
+    [
+     19.5,
+     -200.0,
+     null
+    ],
+    [
+     21.5,
+     -133.33,
+     null
+    ],
+    [
+     22.5,
+     -111.11,
+     -121.95
+    ],
+    [
+     23.5,
+     110.0,
+     null
+    ],
+    [
+     25.5,
+     155.0,
+     null
+    ],
+    [
+     27.5,
+     220.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -200.0,
+     null
+    ],
+    [
+     27.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     29.5,
+     120.0,
+     null
+    ],
+    [
+     34.5,
+     265.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -125.0,
+     null
+    ]
+   ]
+  },
+  "Payton Pritchard": {
+   "pts": [
+    [
+     13.5,
+     -263.16,
+     null
+    ],
+    [
+     15.5,
+     -166.67,
+     null
+    ],
+    [
+     17.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     19.5,
+     138.0,
+     null
+    ],
+    [
+     21.5,
+     200.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -909.09,
+     null
+    ],
+    [
+     3.5,
+     -121.95,
+     -111.11
+    ],
+    [
+     5.5,
+     310.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     3.5,
+     -625.0,
+     null
+    ],
+    [
+     4.5,
+     -277.78,
+     null
+    ],
+    [
+     5.5,
+     -142.86,
+     106.0
+    ],
+    [
+     6.5,
+     125.0,
+     null
+    ],
+    [
+     7.5,
+     215.0,
+     null
+    ],
+    [
+     8.5,
+     360.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -263.16,
+     null
+    ],
+    [
+     23.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     24.5,
+     107.0,
+     null
+    ],
+    [
+     29.5,
+     255.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -156.25,
+     null
+    ],
+    [
+     21.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     24.5,
+     165.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -370.37,
+     null
+    ],
+    [
+     2.5,
+     -128.21,
+     -105.26
+    ],
+    [
+     3.5,
+     180.0,
+     null
+    ],
+    [
+     4.5,
+     370.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -188.68,
+     null
+    ],
+    [
+     27.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     29.5,
+     128.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -121.95,
+     null
+    ]
+   ]
+  },
+  "Trae Young": {
+   "pts": [
+    [
+     11.5,
+     -303.03,
+     null
+    ],
+    [
+     13.5,
+     -178.57,
+     null
+    ],
+    [
+     15.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     17.5,
+     140.0,
+     null
+    ],
+    [
+     19.5,
+     210.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     5.5,
+     -666.67,
+     null
+    ],
+    [
+     6.5,
+     -312.5,
+     null
+    ],
+    [
+     7.5,
+     -178.57,
+     null
+    ],
+    [
+     8.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     9.5,
+     155.0,
+     null
+    ],
+    [
+     10.5,
+     250.0,
+     null
+    ],
+    [
+     11.5,
+     390.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -172.41,
+     null
+    ],
+    [
+     26.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     29.5,
+     150.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -204.08,
+     null
+    ],
+    [
+     10.5,
+     -129.87,
+     -103.09
+    ],
+    [
+     14.5,
+     375.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -263.16,
+     null
+    ],
+    [
+     2.5,
+     108.0,
+     -147.06
+    ],
+    [
+     3.5,
+     250.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -312.5,
+     null
+    ],
+    [
+     24.5,
+     -104.17,
+     -128.21
+    ],
+    [
+     29.5,
+     250.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -1111.11,
+     null
+    ],
+    [
+     1.5,
+     -212.77,
+     null
+    ],
+    [
+     2.5,
+     133.0,
+     -181.82
+    ],
+    [
+     3.5,
+     310.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -250.0,
+     null
+    ],
+    [
+     18.5,
+     100.0,
+     -133.33
+    ],
+    [
+     19.5,
+     123.0,
+     null
+    ]
+   ]
+  },
+  "Bilal Coulibaly": {
+   "pts": [
+    [
+     5.5,
+     -153.85,
+     null
+    ],
+    [
+     6.5,
+     -107.53,
+     -123.46
+    ],
+    [
+     7.5,
+     130.0,
+     null
+    ],
+    [
+     9.5,
+     240.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -136.99,
+     null
+    ],
+    [
+     10.5,
+     -104.17,
+     -129.87
+    ],
+    [
+     14.5,
+     270.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -153.85,
+     112.0
+    ],
+    [
+     1.5,
+     275.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -714.29,
+     null
+    ],
+    [
+     3.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     5.5,
+     295.0,
+     null
+    ]
+   ]
+  },
+  "Kyshawn George": {
+   "pts": [
+    [
+     11.5,
+     -238.1,
+     null
+    ],
+    [
+     13.5,
+     -140.85,
+     null
+    ],
+    [
+     14.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     15.5,
+     112.0,
+     null
+    ],
+    [
+     17.5,
+     175.0,
+     null
+    ],
+    [
+     19.5,
+     270.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -263.16,
+     null
+    ],
+    [
+     23.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     24.5,
+     110.0,
+     null
+    ],
+    [
+     29.5,
+     270.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -263.16,
+     null
+    ],
+    [
+     4.5,
+     -128.21,
+     -105.26
+    ],
+    [
+     5.5,
+     145.0,
+     null
+    ],
+    [
+     7.5,
+     440.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -909.09,
+     null
+    ],
+    [
+     1.5,
+     -200.0,
+     null
+    ],
+    [
+     2.5,
+     143.0,
+     -200.0
+    ],
+    [
+     3.5,
+     330.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -357.14,
+     null
+    ],
+    [
+     19.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     24.5,
+     240.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -357.14,
+     null
+    ],
+    [
+     3.5,
+     -147.06,
+     108.0
+    ],
+    [
+     4.5,
+     145.0,
+     null
+    ],
+    [
+     5.5,
+     285.0,
+     null
+    ],
+    [
+     6.5,
+     525.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     8.5,
+     -123.46,
+     -109.89
+    ],
+    [
+     9.5,
+     128.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -294.12,
+     null
+    ],
+    [
+     18.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     19.5,
+     110.0,
+     null
+    ],
+    [
+     24.5,
+     300.0,
+     null
+    ]
+   ]
+  },
+  "Anthony Davis": {
+   "pts": [
+    [
+     15.5,
+     -357.14,
+     null
+    ],
+    [
+     17.5,
+     -212.77,
+     null
+    ],
+    [
+     19.5,
+     -135.14,
+     null
+    ],
+    [
+     20.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     21.5,
+     112.0,
+     null
+    ],
+    [
+     23.5,
+     170.0,
+     null
+    ],
+    [
+     25.5,
+     250.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -238.1,
+     null
+    ],
+    [
+     22.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     24.5,
+     123.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     7.5,
+     -476.19,
+     null
+    ],
+    [
+     9.5,
+     -178.57,
+     null
+    ],
+    [
+     10.5,
+     -116.28,
+     -116.28
+    ],
+    [
+     11.5,
+     128.0,
+     null
+    ],
+    [
+     13.5,
+     265.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -500.0,
+     null
+    ],
+    [
+     13.5,
+     104.0,
+     -140.85
+    ],
+    [
+     14.5,
+     145.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -238.1,
+     null
+    ],
+    [
+     33.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     34.5,
+     102.0,
+     null
+    ],
+    [
+     39.5,
+     225.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -416.67,
+     null
+    ],
+    [
+     29.5,
+     -151.52,
+     null
+    ],
+    [
+     31.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     34.5,
+     155.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -277.78,
+     null
+    ],
+    [
+     2.5,
+     107.0,
+     -147.06
+    ],
+    [
+     3.5,
+     255.0,
+     null
+    ],
+    [
+     4.5,
+     550.0,
+     null
+    ]
+   ]
+  },
+  "Neemias Queta": {
+   "pr": [
+    [
+     19.5,
+     -120.48,
+     null
+    ],
+    [
+     20.5,
+     100.0,
+     -135.14
+    ],
+    [
+     24.5,
+     215.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -416.67,
+     null
+    ],
+    [
+     7.5,
+     -151.52,
+     null
+    ],
+    [
+     8.5,
+     100.0,
+     -135.14
+    ],
+    [
+     9.5,
+     150.0,
+     null
+    ],
+    [
+     11.5,
+     320.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -208.33,
+     null
+    ],
+    [
+     11.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     13.5,
+     150.0,
+     null
+    ],
+    [
+     15.5,
+     245.0,
+     null
+    ]
+   ]
+  },
+  "AJ Dybantsa": {
+   "pra": [
+    [
+     24.5,
+     -172.41,
+     null
+    ],
+    [
+     26.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     29.5,
+     150.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -303.03,
+     null
+    ],
+    [
+     1.5,
+     145.0,
+     -200.0
+    ],
+    [
+     2.5,
+     430.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     13.5,
+     -243.9,
+     null
+    ],
+    [
+     15.5,
+     -147.06,
+     null
+    ],
+    [
+     16.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     17.5,
+     112.0,
+     null
+    ],
+    [
+     19.5,
+     175.0,
+     null
+    ],
+    [
+     21.5,
+     270.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -270.27,
+     null
+    ],
+    [
+     23.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     24.5,
+     106.0,
+     null
+    ],
+    [
+     29.5,
+     265.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -400.0,
+     null
+    ],
+    [
+     19.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     24.5,
+     255.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -454.55,
+     null
+    ],
+    [
+     2.5,
+     -149.25,
+     112.0
+    ],
+    [
+     3.5,
+     160.0,
+     null
+    ],
+    [
+     4.5,
+     340.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -238.1,
+     null
+    ],
+    [
+     6.5,
+     -135.14,
+     100.0
+    ],
+    [
+     7.5,
+     125.0,
+     null
+    ],
+    [
+     9.5,
+     310.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -129.87,
+     null
+    ]
+   ]
+  },
+  "Jaylen Wells": {
+   "pts": [
+    [
+     7.5,
+     -294.12,
+     null
+    ],
+    [
+     9.5,
+     -161.29,
+     null
+    ],
+    [
+     10.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     11.5,
+     108.0,
+     null
+    ],
+    [
+     13.5,
+     175.0,
+     null
+    ],
+    [
+     15.5,
+     275.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     -263.16,
+     null
+    ],
+    [
+     12.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     14.5,
+     138.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -588.24,
+     null
+    ],
+    [
+     1.5,
+     -133.33,
+     100.0
+    ],
+    [
+     2.5,
+     220.0,
+     null
+    ],
+    [
+     3.5,
+     510.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -909.09,
+     null
+    ],
+    [
+     1.5,
+     -175.44,
+     130.0
+    ],
+    [
+     2.5,
+     160.0,
+     null
+    ],
+    [
+     3.5,
+     370.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -454.55,
+     null
+    ],
+    [
+     2.5,
+     -161.29,
+     120.0
+    ],
+    [
+     3.5,
+     138.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -151.52,
+     null
+    ],
+    [
+     15.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     19.5,
+     195.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     100.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -131.58,
+     null
+    ]
+   ]
+  },
+  "Taylor Hendricks": {
+   "pts": [
+    [
+     5.5,
+     -312.5,
+     null
+    ],
+    [
+     7.5,
+     -153.85,
+     null
+    ],
+    [
+     8.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     9.5,
+     117.0,
+     null
+    ],
+    [
+     11.5,
+     200.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -243.9,
+     175.0
+    ],
+    [
+     1.5,
+     170.0,
+     null
+    ],
+    [
+     2.5,
+     475.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -185.19,
+     null
+    ],
+    [
+     4.5,
+     102.0,
+     -136.99
+    ],
+    [
+     5.5,
+     180.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -294.12,
+     null
+    ],
+    [
+     12.5,
+     -129.87,
+     -103.09
+    ],
+    [
+     14.5,
+     123.0,
+     null
+    ]
+   ]
+  },
+  "Cam Spencer": {
+   "pts": [
+    [
+     13.5,
+     -312.5,
+     null
+    ],
+    [
+     15.5,
+     -192.31,
+     null
+    ],
+    [
+     17.5,
+     -123.46,
+     -108.7
+    ],
+    [
+     19.5,
+     120.0,
+     null
+    ],
+    [
+     21.5,
+     180.0,
+     null
+    ],
+    [
+     23.5,
+     255.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -833.33,
+     null
+    ],
+    [
+     3.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     5.5,
+     310.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     4.5,
+     -769.23,
+     null
+    ],
+    [
+     5.5,
+     -370.37,
+     null
+    ],
+    [
+     6.5,
+     -200.0,
+     null
+    ],
+    [
+     7.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     8.5,
+     143.0,
+     null
+    ],
+    [
+     9.5,
+     225.0,
+     null
+    ],
+    [
+     10.5,
+     350.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -175.44,
+     null
+    ],
+    [
+     21.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     24.5,
+     145.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -243.9,
+     null
+    ],
+    [
+     11.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     14.5,
+     280.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -312.5,
+     null
+    ],
+    [
+     2.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     3.5,
+     205.0,
+     null
+    ],
+    [
+     4.5,
+     420.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -277.78,
+     null
+    ],
+    [
+     29.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     34.5,
+     190.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -142.86,
+     null
+    ],
+    [
+     25.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     29.5,
+     165.0,
+     null
+    ]
+   ]
+  },
+  "Zach Edey": {
+   "pts": [
+    [
+     7.5,
+     -232.56,
+     null
+    ],
+    [
+     9.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     11.5,
+     150.0,
+     null
+    ],
+    [
+     13.5,
+     260.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -192.31,
+     null
+    ],
+    [
+     16.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     19.5,
+     163.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -232.56,
+     null
+    ],
+    [
+     6.5,
+     -136.99,
+     102.0
+    ],
+    [
+     7.5,
+     117.0,
+     null
+    ],
+    [
+     9.5,
+     270.0,
+     null
+    ]
+   ]
+  },
+  "Draymond Green": {
+   "fg3m": [
+    [
+     0.5,
+     -166.67,
+     123.0
+    ],
+    [
+     1.5,
+     260.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -769.23,
+     null
+    ],
+    [
+     3.5,
+     -312.5,
+     null
+    ],
+    [
+     4.5,
+     -151.52,
+     112.0
+    ],
+    [
+     5.5,
+     125.0,
+     null
+    ],
+    [
+     6.5,
+     220.0,
+     null
+    ],
+    [
+     7.5,
+     375.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -142.86,
+     null
+    ],
+    [
+     15.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     19.5,
+     245.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     3.5,
+     -263.16,
+     null
+    ],
+    [
+     5.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     7.5,
+     185.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     -166.67,
+     null
+    ],
+    [
+     10.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     14.5,
+     265.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -140.85,
+     null
+    ],
+    [
+     10.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     14.5,
+     300.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -212.77,
+     null
+    ],
+    [
+     4.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     5.5,
+     175.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -114.94,
+     null
+    ]
+   ]
+  },
+  "Cedric Coward": {
+   "reb": [
+    [
+     5.5,
+     -285.71,
+     null
+    ],
+    [
+     7.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     9.5,
+     235.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -250.0,
+     null
+    ],
+    [
+     11.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     14.5,
+     250.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -357.14,
+     null
+    ],
+    [
+     2.5,
+     -123.46,
+     -107.53
+    ],
+    [
+     3.5,
+     180.0,
+     null
+    ],
+    [
+     4.5,
+     370.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     15.5,
+     -277.78,
+     null
+    ],
+    [
+     17.5,
+     -181.82,
+     null
+    ],
+    [
+     19.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     21.5,
+     120.0,
+     null
+    ],
+    [
+     23.5,
+     170.0,
+     null
+    ],
+    [
+     25.5,
+     245.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     19.5,
+     -277.78,
+     null
+    ],
+    [
+     24.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     29.5,
+     220.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -400.0,
+     null
+    ],
+    [
+     3.5,
+     -163.93,
+     120.0
+    ],
+    [
+     4.5,
+     128.0,
+     null
+    ],
+    [
+     5.5,
+     245.0,
+     null
+    ],
+    [
+     6.5,
+     440.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -158.73,
+     null
+    ],
+    [
+     31.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     34.5,
+     135.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -188.68,
+     null
+    ],
+    [
+     27.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     29.5,
+     123.0,
+     null
+    ]
+   ]
+  },
+  "Yaxel Lendeborg": {
+   "pa": [
+    [
+     19.5,
+     -270.27,
+     null
+    ],
+    [
+     23.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     24.5,
+     102.0,
+     null
+    ],
+    [
+     29.5,
+     255.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -185.19,
+     null
+    ],
+    [
+     27.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     29.5,
+     130.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     15.5,
+     -270.27,
+     null
+    ],
+    [
+     17.5,
+     -172.41,
+     null
+    ],
+    [
+     19.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     21.5,
+     133.0,
+     null
+    ],
+    [
+     23.5,
+     195.0,
+     null
+    ],
+    [
+     25.5,
+     280.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -400.0,
+     null
+    ],
+    [
+     3.5,
+     -161.29,
+     118.0
+    ],
+    [
+     4.5,
+     130.0,
+     null
+    ],
+    [
+     5.5,
+     255.0,
+     null
+    ],
+    [
+     6.5,
+     475.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -454.55,
+     null
+    ],
+    [
+     1.5,
+     -102.04,
+     -133.33
+    ],
+    [
+     2.5,
+     280.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -333.33,
+     null
+    ],
+    [
+     7.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     9.5,
+     220.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -400.0,
+     null
+    ],
+    [
+     29.5,
+     -156.25,
+     null
+    ],
+    [
+     31.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     34.5,
+     145.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -270.27,
+     null
+    ],
+    [
+     11.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     14.5,
+     245.0,
+     null
+    ]
+   ]
+  },
+  "Charles Bassey": {
+   "pts": [
+    [
+     7.5,
+     -344.83,
+     null
+    ],
+    [
+     9.5,
+     -185.19,
+     null
+    ],
+    [
+     10.5,
+     -136.99,
+     102.0
+    ],
+    [
+     11.5,
+     -108.7,
+     null
+    ],
+    [
+     13.5,
+     150.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -333.33,
+     null
+    ],
+    [
+     18.5,
+     -140.85,
+     105.0
+    ],
+    [
+     19.5,
+     -116.28,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -344.83,
+     null
+    ],
+    [
+     7.5,
+     -140.85,
+     105.0
+    ],
+    [
+     9.5,
+     150.0,
+     null
+    ]
+   ]
+  },
+  "Brandin Podziemski": {
+   "reb": [
+    [
+     3.5,
+     -243.9,
+     null
+    ],
+    [
+     4.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     5.5,
+     155.0,
+     null
+    ],
+    [
+     7.5,
+     475.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -285.71,
+     null
+    ],
+    [
+     24.5,
+     -102.04,
+     -133.33
+    ],
+    [
+     29.5,
+     245.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     8.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     9.5,
+     145.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -263.16,
+     null
+    ],
+    [
+     2.5,
+     110.0,
+     -147.06
+    ],
+    [
+     3.5,
+     255.0,
+     null
+    ],
+    [
+     4.5,
+     525.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     11.5,
+     -294.12,
+     null
+    ],
+    [
+     13.5,
+     -172.41,
+     null
+    ],
+    [
+     15.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     17.5,
+     145.0,
+     null
+    ],
+    [
+     19.5,
+     220.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -128.21,
+     null
+    ],
+    [
+     20.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     24.5,
+     210.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -1000.0,
+     null
+    ],
+    [
+     2.5,
+     -303.03,
+     null
+    ],
+    [
+     3.5,
+     -125.0,
+     -107.53
+    ],
+    [
+     4.5,
+     165.0,
+     null
+    ],
+    [
+     5.5,
+     330.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -344.83,
+     null
+    ],
+    [
+     19.5,
+     -104.17,
+     -129.87
+    ],
+    [
+     24.5,
+     265.0,
+     null
+    ]
+   ]
+  },
+  "Kris Murray": {
+   "fg3m": [
+    [
+     0.5,
+     -175.44,
+     130.0
+    ],
+    [
+     1.5,
+     250.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     9.5,
+     -416.67,
+     null
+    ],
+    [
+     13.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     14.5,
+     108.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     5.5,
+     -263.16,
+     null
+    ],
+    [
+     7.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     9.5,
+     155.0,
+     null
+    ],
+    [
+     11.5,
+     275.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -250.0,
+     null
+    ],
+    [
+     2.5,
+     112.0,
+     -151.52
+    ],
+    [
+     3.5,
+     260.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -666.67,
+     null
+    ],
+    [
+     3.5,
+     102.0,
+     -136.99
+    ],
+    [
+     5.5,
+     380.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -192.31,
+     null
+    ],
+    [
+     11.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     14.5,
+     210.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     -136.99,
+     null
+    ],
+    [
+     10.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     14.5,
+     290.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -238.1,
+     null
+    ],
+    [
+     5.5,
+     -129.87,
+     -103.09
+    ]
+   ]
+  },
+  "Stephen Curry": {
+   "reb": [
+    [
+     1.5,
+     -454.55,
+     null
+    ],
+    [
+     2.5,
+     -158.73,
+     118.0
+    ],
+    [
+     3.5,
+     143.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -140.85,
+     null
+    ],
+    [
+     25.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     29.5,
+     160.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     2.5,
+     -454.55,
+     null
+    ],
+    [
+     3.5,
+     -185.19,
+     null
+    ],
+    [
+     4.5,
+     110.0,
+     -149.25
+    ],
+    [
+     5.5,
+     205.0,
+     null
+    ],
+    [
+     6.5,
+     360.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -312.5,
+     null
+    ],
+    [
+     29.5,
+     -128.21,
+     null
+    ],
+    [
+     30.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     34.5,
+     170.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -625.0,
+     null
+    ],
+    [
+     7.5,
+     100.0,
+     -135.14
+    ],
+    [
+     9.5,
+     260.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -181.82,
+     null
+    ],
+    [
+     27.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     29.5,
+     130.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -454.55,
+     null
+    ],
+    [
+     3.5,
+     -185.19,
+     null
+    ],
+    [
+     4.5,
+     112.0,
+     -151.52
+    ],
+    [
+     5.5,
+     215.0,
+     null
+    ],
+    [
+     6.5,
+     400.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     17.5,
+     -312.5,
+     null
+    ],
+    [
+     19.5,
+     -208.33,
+     null
+    ],
+    [
+     21.5,
+     -140.85,
+     null
+    ],
+    [
+     22.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     23.5,
+     100.0,
+     null
+    ],
+    [
+     25.5,
+     143.0,
+     null
+    ],
+    [
+     27.5,
+     195.0,
+     null
+    ]
+   ]
+  },
+  "Zaccharie Risacher": {
+   "pts": [
+    [
+     7.5,
+     -204.08,
+     null
+    ],
+    [
+     9.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     11.5,
+     150.0,
+     null
+    ],
+    [
+     13.5,
+     250.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -333.33,
+     null
+    ],
+    [
+     1.5,
+     133.0,
+     -181.82
+    ],
+    [
+     2.5,
+     370.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -153.85,
+     null
+    ],
+    [
+     4.5,
+     125.0,
+     -172.41
+    ],
+    [
+     5.5,
+     225.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -344.83,
+     null
+    ],
+    [
+     14.5,
+     108.0,
+     -147.06
+    ]
+   ]
+  },
+  "Kel'el Ware": {
+   "pts": [
+    [
+     9.5,
+     -312.5,
+     null
+    ],
+    [
+     11.5,
+     -175.44,
+     null
+    ],
+    [
+     13.5,
+     -105.26,
+     -126.58
+    ],
+    [
+     15.5,
+     155.0,
+     null
+    ],
+    [
+     17.5,
+     240.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     7.5,
+     -294.12,
+     null
+    ],
+    [
+     9.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     11.5,
+     180.0,
+     null
+    ],
+    [
+     13.5,
+     360.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -285.71,
+     null
+    ],
+    [
+     1.5,
+     148.0,
+     -204.08
+    ],
+    [
+     2.5,
+     430.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -238.1,
+     null
+    ],
+    [
+     23.5,
+     -104.17,
+     -128.21
+    ],
+    [
+     24.5,
+     115.0,
+     null
+    ],
+    [
+     29.5,
+     280.0,
+     null
+    ]
+   ]
+  },
+  "Jaime Jaquez Jr.": {
+   "ast": [
+    [
+     1.5,
+     -588.24,
+     null
+    ],
+    [
+     2.5,
+     -200.0,
+     null
+    ],
+    [
+     3.5,
+     115.0,
+     -153.85
+    ],
+    [
+     4.5,
+     235.0,
+     null
+    ],
+    [
+     5.5,
+     450.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -285.71,
+     null
+    ],
+    [
+     4.5,
+     -140.85,
+     105.0
+    ],
+    [
+     5.5,
+     125.0,
+     null
+    ],
+    [
+     7.5,
+     350.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -200.0,
+     null
+    ],
+    [
+     16.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     19.5,
+     160.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -333.33,
+     null
+    ],
+    [
+     11.5,
+     -181.82,
+     null
+    ],
+    [
+     13.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     15.5,
+     148.0,
+     null
+    ],
+    [
+     17.5,
+     230.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -277.78,
+     null
+    ],
+    [
+     18.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     19.5,
+     110.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -178.57,
+     null
+    ],
+    [
+     21.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     24.5,
+     145.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -400.0,
+     null
+    ],
+    [
+     1.5,
+     107.0,
+     -147.06
+    ],
+    [
+     2.5,
+     310.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     8.5,
+     100.0,
+     -135.14
+    ],
+    [
+     9.5,
+     150.0,
+     null
+    ]
+   ]
+  },
+  "Kyle Kuzma": {
+   "fg3m": [
+    [
+     0.5,
+     -416.67,
+     null
+    ],
+    [
+     1.5,
+     102.0,
+     -136.99
+    ],
+    [
+     2.5,
+     295.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     -370.37,
+     null
+    ],
+    [
+     13.5,
+     -117.65,
+     -114.94
+    ],
+    [
+     14.5,
+     108.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -285.71,
+     null
+    ],
+    [
+     6.5,
+     112.0,
+     -151.52
+    ],
+    [
+     9.5,
+     450.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -200.0,
+     null
+    ],
+    [
+     11.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     13.5,
+     145.0,
+     null
+    ],
+    [
+     15.5,
+     230.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -151.52,
+     null
+    ],
+    [
+     16.5,
+     102.0,
+     -138.89
+    ],
+    [
+     19.5,
+     195.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -158.73,
+     null
+    ],
+    [
+     4.5,
+     120.0,
+     -163.93
+    ],
+    [
+     5.5,
+     225.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -243.9,
+     null
+    ],
+    [
+     18.5,
+     100.0,
+     -135.14
+    ],
+    [
+     19.5,
+     125.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -833.33,
+     null
+    ],
+    [
+     1.5,
+     -172.41,
+     125.0
+    ],
+    [
+     2.5,
+     165.0,
+     null
+    ],
+    [
+     3.5,
+     400.0,
+     null
+    ]
+   ]
+  },
+  "P.J. Washington": {
+   "ast": [
+    [
+     0.5,
+     -526.32,
+     null
+    ],
+    [
+     1.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     2.5,
+     255.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -769.23,
+     null
+    ],
+    [
+     5.5,
+     -178.57,
+     null
+    ],
+    [
+     6.5,
+     100.0,
+     -135.14
+    ],
+    [
+     7.5,
+     163.0,
+     null
+    ],
+    [
+     9.5,
+     410.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -161.29,
+     null
+    ],
+    [
+     21.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     24.5,
+     160.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -227.27,
+     null
+    ],
+    [
+     23.5,
+     -102.04,
+     -133.33
+    ],
+    [
+     24.5,
+     117.0,
+     null
+    ],
+    [
+     29.5,
+     280.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     11.5,
+     -250.0,
+     null
+    ],
+    [
+     13.5,
+     -153.85,
+     null
+    ],
+    [
+     14.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     15.5,
+     104.0,
+     null
+    ],
+    [
+     17.5,
+     163.0,
+     null
+    ],
+    [
+     19.5,
+     245.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -175.44,
+     null
+    ],
+    [
+     16.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     19.5,
+     165.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -243.9,
+     null
+    ],
+    [
+     2.5,
+     112.0,
+     -151.52
+    ],
+    [
+     3.5,
+     255.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     8.5,
+     114.0,
+     -153.85
+    ],
+    [
+     9.5,
+     175.0,
+     null
+    ]
+   ]
+  },
+  "Ryan Rollins": {
+   "pts": [
+    [
+     9.5,
+     -270.27,
+     null
+    ],
+    [
+     11.5,
+     -153.85,
+     null
+    ],
+    [
+     12.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     13.5,
+     108.0,
+     null
+    ],
+    [
+     15.5,
+     170.0,
+     null
+    ],
+    [
+     17.5,
+     265.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -1000.0,
+     null
+    ],
+    [
+     1.5,
+     -188.68,
+     138.0
+    ],
+    [
+     2.5,
+     148.0,
+     null
+    ],
+    [
+     3.5,
+     350.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -200.0,
+     null
+    ],
+    [
+     22.5,
+     -106.38,
+     -125.0
+    ],
+    [
+     24.5,
+     138.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -200.0,
+     null
+    ],
+    [
+     17.5,
+     100.0,
+     -135.14
+    ],
+    [
+     19.5,
+     150.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -263.16,
+     null
+    ],
+    [
+     17.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     19.5,
+     128.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -833.33,
+     null
+    ],
+    [
+     3.5,
+     -312.5,
+     null
+    ],
+    [
+     4.5,
+     -149.25,
+     110.0
+    ],
+    [
+     5.5,
+     125.0,
+     null
+    ],
+    [
+     6.5,
+     225.0,
+     null
+    ],
+    [
+     7.5,
+     390.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -172.41,
+     null
+    ],
+    [
+     4.5,
+     118.0,
+     -158.73
+    ],
+    [
+     5.5,
+     215.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     100.0,
+     null
+    ]
+   ]
+  },
+  "Cooper Flagg": {
+   "ast": [
+    [
+     4.5,
+     -1428.57,
+     null
+    ],
+    [
+     5.5,
+     -500.0,
+     null
+    ],
+    [
+     6.5,
+     -250.0,
+     null
+    ],
+    [
+     7.5,
+     -136.99,
+     102.0
+    ],
+    [
+     8.5,
+     123.0,
+     null
+    ],
+    [
+     9.5,
+     205.0,
+     null
+    ],
+    [
+     10.5,
+     330.0,
+     null
+    ],
+    [
+     11.5,
+     525.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     29.5,
+     -370.37,
+     null
+    ],
+    [
+     34.5,
+     -151.52,
+     null
+    ],
+    [
+     36.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     39.5,
+     145.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     39.5,
+     -200.0,
+     null
+    ],
+    [
+     42.5,
+     -125.0,
+     -107.53
+    ],
+    [
+     44.5,
+     106.0,
+     null
+    ],
+    [
+     49.5,
+     210.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -588.24,
+     null
+    ],
+    [
+     1.5,
+     -133.33,
+     -102.04
+    ],
+    [
+     2.5,
+     205.0,
+     null
+    ],
+    [
+     3.5,
+     500.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -222.22,
+     null
+    ],
+    [
+     6.5,
+     -125.0,
+     -106.38
+    ],
+    [
+     7.5,
+     133.0,
+     null
+    ],
+    [
+     9.5,
+     335.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     23.5,
+     -263.16,
+     null
+    ],
+    [
+     25.5,
+     -181.82,
+     null
+    ],
+    [
+     27.5,
+     -128.21,
+     -105.26
+    ],
+    [
+     29.5,
+     110.0,
+     null
+    ],
+    [
+     31.5,
+     155.0,
+     null
+    ],
+    [
+     33.5,
+     215.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     14.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     19.5,
+     420.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     29.5,
+     -285.71,
+     null
+    ],
+    [
+     34.5,
+     -123.46,
+     null
+    ],
+    [
+     35.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     39.5,
+     170.0,
+     null
+    ]
+   ]
+  },
+  "Caleb Martin": {
+   "fg3m": [
+    [
+     0.5,
+     -212.77,
+     155.0
+    ],
+    [
+     1.5,
+     200.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -303.03,
+     null
+    ],
+    [
+     2.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     3.5,
+     200.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     9.5,
+     -270.27,
+     null
+    ],
+    [
+     12.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     14.5,
+     143.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -769.23,
+     null
+    ],
+    [
+     3.5,
+     -117.65,
+     -114.94
+    ],
+    [
+     5.5,
+     300.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     5.5,
+     -138.89,
+     104.0
+    ],
+    [
+     7.5,
+     138.0,
+     null
+    ],
+    [
+     9.5,
+     265.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     8.5,
+     -126.58,
+     -107.53
+    ],
+    [
+     9.5,
+     108.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -294.12,
+     null
+    ],
+    [
+     5.5,
+     -161.29,
+     120.0
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -129.87,
+     null
+    ]
+   ]
+  },
+  "Daniel Gafford": {
+   "pr": [
+    [
+     19.5,
+     -147.06,
+     null
+    ],
+    [
+     20.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     24.5,
+     188.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -135.14,
+     null
+    ],
+    [
+     10.5,
+     110.0,
+     -149.25
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -400.0,
+     null
+    ],
+    [
+     7.5,
+     -133.33,
+     100.0
+    ],
+    [
+     9.5,
+     185.0,
+     null
+    ],
+    [
+     11.5,
+     400.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -294.12,
+     null
+    ],
+    [
+     11.5,
+     -161.29,
+     null
+    ],
+    [
+     12.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     13.5,
+     108.0,
+     null
+    ],
+    [
+     15.5,
+     175.0,
+     null
+    ],
+    [
+     17.5,
+     280.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -227.27,
+     null
+    ],
+    [
+     23.5,
+     100.0,
+     -135.14
+    ],
+    [
+     24.5,
+     120.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -909.09,
+     null
+    ],
+    [
+     1.5,
+     -181.82,
+     133.0
+    ],
+    [
+     2.5,
+     160.0,
+     null
+    ],
+    [
+     3.5,
+     380.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -121.95,
+     -109.89
+    ],
+    [
+     19.5,
+     260.0,
+     null
+    ]
+   ]
+  },
+  "Tyler Herro": {
+   "fg3m": [
+    [
+     1.5,
+     -294.12,
+     null
+    ],
+    [
+     2.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     3.5,
+     230.0,
+     null
+    ],
+    [
+     4.5,
+     480.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -222.22,
+     null
+    ],
+    [
+     4.5,
+     -107.53,
+     -125.0
+    ],
+    [
+     5.5,
+     175.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     17.5,
+     -270.27,
+     null
+    ],
+    [
+     19.5,
+     -175.44,
+     null
+    ],
+    [
+     21.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     23.5,
+     125.0,
+     null
+    ],
+    [
+     25.5,
+     180.0,
+     null
+    ],
+    [
+     27.5,
+     260.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -158.73,
+     null
+    ],
+    [
+     26.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     29.5,
+     155.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -185.19,
+     null
+    ],
+    [
+     26.5,
+     -125.0,
+     -107.53
+    ],
+    [
+     29.5,
+     138.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     2.5,
+     -1000.0,
+     null
+    ],
+    [
+     3.5,
+     -370.37,
+     null
+    ],
+    [
+     4.5,
+     -161.29,
+     null
+    ],
+    [
+     5.5,
+     117.0,
+     -158.73
+    ],
+    [
+     6.5,
+     215.0,
+     null
+    ],
+    [
+     7.5,
+     380.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -166.67,
+     null
+    ],
+    [
+     31.5,
+     -116.28,
+     -116.28
+    ],
+    [
+     34.5,
+     143.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -120.48,
+     null
+    ]
+   ]
+  },
+  "Devin Booker": {
+   "ast": [
+    [
+     2.5,
+     -769.23,
+     null
+    ],
+    [
+     3.5,
+     -294.12,
+     null
+    ],
+    [
+     4.5,
+     -135.14,
+     100.0
+    ],
+    [
+     5.5,
+     143.0,
+     null
+    ],
+    [
+     6.5,
+     265.0,
+     null
+    ],
+    [
+     7.5,
+     450.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -714.29,
+     null
+    ],
+    [
+     1.5,
+     -149.25,
+     110.0
+    ],
+    [
+     2.5,
+     188.0,
+     null
+    ],
+    [
+     3.5,
+     450.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -909.09,
+     null
+    ],
+    [
+     7.5,
+     -126.58,
+     -106.38
+    ],
+    [
+     9.5,
+     210.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -416.67,
+     null
+    ],
+    [
+     2.5,
+     -142.86,
+     106.0
+    ],
+    [
+     3.5,
+     163.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -212.77,
+     null
+    ],
+    [
+     27.5,
+     -120.48,
+     -112.36
+    ],
+    [
+     29.5,
+     118.0,
+     null
+    ],
+    [
+     34.5,
+     265.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     19.5,
+     -333.33,
+     null
+    ],
+    [
+     21.5,
+     -217.39,
+     null
+    ],
+    [
+     23.5,
+     -147.06,
+     null
+    ],
+    [
+     24.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     25.5,
+     -102.04,
+     null
+    ],
+    [
+     27.5,
+     143.0,
+     null
+    ],
+    [
+     29.5,
+     200.0,
+     null
+    ],
+    [
+     31.5,
+     280.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -312.5,
+     null
+    ],
+    [
+     29.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     34.5,
+     190.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     29.5,
+     -200.0,
+     null
+    ],
+    [
+     32.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     34.5,
+     115.0,
+     null
+    ],
+    [
+     39.5,
+     250.0,
+     null
+    ]
+   ]
+  },
+  "Kingston Flemings": {
+   "pts": [
+    [
+     7.5,
+     -243.9,
+     null
+    ],
+    [
+     9.5,
+     -126.58,
+     -105.26
+    ],
+    [
+     11.5,
+     140.0,
+     null
+    ],
+    [
+     13.5,
+     235.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -172.41,
+     null
+    ],
+    [
+     16.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     19.5,
+     188.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     3.5,
+     -666.67,
+     null
+    ],
+    [
+     4.5,
+     -294.12,
+     null
+    ],
+    [
+     5.5,
+     -156.25,
+     null
+    ],
+    [
+     6.5,
+     114.0,
+     -153.85
+    ],
+    [
+     7.5,
+     190.0,
+     null
+    ],
+    [
+     8.5,
+     310.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -133.33,
+     -102.04
+    ],
+    [
+     5.5,
+     270.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -138.89,
+     null
+    ],
+    [
+     10.5,
+     108.0,
+     -147.06
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -129.87,
+     null
+    ],
+    [
+     20.5,
+     -105.26,
+     -128.21
+    ],
+    [
+     24.5,
+     210.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     105.0,
+     null
+    ]
+   ]
+  },
+  "Collin Gillespie": {
+   "fg3m": [
+    [
+     1.5,
+     -227.27,
+     null
+    ],
+    [
+     2.5,
+     120.0,
+     -163.93
+    ],
+    [
+     3.5,
+     280.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -370.37,
+     null
+    ],
+    [
+     6.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     9.5,
+     350.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -555.56,
+     null
+    ],
+    [
+     3.5,
+     118.0,
+     -158.73
+    ],
+    [
+     5.5,
+     450.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -625.0,
+     null
+    ],
+    [
+     2.5,
+     -212.77,
+     null
+    ],
+    [
+     3.5,
+     108.0,
+     -147.06
+    ],
+    [
+     4.5,
+     225.0,
+     null
+    ],
+    [
+     5.5,
+     430.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     7.5,
+     -270.27,
+     null
+    ],
+    [
+     9.5,
+     -142.86,
+     null
+    ],
+    [
+     10.5,
+     -109.89,
+     -121.95
+    ],
+    [
+     11.5,
+     118.0,
+     null
+    ],
+    [
+     13.5,
+     195.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     14.5,
+     -208.33,
+     null
+    ],
+    [
+     17.5,
+     -105.26,
+     -126.58
+    ],
+    [
+     19.5,
+     143.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     102.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     106.0,
+     null
+    ]
+   ]
+  },
+  "Nickeil Alexander-Walker": {
+   "pts": [
+    [
+     17.5,
+     -333.33,
+     null
+    ],
+    [
+     19.5,
+     -217.39,
+     null
+    ],
+    [
+     21.5,
+     -147.06,
+     null
+    ],
+    [
+     22.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     23.5,
+     100.0,
+     null
+    ],
+    [
+     25.5,
+     143.0,
+     null
+    ],
+    [
+     27.5,
+     200.0,
+     null
+    ],
+    [
+     29.5,
+     280.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     24.5,
+     -156.25,
+     null
+    ],
+    [
+     26.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     29.5,
+     150.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -357.14,
+     null
+    ],
+    [
+     6.5,
+     100.0,
+     -135.14
+    ],
+    [
+     9.5,
+     440.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -526.32,
+     null
+    ],
+    [
+     2.5,
+     -175.44,
+     null
+    ],
+    [
+     3.5,
+     132.0,
+     -178.57
+    ],
+    [
+     4.5,
+     265.0,
+     null
+    ],
+    [
+     5.5,
+     500.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -270.27,
+     null
+    ],
+    [
+     29.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     34.5,
+     200.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -666.67,
+     null
+    ],
+    [
+     3.5,
+     110.0,
+     -147.06
+    ],
+    [
+     5.5,
+     430.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -500.0,
+     null
+    ],
+    [
+     2.5,
+     -161.29,
+     118.0
+    ],
+    [
+     3.5,
+     150.0,
+     null
+    ],
+    [
+     4.5,
+     320.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     24.5,
+     -149.25,
+     null
+    ],
+    [
+     26.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     29.5,
+     163.0,
+     null
+    ]
+   ]
+  },
+  "Dillon Brooks": {
+   "pa": [
+    [
+     14.5,
+     -370.37,
+     null
+    ],
+    [
+     19.5,
+     -113.64,
+     -117.65
+    ],
+    [
+     24.5,
+     240.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -178.57,
+     null
+    ],
+    [
+     5.5,
+     108.0,
+     -147.06
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -588.24,
+     null
+    ],
+    [
+     3.5,
+     120.0,
+     -161.29
+    ],
+    [
+     5.5,
+     475.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -227.27,
+     null
+    ],
+    [
+     23.5,
+     100.0,
+     -133.33
+    ],
+    [
+     24.5,
+     120.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -149.25,
+     null
+    ],
+    [
+     20.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     24.5,
+     185.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     13.5,
+     -285.71,
+     null
+    ],
+    [
+     15.5,
+     -172.41,
+     null
+    ],
+    [
+     17.5,
+     -111.11,
+     -121.95
+    ],
+    [
+     19.5,
+     138.0,
+     null
+    ],
+    [
+     21.5,
+     205.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -833.33,
+     null
+    ],
+    [
+     1.5,
+     -172.41,
+     128.0
+    ],
+    [
+     2.5,
+     165.0,
+     null
+    ],
+    [
+     3.5,
+     390.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -625.0,
+     null
+    ],
+    [
+     1.5,
+     -138.89,
+     102.0
+    ],
+    [
+     2.5,
+     205.0,
+     null
+    ],
+    [
+     3.5,
+     460.0,
+     null
+    ]
+   ]
+  },
+  "Dyson Daniels": {
+   "ast": [
+    [
+     3.5,
+     -833.33,
+     null
+    ],
+    [
+     4.5,
+     -344.83,
+     null
+    ],
+    [
+     5.5,
+     -175.44,
+     null
+    ],
+    [
+     6.5,
+     106.0,
+     -142.86
+    ],
+    [
+     7.5,
+     185.0,
+     null
+    ],
+    [
+     8.5,
+     300.0,
+     null
+    ],
+    [
+     9.5,
+     500.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -370.37,
+     null
+    ],
+    [
+     7.5,
+     -126.58,
+     -105.26
+    ],
+    [
+     9.5,
+     195.0,
+     null
+    ],
+    [
+     11.5,
+     430.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -294.12,
+     null
+    ],
+    [
+     18.5,
+     100.0,
+     -135.14
+    ],
+    [
+     19.5,
+     128.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -416.67,
+     null
+    ],
+    [
+     19.5,
+     -116.28,
+     -116.28
+    ],
+    [
+     24.5,
+     250.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     24.5,
+     -156.25,
+     null
+    ],
+    [
+     26.5,
+     -104.17,
+     -129.87
+    ],
+    [
+     29.5,
+     170.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -222.22,
+     null
+    ],
+    [
+     11.5,
+     -119.05,
+     -112.36
+    ],
+    [
+     13.5,
+     148.0,
+     null
+    ],
+    [
+     15.5,
+     250.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     14.5,
+     -102.04,
+     null
+    ]
+   ]
+  },
+  "Onyeka Okongwu": {
+   "fg3m": [
+    [
+     0.5,
+     -625.0,
+     null
+    ],
+    [
+     1.5,
+     -138.89,
+     102.0
+    ],
+    [
+     2.5,
+     205.0,
+     null
+    ],
+    [
+     3.5,
+     480.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -208.33,
+     null
+    ],
+    [
+     17.5,
+     -102.04,
+     -133.33
+    ],
+    [
+     19.5,
+     155.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -222.22,
+     null
+    ],
+    [
+     22.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     24.5,
+     125.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -400.0,
+     null
+    ],
+    [
+     24.5,
+     -135.14,
+     null
+    ],
+    [
+     25.5,
+     -111.11,
+     -119.05
+    ],
+    [
+     29.5,
+     180.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     11.5,
+     -227.27,
+     null
+    ],
+    [
+     13.5,
+     -135.14,
+     null
+    ],
+    [
+     14.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     15.5,
+     118.0,
+     null
+    ],
+    [
+     17.5,
+     188.0,
+     null
+    ],
+    [
+     19.5,
+     285.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -344.83,
+     null
+    ],
+    [
+     2.5,
+     -114.94,
+     -116.28
+    ],
+    [
+     3.5,
+     205.0,
+     null
+    ],
+    [
+     4.5,
+     440.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     9.5,
+     -200.0,
+     null
+    ],
+    [
+     11.5,
+     110.0,
+     -149.25
+    ],
+    [
+     14.5,
+     310.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     5.5,
+     -476.19,
+     null
+    ],
+    [
+     7.5,
+     -156.25,
+     null
+    ],
+    [
+     8.5,
+     102.0,
+     -136.99
+    ],
+    [
+     9.5,
+     155.0,
+     null
+    ],
+    [
+     11.5,
+     340.0,
+     null
+    ]
+   ]
+  },
+  "Miles Bridges": {
+   "pr": [
+    [
+     14.5,
+     -333.33,
+     null
+    ],
+    [
+     19.5,
+     -106.38,
+     -126.58
+    ],
+    [
+     24.5,
+     240.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -416.67,
+     null
+    ],
+    [
+     5.5,
+     -116.28,
+     -114.94
+    ],
+    [
+     7.5,
+     240.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -454.55,
+     null
+    ],
+    [
+     1.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     2.5,
+     270.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -333.33,
+     null
+    ],
+    [
+     11.5,
+     -185.19,
+     null
+    ],
+    [
+     13.5,
+     -111.11,
+     -120.48
+    ],
+    [
+     15.5,
+     145.0,
+     null
+    ],
+    [
+     17.5,
+     225.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -232.56,
+     null
+    ],
+    [
+     2.5,
+     125.0,
+     -166.67
+    ],
+    [
+     3.5,
+     295.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -153.85,
+     null
+    ],
+    [
+     16.5,
+     104.0,
+     -140.85
+    ],
+    [
+     19.5,
+     200.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     7.5,
+     -133.33,
+     100.0
+    ],
+    [
+     9.5,
+     180.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -172.41,
+     null
+    ],
+    [
+     21.5,
+     -114.94,
+     -117.65
+    ],
+    [
+     24.5,
+     155.0,
+     null
+    ]
+   ]
+  },
+  "Aaron Wiggins": {
+   "pra": [
+    [
+     19.5,
+     -200.0,
+     null
+    ],
+    [
+     22.5,
+     -108.7,
+     -123.46
+    ],
+    [
+     24.5,
+     133.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     3.5,
+     -161.29,
+     null
+    ],
+    [
+     4.5,
+     123.0,
+     -166.67
+    ],
+    [
+     5.5,
+     225.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     1.5,
+     -384.62,
+     null
+    ],
+    [
+     2.5,
+     -131.58,
+     -102.04
+    ],
+    [
+     3.5,
+     170.0,
+     null
+    ],
+    [
+     4.5,
+     350.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -333.33,
+     null
+    ],
+    [
+     6.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     9.5,
+     420.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     11.5,
+     -333.33,
+     null
+    ],
+    [
+     13.5,
+     -188.68,
+     null
+    ],
+    [
+     15.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     17.5,
+     130.0,
+     null
+    ],
+    [
+     19.5,
+     195.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -263.16,
+     null
+    ],
+    [
+     18.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     19.5,
+     120.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -1428.57,
+     null
+    ],
+    [
+     1.5,
+     -222.22,
+     null
+    ],
+    [
+     2.5,
+     130.0,
+     -175.44
+    ],
+    [
+     3.5,
+     310.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -123.46,
+     null
+    ],
+    [
+     20.5,
+     -102.04,
+     -131.58
+    ],
+    [
+     24.5,
+     205.0,
+     null
+    ]
+   ]
+  },
+  "Jordan Goodwin": {
+   "pra": [
+    [
+     9.5,
+     -370.37,
+     null
+    ],
+    [
+     13.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     14.5,
+     108.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     5.5,
+     -232.56,
+     null
+    ],
+    [
+     7.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     9.5,
+     155.0,
+     null
+    ],
+    [
+     11.5,
+     260.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     0.5,
+     -909.09,
+     null
+    ],
+    [
+     1.5,
+     -185.19,
+     138.0
+    ],
+    [
+     2.5,
+     148.0,
+     null
+    ],
+    [
+     3.5,
+     350.0,
+     null
+    ]
+   ],
+   "reb": [
+    [
+     1.5,
+     -769.23,
+     null
+    ],
+    [
+     3.5,
+     -117.65,
+     -113.64
+    ],
+    [
+     5.5,
+     300.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -333.33,
+     null
+    ],
+    [
+     1.5,
+     125.0,
+     -172.41
+    ],
+    [
+     2.5,
+     350.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     9.5,
+     -200.0,
+     null
+    ],
+    [
+     11.5,
+     -112.36,
+     -119.05
+    ],
+    [
+     14.5,
+     190.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -227.27,
+     null
+    ],
+    [
+     5.5,
+     -128.21,
+     -105.26
+    ]
+   ],
+   "pa": [
+    [
+     9.5,
+     -123.46,
+     null
+    ],
+    [
+     10.5,
+     107.0,
+     -147.06
+    ],
+    [
+     14.5,
+     300.0,
+     null
+    ]
+   ]
+  },
+  "Khaman Maluach": {
+   "reb": [
+    [
+     5.5,
+     -227.27,
+     null
+    ],
+    [
+     6.5,
+     -135.14,
+     100.0
+    ],
+    [
+     7.5,
+     118.0,
+     null
+    ],
+    [
+     9.5,
+     270.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     14.5,
+     -151.52,
+     null
+    ],
+    [
+     15.5,
+     -120.48,
+     -111.11
+    ],
+    [
+     19.5,
+     200.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     5.5,
+     -384.62,
+     null
+    ],
+    [
+     7.5,
+     -163.93,
+     null
+    ],
+    [
+     8.5,
+     -111.11,
+     -121.95
+    ],
+    [
+     9.5,
+     116.0,
+     null
+    ],
+    [
+     11.5,
+     210.0,
+     null
+    ]
+   ]
+  }
+ }
+}
