@@ -10,11 +10,11 @@
    "BKN: Grant Nelson OUT (ankle); Moritz Wagner OUT (knee); Nolan Traoré OUT (lesión)",
    "DET: Paul Reed OUT (ankle); Javonte Green OUT (groin); Jalen Duren OUT (ankle); Cade Cunningham OUT (knee); Taurean Prince OUT (lesión)",
    "Revisión 2026-12-14 11:40 ET: ESPN contrastado con CBS; adj a criterio",
-   "Revisión 13:16 ET: Trey Murphy III OUT; total 213.5→212.5"
+   "Revisión 13:16 ET: Trey Murphy III OUT; total 213.5→212.5",
+   "Revisión 14:10 ET: Grant Nelson fuera del parte (disponible); Duren doubtful sigue OUT"
   ],
   "out": [
    "Cade Cunningham",
-   "Grant Nelson",
    "Jalen Duren",
    "Javonte Green",
    "Moritz Wagner",
@@ -520,7 +520,7 @@
    "name": "Julius Randle",
    "pos": "PF",
    "starter": true,
-   "min": 37.0,
+   "min": 34.6,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -562,7 +562,7 @@
    "name": "Mikel Brown Jr.",
    "pos": "PG",
    "starter": true,
-   "min": 27.7,
+   "min": 25.9,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -604,7 +604,7 @@
    "name": "Day'Ron Sharpe",
    "pos": "C",
    "starter": true,
-   "min": 27.6,
+   "min": 25.8,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -646,7 +646,7 @@
    "name": "Danny Wolf",
    "pos": "C",
    "starter": true,
-   "min": 26.5,
+   "min": 24.8,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -688,7 +688,7 @@
    "name": "Noah Clowney",
    "pos": "PF",
    "starter": false,
-   "min": 24.9,
+   "min": 23.2,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -729,7 +729,7 @@
    "name": "Egor Dëmin",
    "pos": "PG",
    "starter": true,
-   "min": 24.1,
+   "min": 22.5,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -771,7 +771,7 @@
    "name": "Jordan Poole",
    "pos": "SG",
    "starter": false,
-   "min": 23.1,
+   "min": 21.6,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -812,7 +812,7 @@
    "name": "Keon Ellis",
    "pos": "SG",
    "starter": false,
-   "min": 20.8,
+   "min": 19.5,
    "g_cur": 23,
    "p_play": 1.0,
    "cur": {
@@ -853,7 +853,7 @@
    "name": "Chaney Johnson",
    "pos": "SF",
    "starter": false,
-   "min": 16.8,
+   "min": 15.7,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -891,10 +891,51 @@
   },
   {
    "team": "BKN",
+   "name": "Grant Nelson",
+   "pos": "SF",
+   "starter": false,
+   "min": 15.6,
+   "g_cur": 8,
+   "p_play": 1.0,
+   "cur": {
+    "min": 15.3,
+    "pts": 2.4,
+    "reb": 3.5,
+    "ast": 2.3,
+    "fg3m": 0.0,
+    "fgm": 1.0,
+    "fga": 1.9,
+    "fg3a": 0.3,
+    "stl": 0.4,
+    "blk": 0.8,
+    "tov": 0.6,
+    "pf": 1.8,
+    "ftm": 0.4,
+    "fta": 0.8
+   },
+   "prior": {
+    "min": 8.8,
+    "pts": 4.25,
+    "reb": 1.5,
+    "ast": 1.25,
+    "fg3m": 0.0,
+    "fgm": 1.25,
+    "fga": 2.25,
+    "fg3a": 0.0,
+    "stl": 0.25,
+    "blk": 1.25,
+    "tov": 1.0,
+    "pf": 1.5,
+    "ftm": 1.75,
+    "fta": 2.5
+   }
+  },
+  {
+   "team": "BKN",
    "name": "Terance Mann",
    "pos": "SG",
    "starter": false,
-   "min": 11.6,
+   "min": 10.8,
    "g_cur": 12,
    "p_play": 1.0,
    "cur": {
