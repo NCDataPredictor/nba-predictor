@@ -1598,6 +1598,30 @@ def ceil_top(rs):
     return out[:CEIL_TOP]
 
 
+# Cruces favorables → techo (14-dic, pedido de Nicolas): el escalón más probable de cada jugador cuyo rival es de los 5
+# que más conceden en esa estadística a su posición (mismo umbral que la sección "Cruces favorables" de la web). La web
+# los pone bajo los cruces ("Pueden llevar a…") sin repetir lo que ya dice el "Techo alto del día". Solo presentación.
+CEIL_CRUCE = 12
+
+
+def ceil_cruce(rs):
+    best = {}
+    for r in rs:
+        for c in r.get("ceil") or []:
+            d = c.get("dvp") or {}
+            if not d.get("rank") or d["rank"] <= d.get("n", 30) * 5 / 6:
+                continue
+            l = dict(ceil_leg(r, c, c["rungs"][0]), dec_min=c["rungs"][0]["dec_min"], dvp=d, noline=c.get("noline"),
+                     tip_et=r["game"].get("tip_et"))
+            if "actual" in c:
+                l["actual"] = c.get("actual")
+                l["result"] = None if c.get("actual") is None else "won" if c["actual"] >= rung_k(l) else "lost"
+            k = (c["player"], c["stat"])
+            if k not in best or best[k]["p"] < l["p"]:
+                best[k] = l
+    return sorted(best.values(), key=lambda l: -l["p"])[:CEIL_CRUCE]
+
+
 def rung_k(l):
     return int(l["line"] + 0.5)
 
@@ -2516,6 +2540,11 @@ def main():
         if top:
             ceil_days[date] = top
     ceil_days = {d: ceil_days[d] for d in sorted(ceil_days)[-14:]}
+    cruce_days = index.get("ceil_cruce", {})  # techo de los cruces favorables por jornada (14-dic)
+    for date in {os.path.basename(p)[:10] for p in paths}:
+        ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date]
+        cruce_days[date] = ceil_cruce([json.load(open(x)) for x in ps if os.path.exists(x)])
+    cruce_days = {d: v for d, v in sorted(cruce_days.items())[-3:] if v}
     dream = index.get("dream", {})  # parlay soñador por jornada
     dream_lad = index.get("dream_ladder", {})  # soñador escalonado por jornada (prueba desde 17-nov, DREAM_TRIAL)
     dream_ceil = index.get("dream_ceil", {})  # soñadora de techo por jornada (29-nov)
@@ -2603,7 +2632,7 @@ def main():
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
     if stage == "morning":  # aviso "ya están los picks del día" (uno por jornada; avisos.py lo omite si ya existe)
         try:
             import avisos

@@ -1246,6 +1246,22 @@ table.sortable thead th[aria-sort="ascending"]::after { content: " ▲"; font-si
 .mup-dvp .rk { display: grid; justify-items: center; flex: none; min-width: 52px; padding: 6px 4px; border-radius: 10px; font: 700 20px/1 var(--display) }
 .mup-dvp .rk small { font: 500 9.5px var(--mono); color: var(--muted); margin-top: 2px }
 .mup-dvp .rk.hi { background: var(--good-soft); color: var(--good) } .mup-dvp .rk.lo { background: var(--accent-soft); color: var(--accent) }
+.mup-pick .sti { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px }
+.mup-up { border-color: color-mix(in srgb, var(--good) 45%, var(--line)) }
+.mup-lead { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--line) }
+.mup-lead h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 4px }
+.mup-lead h3::before { content: "↓"; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--good-soft); color: var(--good); font: 700 14px var(--body) }
+.mup-ceils { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px }
+.mup-ceil { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 8px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; box-shadow: var(--shadow) }
+.mc-who { display: flex; align-items: center; gap: 10px; min-width: 0 }
+.mc-who .av { width: 36px; height: 36px; margin: 0; flex: none; font-size: 12px }
+.mc-who > div { display: grid; gap: 1px; min-width: 0 }
+.mc-who .pname { font-weight: 700 }
+.mc-k { display: inline-flex; align-items: center; gap: 4px; font-size: 14px } .mc-k .sti { width: 15px; height: 15px }
+.mc-sub { font: 500 11.5px var(--mono) }
+.mc-q { display: flex; gap: 14px } .mc-q > span { display: grid; justify-items: end; line-height: 1.15 } .mc-q small { font: 500 10px var(--mono); color: var(--muted) }
+.ceil-cruce { margin: 0 0 10px }
+@media (max-width: 640px) { .mup-ceil { grid-template-columns: minmax(0, 1fr) auto } .mc-q { grid-column: 1 / -1; justify-content: flex-start; padding-left: 46px } .mc-q > span { justify-items: start } .mc-act { grid-row: 1; grid-column: 2 } }
 .mup-l10 { font-size: 12.5px; display: flex; align-items: baseline; gap: 6px } .mup-l10 .kind { display: inline }
 .mv-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 6px }
 .mv-rows > div { display: grid; gap: 2px; padding: 6px 8px; border-radius: 10px; background: var(--bg) }
@@ -2517,7 +2533,9 @@ const ceilGame = l => { const [a, h] = (l.game || "").split(" @ "); return { awa
 function ceilSection(scope = "reg") {
   const all = INDEX.ceil_top || {};
   const inSc = l => { const g = INDEX.games.find(x => x.id === l.gid); return !g || inScope(g, scope); };
-  const today = (all[DAY] || []).filter(l => inSc(l) && (l.result || !isOut(l.gid, l.player)));
+  const today0 = (all[DAY] || []).filter(l => inSc(l) && (l.result || !isOut(l.gid, l.player)));
+  // 14-dic: las que ya salen en "Cruces favorables → Pueden llevar a…" no se repiten aquí; queda un enlace
+  const today = today0.filter(l => l.result || !mupLinked(l)), inCruce = today0.length - today.length;
   const past = Object.keys(all).filter(d => d < DAY || (d === DAY && all[d].every(l => l.result))).flatMap(d => all[d].filter(inSc)).filter(l => l.result);
   if (!today.length && !past.length) return "";
   const w = past.filter(l => l.result === "won").length;
@@ -2525,7 +2543,8 @@ function ceilSection(scope = "reg") {
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Techo alto del día</h2>
     <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
-    ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
+    ${inCruce ? `<p class="muted ceil-cruce">${inCruce === 1 ? "Una línea de techo del día está" : `${inCruce} líneas de techo del día están`} arriba, en <a href="#cruces">Cruces favorables → Pueden llevar a…</a>, junto al cruce que la explica.</p>` : ""}
+    ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : inCruce ? "" : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
     ${past.length ? `<p class="muted ceil-rec">Jornadas anteriores: pasaron <b>${w} de ${past.length}</b> líneas de techo de esta sección (${pct(w / past.length, 0)}).</p>` : ""}
   </section>`;
 }
@@ -4965,29 +4984,75 @@ function planBSection(todays, thr) {
     <div class="pb-list">${G.map(x => planBGroup(x, thr)).join("")}</div>
   </section>`;
 }
-// cruces favorables: props de hoy contra un rival del sexto que más concede a su posición (Over) o del que menos (Under)
-function matchupSection(allBets, thr) {
+// cruces favorables: props de hoy contra un rival del sexto que más concede a su posición (Over) o del que menos (Under).
+// 14-dic (pedido de Nicolas): solo puntos, rebotes, asistencias y triples (antes los tapones y robos se llevaban todo
+// porque su desviación relativa es enorme), como mucho 3 por estadística, y debajo "Pueden llevar a…": las líneas de
+// techo alto de esos mismos cruces (index ceil_cruce + ceil_top), en filas compactas para no repetir lo que ya dice la
+// tarjeta del cruce. La sección Techo alto, más abajo, no vuelve a explicar la DvP de esas líneas: enlaza aquí.
+const MUP_STATS = ["pts", "reb", "ast", "fg3m"], MUP_PER = 3, MUP_MAX = 12, MUP_CEIL = 6, MUP_CEIL_PER = 2;
+const mupKey = (player, stat) => nName(player) + "|" + stat;
+function mupPlan(allBets) {
   const best = {};
-  allBets.filter(b => b.kind === "prop" && b.hr && b.hr.dvp && !(b._gid && INDEX.games.find(g => g.id === b._gid)?.result)).forEach(b => {
+  allBets.filter(b => b.kind === "prop" && MUP_STATS.includes(b.stat) && !b.alt && b.hr && b.hr.dvp && !(b._gid && INDEX.games.find(g => g.id === b._gid)?.result)).forEach(b => {
     const d = b.hr.dvp, top = d.n || 30, over = isOver(b);
     const fav = over ? d.rank > top * 5 / 6 : d.rank <= top / 6;
     if (!fav || !d.lg) return;
     const sc = Math.abs(d.value - d.lg) / d.lg + (b.hr.l10 && b.hr.l10[1] ? b.hr.l10[0] / b.hr.l10[1] : 0.5) * 0.3 + Math.max(b.ev, 0);
-    const k = b.player + "|" + b.stat;
-    if (!best[k] || best[k].sc < sc) best[k] = { b, sc };
+    const k = mupKey(b.player, b.stat);
+    if (!best[k] || best[k].sc < sc) best[k] = { b, sc, over };
   });
-  const L = Object.values(best).sort((x, y) => y.sc - x.sc).slice(0, 10).map(x => x.b);
-  if (!L.length) return "";
-  return `<section class="section">
+  // techo de los cruces: escalón más probable por jugador y estadística, sin partidos empezados ni bajas
+  const seen = new Set(), ceil = [], nSt = {};
+  [...((INDEX.ceil_cruce || {})[DAY] || []), ...((INDEX.ceil_top || {})[DAY] || []).filter(l => l.dvp && l.dvp.rank > (l.dvp.n || 30) * 5 / 6)]
+    .filter(l => !l.result && l.actual === undefined && !isOut(l.gid, l.player) && !gameLocked(INDEX.games.find(g => g.id === l.gid) || {}))
+    .sort((x, y) => y.p - x.p).forEach(l => {
+      const k = mupKey(l.player, l.stat);
+      if (seen.has(k) || ceil.length >= MUP_CEIL || (nSt[l.stat] || 0) >= MUP_CEIL_PER) return;
+      seen.add(k); nSt[l.stat] = (nSt[l.stat] || 0) + 1; ceil.push(l);
+    });
+  // tarjetas: primero los cruces que llevan a un techo, luego los más marcados, como mucho MUP_PER por estadística
+  const L = [], n = {};
+  const take = x => { if (L.includes(x) || L.length >= MUP_MAX || (n[x.b.stat] || 0) >= MUP_PER) return; L.push(x); n[x.b.stat] = (n[x.b.stat] || 0) + 1; };
+  const all = Object.values(best).sort((x, y) => y.sc - x.sc);
+  ceil.forEach(l => { const x = best[mupKey(l.player, l.stat)]; if (x && x.over) take(x); });
+  all.forEach(take);
+  const keys = new Set(L.map(x => mupKey(x.b.player, x.b.stat)));
+  return { cards: L.map(x => x.b), ceil, keys, ceilKeys: new Set(ceil.map(l => mupKey(l.player, l.stat))) };
+}
+let MUP = null;   // plan de la jornada: la sección Techo alto lo consulta para no repetir la DvP
+const mupLinked = l => MUP && MUP.ceilKeys.has(mupKey(l.player, l.stat));
+function mupCeilRow(l, hasCard) {
+  const k = Math.round(l.line + 0.5), key = regLeg(l, l.gid, l.game), d = l.dvp || {};
+  const opp = (l.game || "").split(" @ ").find(t => t !== l.team) || "";
+  return `<li class="mup-ceil">
+    <div class="mc-who">${face(l.player, false, l.team)}<div><b>${pn(l.player, l.gid, l.stat, true, l.team)}</b>
+      <span class="mc-k">${sti(l.stat)}<b class="num">${k}+</b> ${esc(STAT_LABEL[l.stat] || l.stat)}</span>
+      <span class="muted mc-sub">${hasCard ? `línea de la casa ${l.main}` : l.noline ? "sin línea de la casa" : `línea de la casa ${l.main}`}${hasCard ? "" : ` · ${esc(opp)} ${d.rank}.º de ${d.n || 30} en lo que concede a los ${esc(d.pos || "")}`}</span></div></div>
+    <div class="mc-q"><span><b class="num">${pct(l.p, 0)}</b><small>prob.</small></span><span><b class="num">${(l.dec_min || 0).toFixed(2)}</b><small>cuota mín.</small></span><span><span class="num">≈ ${l.dec.toFixed(2)}</span><small>estimada</small></span></div>
+    <div class="mc-act">${addBtn(key)}</div>
+  </li>`;
+}
+function matchupSection(allBets, thr) {
+  MUP = mupPlan(allBets);
+  const { cards: L, ceil } = MUP;
+  if (!L.length) { MUP = null; return ""; }
+  const lead = new Set(ceil.map(l => mupKey(l.player, l.stat)));
+  return `<section class="section" id="cruces">
     <h2>Cruces favorables</h2>
-    <p class="lede">Props de hoy contra un rival que concede mucho a su posición (para el Más de) o casi nada (para el Menos de), según la DvP; primero los más marcados. Es contexto, no un pick: el pick lo decide el EV.</p>
+    <p class="lede">Props de puntos, rebotes, asistencias y triples contra un rival que concede mucho a su posición (para el Más de) o casi nada (para el Menos de), según la DvP; como mucho 3 por estadística, primero los más marcados. Es contexto, no un pick: el pick lo decide el EV.</p>
     ${miniWrap(L.map(b => {
       const d = b.hr.dvp, over = isOver(b), opp = (b._game || "").split(" @ ").find(t => t !== b.team) || "";
-      return `<article class="mcard mup"><header>${face(b.player)}<div><b>${pn(b.player, b._gid, b.stat, true)}</b><span class="muted"><a href="#${esc(b._gid)}">${esc(b._game)}</a></span></div></header>
-        <div class="mup-pick">${esc(b.label.slice(b.player.length).trim())} <span class="muted">@ ${(b.dec || 0).toFixed(2)}</span></div>
+      const up = over && lead.has(mupKey(b.player, b.stat));
+      return `<article class="mcard mup${up ? " mup-up" : ""}"><header>${face(b.player)}<div><b>${pn(b.player, b._gid, b.stat, true)}</b><span class="muted"><a href="#${esc(b._gid)}">${esc(b._game)}</a>${up ? `<span class="tag">Techo ↓</span>` : ""}</span></div></header>
+        <div class="mup-pick">${sti(b.stat)}${esc(b.label.slice(b.player.length).trim())} <span class="muted">@ ${(b.dec || 0).toFixed(2)}</span></div>
         <div class="mup-dvp"><span class="rk ${over ? "hi" : "lo"}">${d.rank}º<small>de ${d.n || 30}</small></span><span>${esc(opp)} ${over ? "concede" : "solo concede"} <b>${d.value}</b> ${esc((STAT_LABEL[b.stat] || b.stat).toLowerCase())} a los ${esc(d.pos)} (liga ${d.lg})</span></div>
         ${b.hr.l10 ? `<div class="mup-l10 muted">Últ. 10: <button type="button" class="l1-btn" title="Ver sus últimos partidos"${l10Attrs(b.player, b._gid, b.stat, b.line, over)}>${hrPct(b.hr.l10)}</button></div>` : ""}</article>`;
     }), "mup-row")}
+    ${ceil.length ? `<div class="mup-lead">
+      <h3>Pueden llevar a…</h3>
+      <p class="muted">Líneas de techo alto (bastante por encima de la de la casa) de jugadores con un cruce a favor: el rival es de los 5 que más conceden en esa estadística a su posición. Son para combinadas de cuota alta y la mayoría no pasa. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor. Las demás líneas de techo están en <a href="#techo">Techo alto del día</a>.</p>
+      <ul class="mup-ceils">${ceil.map(l => mupCeilRow(l, MUP.keys.has(mupKey(l.player, l.stat)))).join("")}</ul>
+    </div>` : ""}
   </section>`;
 }
 // movimientos de línea: props de hoy cuya línea o cuota cambió desde la primera publicación (campo "open")
