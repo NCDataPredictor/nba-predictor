@@ -11,15 +11,17 @@
    "CHA: Kon Knueppel OUT (hamstring)",
    "Revisión 2026-12-14 11:40 ET: ESPN contrastado con CBS; adj a criterio",
    "Revisión 12:16 ET: total 212.5→210.5; ml_home -105→100",
-   "Revisión 13:16 ET: RJ Barrett OUT; spread_home 1.5→-1.5; ml_home 100→-113"
+   "Revisión 13:16 ET: RJ Barrett OUT; spread_home 1.5→-1.5; ml_home 100→-113",
+   "Revisión 14:10 ET: Murray-Boyles de OUT a questionable (Underdog)"
   ],
   "out": [
-   "Collin Murray-Boyles",
    "Kon Knueppel",
    "RJ Barrett",
    "Trayce Jackson-Davis"
   ],
-  "gtd": {},
+  "gtd": {
+   "Collin Murray-Boyles": 0.5
+  },
   "reserves": {
    "TOR": [
     {
@@ -98,13 +100,13 @@
     "pace": 99.5
    },
    "adj": {
-    "o": -2.0,
-    "d": 1.25,
+    "o": -1.8,
+    "d": 1.2,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": "criterio: Murray-Boyles (10.0 ppg) baja reciente; Jackson-Davis larga, ya en últ.10; Revisión 13:16 ET: +20.3 ppg (regla)"
+    "roster_note": "criterio: RJ Barrett OUT; Murray-Boyles questionable va por p_play; Jackson-Davis larga, ya en últ.10"
    }
   }
  },
@@ -697,7 +699,7 @@
    "name": "Scottie Barnes",
    "pos": "PF",
    "starter": true,
-   "min": 36.2,
+   "min": 32.9,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -739,7 +741,7 @@
    "name": "Immanuel Quickley",
    "pos": "PG",
    "starter": true,
-   "min": 33.4,
+   "min": 30.3,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -781,7 +783,7 @@
    "name": "Ja'Kobe Walter",
    "pos": "SG",
    "starter": true,
-   "min": 32.1,
+   "min": 29.1,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -823,7 +825,7 @@
    "name": "Jakob Poeltl",
    "pos": "C",
    "starter": true,
-   "min": 26.7,
+   "min": 24.3,
    "g_cur": 22,
    "p_play": 1.0,
    "cur": {
@@ -865,7 +867,7 @@
    "name": "Kawhi Leonard",
    "pos": "SF",
    "starter": true,
-   "min": 26.6,
+   "min": 24.2,
    "g_cur": 2,
    "p_play": 1.0,
    "cur": {
@@ -904,10 +906,51 @@
   },
   {
    "team": "TOR",
+   "name": "Collin Murray-Boyles",
+   "pos": "PF",
+   "starter": false,
+   "min": 21.9,
+   "g_cur": 20,
+   "p_play": 0.5,
+   "cur": {
+    "min": 23.5,
+    "pts": 10.0,
+    "reb": 5.1,
+    "ast": 1.6,
+    "fg3m": 0.5,
+    "fgm": 3.6,
+    "fga": 7.6,
+    "fg3a": 1.7,
+    "stl": 1.4,
+    "blk": 1.1,
+    "tov": 1.7,
+    "pf": 3.2,
+    "ftm": 2.4,
+    "fta": 3.0
+   },
+   "prior": {
+    "min": 21.8,
+    "pts": 8.49,
+    "reb": 5.0,
+    "ast": 1.86,
+    "fg3m": 0.3,
+    "fgm": 3.47,
+    "fga": 6.0,
+    "fg3a": 0.88,
+    "stl": 0.91,
+    "blk": 0.93,
+    "tov": 1.04,
+    "pf": 2.58,
+    "ftm": 1.25,
+    "fta": 1.89
+   }
+  },
+  {
+   "team": "TOR",
    "name": "Jamal Shead",
    "pos": "PG",
    "starter": false,
-   "min": 23.9,
+   "min": 21.7,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -948,7 +991,7 @@
    "name": "Jamison Battle",
    "pos": "SF",
    "starter": false,
-   "min": 20.3,
+   "min": 18.4,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -989,7 +1032,7 @@
    "name": "Allen Graves",
    "pos": "PF",
    "starter": false,
-   "min": 19.6,
+   "min": 17.8,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -1030,7 +1073,7 @@
    "name": "Alijah Martin",
    "pos": "SG",
    "starter": false,
-   "min": 13.1,
+   "min": 11.9,
    "g_cur": 22,
    "p_play": 1.0,
    "cur": {
@@ -1071,7 +1114,7 @@
    "name": "Nate Bittle",
    "pos": "C",
    "starter": false,
-   "min": 8.2,
+   "min": 7.4,
    "g_cur": 2,
    "p_play": 1.0,
    "cur": {

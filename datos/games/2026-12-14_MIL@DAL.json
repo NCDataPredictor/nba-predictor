@@ -9,18 +9,20 @@
   "notes": [
    "MIL: Kasparas Jakučionis OUT (lesión); Gary Trent Jr. probable; Kyle Kuzma questionable; Myles Turner OUT (lesión)",
    "DAL: Kyrie Irving doubtful; Moussa Cissé questionable; Sergio de Larrea OUT (knee); Jett Howard day-to-day; Dereck Lively II OUT (foot); Tarik Biberovic OUT (heel)",
-   "Revisión 2026-12-14 11:40 ET: ESPN contrastado con CBS; adj a criterio"
+   "Revisión 2026-12-14 11:40 ET: ESPN contrastado con CBS; adj a criterio",
+   "Revisión 14:10 ET: Jaquez Jr. y Kuzma OUT (Underdog)"
   ],
   "out": [
    "Dereck Lively II",
+   "Jaime Jaquez Jr.",
    "Kasparas Jakučionis",
+   "Kyle Kuzma",
    "Myles Turner",
    "Sergio de Larrea",
    "Tarik Biberovic"
   ],
   "gtd": {
    "Gary Trent Jr.": 0.85,
-   "Kyle Kuzma": 0.5,
    "Kyrie Irving": 0.2,
    "Moussa Cissé": 0.5,
    "Jett Howard": 0.6
@@ -109,13 +111,13 @@
     "pace": 98.61
    },
    "adj": {
-    "o": -0.3,
-    "d": 0.15,
+    "o": -0.9,
+    "d": 0.3,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "criterio: Turner y Jakučionis fuera desde ~30-nov, medio reflejados; Kuzma en duda por p_play"
+    "roster_note": "criterio: Turner y Jakučionis fuera desde ~30-nov, medio reflejados; Jaquez Jr. (14.8 ppg) y Kuzma (12.7 ppg) OUT 14-dic"
    }
   }
  },
@@ -626,7 +628,7 @@
    "name": "Tyler Herro",
    "pos": "SG",
    "starter": true,
-   "min": 30.0,
+   "min": 38.0,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -665,94 +667,10 @@
   },
   {
    "team": "MIL",
-   "name": "Jaime Jaquez Jr.",
-   "pos": "SF",
-   "starter": true,
-   "min": 26.1,
-   "g_cur": 24,
-   "p_play": 1.0,
-   "cur": {
-    "min": 27.7,
-    "pts": 14.8,
-    "reb": 5.0,
-    "ast": 3.0,
-    "fg3m": 1.7,
-    "fgm": 5.4,
-    "fga": 11.3,
-    "fg3a": 4.5,
-    "stl": 0.6,
-    "blk": 0.1,
-    "tov": 1.8,
-    "pf": 2.0,
-    "ftm": 2.3,
-    "fta": 3.1
-   },
-   "prior": {
-    "min": 28.3,
-    "pts": 15.36,
-    "reb": 5.0,
-    "ast": 4.69,
-    "fg3m": 0.77,
-    "fgm": 6.19,
-    "fga": 12.2,
-    "fg3a": 2.44,
-    "stl": 0.68,
-    "blk": 0.28,
-    "tov": 2.03,
-    "pf": 1.83,
-    "ftm": 2.21,
-    "fta": 2.88
-   },
-   "slot": "PF"
-  },
-  {
-   "team": "MIL",
-   "name": "Kyle Kuzma",
-   "pos": "PF",
-   "starter": true,
-   "min": 25.8,
-   "g_cur": 23,
-   "p_play": 0.5,
-   "cur": {
-    "min": 27.4,
-    "pts": 12.7,
-    "reb": 5.0,
-    "ast": 2.3,
-    "fg3m": 1.8,
-    "fgm": 4.7,
-    "fga": 10.5,
-    "fg3a": 5.3,
-    "stl": 0.7,
-    "blk": 0.4,
-    "tov": 1.6,
-    "pf": 1.9,
-    "ftm": 1.5,
-    "fta": 2.7
-   },
-   "prior": {
-    "min": 26.2,
-    "pts": 12.99,
-    "reb": 4.54,
-    "ast": 2.67,
-    "fg3m": 1.2,
-    "fgm": 4.91,
-    "fga": 9.99,
-    "fg3a": 3.46,
-    "stl": 0.67,
-    "blk": 0.41,
-    "tov": 1.72,
-    "pf": 1.94,
-    "ftm": 1.96,
-    "fta": 2.7
-   },
-   "slot": "C"
-  },
-  {
-   "team": "MIL",
    "name": "Ryan Rollins",
    "pos": "PG",
    "starter": true,
-   "min": 23.5,
+   "min": 30.0,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -794,7 +712,7 @@
    "name": "Brayden Burries",
    "pos": "SG",
    "starter": true,
-   "min": 22.0,
+   "min": 28.1,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -835,8 +753,8 @@
    "team": "MIL",
    "name": "Kel'el Ware",
    "pos": "C",
-   "starter": false,
-   "min": 20.2,
+   "starter": true,
+   "min": 25.8,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -870,14 +788,15 @@
     "pf": 1.55,
     "ftm": 0.92,
     "fta": 1.25
-   }
+   },
+   "slot": "C"
   },
   {
    "team": "MIL",
    "name": "Pete Nance",
    "pos": "PF",
-   "starter": false,
-   "min": 17.8,
+   "starter": true,
+   "min": 22.7,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -911,14 +830,15 @@
     "pf": 1.32,
     "ftm": 0.09,
     "fta": 0.23
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "MIL",
    "name": "Nate Ament",
    "pos": "SF",
    "starter": false,
-   "min": 17.4,
+   "min": 22.2,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -959,7 +879,7 @@
    "name": "Ousmane Dieng",
    "pos": "PF",
    "starter": false,
-   "min": 15.2,
+   "min": 19.3,
    "g_cur": 16,
    "p_play": 1.0,
    "cur": {
@@ -1000,7 +920,7 @@
    "name": "A.J. Green",
    "pos": "SG",
    "starter": false,
-   "min": 14.4,
+   "min": 18.4,
    "g_cur": 25,
    "p_play": 1.0,
    "cur": {
@@ -1041,7 +961,7 @@
    "name": "Gary Trent Jr.",
    "pos": "SG",
    "starter": false,
-   "min": 11.0,
+   "min": 14.0,
    "g_cur": 10,
    "p_play": 0.85,
    "cur": {
@@ -1082,7 +1002,7 @@
    "name": "Jericho Sims",
    "pos": "C",
    "starter": false,
-   "min": 8.8,
+   "min": 11.2,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -1123,7 +1043,7 @@
    "name": "Caris LeVert",
    "pos": "SG",
    "starter": false,
-   "min": 7.8,
+   "min": 10.0,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -1434,65 +1354,6 @@
     -156.25
    ]
   },
-  "Jaime Jaquez Jr.": {
-   "pts": [
-    13.5,
-    -125,
-    -120,
-    14.5
-   ],
-   "reb": [
-    4.5,
-    -150,
-    120
-   ],
-   "ast": [
-    3.5,
-    130,
-    -154
-   ],
-   "fg3m": [
-    1.5,
-    120,
-    -128
-   ],
-   "stl": [
-    0.5,
-    -120,
-    -110
-   ],
-   "blk": [
-    0.5,
-    220,
-    -320
-   ],
-   "pr": [
-    18.5,
-    -120,
-    -120,
-    19.5
-   ],
-   "pa": [
-    17.5,
-    -105,
-    -105
-   ],
-   "ra": [
-    8.5,
-    105,
-    -127
-   ],
-   "pra": [
-    22.5,
-    -112,
-    -112
-   ],
-   "dd": [
-    0.5,
-    950.0,
-    null
-   ]
-  },
   "Daniel Gafford": {
    "pts": [
     12.5,
@@ -1734,73 +1595,6 @@
     2.5,
     -149.25,
     110.0
-   ]
-  },
-  "Kyle Kuzma": {
-   "pts": [
-    10.5,
-    -135,
-    -104,
-    11.5
-   ],
-   "reb": [
-    3.5,
-    -140,
-    -182,
-    4.5
-   ],
-   "fg3m": [
-    1.5,
-    115,
-    -135
-   ],
-   "stl": [
-    0.5,
-    -115,
-    -115
-   ],
-   "blk": [
-    0.5,
-    115,
-    -155
-   ],
-   "pr": [
-    15.5,
-    -108,
-    -125,
-    16.5
-   ],
-   "pa": [
-    13.5,
-    -115,
-    -120,
-    14.5
-   ],
-   "ra": [
-    6.5,
-    110,
-    -120
-   ],
-   "pra": [
-    17.5,
-    -115,
-    -115,
-    18.5
-   ],
-   "dd": [
-    0.5,
-    2200.0,
-    null
-   ],
-   "ast": [
-    1.5,
-    -166.67,
-    123.0
-   ],
-   "stocks": [
-    0.5,
-    -227.27,
-    163.0
    ]
   },
   "Zaccharie Risacher": {
@@ -2302,221 +2096,6 @@
     ]
    ]
   },
-  "Jaime Jaquez Jr.": {
-   "ast": [
-    [
-     1.5,
-     -625.0,
-     null
-    ],
-    [
-     2.5,
-     -200.0,
-     null
-    ],
-    [
-     3.5,
-     117.0,
-     -158.73
-    ],
-    [
-     4.5,
-     240.0,
-     null
-    ],
-    [
-     5.5,
-     450.0,
-     null
-    ]
-   ],
-   "reb": [
-    [
-     2.5,
-     -666.67,
-     null
-    ],
-    [
-     3.5,
-     -285.71,
-     null
-    ],
-    [
-     4.5,
-     -140.85,
-     105.0
-    ],
-    [
-     5.5,
-     128.0,
-     null
-    ],
-    [
-     6.5,
-     220.0,
-     null
-    ],
-    [
-     7.5,
-     370.0,
-     null
-    ],
-    [
-     8.5,
-     550.0,
-     null
-    ]
-   ],
-   "pts": [
-    [
-     7.5,
-     -769.23,
-     null
-    ],
-    [
-     9.5,
-     -370.37,
-     null
-    ],
-    [
-     11.5,
-     -204.08,
-     null
-    ],
-    [
-     13.5,
-     -123.46,
-     -108.7
-    ],
-    [
-     15.5,
-     130.0,
-     null
-    ],
-    [
-     17.5,
-     205.0,
-     null
-    ],
-    [
-     19.5,
-     310.0,
-     null
-    ],
-    [
-     21.5,
-     460.0,
-     null
-    ]
-   ],
-   "fg3m": [
-    [
-     0.5,
-     -416.67,
-     null
-    ],
-    [
-     1.5,
-     102.0,
-     -138.89
-    ],
-    [
-     2.5,
-     295.0,
-     null
-    ]
-   ],
-   "ra": [
-    [
-     4.5,
-     -1000.0,
-     null
-    ],
-    [
-     8.5,
-     100.0,
-     -135.14
-    ],
-    [
-     9.5,
-     155.0,
-     null
-    ]
-   ],
-   "pra": [
-    [
-     19.5,
-     -204.08,
-     null
-    ],
-    [
-     22.5,
-     -111.11,
-     -119.05
-    ],
-    [
-     24.5,
-     130.0,
-     null
-    ],
-    [
-     29.5,
-     320.0,
-     null
-    ]
-   ],
-   "pr": [
-    [
-     14.5,
-     -312.5,
-     null
-    ],
-    [
-     19.5,
-     -102.04,
-     -131.58
-    ],
-    [
-     24.5,
-     260.0,
-     null
-    ]
-   ],
-   "pa": [
-    [
-     14.5,
-     -217.39,
-     null
-    ],
-    [
-     17.5,
-     -105.26,
-     -128.21
-    ],
-    [
-     19.5,
-     143.0,
-     null
-    ],
-    [
-     24.5,
-     390.0,
-     null
-    ]
-   ],
-   "stl": [
-    [
-     0.5,
-     -129.87,
-     -103.09
-    ],
-    [
-     1.5,
-     340.0,
-     null
-    ]
-   ]
-  },
   "Brayden Burries": {
    "ast": [
     [
@@ -2706,230 +2285,6 @@
     [
      8.5,
      480.0,
-     null
-    ]
-   ]
-  },
-  "Kyle Kuzma": {
-   "fg3m": [
-    [
-     0.5,
-     -416.67,
-     null
-    ],
-    [
-     1.5,
-     102.0,
-     -136.99
-    ],
-    [
-     2.5,
-     285.0,
-     null
-    ]
-   ],
-   "pa": [
-    [
-     9.5,
-     -357.14,
-     null
-    ],
-    [
-     13.5,
-     -116.28,
-     -114.94
-    ],
-    [
-     14.5,
-     110.0,
-     null
-    ],
-    [
-     19.5,
-     330.0,
-     null
-    ]
-   ],
-   "ra": [
-    [
-     4.5,
-     -277.78,
-     null
-    ],
-    [
-     6.5,
-     112.0,
-     -151.52
-    ],
-    [
-     9.5,
-     450.0,
-     null
-    ]
-   ],
-   "pts": [
-    [
-     5.5,
-     -833.33,
-     null
-    ],
-    [
-     7.5,
-     -370.37,
-     null
-    ],
-    [
-     9.5,
-     -200.0,
-     null
-    ],
-    [
-     11.5,
-     -113.64,
-     -117.65
-    ],
-    [
-     13.5,
-     145.0,
-     null
-    ],
-    [
-     15.5,
-     230.0,
-     null
-    ],
-    [
-     17.5,
-     360.0,
-     null
-    ],
-    [
-     19.5,
-     540.0,
-     null
-    ]
-   ],
-   "pr": [
-    [
-     14.5,
-     -149.25,
-     null
-    ],
-    [
-     16.5,
-     105.0,
-     -140.85
-    ],
-    [
-     19.5,
-     195.0,
-     null
-    ]
-   ],
-   "reb": [
-    [
-     1.5,
-     -1428.57,
-     null
-    ],
-    [
-     2.5,
-     -370.37,
-     null
-    ],
-    [
-     3.5,
-     -158.73,
-     null
-    ],
-    [
-     4.5,
-     125.0,
-     -172.41
-    ],
-    [
-     5.5,
-     230.0,
-     null
-    ],
-    [
-     6.5,
-     390.0,
-     null
-    ]
-   ],
-   "pra": [
-    [
-     14.5,
-     -243.9,
-     null
-    ],
-    [
-     18.5,
-     100.0,
-     -135.14
-    ],
-    [
-     19.5,
-     125.0,
-     null
-    ],
-    [
-     24.5,
-     330.0,
-     null
-    ]
-   ],
-   "ast": [
-    [
-     1.5,
-     -166.67,
-     123.0
-    ],
-    [
-     2.5,
-     165.0,
-     null
-    ],
-    [
-     3.5,
-     390.0,
-     null
-    ]
-   ],
-   "stl": [
-    [
-     0.5,
-     -125.0,
-     -107.53
-    ],
-    [
-     1.5,
-     360.0,
-     null
-    ]
-   ],
-   "stocks": [
-    [
-     0.5,
-     -227.27,
-     163.0
-    ],
-    [
-     1.5,
-     190.0,
-     null
-    ],
-    [
-     2.5,
-     550.0,
-     null
-    ]
-   ],
-   "blk": [
-    [
-     0.5,
-     195.0,
      null
     ]
    ]
