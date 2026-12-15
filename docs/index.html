@@ -405,6 +405,8 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .h2h-lbl { all: unset; cursor: pointer; font: inherit; color: var(--accent); text-transform: inherit; letter-spacing: inherit } .h2h-lbl:hover { text-decoration: underline }
 .h2h-sum { display: flex; gap: 10px; flex-wrap: wrap } .h2h-sum > div { flex: 1 1 90px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; display: grid; gap: 2px }
 .h2h-sum small { color: var(--muted); font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .05em } .h2h-sum b { font: 700 20px var(--mono) }
+.dh-cell { border: 0; margin: 0; width: 100%; font: inherit; color: inherit; text-align: inherit; cursor: pointer } .dh-cell .v { text-decoration: underline dotted; text-underline-offset: 3px } .dh-cell:hover, .dh-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.dh-t td:nth-child(2) { text-align: left; white-space: normal } .dh-t th:nth-child(2) { text-align: left } .dh-t tr.dh-2 td { border-top: 0 } .dh-t .kind { display: block; font-size: 12px }
 .h2h-list td { white-space: nowrap } .h2h-hit { background: var(--good-soft); color: var(--good); font-weight: 700 } .h2h-miss { background: var(--bad-soft); color: var(--bad) }
 .pc-hr button.c { font: inherit; color: inherit; background: none; cursor: pointer; width: 100% } .pc-hr button.c:hover, .pc-hr button.c:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
 .pc-hr button.c .k::after, .l1-btn .kind::after { content: " ›" }
@@ -915,6 +917,15 @@ dialog.pcard .g-body > p.muted { margin-top: 8px }
 .spk.lbl i em .tlogo b { position: static; font: 700 6px var(--mono); color: var(--tf) }
 .pc-model { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; font-size: 14px }
 .pc-model .k { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.zn-w { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; align-items: center }
+.zn-court { width: 100%; height: auto; display: block }
+.zn-lines { stroke: var(--line); stroke-width: 1.5 } .zn-lines path, .zn-lines circle { stroke: color-mix(in srgb, var(--ink) 35%, transparent) }
+.zn-pct text { font: 700 13px var(--mono); fill: var(--ink); text-anchor: middle } .zn-pct text.sm { font-size: 9px }
+.zn-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 13px }
+.zn-l li { display: grid; grid-template-columns: 1fr auto 3.2em 3.6em; gap: 6px; align-items: baseline } .zn-l b.pos, .zn-l b.neg { font-size: 11px } .zn .pos { color: var(--good) } .zn .neg { color: var(--bad) }
+.zn-b { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px } .zn-b small { font-weight: 700 }
+.zn-f { flex-wrap: nowrap; overflow-x: auto } .zn-f button { white-space: nowrap }
+@media (max-width: 480px) { .zn-w { grid-template-columns: 1fr } .zn-court { max-width: 300px; margin: 0 auto } }
 .pc-role { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; font-size: 14px }
 .pc-role .k { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
 .pc-role table { width: 100%; border-collapse: collapse; font-size: 13px }
@@ -2501,7 +2512,9 @@ function dreamBlock(kind, title, note, scope, thr) {
 // Techo alto (29-nov, pedido de Nicolas con sus Bet Builders de Betano): líneas X+ bastante por encima de la principal de
 // la casa que el modelo ve alcanzables por el contexto del partido. build_site.py las arma desde la muestra de
 // simulaciones con la prob. ya corregida (la cola alta del modelo salía inflada en el backtest), sin tocar ningún pick.
-const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2 };
+const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2, stl: 1, blk: 1, ra: 2 };
+// 15-dic: robos, tapones y R+A no tienen cuotas X+ reales para estimar (noq): solo se muestra la cuota mínima
+const ceilEst = (noq, dec) => noq ? `<span class="num muted">—</span>` : `<span class="num">≈ ${dec.toFixed(2)}</span>`;
 function ceilWhy(c, k, g, note) {
   const st = c.stat, lbl = (STAT_LABEL[st] || st).toLowerCase(), out = [];
   const rival = c.team === g.home ? g.away : g.home;
@@ -2525,7 +2538,7 @@ function ceilItem(l, c, g, note, i) {
     <div class="aa-h">${i != null ? `<span class="aa-n">${i + 1}</span>` : `<span></span>`}<div class="aa-t">${face(l.player, false, l.team)}<div><b class="ceil-lb">${pn(l.player, l.gid, l.stat, true, l.team)} ${sti(l.stat)}${k}+ ${esc(STAT_LABEL[l.stat] || l.stat)}</b><div class="kind">${esc(l.team)} · ${i != null ? `<a href="#${l.gid}">${esc(l.game)}</a> · ` : ""}${c.noline ? "sin línea de la casa" : `línea de la casa ${c.main ?? c.line}`}</div></div></div>
       <div class="aa-qs"><div class="aa-q"><span class="num"><b>${pct(l.p, 0)}</b></span><span class="kind">prob.</span></div>
         <div class="aa-q"><span class="num"><b>${(c.dec_min ?? l.dec_min).toFixed(2)}</b></span><span class="kind">cuota mínima</span></div>
-        <div class="aa-q"><span class="num">≈ ${l.dec.toFixed(2)}</span><span class="kind">casa (estimada)</span></div></div>${done ? "" : addBtn(key)}</div>
+        <div class="aa-q">${ceilEst(l.noq, l.dec)}<span class="kind">${l.noq ? "sin estimación" : "casa (estimada)"}</span></div></div>${done ? "" : addBtn(key)}</div>
     <ul class="aa-why">${ceilWhy({ ...c, main: c.main ?? c.line }, k, g, note).map(w => `<li${/ojo/.test(w) ? ' class="warn"' : ""}>${w}</li>`).join("")}</ul>
     ${res ? `<div class="ceil-res">${resPill(res)}${act != null ? ` <span class="muted">hizo <b>${act}</b></span>` : ` <span class="muted">no jugó</span>`}</div>` : ""}
   </li>`;
@@ -2543,7 +2556,7 @@ function ceilSection(scope = "reg") {
   return `<section class="section" id="techo">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Techo alto del día</h2>
-    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
+    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples, +1 robo o tapón desde 3, +2 reb+ast) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación (en robos, tapones y reb+ast no la damos).</p>
     ${inCruce ? `<p class="muted ceil-cruce">${inCruce === 1 ? "Una línea de techo del día está" : `${inCruce} líneas de techo del día están`} arriba, en <a href="#cruces">Cruces favorables → Pueden llevar a…</a>, junto al cruce que la explica.</p>` : ""}
     ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : inCruce ? "" : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
     ${past.length ? `<p class="muted ceil-rec">Jornadas anteriores: pasaron <b>${w} de ${past.length}</b> líneas de techo de esta sección (${pct(w / past.length, 0)}).</p>` : ""}
@@ -2558,8 +2571,8 @@ function ceilTab(d) {
     <h2>Techo alto</h2>
     <p class="lede">Por jugador, las líneas X+ bastante por encima de la de la casa que el modelo ve alcanzables en este partido (hasta 3 escalones). La prob. ya viene corregida; si tu casa paga más que la cuota mínima, tiene valor.</p>
     <ol class="aa-list">${cs.map(c => c.rungs.map((r, j) => {
-      const l = { kind: "prop", label: `${c.player} ${r.k}+ ${STAT_LABEL[c.stat] || c.stat}`, player: c.player, team: c.team, line: r.k - 0.5, stat: c.stat, side: "over", p: r.p, dec: r.dec, gid: d.id, game };
-      return j ? `<li class="ceil-more">${dlbl(l)} <span class="muted">· ${pct(r.p, 0)} · cuota mínima ${r.dec_min.toFixed(2)} · ≈ ${r.dec.toFixed(2)}</span>${c.actual !== undefined ? ` ${resPill(c.actual == null ? null : c.actual >= r.k ? "won" : "lost")}` : addBtn(regLeg(l, d.id, game))}</li>` : ceilItem(l, { ...c, main: c.line, dec_min: r.dec_min }, g, note(c.team));
+      const l = { kind: "prop", label: `${c.player} ${r.k}+ ${STAT_LABEL[c.stat] || c.stat}`, player: c.player, team: c.team, line: r.k - 0.5, stat: c.stat, side: "over", p: r.p, dec: r.dec, noq: r.noq, gid: d.id, game };
+      return j ? `<li class="ceil-more">${dlbl(l)} <span class="muted">· ${pct(r.p, 0)} · cuota mínima ${r.dec_min.toFixed(2)}${r.noq ? "" : ` · ≈ ${r.dec.toFixed(2)}`}</span>${c.actual !== undefined ? ` ${resPill(c.actual == null ? null : c.actual >= r.k ? "won" : "lost")}` : addBtn(regLeg(l, d.id, game))}</li>` : ceilItem(l, { ...c, main: c.line, dec_min: r.dec_min }, g, note(c.team));
     }).join("")).join("")}</ol>
   </section>`;
 }
@@ -2695,8 +2708,8 @@ function mvDraw(d, t, v) {
   const pos = Object.entries(A.dvp);
   const dvp = pos.length ? `<div class="mv-block"><h3>Lo que ${esc(o)} concede por posición <small>· por 48 min, ajustado por calendario</small></h3>
     <div class="mv-rows">${pos.map(([p, r]) => `<div class="dvp-row"><div class="dvp-pos"><b>${p}</b><span>${r.players.length ? r.players.slice(0, 3).map(x => esc(x.name)).join(" · ") : "sin jugadores de " + esc(t) + " en la rotación"}</span></div>
-      ${Object.entries(r.stats).map(([k, c]) => `<div class="cell ${rankCls(c.rank, true)}" title="Media de liga ${c.lg}"><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></div>`).join("")}</div>`).join("")}</div>
-    <p class="foot">Lo que permite ${esc(o)} a cada posición rival (statpick.ai), con los jugadores de ${esc(t)} que juegan ahí. El modelo usa este dato para repartir la producción de ${esc(t)} entre posiciones: sube un poco la proyección de las posiciones en verde y baja la de las rojas.</p></div>` : "";
+      ${Object.entries(r.stats).map(([k, c]) => DH_KEY[k] ? `<button type="button" class="cell dh-cell ${rankCls(c.rank, true)}" title="Ver qué hicieron los ${esc(p)} rivales de ${esc(o)} en sus últimos partidos"${dhAttrs(o, p, DH_KEY[k], d.game.date)}><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></button>` : `<div class="cell ${rankCls(c.rank, true)}" title="Media de liga ${c.lg}"><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></div>`).join("")}</div>`).join("")}</div>
+    <p class="foot">Lo que permite ${esc(o)} a cada posición rival (statpick.ai), con los jugadores de ${esc(t)} que juegan ahí. El modelo usa este dato para repartir la producción de ${esc(t)} entre posiciones: sube un poco la proyección de las posiciones en verde y baja la de las rojas. Toca puntos, rebotes, asistencias o triples para ver qué hicieron los rivales de esa posición en sus últimos partidos frente a su línea.</p></div>` : "";
   const sty = A.styles.filter(x => x.freq >= 0.03);
   const verdict = x => { const dl = x.exp_ppp - x.lg_ppp;
     return dl >= 0.05 ? `<span class="pill value">Ventaja ${esc(t)}</span>` : dl <= -0.05 ? `<span class="pill neg">Ventaja ${esc(o)}</span>` : `<span class="pill flat">Parejo</span>`; };
@@ -4259,9 +4272,9 @@ async function openCard(name, gid, st, line) {
   $("#pc-title").textContent = name; $("#pc-sub").textContent = ""; $("#pc-body").innerHTML = `<p class="muted">Cargando…</p>`;
   if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
   const me = PC;
-  const [F, d] = await Promise.all([playersOf(date), !gid ? null : cache[gid] ? cache[gid] : getJSON(`data/${gid}.json`).then(x => (cache[gid] = x)).catch(() => null)]);
+  const [F, d, zonas] = await Promise.all([playersOf(date), !gid ? null : cache[gid] ? cache[gid] : getJSON(`data/${gid}.json`).then(x => (cache[gid] = x)).catch(() => null), zonasLoad()]);
   if (PC !== me) return;
-  Object.assign(PC, { F, d, P: F && F.players[name], sp: d && d.summary.players.find(p => p.name === name) });
+  Object.assign(PC, { F, d, zonas, P: F && F.players[name], sp: d && d.summary.players.find(p => p.name === name) });
   drawCard();
 }
 // prob. del modelo de pasar una línea, con la escalera X+ del resumen (P de llegar a cada entero)
@@ -4319,6 +4332,37 @@ function roleBlock(P, st) {
     ${R.m.map(([n, o, w, wo]) => `<tr><td>${esc(n)}${o ? `<span class="out-tag">falta hoy</span>` : ""}</td>${cellR(w)}${cellR(wo, roVal(w, s0))}</tr>`).join("")}
     </tbody></table></div><span class="muted">Medias reales de esta temporada. Verde/rojo: sube o baja al menos 1 sin ese compañero.</span></div>`;
 }
+// "Dónde tira" (15-dic, pedido de Nicolas: Dyson Daniels sin Jalen Johnson, Dosunmu con LaMelo): sus tiros por zona en la
+// temporada y cómo cambian con / sin cada compañero de 20+ min (data/zonas.json, nba/zonas.py con los tiros de nba.com
+// que baja el PC). Rebotes y asistencias no tienen zona en nba.com: van como promedio con / sin debajo del mapa.
+let ZONAS = null;
+const zonasLoad = () => ZONAS || (ZONAS = getJSON("data/zonas.json").catch(() => null));
+const ZN_SHORT = ["Aro", "Pintura", "Media", "Esquina 3", "Triple"];
+function zoneBlock(name, P) {
+  const Z = PC.zonas && PC.zonas.players[name]; if (!Z) return "";
+  const out = new Set(((P.ro || {}).out) || []);
+  if (PC.zsp === undefined) PC.zsp = (Z.sp || []).findIndex(x => out.has(x.m)) >= 0 ? `s${(Z.sp || []).findIndex(x => out.has(x.m))}` : "all";
+  const sel = PC.zsp, sp = sel === "all" ? null : (Z.sp || [])[+sel.slice(1)], side = sp ? (sel[0] === "s" ? sp.sin : sp.con) : Z;
+  if (!side || !side.n) return "";
+  const per = (S, i) => S.z[i][0] / S.n, tot = S => S.z.reduce((a, x) => a + x[0], 0) / S.n;
+  const T = tot(side), mxs = Math.max(...side.z.map((_, i) => per(side, i) / (T || 1)), .01);
+  const fill = i => `color-mix(in srgb, var(--accent) ${Math.round(12 + 70 * (per(side, i) / (T || 1)) / mxs)}%, var(--surface))`;
+  const sh = i => T ? Math.round(100 * per(side, i) / T) + "%" : "—";
+  const dl = i => { if (!sp) return ""; const d = per(side, i) - per(Z, i); return Math.abs(d) >= .6 ? `<b class="${d > 0 ? "pos" : "neg"}">${d > 0 ? "▲" : "▼"}${Math.abs(d).toFixed(1)}</b>` : ""; };
+  const court = `<svg class="zn-court" viewBox="0 0 300 200" role="img" aria-label="Reparto de sus tiros por zona">
+    <rect x="0" y="0" width="300" height="200" rx="6" fill="${fill(4)}"/><rect x="0" y="140" width="22" height="60" fill="${fill(3)}"/><rect x="278" y="140" width="22" height="60" fill="${fill(3)}"/>
+    <path d="M22 200V140A135 135 0 0 1 278 140V200Z" fill="${fill(2)}"/><rect x="100" y="80" width="100" height="120" fill="${fill(1)}"/><path d="M122 200A28 28 0 0 1 178 200Z" fill="${fill(0)}"/>
+    <g class="zn-lines" fill="none"><path d="M22 200V140A135 135 0 0 1 278 140V200M100 200V80H200V200M122 200A28 28 0 0 1 178 200"/><circle cx="150" cy="186" r="4"/></g>
+    <g class="zn-pct"><text x="150" y="166">${sh(0)}</text><text x="150" y="120">${sh(1)}</text><text x="150" y="70">${sh(2)}</text><text x="11" y="176" class="sm">${sh(3)}</text><text x="150" y="30">${sh(4)}</text></g></svg>`;
+  const chips = [["all", "Temporada"], ...(Z.sp || []).flatMap((x, i) => [[`s${i}`, `Sin ${x.m}`], [`c${i}`, `Con ${x.m}`]])];
+  const b = side.b, b0 = Z.b, bd = (k, l) => b && b0 ? `<span>${l} <b>${b[k]}</b>${sp && Math.abs(b[k] - b0[k]) >= 1 ? ` <small class="${b[k] > b0[k] ? "pos" : "neg"}">${b[k] > b0[k] ? "+" : ""}${(b[k] - b0[k]).toFixed(1)}</small>` : ""}</span>` : "";
+  return `<div class="pc-role zn"><span class="k">Dónde tira${sp ? ` · ${sel[0] === "s" ? "sin" : "con"} ${esc(sp.m)}` : ""} · ${side.n} PJ</span>
+    ${(Z.sp || []).length ? `<div class="filters zn-f" role="group" aria-label="Con o sin un compañero">${chips.map(([v, t]) => `<button type="button" data-zsp="${v}" aria-pressed="${v === sel}">${esc(t)}${v !== "all" && out.has((Z.sp[+v.slice(1)] || {}).m) && v[0] === "s" ? " · hoy" : ""}</button>`).join("")}</div>` : ""}
+    <div class="zn-w">${court}<ul class="zn-l">${ZN_SHORT.map((z, i) => `<li><span>${z}</span><b class="num">${per(side, i).toFixed(1)}</b><small class="muted">${side.z[i][0] ? Math.round(100 * side.z[i][1] / side.z[i][0]) + "%" : "—"}</small>${dl(i)}</li>`).join("")}</ul></div>
+    ${b ? `<div class="zn-b">${bd(0, "Min")}${bd(1, "Pts")}${bd(2, "Reb")}${bd(3, "Ast")}</div>` : ""}
+    <span class="muted">Tiros por partido en cada zona y su acierto (nba.com${ZONAS_F()}). El color y el % del mapa son el reparto de sus tiros (media distancia rodea la pintura; triple de esquina a los lados).${sp ? " ▲▼: cambio de tiros por partido frente a toda la temporada." : ""} Rebotes y asistencias no tienen zona: van como promedio.</span></div>`;
+}
+const ZONAS_F = () => PC.zonas && PC.zonas.fetched ? `, ${esc(PC.zonas.fetched.slice(0, 10))}` : "";
 function drawCard() {
   const { P, F, sp, name, date } = PC, body = $("#pc-body");
   const g = INDEX.games.find(x => x.id === PC.gid);
@@ -4364,6 +4408,7 @@ function drawCard() {
       ${isMkt && (m[3] != null || m[4] != null) ? `<div class="muted">Con la línea de la casa, la probabilidad publicada (modelo mezclado con la casa) es Over ${m[3] != null ? pct(m[3], 0) : "—"} · Under ${m[4] != null ? pct(m[4], 0) : "—"}${m[1] && m[3] != null ? ` · EV Over ${evTxt(m[3] * m[1] - 1)}` : ""}${m[2] && m[4] != null ? ` · EV Under ${evTxt(m[4] * m[2] - 1)}` : ""}.</div>` : lp ? `<div class="muted">Con otra línea la probabilidad es solo la del modelo, sin mezclar con la casa.</div>` : ""}
     </div>` : ""}
     ${roleBlock(P, st)}
+    ${zoneBlock(name, P)}
     ${rows.length ? `<details><summary class="muted">Ver los partidos en tabla</summary><div class="tbl-wrap"><table class="pc-tbl"><thead><tr><th>Fecha</th><th>Rival</th><th class="r">Min</th><th class="r">${STAT_SHORT[st] || st}</th><th class="r">vs ${L}</th></tr></thead><tbody>
       ${rows.slice(0, PC.n).map(x => `<tr><td>${esc(x.r[F.ix.date])}</td><td>${x.r[F.ix.home] === 0 ? "@ " : x.r[F.ix.home] === 1 ? "vs " : ""}${esc(x.r[F.ix.opp] || "?")}</td><td class="r num">${x.r[F.ix.min] ?? "—"}</td><td class="r num"><b>${x.v}</b></td><td class="r">${ouPill(x.v > L ? "over" : x.v < L ? "under" : "push")}</td></tr>`).join("")}</tbody></table></div></details>` : ""}
     <div class="pc-foot">${PC.gid && location.hash !== "#" + PC.gid ? `<a href="#${esc(PC.gid)}" data-pc-go>Ver el partido</a>` : ""}<span class="muted">Temporada regular de esta temporada y la pasada (game logs de nba.com, box scores y H2H). Barras verdes: por encima de la línea; rojas: por debajo.</span></div>`;
@@ -4372,8 +4417,9 @@ function drawCard() {
   li.addEventListener("change", () => { const v = parseFloat(li.value.replace(",", ".")); if (!isNaN(v) && v >= 0) PC.line = v; drawCard(); });
 }
 $("#pc-body").addEventListener("click", e => {
-  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go]"); if (!t || !PC) return;
+  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go], [data-zsp]"); if (!t || !PC) return;
   if (t.hasAttribute("data-pc-go")) { $("#pcard").close(); return; }
+  if (t.dataset.zsp) { PC.zsp = t.dataset.zsp; drawCard(); return; }
   if (t.dataset.pcst) { PC.st = t.dataset.pcst; PC.line = null; }
   else if (t.dataset.pcf) { const k = t.dataset.pcf, v = t.dataset.v; PC[k] = k === "min" || k === "n" ? +v : v; }
   else if (t.dataset.pcl === "mkt") PC.line = null;
@@ -4500,6 +4546,47 @@ document.addEventListener("click", e => {
   openH2H({ p: t.dataset.h2p, g: t.dataset.h2g, s: t.dataset.h2s, l: t.dataset.h2l, o: t.dataset.h2o, x: t.dataset.h2x });
 }, true);
 document.addEventListener("click", e => { if (e.target.closest("[data-h2back]") && H2H.last) { e.preventDefault(); (H2H.fn || openH2H)(H2H.last); } });
+
+// "¿Qué le han hecho a esa posición?" (15-dic, pedido de Nicolas): desde la DvP (Análisis → Por posición y las tarjetas
+// de Cruces favorables), los últimos partidos de ese equipo con lo que hicieron los rivales de esa posición frente a su
+// línea de la casa y a la proyección del modelo de ese día. Datos: data/dvp_hist.json (nba/dvp_hist.py). La posición es
+// la misma de la DvP: puesto en el quinteto proyectado para los titulares, posición listada para los suplentes.
+const DH_KEY = { PTS: "pts", REB: "reb", AST: "ast", "3PM": "fg3m" };
+let DVPH = null;
+const dvphLoad = () => DVPH || (DVPH = getJSON("data/dvp_hist.json").catch(() => null));
+const dhAttrs = (team, pos, st, date) => team && pos && st ? ` data-dht="${esc(team)}" data-dhp="${esc(pos)}" data-dhs="${esc(st)}" data-dhd="${esc(date || "")}"` : "";
+async function openDvpHist(a) {
+  const dlg = $("#gbox");
+  H2H.last = a; H2H.fn = openDvpHist; GB.back = null;
+  const st = a.s, lbl = (STAT_LABEL[st] || st).toLowerCase(), n = +a.n || 5;
+  $("#gb-title").innerHTML = `${logo(a.t)} Lo que ${esc(a.t)} concede a los ${esc(a.p)}`;
+  $("#gb-sub").textContent = `${STAT_LABEL[st] || st} · sus últimos ${n} partidos`; $("#gb-body").innerHTML = `<p class="muted">Cargando…</p>`;
+  if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+  const D = await dvphLoad();
+  if (H2H.last !== a) return;
+  const G = (((D && D.teams[a.t]) || {})[a.p] || []).filter(g => !a.d || g.d < a.d), all = G.length;
+  const games = G.slice(0, n);
+  if (!games.length) { $("#gb-body").innerHTML = `<p class="muted">Aún no tenemos partidos publicados de ${esc(a.t)} con jugadores de esa posición.</p>`; return; }
+  const rows = games.flatMap(g => g.rows.filter(r => r[2][st]).map((r, i) => ({ g, i, name: r[0], min: r[1], v: r[2][st][0], L: r[2][st][1], m: r[2][st][2] })));
+  const withL = rows.filter(x => x.L != null), over = withL.filter(x => x.v > x.L).length;
+  const withM = rows.filter(x => x.m != null), overM = withM.filter(x => x.v > x.m).length;
+  const main = rows.filter(x => x.i === 0), avg = main.reduce((t, x) => t + x.v, 0) / (main.length || 1);
+  const cls = (a2, b2) => b2 && a2 / b2 >= .6 ? "pos" : b2 && a2 / b2 <= .4 ? "neg" : "";
+  const dt = d => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
+  $("#gb-body").innerHTML = `
+    <div class="h2h-sum"><div><small>${esc(a.p)} principal, promedio</small><b>${avg.toFixed(1)}</b></div>${withL.length ? `<div><small>Pasaron su línea</small><b class="${cls(over, withL.length)}">${over} de ${withL.length}</b></div>` : ""}${withM.length ? `<div><small>Superaron al modelo</small><b class="${cls(overM, withM.length)}">${overM} de ${withM.length}</b></div>` : ""}</div>
+    <div class="tbl-wrap h2h-list"><table class="gb-t dh-t"><thead><tr><th>Fecha</th><th>Jugador</th><th>Hizo</th><th>Línea</th><th>Modelo</th></tr></thead><tbody>
+    ${rows.map(x => `<tr${x.i ? ' class="dh-2"' : ""}><td>${x.i ? "" : `<b>${dt(x.g.d)}</b><span class="kind">${esc(x.g.opp)}</span>`}</td><td>${esc(x.name)}<span class="kind">${x.min} min</span></td>
+      <td class="num${x.L != null ? (x.v > x.L ? " h2h-hit" : " h2h-miss") : ""}">${x.v}</td><td class="num">${x.L ?? `<span class="muted">—</span>`}</td><td class="num muted">${x.m ?? "—"}</td></tr>`).join("")}
+    </tbody></table></div>
+    ${all > n ? `<p><button type="button" class="h2h-go" data-dht="${esc(a.t)}" data-dhp="${esc(a.p)}" data-dhs="${esc(st)}" data-dhd="${esc(a.d || "")}" data-dhn="${Math.min(all, 10)}">Ver ${Math.min(all, 10)} partidos →</button></p>` : ""}
+    <p class="muted">Rivales de ${esc(a.t)} que jugaron de ${esc(a.p)} (12+ min; como mucho 2 por partido, el de más minutos primero): ${lbl} que hicieron, la línea de la casa de ese día (verde si la pasaron) y lo que proyectaba el modelo. La posición es la misma de la DvP: el puesto en el quinteto para los titulares y la posición listada para los suplentes.</p>`;
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-dht]"); if (!t) return;
+  e.preventDefault(); e.stopPropagation();
+  openDvpHist({ t: t.dataset.dht, p: t.dataset.dhp, s: t.dataset.dhs, n: t.dataset.dhn, d: t.dataset.dhd });
+}, true);
 
 // Últimos partidos tocables (15-nov, pedido de Nicolas): la caja Últ. 10 de los picks, de Rachas y del asistente, y las
 // cajas Últ. 5/10/20/temporada de la ficha, abren la lista de esos partidos con la línea de hoy; cada uno abre su box score.
@@ -4996,6 +5083,8 @@ function planBSection(todays, thr) {
 // porque su desviación relativa es enorme), como mucho 3 por estadística, y debajo "Pueden llevar a…": las líneas de
 // techo alto de esos mismos cruces (index ceil_cruce + ceil_top), en filas compactas para no repetir lo que ya dice la
 // tarjeta del cruce. La sección Techo alto, más abajo, no vuelve a explicar la DvP de esas líneas: enlaza aquí.
+// 15-dic: en "Pueden llevar a…" también robos (con cruce pasan algo más de lo que dice el modelo); tapones no
+const MUP_CEIL_STATS = ["pts", "reb", "ast", "fg3m", "stl"];
 const MUP_STATS = ["pts", "reb", "ast", "fg3m"], MUP_PER = 3, MUP_MAX = 12, MUP_CEIL = 6, MUP_CEIL_PER = 2;
 const mupKey = (player, stat) => nName(player) + "|" + stat;
 function mupPlan(allBets) {
@@ -5010,7 +5099,7 @@ function mupPlan(allBets) {
   });
   // techo de los cruces: escalón más probable por jugador y estadística, sin partidos empezados ni bajas
   const seen = new Set(), ceil = [], nSt = {};
-  [...((INDEX.ceil_cruce || {})[DAY] || []), ...((INDEX.ceil_top || {})[DAY] || []).filter(l => l.dvp && l.dvp.rank > (l.dvp.n || 30) * 5 / 6)]
+  [...((INDEX.ceil_cruce || {})[DAY] || []), ...((INDEX.ceil_top || {})[DAY] || []).filter(l => MUP_CEIL_STATS.includes(l.stat) && l.dvp && l.dvp.rank > (l.dvp.n || 30) * 5 / 6)]
     .filter(l => !l.result && l.actual === undefined && !isOut(l.gid, l.player) && !gameLocked(INDEX.games.find(g => g.id === l.gid) || {}))
     .sort((x, y) => y.p - x.p).forEach(l => {
       const k = mupKey(l.player, l.stat);
@@ -5035,7 +5124,7 @@ function mupCeilRow(l, hasCard) {
     <div class="mc-who">${face(l.player, false, l.team)}<div><b>${pn(l.player, l.gid, l.stat, true, l.team)}</b>
       <span class="mc-k">${sti(l.stat)}<b class="num">${k}+</b> ${esc(STAT_LABEL[l.stat] || l.stat)}</span>
       <span class="muted mc-sub">${hasCard ? `línea de la casa ${l.main}` : l.noline ? "sin línea de la casa" : `línea de la casa ${l.main}`}${hasCard ? "" : ` · ${esc(opp)} ${d.rank}.º de ${d.n || 30} en lo que concede a los ${esc(d.pos || "")}`}</span></div></div>
-    <div class="mc-q"><span><b class="num">${pct(l.p, 0)}</b><small>prob.</small></span><span><b class="num">${(l.dec_min || 0).toFixed(2)}</b><small>cuota mín.</small></span><span><span class="num">≈ ${l.dec.toFixed(2)}</span><small>estimada</small></span></div>
+    <div class="mc-q"><span><b class="num">${pct(l.p, 0)}</b><small>prob.</small></span><span><b class="num">${(l.dec_min || 0).toFixed(2)}</b><small>cuota mín.</small></span>${l.noq ? "" : `<span><span class="num">≈ ${l.dec.toFixed(2)}</span><small>estimada</small></span>`}</div>
     <div class="mc-act">${addBtn(key)}</div>
   </li>`;
 }
@@ -5053,7 +5142,7 @@ function matchupSection(allBets, thr) {
       return `<article class="mcard mup${up ? " mup-up" : ""}"><header>${face(b.player)}<div><b>${pn(b.player, b._gid, b.stat, true)}</b><span class="muted"><a href="#${esc(b._gid)}">${esc(b._game)}</a>${up ? `<span class="tag">Techo ↓</span>` : ""}</span></div></header>
         <div class="mup-pick">${sti(b.stat)}${esc(b.label.slice(b.player.length).trim())} <span class="muted">@ ${(b.dec || 0).toFixed(2)}</span></div>
         <div class="mup-dvp"><span class="rk ${over ? "hi" : "lo"}">${d.rank}º<small>de ${d.n || 30}</small></span><span>${esc(opp)} ${over ? "concede" : "solo concede"} <b>${d.value}</b> ${esc((STAT_LABEL[b.stat] || b.stat).toLowerCase())} a los ${esc(d.pos)} (liga ${d.lg})</span></div>
-        ${b.hr.l10 ? `<div class="mup-l10 muted">Últ. 10: <button type="button" class="l1-btn" title="Ver sus últimos partidos"${l10Attrs(b.player, b._gid, b.stat, b.line, over)}>${hrPct(b.hr.l10)}</button></div>` : ""}</article>`;
+        <div class="mup-l10 muted">${b.hr.l10 ? `Últ. 10: <button type="button" class="l1-btn" title="Ver sus últimos partidos"${l10Attrs(b.player, b._gid, b.stat, b.line, over)}>${hrPct(b.hr.l10)}</button> · ` : ""}<button type="button" class="l1-btn" title="Qué hicieron los ${esc(d.pos)} rivales de ${esc(opp)} en sus últimos 5 partidos"${dhAttrs(opp, d.pos, b.stat, (b._gid || "").slice(0, 10))}>Los ${esc(d.pos)} vs ${esc(opp)}<span class="kind"></span></button></div></article>`;
     }), "mup-row")}
     ${ceil.length ? `<div class="mup-lead">
       <h3>Pueden llevar a…</h3>
