@@ -1402,12 +1402,20 @@ def mixed_dream(rs, max_under=DREAM_MAX_UNDER, rng=None):
 # 29% → 16%), pero ordenaba bien: con la misma frecuencia en Últ.10, las que el modelo veía altas pasaban 4 veces más.
 # Las 5 mejores de cada día con las reglas finales (triples +2, CEIL_SHRINK) acertaron 12 de 30 (las 8: 15 de 46). Cuota ≈ = la de la casa estimada con su línea
 # principal y el margen de una casa colombiana; cuota mínima = la que hace falta para que tenga valor.
-CEIL_STATS = ("pts", "reb", "ast", "fg3m")
-CEIL_STEP = {"pts": 4, "reb": 2, "ast": 2, "fg3m": 2}
-CEIL_SHRINK = {"pts": 0.55, "reb": 0.75, "ast": 0.65, "fg3m": 0.8}  # real / dicho en el backtest
+# 15-dic (pedido de Nicolas tras los 6 tapones de Kessler y los 4 robos de Thybulle del 14-dic): también robos, tapones
+# y reb+ast. Backtest de colas 1-nov a 14-dic (289 partidos, primer escalón = línea + 1 en robos/tapones, + 2 en R+A):
+# desde 3+ (CEIL_MIN_K; 2+ robos no es un techo) los tapones salen calibrados (dice 0.25 → pasa 0.24, n=51) y los robos
+# algo inflados (0.22 → 0.16, n=132); R+A bien hasta 0.35 y inflado arriba (0.43 → 0.29), como los rebotes.
+# No hay cuotas X+ reales de estas tres (CEIL_NOQUOTE): la web muestra solo la cuota mínima y no entran a la soñadora.
+CEIL_STATS = ("pts", "reb", "ast", "fg3m", "stl", "blk", "ra")
+CEIL_STEP = {"pts": 4, "reb": 2, "ast": 2, "fg3m": 2, "stl": 1, "blk": 1, "ra": 2}
+CEIL_SHRINK = {"pts": 0.55, "reb": 0.75, "ast": 0.65, "fg3m": 0.8, "stl": 0.75, "blk": 0.95, "ra": 0.8}  # real / dicho
+CEIL_MIN_K = {"stl": 3, "blk": 3}
+CEIL_MIN_LINE = {"ra": 12}  # R+A solo de quien tiene línea de 12.5 o más: abajo salían muchos de rotación con 8+ o 9+
+CEIL_NOQUOTE = ("stl", "blk", "ra")
 # 30-nov: cuotas X+ reales de Betano (74 escalones, 5 partidos) / nuestra cuota ≈: la estimada salía muy generosa.
 # Solo ajusta la cuota mostrada (y el EV), no la probabilidad del modelo.
-CEIL_DEC_ADJ = {"pts": 0.73, "reb": 0.88, "ast": 0.93, "fg3m": 1.0}
+CEIL_DEC_ADJ = {"pts": 0.73, "reb": 0.88, "ast": 0.93, "fg3m": 1.0, "stl": 1.0, "blk": 1.0, "ra": 0.88}
 CEIL_P = (0.18, 0.5)   # prob. corregida de cada escalón que se muestra
 CEIL_MIN = 20          # minutos proyectados mínimos
 CEIL_RUNGS = 3         # escalones por jugador y estadística
@@ -1417,6 +1425,8 @@ CEIL_NOLINE = ("reb",)  # estadísticas que entran aunque la casa no tenga líne
 CEIL_SHADOW = ("pts", "ast", "fg3m")  # 1-dic (Nicolas: "hay que verlas todas"): techo sin línea de estas estadísticas se
                                       # guarda en r["ceil_shadow"] y se liquida, pero NO se muestra; medir ~15-dic
 CEIL_TOP_STAT = 3      # como mucho 3 de la misma estadística, para que no salgan solo triples
+CEIL_TOP_STAT_NEW = 2  # 15-dic: robos, tapones y R+A, como mucho 2 cada una
+CEIL_TOP_NEW = 3       # y entre las tres, como mucho 3 de las 8 del día
 
 
 def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None, noline=None):
@@ -1448,12 +1458,13 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None, noline=None):
     out = []
     for (pl, st), b in main.items():
         P = pp.get(pl)
-        if not P or P.get("p_play", 1) < PARLAY_P_PLAY or P["min"] < CEIL_MIN:
+        if not P or P.get("p_play", 1) < PARLAY_P_PLAY or P["min"] < CEIL_MIN or b["line"] < CEIL_MIN_LINE.get(st, 0):
             continue
         on = smp.get(f"{pl}|on")
-        if on is None or f"{pl}|{st}" not in smp:
+        parts = DREAM_STATS.get(st, (st,))  # R+A = rebotes + asistencias de cada simulación
+        if on is None or any(f"{pl}|{q}" not in smp for q in parts):
             continue
-        x = smp[f"{pl}|{st}"][on > 0]
+        x = sum(smp[f"{pl}|{q}"] for q in parts)[on > 0]
         if len(x) < 300:
             continue
         sb = sm = 0.0  # desplazamientos de la mezcla y de la casa, del lado Over
@@ -1463,7 +1474,7 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None, noline=None):
             f = (lambda p: p) if o else (lambda p: 1 - p)
             sb, sm = lg(f(b["p"])) - lg(f(pm)), lg(f(pk)) - lg(f(pm))
         rungs = []
-        for k in range(int(math.floor(b["line"])) + 1 + CEIL_STEP[st], int(x.max()) + 1):
+        for k in range(max(int(math.floor(b["line"])) + 1 + CEIL_STEP[st], CEIL_MIN_K.get(st, 0)), int(x.max()) + 1):
             raw = float((x >= k).mean())
             if not 0.01 < raw < 0.99:
                 continue
@@ -1476,7 +1487,7 @@ def ceilings(r, smp, p_rng=CEIL_P, n_rungs=CEIL_RUNGS, mins=None, noline=None):
             qm = sg(lg(raw) + sm) * CEIL_SHRINK[st]
             dec = max(1.01, CEIL_DEC_ADJ[st] / min(qm * CO_OVERROUND, 0.995))
             rungs.append(dict(k=k, p=round(p, 3), p_model=round(q, 3), dec=round(dec, 2), dec_min=round((1 + VALUE_EV) / p, 2),
-                              ev=round(p * dec - 1, 3)))
+                              ev=round(p * dec - 1, 3), **({"noq": True} if st in CEIL_NOQUOTE else {})))
             if len(rungs) >= n_rungs:
                 break
         if not rungs:
@@ -1575,7 +1586,7 @@ def ceil_leg(r, c, rung):
     return dict(kind="prop", label=f"{c['player']} {rung['k']}+ {STAT_LABEL.get(c['stat'], c['stat'])}", player=c["player"],
                 team=c["team"], line=rung["k"] - 0.5, stat=c["stat"], side="over", p=rung["p"], dec=rung["dec"],
                 ev=rung["ev"], alt=True, est=True, ceil=True, main=c["line"], mean=c["mean"], gid=r["id"],
-                game=f"{g['away']} @ {g['home']}")
+                game=f"{g['away']} @ {g['home']}", **({"noq": True} if rung.get("noq") else {}))
 
 
 def ceil_top(rs):
@@ -1592,8 +1603,10 @@ def ceil_top(rs):
                 best[c["player"]] = l
     out, n = [], {}
     for l in sorted(best.values(), key=lambda l: -l["p"]):
-        if n.get(l["stat"], 0) < CEIL_TOP_STAT:
+        new = l["stat"] in CEIL_NOQUOTE
+        if n.get(l["stat"], 0) < (CEIL_TOP_STAT_NEW if new else CEIL_TOP_STAT) and not (new and n.get("_new", 0) >= CEIL_TOP_NEW):
             n[l["stat"]] = n.get(l["stat"], 0) + 1
+            n["_new"] = n.get("_new", 0) + new
             out.append(l)
     return out[:CEIL_TOP]
 
@@ -1602,6 +1615,7 @@ def ceil_top(rs):
 # que más conceden en esa estadística a su posición (mismo umbral que la sección "Cruces favorables" de la web). La web
 # los pone bajo los cruces ("Pueden llevar a…") sin repetir lo que ya dice el "Techo alto del día". Solo presentación.
 CEIL_CRUCE = 12
+CEIL_CRUCE_STATS = ("pts", "reb", "ast", "fg3m", "stl")  # 15-dic: robos sí (top 5 de 3+: 21% → 24%), tapones no (n=12, 8%)
 
 
 def ceil_cruce(rs):
@@ -1609,7 +1623,7 @@ def ceil_cruce(rs):
     for r in rs:
         for c in r.get("ceil") or []:
             d = c.get("dvp") or {}
-            if not d.get("rank") or d["rank"] <= d.get("n", 30) * 5 / 6:
+            if not d.get("rank") or d["rank"] <= d.get("n", 30) * 5 / 6 or c["stat"] not in CEIL_CRUCE_STATS:
                 continue
             l = dict(ceil_leg(r, c, c["rungs"][0]), dec_min=c["rungs"][0]["dec_min"], dvp=d, noline=c.get("noline"),
                      tip_et=r["game"].get("tip_et"))
@@ -1645,7 +1659,7 @@ def ceil_dream(rs):
         if not smp:
             continue
         smps[r["id"]] = smp
-        legs = [ceil_leg(r, c, c["rungs"][0]) for c in r.get("ceil") or []]
+        legs = [ceil_leg(r, c, c["rungs"][0]) for c in r.get("ceil") or [] if c["stat"] not in CEIL_NOQUOTE]
         wide[r["id"]] = (sorted(legs, key=lambda l: -l["p"])[:DREAM_SWAP_POOL], smp)
         cands += [l for l in legs if l["p"] >= CEIL_LEG_P]
     hits = {}

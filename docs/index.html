@@ -2501,7 +2501,9 @@ function dreamBlock(kind, title, note, scope, thr) {
 // Techo alto (29-nov, pedido de Nicolas con sus Bet Builders de Betano): líneas X+ bastante por encima de la principal de
 // la casa que el modelo ve alcanzables por el contexto del partido. build_site.py las arma desde la muestra de
 // simulaciones con la prob. ya corregida (la cola alta del modelo salía inflada en el backtest), sin tocar ningún pick.
-const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2 };
+const CEIL_STEP_TXT = { pts: 4, reb: 2, ast: 2, fg3m: 2, stl: 1, blk: 1, ra: 2 };
+// 15-dic: robos, tapones y R+A no tienen cuotas X+ reales para estimar (noq): solo se muestra la cuota mínima
+const ceilEst = (noq, dec) => noq ? `<span class="num muted">—</span>` : `<span class="num">≈ ${dec.toFixed(2)}</span>`;
 function ceilWhy(c, k, g, note) {
   const st = c.stat, lbl = (STAT_LABEL[st] || st).toLowerCase(), out = [];
   const rival = c.team === g.home ? g.away : g.home;
@@ -2525,7 +2527,7 @@ function ceilItem(l, c, g, note, i) {
     <div class="aa-h">${i != null ? `<span class="aa-n">${i + 1}</span>` : `<span></span>`}<div class="aa-t">${face(l.player, false, l.team)}<div><b class="ceil-lb">${pn(l.player, l.gid, l.stat, true, l.team)} ${sti(l.stat)}${k}+ ${esc(STAT_LABEL[l.stat] || l.stat)}</b><div class="kind">${esc(l.team)} · ${i != null ? `<a href="#${l.gid}">${esc(l.game)}</a> · ` : ""}${c.noline ? "sin línea de la casa" : `línea de la casa ${c.main ?? c.line}`}</div></div></div>
       <div class="aa-qs"><div class="aa-q"><span class="num"><b>${pct(l.p, 0)}</b></span><span class="kind">prob.</span></div>
         <div class="aa-q"><span class="num"><b>${(c.dec_min ?? l.dec_min).toFixed(2)}</b></span><span class="kind">cuota mínima</span></div>
-        <div class="aa-q"><span class="num">≈ ${l.dec.toFixed(2)}</span><span class="kind">casa (estimada)</span></div></div>${done ? "" : addBtn(key)}</div>
+        <div class="aa-q">${ceilEst(l.noq, l.dec)}<span class="kind">${l.noq ? "sin estimación" : "casa (estimada)"}</span></div></div>${done ? "" : addBtn(key)}</div>
     <ul class="aa-why">${ceilWhy({ ...c, main: c.main ?? c.line }, k, g, note).map(w => `<li${/ojo/.test(w) ? ' class="warn"' : ""}>${w}</li>`).join("")}</ul>
     ${res ? `<div class="ceil-res">${resPill(res)}${act != null ? ` <span class="muted">hizo <b>${act}</b></span>` : ` <span class="muted">no jugó</span>`}</div>` : ""}
   </li>`;
@@ -2543,7 +2545,7 @@ function ceilSection(scope = "reg") {
   return `<section class="section" id="techo">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>Techo alto del día</h2>
-    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación.</p>
+    <p class="lede">Líneas bastante más altas que la de la casa (+4 puntos, +2 rebotes o asistencias, +2 triples, +1 robo o tapón desde 3, +2 reb+ast) que el modelo ve alcanzables por el contexto del partido: bajas, minutos, rival y ritmo. Son para combinadas de cuota alta tipo Bet Builder, así que la mayoría <b>no</b> pasa: en el backtest (22–28 nov) las 5 mejores de cada día pasaron 4 de cada 10 veces. La prob. ya viene corregida porque el modelo exagera los techos. Si tu casa paga más que la <b>cuota mínima</b>, tiene valor; la cuota ≈ es solo una estimación (en robos, tapones y reb+ast no la damos).</p>
     ${inCruce ? `<p class="muted ceil-cruce">${inCruce === 1 ? "Una línea de techo del día está" : `${inCruce} líneas de techo del día están`} arriba, en <a href="#cruces">Cruces favorables → Pueden llevar a…</a>, junto al cruce que la explica.</p>` : ""}
     ${today.length ? `<ol class="aa-list">${today.map((l, i) => ceilItem(l, l, ceilGame(l), "", i)).join("")}</ol>` : inCruce ? "" : `<div class="panel"><div class="empty">Hoy ningún jugador tiene una línea de techo con buena probabilidad.</div></div>`}
     ${past.length ? `<p class="muted ceil-rec">Jornadas anteriores: pasaron <b>${w} de ${past.length}</b> líneas de techo de esta sección (${pct(w / past.length, 0)}).</p>` : ""}
@@ -2558,8 +2560,8 @@ function ceilTab(d) {
     <h2>Techo alto</h2>
     <p class="lede">Por jugador, las líneas X+ bastante por encima de la de la casa que el modelo ve alcanzables en este partido (hasta 3 escalones). La prob. ya viene corregida; si tu casa paga más que la cuota mínima, tiene valor.</p>
     <ol class="aa-list">${cs.map(c => c.rungs.map((r, j) => {
-      const l = { kind: "prop", label: `${c.player} ${r.k}+ ${STAT_LABEL[c.stat] || c.stat}`, player: c.player, team: c.team, line: r.k - 0.5, stat: c.stat, side: "over", p: r.p, dec: r.dec, gid: d.id, game };
-      return j ? `<li class="ceil-more">${dlbl(l)} <span class="muted">· ${pct(r.p, 0)} · cuota mínima ${r.dec_min.toFixed(2)} · ≈ ${r.dec.toFixed(2)}</span>${c.actual !== undefined ? ` ${resPill(c.actual == null ? null : c.actual >= r.k ? "won" : "lost")}` : addBtn(regLeg(l, d.id, game))}</li>` : ceilItem(l, { ...c, main: c.line, dec_min: r.dec_min }, g, note(c.team));
+      const l = { kind: "prop", label: `${c.player} ${r.k}+ ${STAT_LABEL[c.stat] || c.stat}`, player: c.player, team: c.team, line: r.k - 0.5, stat: c.stat, side: "over", p: r.p, dec: r.dec, noq: r.noq, gid: d.id, game };
+      return j ? `<li class="ceil-more">${dlbl(l)} <span class="muted">· ${pct(r.p, 0)} · cuota mínima ${r.dec_min.toFixed(2)}${r.noq ? "" : ` · ≈ ${r.dec.toFixed(2)}`}</span>${c.actual !== undefined ? ` ${resPill(c.actual == null ? null : c.actual >= r.k ? "won" : "lost")}` : addBtn(regLeg(l, d.id, game))}</li>` : ceilItem(l, { ...c, main: c.line, dec_min: r.dec_min }, g, note(c.team));
     }).join("")).join("")}</ol>
   </section>`;
 }
@@ -4996,6 +4998,8 @@ function planBSection(todays, thr) {
 // porque su desviación relativa es enorme), como mucho 3 por estadística, y debajo "Pueden llevar a…": las líneas de
 // techo alto de esos mismos cruces (index ceil_cruce + ceil_top), en filas compactas para no repetir lo que ya dice la
 // tarjeta del cruce. La sección Techo alto, más abajo, no vuelve a explicar la DvP de esas líneas: enlaza aquí.
+// 15-dic: en "Pueden llevar a…" también robos (con cruce pasan algo más de lo que dice el modelo); tapones no
+const MUP_CEIL_STATS = ["pts", "reb", "ast", "fg3m", "stl"];
 const MUP_STATS = ["pts", "reb", "ast", "fg3m"], MUP_PER = 3, MUP_MAX = 12, MUP_CEIL = 6, MUP_CEIL_PER = 2;
 const mupKey = (player, stat) => nName(player) + "|" + stat;
 function mupPlan(allBets) {
@@ -5010,7 +5014,7 @@ function mupPlan(allBets) {
   });
   // techo de los cruces: escalón más probable por jugador y estadística, sin partidos empezados ni bajas
   const seen = new Set(), ceil = [], nSt = {};
-  [...((INDEX.ceil_cruce || {})[DAY] || []), ...((INDEX.ceil_top || {})[DAY] || []).filter(l => l.dvp && l.dvp.rank > (l.dvp.n || 30) * 5 / 6)]
+  [...((INDEX.ceil_cruce || {})[DAY] || []), ...((INDEX.ceil_top || {})[DAY] || []).filter(l => MUP_CEIL_STATS.includes(l.stat) && l.dvp && l.dvp.rank > (l.dvp.n || 30) * 5 / 6)]
     .filter(l => !l.result && l.actual === undefined && !isOut(l.gid, l.player) && !gameLocked(INDEX.games.find(g => g.id === l.gid) || {}))
     .sort((x, y) => y.p - x.p).forEach(l => {
       const k = mupKey(l.player, l.stat);
@@ -5035,7 +5039,7 @@ function mupCeilRow(l, hasCard) {
     <div class="mc-who">${face(l.player, false, l.team)}<div><b>${pn(l.player, l.gid, l.stat, true, l.team)}</b>
       <span class="mc-k">${sti(l.stat)}<b class="num">${k}+</b> ${esc(STAT_LABEL[l.stat] || l.stat)}</span>
       <span class="muted mc-sub">${hasCard ? `línea de la casa ${l.main}` : l.noline ? "sin línea de la casa" : `línea de la casa ${l.main}`}${hasCard ? "" : ` · ${esc(opp)} ${d.rank}.º de ${d.n || 30} en lo que concede a los ${esc(d.pos || "")}`}</span></div></div>
-    <div class="mc-q"><span><b class="num">${pct(l.p, 0)}</b><small>prob.</small></span><span><b class="num">${(l.dec_min || 0).toFixed(2)}</b><small>cuota mín.</small></span><span><span class="num">≈ ${l.dec.toFixed(2)}</span><small>estimada</small></span></div>
+    <div class="mc-q"><span><b class="num">${pct(l.p, 0)}</b><small>prob.</small></span><span><b class="num">${(l.dec_min || 0).toFixed(2)}</b><small>cuota mín.</small></span>${l.noq ? "" : `<span><span class="num">≈ ${l.dec.toFixed(2)}</span><small>estimada</small></span>`}</div>
     <div class="mc-act">${addBtn(key)}</div>
   </li>`;
 }
