@@ -1,6 +1,14 @@
 # Cambios del modelo
 
 
+## Re-medición 15-dic (jornadas 1-14 dic) y cambios desde el 16-dic (Nicolas eligió "Sí, los tres cambios")
+- Picks con valor: 102-56 (64,6%), +10,4 u, ROI +6,6% (Unders 88-47 +9,2 u, Overs 14-9 +1,2 u). Sin cambios de modelo:
+  el peso de la casa (log loss 0,6720 casa vs 0,6725 con 30% modelo) y los minutos 50/50 (MIN_L10_W 0,75 empeora:
+  log loss props 0,7159 -> 0,7181) se quedan igual.
+- Errores de cuota: R 65-35 (+7,4 u) sigue. S 7-9 (−3,8 u) se apaga (ERR_S_OFF). P: todas las marcadas 51-44
+  (+9,2 u, ROI +9,7%) pero solo 3 publicadas: desde ERR_P_FROM tiene 5 lugares propios por jornada en err_cap.
+- Rachas en observación: 44-46 (−12 u), todas 207-195 (−25,6 u): se retiran (OBS_OFF); la web las oculta.
+
 ## Modelo 1.8.2 — 2026-12-04: asistencias y rebotes con tracking (aprobado por Nicolas el 3-dic)
 - Idea de Nicolas (gráfico de rotobot.ai): las asistencias potenciales y las oportunidades de rebote de nba.com se
   repiten de un partido a otro (~0,9) mucho más que las asistencias y rebotes finales.

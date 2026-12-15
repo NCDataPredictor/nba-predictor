@@ -254,6 +254,12 @@ ERR_RULES = {"A": dict(up=0.084, hit=0.630, casa=0.546, n=449), "B": dict(up=0.1
              "R": dict(up=0.178, hit=0.750, casa=0.572, n=92, per="1-30 nov"),
              "S": dict(up=0.099, hit=0.636, casa=0.537, n=367, per="1-30 nov")}
 ERR_ACTIVE = ("R", "S")
+# 15-dic (re-medición 1-14 dic, Nicolas eligió "Sí, los tres cambios"): S publicada 7-9 (−3,8 u) y todas las marcadas
+# +1,8% -> se apaga desde la jornada ERR_S_OFF. R sigue (65-35, +7,4 u). P (errores de precio) casi no entraba porque
+# su EV (4-10%) queda debajo del de R (~25%): desde ERR_P_FROM tiene ERR_P_DAILY lugares propios, además de los
+# ERR_DAILY (todas las P marcadas en 1-14 dic: 51-44, +9,2 u, ROI +9,7%).
+ERR_S_OFF = "2026-12-16"
+ERR_P_FROM, ERR_P_DAILY = "2026-12-16", 5
 ERR_LOW = ("fg3m", "ast", "stl", "blk", "tov")
 ERR_UNDER = ("pts", "reb", "pr", "ra", "pra", "pa", "fg3m")
 ERR_PER_PLAYER, ERR_DAILY = 2, 10
@@ -283,7 +289,7 @@ def odds_errors(cfg, bets, co_odds):
         elif b["side"] == "under" and not p.get("starter") and ln > 0 and (
                 (st == "reb" and avg <= 0.9 * ln) or (st in ("fg3m", "pts") and avg <= ln)):
             rule = "S"
-        if rule not in ERR_ACTIVE:
+        if rule not in ERR_ACTIVE or (rule == "S" and cfg["game"]["date"] >= ERR_S_OFF):
             continue
         R = ERR_RULES[rule]
         pe = min(b["p_mkt"] + R["up"], 0.95)
@@ -355,6 +361,9 @@ def price_errors(date, bets, region):
 OBS_STREAK = (3, 5)
 OBS_MIN_DEC = 1.70
 OBS_DAILY = 8
+# 15-dic (re-medición 1-14 dic): las publicadas fueron 44-46 (−12 u), todas las marcadas 207-195 (−25,6 u), igual que en
+# noviembre. Nicolas eligió retirarlas: desde OBS_OFF no se marcan (b["streak"] se sigue calculando para la web).
+OBS_OFF = "2026-12-16"
 
 
 def streak_obs(date, bets, summ_players):
@@ -378,6 +387,8 @@ def streak_obs(date, bets, summ_players):
             else:
                 break
         b["streak"] = n
+        if date >= OBS_OFF:
+            continue
         m, l5 = mins.get(b["player"]), sum(h["line"]["min"] for h in hist[:5]) / 5
         mean = b.get("mean")
         if not (OBS_STREAK[0] <= n <= OBS_STREAK[1] and b["dec"] >= OBS_MIN_DEC and mean is not None and m is not None
@@ -534,24 +545,33 @@ def watch_cap(rs, max_daily=WATCH_DAILY):
 
 
 def err_cap(rs, max_player=ERR_PER_PLAYER, max_daily=ERR_DAILY):
-    """Elige los errores de cuota de la jornada (b["err_pick"]) entre los partidos sin jugar, por EV."""
+    """Elige los errores de cuota de la jornada (b["err_pick"]) entre los partidos sin jugar, por EV.
+    Desde ERR_P_FROM la regla P tiene primero ERR_P_DAILY lugares propios (no cuentan en max_daily)."""
     cands = sorted(((b["err"]["ev"], i, b) for i, r in enumerate(rs) for b in r["bets"] if b.get("err")),
                    key=lambda x: -x[0])
     for r in rs:
         for b in r["bets"]:
             b.pop("err_pick", None)
-    n, per, fam = 0, {}, set()
-    for _, i, b in cands:
-        if n >= max_daily:
-            break
-        k = (rs[i]["id"], b["player"])
-        f = (k, PICK_FAMILY.get(b.get("stat"), b.get("stat")))
-        if per.get(k, 0) >= max_player or f in fam:
-            continue
-        fam.add(f)
-        per[k] = per.get(k, 0) + 1
-        b["err_pick"] = True
-        n += 1
+    per, fam = {}, set()
+
+    def take(pool, cap):
+        n = 0
+        for _, i, b in pool:
+            if n >= cap:
+                break
+            if b.get("err_pick"):
+                continue
+            k = (rs[i]["id"], b["player"])
+            f = (k, PICK_FAMILY.get(b.get("stat"), b.get("stat")))
+            if per.get(k, 0) >= max_player or f in fam:
+                continue
+            fam.add(f)
+            per[k] = per.get(k, 0) + 1
+            b["err_pick"] = True
+            n += 1
+
+    take([c for c in cands if c[2]["err"]["r"] == "P" and rs[c[1]]["game"]["date"] >= ERR_P_FROM], ERR_P_DAILY)
+    take(cands, max_daily)
     return rs
 
 
