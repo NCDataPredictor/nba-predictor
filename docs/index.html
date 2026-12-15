@@ -405,6 +405,8 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .h2h-lbl { all: unset; cursor: pointer; font: inherit; color: var(--accent); text-transform: inherit; letter-spacing: inherit } .h2h-lbl:hover { text-decoration: underline }
 .h2h-sum { display: flex; gap: 10px; flex-wrap: wrap } .h2h-sum > div { flex: 1 1 90px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; display: grid; gap: 2px }
 .h2h-sum small { color: var(--muted); font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .05em } .h2h-sum b { font: 700 20px var(--mono) }
+.dh-cell { border: 0; margin: 0; width: 100%; font: inherit; color: inherit; text-align: inherit; cursor: pointer } .dh-cell .v { text-decoration: underline dotted; text-underline-offset: 3px } .dh-cell:hover, .dh-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.dh-t td:nth-child(2) { text-align: left; white-space: normal } .dh-t th:nth-child(2) { text-align: left } .dh-t tr.dh-2 td { border-top: 0 } .dh-t .kind { display: block; font-size: 12px }
 .h2h-list td { white-space: nowrap } .h2h-hit { background: var(--good-soft); color: var(--good); font-weight: 700 } .h2h-miss { background: var(--bad-soft); color: var(--bad) }
 .pc-hr button.c { font: inherit; color: inherit; background: none; cursor: pointer; width: 100% } .pc-hr button.c:hover, .pc-hr button.c:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
 .pc-hr button.c .k::after, .l1-btn .kind::after { content: " ›" }
@@ -2697,8 +2699,8 @@ function mvDraw(d, t, v) {
   const pos = Object.entries(A.dvp);
   const dvp = pos.length ? `<div class="mv-block"><h3>Lo que ${esc(o)} concede por posición <small>· por 48 min, ajustado por calendario</small></h3>
     <div class="mv-rows">${pos.map(([p, r]) => `<div class="dvp-row"><div class="dvp-pos"><b>${p}</b><span>${r.players.length ? r.players.slice(0, 3).map(x => esc(x.name)).join(" · ") : "sin jugadores de " + esc(t) + " en la rotación"}</span></div>
-      ${Object.entries(r.stats).map(([k, c]) => `<div class="cell ${rankCls(c.rank, true)}" title="Media de liga ${c.lg}"><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></div>`).join("")}</div>`).join("")}</div>
-    <p class="foot">Lo que permite ${esc(o)} a cada posición rival (statpick.ai), con los jugadores de ${esc(t)} que juegan ahí. El modelo usa este dato para repartir la producción de ${esc(t)} entre posiciones: sube un poco la proyección de las posiciones en verde y baja la de las rojas.</p></div>` : "";
+      ${Object.entries(r.stats).map(([k, c]) => DH_KEY[k] ? `<button type="button" class="cell dh-cell ${rankCls(c.rank, true)}" title="Ver qué hicieron los ${esc(p)} rivales de ${esc(o)} en sus últimos partidos"${dhAttrs(o, p, DH_KEY[k], d.game.date)}><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></button>` : `<div class="cell ${rankCls(c.rank, true)}" title="Media de liga ${c.lg}"><span class="k">${k}</span><span class="v">${c.value}</span><span class="rk">#${c.rank} · liga ${c.lg}</span></div>`).join("")}</div>`).join("")}</div>
+    <p class="foot">Lo que permite ${esc(o)} a cada posición rival (statpick.ai), con los jugadores de ${esc(t)} que juegan ahí. El modelo usa este dato para repartir la producción de ${esc(t)} entre posiciones: sube un poco la proyección de las posiciones en verde y baja la de las rojas. Toca puntos, rebotes, asistencias o triples para ver qué hicieron los rivales de esa posición en sus últimos partidos frente a su línea.</p></div>` : "";
   const sty = A.styles.filter(x => x.freq >= 0.03);
   const verdict = x => { const dl = x.exp_ppp - x.lg_ppp;
     return dl >= 0.05 ? `<span class="pill value">Ventaja ${esc(t)}</span>` : dl <= -0.05 ? `<span class="pill neg">Ventaja ${esc(o)}</span>` : `<span class="pill flat">Parejo</span>`; };
@@ -4503,6 +4505,47 @@ document.addEventListener("click", e => {
 }, true);
 document.addEventListener("click", e => { if (e.target.closest("[data-h2back]") && H2H.last) { e.preventDefault(); (H2H.fn || openH2H)(H2H.last); } });
 
+// "¿Qué le han hecho a esa posición?" (15-dic, pedido de Nicolas): desde la DvP (Análisis → Por posición y las tarjetas
+// de Cruces favorables), los últimos partidos de ese equipo con lo que hicieron los rivales de esa posición frente a su
+// línea de la casa y a la proyección del modelo de ese día. Datos: data/dvp_hist.json (nba/dvp_hist.py). La posición es
+// la misma de la DvP: puesto en el quinteto proyectado para los titulares, posición listada para los suplentes.
+const DH_KEY = { PTS: "pts", REB: "reb", AST: "ast", "3PM": "fg3m" };
+let DVPH = null;
+const dvphLoad = () => DVPH || (DVPH = getJSON("data/dvp_hist.json").catch(() => null));
+const dhAttrs = (team, pos, st, date) => team && pos && st ? ` data-dht="${esc(team)}" data-dhp="${esc(pos)}" data-dhs="${esc(st)}" data-dhd="${esc(date || "")}"` : "";
+async function openDvpHist(a) {
+  const dlg = $("#gbox");
+  H2H.last = a; H2H.fn = openDvpHist; GB.back = null;
+  const st = a.s, lbl = (STAT_LABEL[st] || st).toLowerCase(), n = +a.n || 5;
+  $("#gb-title").innerHTML = `${logo(a.t)} Lo que ${esc(a.t)} concede a los ${esc(a.p)}`;
+  $("#gb-sub").textContent = `${STAT_LABEL[st] || st} · sus últimos ${n} partidos`; $("#gb-body").innerHTML = `<p class="muted">Cargando…</p>`;
+  if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+  const D = await dvphLoad();
+  if (H2H.last !== a) return;
+  const G = (((D && D.teams[a.t]) || {})[a.p] || []).filter(g => !a.d || g.d < a.d), all = G.length;
+  const games = G.slice(0, n);
+  if (!games.length) { $("#gb-body").innerHTML = `<p class="muted">Aún no tenemos partidos publicados de ${esc(a.t)} con jugadores de esa posición.</p>`; return; }
+  const rows = games.flatMap(g => g.rows.filter(r => r[2][st]).map((r, i) => ({ g, i, name: r[0], min: r[1], v: r[2][st][0], L: r[2][st][1], m: r[2][st][2] })));
+  const withL = rows.filter(x => x.L != null), over = withL.filter(x => x.v > x.L).length;
+  const withM = rows.filter(x => x.m != null), overM = withM.filter(x => x.v > x.m).length;
+  const main = rows.filter(x => x.i === 0), avg = main.reduce((t, x) => t + x.v, 0) / (main.length || 1);
+  const cls = (a2, b2) => b2 && a2 / b2 >= .6 ? "pos" : b2 && a2 / b2 <= .4 ? "neg" : "";
+  const dt = d => `${d.slice(8, 10)}/${d.slice(5, 7)}`;
+  $("#gb-body").innerHTML = `
+    <div class="h2h-sum"><div><small>${esc(a.p)} principal, promedio</small><b>${avg.toFixed(1)}</b></div>${withL.length ? `<div><small>Pasaron su línea</small><b class="${cls(over, withL.length)}">${over} de ${withL.length}</b></div>` : ""}${withM.length ? `<div><small>Superaron al modelo</small><b class="${cls(overM, withM.length)}">${overM} de ${withM.length}</b></div>` : ""}</div>
+    <div class="tbl-wrap h2h-list"><table class="gb-t dh-t"><thead><tr><th>Fecha</th><th>Jugador</th><th>Hizo</th><th>Línea</th><th>Modelo</th></tr></thead><tbody>
+    ${rows.map(x => `<tr${x.i ? ' class="dh-2"' : ""}><td>${x.i ? "" : `<b>${dt(x.g.d)}</b><span class="kind">${esc(x.g.opp)}</span>`}</td><td>${esc(x.name)}<span class="kind">${x.min} min</span></td>
+      <td class="num${x.L != null ? (x.v > x.L ? " h2h-hit" : " h2h-miss") : ""}">${x.v}</td><td class="num">${x.L ?? `<span class="muted">—</span>`}</td><td class="num muted">${x.m ?? "—"}</td></tr>`).join("")}
+    </tbody></table></div>
+    ${all > n ? `<p><button type="button" class="h2h-go" data-dht="${esc(a.t)}" data-dhp="${esc(a.p)}" data-dhs="${esc(st)}" data-dhd="${esc(a.d || "")}" data-dhn="${Math.min(all, 10)}">Ver ${Math.min(all, 10)} partidos →</button></p>` : ""}
+    <p class="muted">Rivales de ${esc(a.t)} que jugaron de ${esc(a.p)} (12+ min; como mucho 2 por partido, el de más minutos primero): ${lbl} que hicieron, la línea de la casa de ese día (verde si la pasaron) y lo que proyectaba el modelo. La posición es la misma de la DvP: el puesto en el quinteto para los titulares y la posición listada para los suplentes.</p>`;
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-dht]"); if (!t) return;
+  e.preventDefault(); e.stopPropagation();
+  openDvpHist({ t: t.dataset.dht, p: t.dataset.dhp, s: t.dataset.dhs, n: t.dataset.dhn, d: t.dataset.dhd });
+}, true);
+
 // Últimos partidos tocables (15-nov, pedido de Nicolas): la caja Últ. 10 de los picks, de Rachas y del asistente, y las
 // cajas Últ. 5/10/20/temporada de la ficha, abren la lista de esos partidos con la línea de hoy; cada uno abre su box score.
 // Fuente: data/players/<fecha>.json (sus últimos 40 partidos de temporada regular, esta temporada y la pasada).
@@ -5057,7 +5100,7 @@ function matchupSection(allBets, thr) {
       return `<article class="mcard mup${up ? " mup-up" : ""}"><header>${face(b.player)}<div><b>${pn(b.player, b._gid, b.stat, true)}</b><span class="muted"><a href="#${esc(b._gid)}">${esc(b._game)}</a>${up ? `<span class="tag">Techo ↓</span>` : ""}</span></div></header>
         <div class="mup-pick">${sti(b.stat)}${esc(b.label.slice(b.player.length).trim())} <span class="muted">@ ${(b.dec || 0).toFixed(2)}</span></div>
         <div class="mup-dvp"><span class="rk ${over ? "hi" : "lo"}">${d.rank}º<small>de ${d.n || 30}</small></span><span>${esc(opp)} ${over ? "concede" : "solo concede"} <b>${d.value}</b> ${esc((STAT_LABEL[b.stat] || b.stat).toLowerCase())} a los ${esc(d.pos)} (liga ${d.lg})</span></div>
-        ${b.hr.l10 ? `<div class="mup-l10 muted">Últ. 10: <button type="button" class="l1-btn" title="Ver sus últimos partidos"${l10Attrs(b.player, b._gid, b.stat, b.line, over)}>${hrPct(b.hr.l10)}</button></div>` : ""}</article>`;
+        <div class="mup-l10 muted">${b.hr.l10 ? `Últ. 10: <button type="button" class="l1-btn" title="Ver sus últimos partidos"${l10Attrs(b.player, b._gid, b.stat, b.line, over)}>${hrPct(b.hr.l10)}</button> · ` : ""}<button type="button" class="l1-btn" title="Qué hicieron los ${esc(d.pos)} rivales de ${esc(opp)} en sus últimos 5 partidos"${dhAttrs(opp, d.pos, b.stat, (b._gid || "").slice(0, 10))}>Los ${esc(d.pos)} vs ${esc(opp)}<span class="kind"></span></button></div></article>`;
     }), "mup-row")}
     ${ceil.length ? `<div class="mup-lead">
       <h3>Pueden llevar a…</h3>
