@@ -917,6 +917,15 @@ dialog.pcard .g-body > p.muted { margin-top: 8px }
 .spk.lbl i em .tlogo b { position: static; font: 700 6px var(--mono); color: var(--tf) }
 .pc-model { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; font-size: 14px }
 .pc-model .k { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.zn-w { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; align-items: center }
+.zn-court { width: 100%; height: auto; display: block }
+.zn-lines { stroke: var(--line); stroke-width: 1.5 } .zn-lines path, .zn-lines circle { stroke: color-mix(in srgb, var(--ink) 35%, transparent) }
+.zn-pct text { font: 700 13px var(--mono); fill: var(--ink); text-anchor: middle } .zn-pct text.sm { font-size: 9px }
+.zn-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 13px }
+.zn-l li { display: grid; grid-template-columns: 1fr auto 3.2em 3.6em; gap: 6px; align-items: baseline } .zn-l b.pos, .zn-l b.neg { font-size: 11px } .zn .pos { color: var(--good) } .zn .neg { color: var(--bad) }
+.zn-b { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px } .zn-b small { font-weight: 700 }
+.zn-f { flex-wrap: nowrap; overflow-x: auto } .zn-f button { white-space: nowrap }
+@media (max-width: 480px) { .zn-w { grid-template-columns: 1fr } .zn-court { max-width: 300px; margin: 0 auto } }
 .pc-role { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; font-size: 14px }
 .pc-role .k { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
 .pc-role table { width: 100%; border-collapse: collapse; font-size: 13px }
@@ -4263,9 +4272,9 @@ async function openCard(name, gid, st, line) {
   $("#pc-title").textContent = name; $("#pc-sub").textContent = ""; $("#pc-body").innerHTML = `<p class="muted">Cargando…</p>`;
   if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
   const me = PC;
-  const [F, d] = await Promise.all([playersOf(date), !gid ? null : cache[gid] ? cache[gid] : getJSON(`data/${gid}.json`).then(x => (cache[gid] = x)).catch(() => null)]);
+  const [F, d, zonas] = await Promise.all([playersOf(date), !gid ? null : cache[gid] ? cache[gid] : getJSON(`data/${gid}.json`).then(x => (cache[gid] = x)).catch(() => null), zonasLoad()]);
   if (PC !== me) return;
-  Object.assign(PC, { F, d, P: F && F.players[name], sp: d && d.summary.players.find(p => p.name === name) });
+  Object.assign(PC, { F, d, zonas, P: F && F.players[name], sp: d && d.summary.players.find(p => p.name === name) });
   drawCard();
 }
 // prob. del modelo de pasar una línea, con la escalera X+ del resumen (P de llegar a cada entero)
@@ -4323,6 +4332,37 @@ function roleBlock(P, st) {
     ${R.m.map(([n, o, w, wo]) => `<tr><td>${esc(n)}${o ? `<span class="out-tag">falta hoy</span>` : ""}</td>${cellR(w)}${cellR(wo, roVal(w, s0))}</tr>`).join("")}
     </tbody></table></div><span class="muted">Medias reales de esta temporada. Verde/rojo: sube o baja al menos 1 sin ese compañero.</span></div>`;
 }
+// "Dónde tira" (15-dic, pedido de Nicolas: Dyson Daniels sin Jalen Johnson, Dosunmu con LaMelo): sus tiros por zona en la
+// temporada y cómo cambian con / sin cada compañero de 20+ min (data/zonas.json, nba/zonas.py con los tiros de nba.com
+// que baja el PC). Rebotes y asistencias no tienen zona en nba.com: van como promedio con / sin debajo del mapa.
+let ZONAS = null;
+const zonasLoad = () => ZONAS || (ZONAS = getJSON("data/zonas.json").catch(() => null));
+const ZN_SHORT = ["Aro", "Pintura", "Media", "Esquina 3", "Triple"];
+function zoneBlock(name, P) {
+  const Z = PC.zonas && PC.zonas.players[name]; if (!Z) return "";
+  const out = new Set(((P.ro || {}).out) || []);
+  if (PC.zsp === undefined) PC.zsp = (Z.sp || []).findIndex(x => out.has(x.m)) >= 0 ? `s${(Z.sp || []).findIndex(x => out.has(x.m))}` : "all";
+  const sel = PC.zsp, sp = sel === "all" ? null : (Z.sp || [])[+sel.slice(1)], side = sp ? (sel[0] === "s" ? sp.sin : sp.con) : Z;
+  if (!side || !side.n) return "";
+  const per = (S, i) => S.z[i][0] / S.n, tot = S => S.z.reduce((a, x) => a + x[0], 0) / S.n;
+  const T = tot(side), mxs = Math.max(...side.z.map((_, i) => per(side, i) / (T || 1)), .01);
+  const fill = i => `color-mix(in srgb, var(--accent) ${Math.round(12 + 70 * (per(side, i) / (T || 1)) / mxs)}%, var(--surface))`;
+  const sh = i => T ? Math.round(100 * per(side, i) / T) + "%" : "—";
+  const dl = i => { if (!sp) return ""; const d = per(side, i) - per(Z, i); return Math.abs(d) >= .6 ? `<b class="${d > 0 ? "pos" : "neg"}">${d > 0 ? "▲" : "▼"}${Math.abs(d).toFixed(1)}</b>` : ""; };
+  const court = `<svg class="zn-court" viewBox="0 0 300 200" role="img" aria-label="Reparto de sus tiros por zona">
+    <rect x="0" y="0" width="300" height="200" rx="6" fill="${fill(4)}"/><rect x="0" y="140" width="22" height="60" fill="${fill(3)}"/><rect x="278" y="140" width="22" height="60" fill="${fill(3)}"/>
+    <path d="M22 200V140A135 135 0 0 1 278 140V200Z" fill="${fill(2)}"/><rect x="100" y="80" width="100" height="120" fill="${fill(1)}"/><path d="M122 200A28 28 0 0 1 178 200Z" fill="${fill(0)}"/>
+    <g class="zn-lines" fill="none"><path d="M22 200V140A135 135 0 0 1 278 140V200M100 200V80H200V200M122 200A28 28 0 0 1 178 200"/><circle cx="150" cy="186" r="4"/></g>
+    <g class="zn-pct"><text x="150" y="166">${sh(0)}</text><text x="150" y="120">${sh(1)}</text><text x="150" y="70">${sh(2)}</text><text x="11" y="176" class="sm">${sh(3)}</text><text x="150" y="30">${sh(4)}</text></g></svg>`;
+  const chips = [["all", "Temporada"], ...(Z.sp || []).flatMap((x, i) => [[`s${i}`, `Sin ${x.m}`], [`c${i}`, `Con ${x.m}`]])];
+  const b = side.b, b0 = Z.b, bd = (k, l) => b && b0 ? `<span>${l} <b>${b[k]}</b>${sp && Math.abs(b[k] - b0[k]) >= 1 ? ` <small class="${b[k] > b0[k] ? "pos" : "neg"}">${b[k] > b0[k] ? "+" : ""}${(b[k] - b0[k]).toFixed(1)}</small>` : ""}</span>` : "";
+  return `<div class="pc-role zn"><span class="k">Dónde tira${sp ? ` · ${sel[0] === "s" ? "sin" : "con"} ${esc(sp.m)}` : ""} · ${side.n} PJ</span>
+    ${(Z.sp || []).length ? `<div class="filters zn-f" role="group" aria-label="Con o sin un compañero">${chips.map(([v, t]) => `<button type="button" data-zsp="${v}" aria-pressed="${v === sel}">${esc(t)}${v !== "all" && out.has((Z.sp[+v.slice(1)] || {}).m) && v[0] === "s" ? " · hoy" : ""}</button>`).join("")}</div>` : ""}
+    <div class="zn-w">${court}<ul class="zn-l">${ZN_SHORT.map((z, i) => `<li><span>${z}</span><b class="num">${per(side, i).toFixed(1)}</b><small class="muted">${side.z[i][0] ? Math.round(100 * side.z[i][1] / side.z[i][0]) + "%" : "—"}</small>${dl(i)}</li>`).join("")}</ul></div>
+    ${b ? `<div class="zn-b">${bd(0, "Min")}${bd(1, "Pts")}${bd(2, "Reb")}${bd(3, "Ast")}</div>` : ""}
+    <span class="muted">Tiros por partido en cada zona y su acierto (nba.com${ZONAS_F()}). El color y el % del mapa son el reparto de sus tiros (media distancia rodea la pintura; triple de esquina a los lados).${sp ? " ▲▼: cambio de tiros por partido frente a toda la temporada." : ""} Rebotes y asistencias no tienen zona: van como promedio.</span></div>`;
+}
+const ZONAS_F = () => PC.zonas && PC.zonas.fetched ? `, ${esc(PC.zonas.fetched.slice(0, 10))}` : "";
 function drawCard() {
   const { P, F, sp, name, date } = PC, body = $("#pc-body");
   const g = INDEX.games.find(x => x.id === PC.gid);
@@ -4368,6 +4408,7 @@ function drawCard() {
       ${isMkt && (m[3] != null || m[4] != null) ? `<div class="muted">Con la línea de la casa, la probabilidad publicada (modelo mezclado con la casa) es Over ${m[3] != null ? pct(m[3], 0) : "—"} · Under ${m[4] != null ? pct(m[4], 0) : "—"}${m[1] && m[3] != null ? ` · EV Over ${evTxt(m[3] * m[1] - 1)}` : ""}${m[2] && m[4] != null ? ` · EV Under ${evTxt(m[4] * m[2] - 1)}` : ""}.</div>` : lp ? `<div class="muted">Con otra línea la probabilidad es solo la del modelo, sin mezclar con la casa.</div>` : ""}
     </div>` : ""}
     ${roleBlock(P, st)}
+    ${zoneBlock(name, P)}
     ${rows.length ? `<details><summary class="muted">Ver los partidos en tabla</summary><div class="tbl-wrap"><table class="pc-tbl"><thead><tr><th>Fecha</th><th>Rival</th><th class="r">Min</th><th class="r">${STAT_SHORT[st] || st}</th><th class="r">vs ${L}</th></tr></thead><tbody>
       ${rows.slice(0, PC.n).map(x => `<tr><td>${esc(x.r[F.ix.date])}</td><td>${x.r[F.ix.home] === 0 ? "@ " : x.r[F.ix.home] === 1 ? "vs " : ""}${esc(x.r[F.ix.opp] || "?")}</td><td class="r num">${x.r[F.ix.min] ?? "—"}</td><td class="r num"><b>${x.v}</b></td><td class="r">${ouPill(x.v > L ? "over" : x.v < L ? "under" : "push")}</td></tr>`).join("")}</tbody></table></div></details>` : ""}
     <div class="pc-foot">${PC.gid && location.hash !== "#" + PC.gid ? `<a href="#${esc(PC.gid)}" data-pc-go>Ver el partido</a>` : ""}<span class="muted">Temporada regular de esta temporada y la pasada (game logs de nba.com, box scores y H2H). Barras verdes: por encima de la línea; rojas: por debajo.</span></div>`;
@@ -4376,8 +4417,9 @@ function drawCard() {
   li.addEventListener("change", () => { const v = parseFloat(li.value.replace(",", ".")); if (!isNaN(v) && v >= 0) PC.line = v; drawCard(); });
 }
 $("#pc-body").addEventListener("click", e => {
-  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go]"); if (!t || !PC) return;
+  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go], [data-zsp]"); if (!t || !PC) return;
   if (t.hasAttribute("data-pc-go")) { $("#pcard").close(); return; }
+  if (t.dataset.zsp) { PC.zsp = t.dataset.zsp; drawCard(); return; }
   if (t.dataset.pcst) { PC.st = t.dataset.pcst; PC.line = null; }
   else if (t.dataset.pcf) { const k = t.dataset.pcf, v = t.dataset.v; PC[k] = k === "min" || k === "n" ? +v : v; }
   else if (t.dataset.pcl === "mkt") PC.line = null;

@@ -2663,6 +2663,11 @@ def main():
         dvp_hist.build()
     except Exception as e:
         print(f"ERROR dvp_hist: {e}")
+    try:  # "Dónde tira" de la ficha (15-dic, solo web): docs/data/zonas.json si el PC ya bajó datos/zonas/
+        import zonas
+        zonas.build()
+    except Exception as e:
+        print(f"ERROR zonas: {e}")
     import player_cards  # ficha de jugador y rachas: docs/data/players/<fecha>.json de las jornadas tocadas
     for date in sorted({os.path.basename(p)[:10] for p in paths} | sim_dates):
         if any(g["date"] == date and "result" not in g for g in games) or not os.path.exists(os.path.join(OUT, "players", f"{date}.json")):

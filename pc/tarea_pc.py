@@ -7,6 +7,7 @@ Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_
     python pc/tarea_pc.py betano   [--fecha 2026-12-04] [--sin-push]
     python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
     python pc/tarea_pc.py roles    [--fecha 2026-12-04] [--sin-push] [--hist 2026-11-09,2026-11-16]  (también en "rankings")
+    python pc/tarea_pc.py zonas    [--fecha 2026-12-04] [--sin-push]   (también en "rankings")
 
 rankings: las 54 peticiones de nba/fuentes/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
           recibe ráfagas) -> datos/db/raw/<fecha>/page_dump.txt -> `python nba/fuentes/ingest_dump.py <fecha> --no-build` (sumas de
@@ -20,6 +21,9 @@ tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y tempo
           modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
 roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> datos/roles/<fecha>.json
           (sección "Roles y estilos" del Análisis y backtest de posición funcional); ~17 consultas.
+zonas:    tiros de la temporada por equipo (shotchartdetail, 30 consultas) -> datos/zonas/<temporada>.json con los tiros
+          de cada jugador en cada partido por zona (aro, pintura, media, triple de esquina, triple frontal), para el
+          mapa de zonas con/sin un compañero de la ficha de jugador (15-dic). También corre dentro de "rankings".
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
 import json, math, os, shutil, subprocess, sys, time
@@ -366,6 +370,50 @@ def roles(date, push, hist=()):
         publish(paths, f"Roles y uso NBA.com {date} (tarea del PC, sin Claude)")
 
 
+# ---------------------------------------------------------------- zonas de tiro por partido (15-dic)
+TEAM_IDS = {"ATL": 37, "BOS": 38, "CLE": 39, "NOP": 40, "CHI": 41, "DAL": 42, "DEN": 43, "GSW": 44, "HOU": 45, "LAC": 46,
+            "LAL": 47, "MIA": 48, "MIL": 49, "MIN": 50, "BKN": 51, "NYK": 52, "ORL": 53, "IND": 54, "PHI": 55, "PHX": 56,
+            "POR": 57, "SAC": 58, "SAS": 59, "OKC": 60, "TOR": 61, "UTA": 62, "MEM": 63, "WAS": 64, "DET": 65, "CHA": 66}
+ZONE_OF = {"Restricted Area": 0, "In The Paint (Non-RA)": 1, "Mid-Range": 2, "Left Corner 3": 3, "Right Corner 3": 3,
+           "Above the Break 3": 4}  # Backcourt se descarta
+
+
+def shotchart_url(team_id, season=None):
+    return (f"{BASE}shotchartdetail?AheadBehind=&CFID=&CFPARAMS=&ClutchTime=&Conference=&ContextFilter="
+            f"&ContextMeasure=FGA&DateFrom=&DateTo=&Division=&EndPeriod=10&EndRange=28800&GROUP_ID=&GameEventID="
+            f"&GameID=&GameSegment=&GroupID=&GroupMode=&GroupQuantity=5&LastNGames=0&LeagueID=00&Location=&Month=0"
+            f"&OnOff=&OpponentTeamID=0&Outcome=&PORound=0&Period=0&PlayerID=0&PlayerID1=&PlayerID2=&PlayerID3="
+            f"&PlayerID4=&PlayerID5=&PlayerPosition=&PointDiff=&Position=&RangeType=0&RookieYear=&Season={season or SEASONS[0]}"
+            f"&SeasonSegment=&SeasonType=Regular%20Season&ShotClockRange=&StartPeriod=1&StartRange=0&StarterBench="
+            f"&TeamID=16106127{team_id}&VsConference=&VsDivision=&VsPlayerID1=&VsPlayerID2=&VsPlayerID3=&VsPlayerID4="
+            f"&VsPlayerID5=&VsTeamID=")
+
+
+def zonas(date, push):
+    """datos/zonas/<temporada>.json: {"zones": [...], "games": {"YYYY-MM-DD|EQUIPO": {jugador: [[intentos, anotados] x 5]}}}"""
+    H, ses = stats_headers(), requests.Session()
+    G = {}
+    for t, tid in TEAM_IDS.items():
+        for x in _rs(ses, H, shotchart_url(tid), f"zonas {t}"):
+            z = ZONE_OF.get(x.get("SHOT_ZONE_BASIC"))
+            d = str(x.get("GAME_DATE") or "")
+            if z is None or len(d) != 8:
+                continue
+            row = G.setdefault(f"{d[:4]}-{d[4:6]}-{d[6:]}|{t}", {}).setdefault(x["PLAYER_NAME"], [[0, 0] for _ in range(5)])
+            row[z][0] += 1
+            row[z][1] += int(x.get("SHOT_MADE_FLAG") or 0)
+    if len(G) < 30:
+        raise SystemExit(f"zonas: solo {len(G)} partidos-equipo, algo falló")
+    out = {"season": SEASONS[0], "fetched": f"{datetime.now(ET):%Y-%m-%d %H:%M} ET",
+           "zones": ["Aro", "Pintura", "Media distancia", "Triple de esquina", "Triple frontal"], "games": G}
+    os.makedirs(os.path.join(HERE, "datos", "zonas"), exist_ok=True)
+    json.dump(out, open(os.path.join(HERE, "datos", "zonas", f"{SEASONS[0]}.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, separators=(",", ":"))
+    log(f"zonas: {len(G)} partidos-equipo -> datos/zonas/{SEASONS[0]}.json")
+    if push:
+        publish([f"datos/zonas/{SEASONS[0]}.json"], f"Zonas de tiro NBA.com {date} (tarea del PC, sin Claude)")
+
+
 # ---------------------------------------------------------------- Betano (solo lectura)
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
@@ -501,10 +549,18 @@ def main():
                 code = 1
             time.sleep(5)
             rankings(date, push)
+            time.sleep(5)
+            try:  # al final: el borrador de las 10:45 no lo necesita
+                zonas(date, push)
+            except SystemExit as e:
+                log("ERROR zonas:", e.code)
+                code = 1
         elif what == "tracking":
             tracking(date, push)
         elif what == "roles":
             roles(date, push, a[a.index("--hist") + 1].split(",") if "--hist" in a else ())
+        elif what == "zonas":
+            zonas(date, push)
         elif what == "betano":
             betano(date, push)
         else:
