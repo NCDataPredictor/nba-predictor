@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:47+00:00",
+ "generated": "2026-12-16T07:36+00:00",
  "value_ev": 0.0,
  "min_p": 0.55,
  "model": "1.8.2",
@@ -75,7 +75,7 @@
   "2026-12-15": {
    "morning": "2026-12-15T16:24+00:00",
    "pregame": "2026-12-16T03:17+00:00",
-   "results": "2026-12-16T06:47+00:00"
+   "results": "2026-12-16T07:36+00:00"
   }
  },
  "history": [
@@ -818,16 +818,16 @@
   {
    "date": "2026-12-15",
    "model": "1.8.2",
-   "games": 1,
+   "games": 2,
    "winners_ok": 1,
-   "clv_beat": 1,
-   "clv_same": 3,
-   "clv_lost": 0,
-   "picks_won": 4,
-   "picks_lost": 0,
-   "units": 2.66,
+   "clv_beat": 3,
+   "clv_same": 4,
+   "clv_lost": 1,
+   "picks_won": 5,
+   "picks_lost": 3,
+   "units": 0.27,
    "sgp_won": 1,
-   "sgp_lost": 0,
+   "sgp_lost": 2,
    "cross_won": 0,
    "cross_lost": 0
   }
@@ -1039,19 +1039,19 @@
    "first": "2026-12-04",
    "last": "2026-12-15",
    "days": 11,
-   "games": 57,
+   "games": 58,
    "winners_ok": 35,
-   "picks_won": 87,
-   "picks_lost": 46,
-   "units": 9.85,
-   "roi": 0.0741,
+   "picks_won": 88,
+   "picks_lost": 49,
+   "units": 7.46,
+   "roi": 0.0545,
    "sgp_won": 44,
-   "sgp_lost": 87,
+   "sgp_lost": 89,
    "cross_won": 6,
    "cross_lost": 2,
-   "clv_beat": 43,
-   "clv_same": 47,
-   "clv_lost": 43
+   "clv_beat": 45,
+   "clv_same": 48,
+   "clv_lost": 44
   }
  ],
  "parlays": {
@@ -45756,7 +45756,9 @@
        "key": "Jarrett Allen|pts|over|14.5"
       }
      ],
-     "key": "Donovan Clingan|reb|over|13.5"
+     "key": "Donovan Clingan|reb|over|13.5",
+     "result": "lost",
+     "actual": 8
     },
     {
      "kind": "prop",
@@ -45952,7 +45954,9 @@
        "key": "Peyton Watson|reb|over|5.5"
       }
      ],
-     "key": "Devin Vassell|fg3m|over|3.5"
+     "key": "Devin Vassell|fg3m|over|3.5",
+     "result": "lost",
+     "actual": 2
     }
    ],
    "n": 2,
@@ -45966,8 +45970,8 @@
    "style": "ceil",
    "games": 2,
    "max_under": 1.0,
-   "result": null,
-   "units": null
+   "result": "lost",
+   "units": -1.0
   }
  },
  "ceil_top": {
@@ -51435,7 +51439,9 @@
     "mpg": 27.4,
     "opp_out": [],
     "noline": false,
-    "tip_et": "23:00"
+    "tip_et": "23:00",
+    "actual": 8,
+    "result": "lost"
    },
    {
     "kind": "prop",
@@ -51525,7 +51531,9 @@
     "mpg": 32.6,
     "opp_out": [],
     "noline": false,
-    "tip_et": "23:00"
+    "tip_et": "23:00",
+    "actual": 9,
+    "result": "lost"
    },
    {
     "kind": "prop",
@@ -52138,7 +52146,9 @@
      "n": 30
     },
     "noline": false,
-    "tip_et": "23:00"
+    "tip_et": "23:00",
+    "actual": 6,
+    "result": "lost"
    },
    {
     "kind": "prop",
@@ -52167,7 +52177,9 @@
      "n": 30
     },
     "noline": false,
-    "tip_et": "23:00"
+    "tip_et": "23:00",
+    "actual": 30,
+    "result": "won"
    },
    {
     "kind": "prop",
@@ -53051,10 +53063,10 @@
     6.09
    ],
    "2026-12a": [
-    18,
+    19,
     9,
-    -2.55,
-    10.67
+    -3.55,
+    11.29
    ]
   },
   "ast|over|tit|<0.8|par": {
@@ -53079,10 +53091,10 @@
     0.36
    ],
    "2026-12a": [
-    42,
+    44,
     11,
-    3.8,
-    9.55
+    1.8,
+    10.06
    ]
   },
   "ast|over|tit|>=1.2|par": {
@@ -53275,10 +53287,10 @@
     3.04
    ],
    "2026-12a": [
-    7,
+    8,
     3,
-    -0.41,
-    3.1
+    -1.41,
+    3.62
    ]
   },
   "ast|under|tit|0.8-0.95|par": {
@@ -53295,10 +53307,10 @@
     29.22
    ],
    "2026-12a": [
-    40,
+    41,
     24,
-    1.9,
-    22.97
+    0.9,
+    23.58
    ]
   },
   "ast|under|tit|0.8-0.95|sin": {
@@ -53501,10 +53513,10 @@
     32.54
    ],
    "2026-12a": [
-    142,
-    68,
-    -12.56,
-    74.31
+    145,
+    69,
+    -13.75,
+    76.06
    ]
   },
   "blk|under|sup|0.95-1.05|par": {
@@ -53531,10 +53543,10 @@
     4.8
    ],
    "2026-12a": [
-    26,
-    18,
-    -3.33,
-    20.75
+    27,
+    19,
+    -3.21,
+    21.64
    ]
   },
   "blk|under|sup|>=1.2|par": {
@@ -53765,10 +53777,10 @@
     8.66
    ],
    "2026-12a": [
-    32,
-    22,
-    2.95,
-    20.94
+    33,
+    23,
+    3.59,
+    21.55
    ]
   },
   "comb|over|tit|0.8-0.95|par": {
@@ -53799,10 +53811,10 @@
     10.02
    ],
    "2026-12a": [
-    211,
+    212,
     76,
-    4.33,
-    75.88
+    3.33,
+    76.31
    ]
   },
   "comb|over|tit|0.95-1.05|par": {
@@ -53853,10 +53865,10 @@
     69.09
    ],
    "2026-12a": [
-    200,
-    96,
-    -21.84,
-    108.05
+    205,
+    97,
+    -25.12,
+    110.77
    ]
   },
   "comb|over|tit|1.05-1.2|x+": {
@@ -53867,10 +53879,10 @@
     5.36
    ],
    "2026-12a": [
-    295,
+    296,
     172,
-    14.26,
-    165.49
+    13.26,
+    166.05
    ]
   },
   "comb|over|tit|<0.8|par": {
@@ -53901,10 +53913,10 @@
     4.18
    ],
    "2026-12a": [
-    113,
+    116,
     22,
-    -28.76,
-    29.73
+    -31.76,
+    30.6
    ]
   },
   "comb|over|tit|>=1.2|par": {
@@ -53935,10 +53947,10 @@
     5.78
    ],
    "2026-12a": [
-    84,
-    57,
-    6.58,
-    53.96
+    86,
+    59,
+    7.83,
+    55.19
    ]
   },
   "comb|under|sup|0.8-0.95|par": {
@@ -53975,10 +53987,10 @@
     8.14
    ],
    "2026-12a": [
-    38,
+    39,
     23,
-    4.57,
-    20.64
+    3.57,
+    21.16
    ]
   },
   "comb|under|sup|1.05-1.2|par": {
@@ -54427,10 +54439,10 @@
     38.82
    ],
    "2026-12a": [
-    61,
+    62,
     35,
-    4.79,
-    32.69
+    3.79,
+    33.26
    ]
   },
   "fg3m|over|tit|1.05-1.2|sin": {
@@ -54487,10 +54499,10 @@
     55.97
    ],
    "2026-12a": [
-    81,
+    84,
     37,
-    -17.6,
-    46.96
+    -20.6,
+    48.84
    ]
   },
   "fg3m|over|tit|>=1.2|sin": {
@@ -54589,10 +54601,10 @@
     8.94
    ],
    "2026-12a": [
-    10,
+    11,
     8,
-    2.2,
-    6.59
+    1.2,
+    7.36
    ]
   },
   "fg3m|under|sup|<0.8|sin": {
@@ -54623,10 +54635,10 @@
     3.92
    ],
    "2026-12a": [
-    14,
-    4,
-    -6.11,
-    6.88
+    15,
+    5,
+    -5.5,
+    7.5
    ]
   },
   "fg3m|under|tit|0.8-0.95|par": {
@@ -54717,10 +54729,10 @@
     9.15
    ],
    "2026-12a": [
-    19,
-    11,
-    2.41,
-    10.07
+    20,
+    12,
+    2.94,
+    10.72
    ]
   },
   "fg3m|under|tit|1.05-1.2|sin": {
@@ -55271,10 +55283,10 @@
     4.54
    ],
    "2026-12a": [
-    27,
-    14,
-    -2.32,
-    15.34
+    28,
+    15,
+    -1.68,
+    15.95
    ]
   },
   "pts|over|sup|>=1.2|x+": {
@@ -55413,10 +55425,10 @@
     37.27
    ],
    "2026-12a": [
-    40,
+    41,
     20,
-    -2.7,
-    21.48
+    -3.7,
+    21.99
    ]
   },
   "pts|over|tit|1.05-1.2|sin": {
@@ -55433,10 +55445,10 @@
     27.69
    ],
    "2026-12a": [
-    106,
-    56,
-    -7.17,
-    60.1
+    108,
+    57,
+    -7.32,
+    61.21
    ]
   },
   "pts|over|tit|1.05-1.2|x+": {
@@ -55447,10 +55459,10 @@
     5.5
    ],
    "2026-12a": [
-    161,
+    162,
     80,
-    -17.52,
-    89.66
+    -18.52,
+    90.25
    ]
   },
   "pts|over|tit|<0.8|par": {
@@ -55489,10 +55501,10 @@
     3.2
    ],
    "2026-12a": [
-    179,
+    182,
     25,
-    -61.75,
-    37.94
+    -64.75,
+    38.76
    ]
   },
   "pts|over|tit|>=1.2|par": {
@@ -55563,10 +55575,10 @@
     7.13
    ],
    "2026-12a": [
-    13,
-    9,
-    3.65,
-    7.09
+    14,
+    10,
+    4.28,
+    7.7
    ]
   },
   "pts|under|sup|0.8-0.95|sin": {
@@ -55643,10 +55655,10 @@
     1.1
    ],
    "2026-12a": [
-    10,
+    11,
     6,
-    1.06,
-    5.44
+    0.06,
+    5.95
    ]
   },
   "pts|under|sup|1.05-1.2|sin": {
@@ -55697,10 +55709,10 @@
     3.39
    ],
    "2026-12a": [
-    15,
-    9,
-    1.15,
-    8.47
+    16,
+    10,
+    1.77,
+    9.09
    ]
   },
   "pts|under|sup|>=1.2|par": {
@@ -55831,10 +55843,10 @@
     8.47
    ],
    "2026-12a": [
-    12,
-    6,
-    -0.78,
-    6.5
+    13,
+    7,
+    0.14,
+    7.02
    ]
   },
   "pts|under|tit|1.05-1.2|sin": {
@@ -56021,10 +56033,10 @@
     11.38
    ],
    "2026-12a": [
-    19,
-    10,
-    -0.7,
-    10.01
+    20,
+    11,
+    0.15,
+    10.55
    ]
   },
   "reb|over|sup|1.05-1.2|sin": {
@@ -56069,10 +56081,10 @@
     1.08
    ],
    "2026-12a": [
-    34,
-    9,
-    3.65,
-    8.41
+    35,
+    10,
+    5.55,
+    8.76
    ]
   },
   "reb|over|sup|>=1.2|par": {
@@ -56109,10 +56121,10 @@
     2.3
    ],
    "2026-12a": [
-    10,
-    7,
-    1.74,
-    5.98
+    11,
+    8,
+    2.38,
+    6.59
    ]
   },
   "reb|over|sup|>=1.2|x+": {
@@ -56165,10 +56177,10 @@
     2.56
    ],
    "2026-12a": [
-    30,
+    31,
     11,
-    5.23,
-    9.68
+    4.23,
+    10.05
    ]
   },
   "reb|over|tit|0.95-1.05|par": {
@@ -56219,10 +56231,10 @@
     59.48
    ],
    "2026-12a": [
-    102,
-    56,
-    0.97,
-    56.05
+    104,
+    58,
+    2.78,
+    57.1
    ]
   },
   "reb|over|tit|1.05-1.2|sin": {
@@ -56273,10 +56285,10 @@
     0.79
    ],
    "2026-12a": [
-    41,
+    44,
     4,
-    -22.2,
-    9.31
+    -25.2,
+    10.03
    ]
   },
   "reb|over|tit|>=1.2|par": {
@@ -56475,10 +56487,10 @@
     25.16
    ],
    "2026-12a": [
-    37,
-    18,
-    -4.88,
-    20.82
+    38,
+    19,
+    -4.12,
+    21.39
    ]
   },
   "reb|under|tit|0.8-0.95|sin": {
@@ -56637,10 +56649,10 @@
     2.81
    ],
    "2026-12a": [
-    62,
-    36,
-    3.66,
-    34.12
+    65,
+    38,
+    4.12,
+    35.72
    ]
   },
   "stl|over|sup|>=1.2|x+": {
@@ -56687,10 +56699,10 @@
     26.3
    ],
    "2026-12a": [
-    128,
-    77,
-    7.99,
-    72.06
+    129,
+    78,
+    8.69,
+    72.65
    ]
   },
   "stl|under|sup|0.8-0.95|par": {
@@ -56701,10 +56713,10 @@
     4.34
    ],
    "2026-12a": [
-    8,
+    9,
     6,
-    2.15,
-    4.75
+    1.15,
+    5.34
    ]
   },
   "stl|under|sup|0.95-1.05|par": {
@@ -56729,10 +56741,10 @@
     2.51
    ],
    "2026-12a": [
-    21,
+    22,
     13,
-    -1.46,
-    14.04
+    -2.46,
+    14.64
    ]
   },
   "stl|under|sup|>=1.2|par": {
@@ -56855,10 +56867,10 @@
     8.54
    ],
    "2026-12a": [
-    44,
-    15,
-    -16.69,
-    23.78
+    45,
+    16,
+    -15.55,
+    24.25
    ]
   },
   "stocks|over|tit|1.05-1.2|x+": {
@@ -56877,10 +56889,10 @@
     24.81
    ],
    "2026-12a": [
-    74,
-    31,
-    -19.58,
-    42.13
+    75,
+    32,
+    -18.64,
+    42.65
    ]
   },
   "stocks|under|sup|0.8-0.95|par": {
@@ -56933,10 +56945,10 @@
     10.63
    ],
    "2026-12a": [
-    29,
-    16,
-    -1.11,
-    16.65
+    30,
+    17,
+    -0.49,
+    17.27
    ]
   },
   "stocks|under|tit|0.95-1.05|par": {
@@ -57101,10 +57113,10 @@
   },
   "comb|under|sup|0.8-0.95|sin": {
    "2026-12a": [
-    49,
+    50,
     29,
-    1.76,
-    27.92
+    0.76,
+    28.56
    ]
   },
   "comb|over|tit|0.95-1.05|sin": {
@@ -57141,26 +57153,26 @@
   },
   "comb|over|tit|1.05-1.2|sin": {
    "2026-12a": [
-    339,
-    196,
-    7.23,
-    192.21
+    343,
+    198,
+    6.67,
+    194.54
    ]
   },
   "comb|under|tit|0.8-0.95|sin": {
    "2026-12a": [
-    210,
-    107,
-    -23.4,
-    119.89
+    212,
+    109,
+    -21.9,
+    121.03
    ]
   },
   "fg3m|over|tit|<0.8|x+": {
    "2026-12a": [
-    45,
+    46,
     8,
-    -11.55,
-    10.17
+    -12.55,
+    10.48
    ]
   },
   "comb|under|sup|0.8-0.95|x+": {
@@ -57173,10 +57185,10 @@
   },
   "ast|over|tit|0.8-0.95|x+": {
    "2026-12a": [
-    22,
+    23,
     6,
-    -4.7,
-    7.57
+    -5.7,
+    8.0
    ]
   },
   "fg3m|over|tit|>=1.2|x+": {
@@ -57205,26 +57217,26 @@
   },
   "comb|under|tit|0.8-0.95|x+": {
    "2026-12a": [
-    150,
-    81,
-    -6.14,
-    84.27
+    151,
+    82,
+    -5.43,
+    84.85
    ]
   },
   "comb|under|sup|0.95-1.05|sin": {
    "2026-12a": [
-    17,
+    20,
     11,
-    2.55,
-    9.48
+    -0.45,
+    11.23
    ]
   },
   "comb|over|sup|>=1.2|sin": {
    "2026-12a": [
-    71,
-    27,
-    -23.98,
-    40.55
+    73,
+    29,
+    -22.61,
+    41.74
    ]
   },
   "comb|under|tit|<0.8|sin": {
@@ -57293,10 +57305,10 @@
   },
   "comb|under|sup|<0.8|sin": {
    "2026-12a": [
-    59,
-    35,
-    1.22,
-    34.07
+    60,
+    36,
+    1.98,
+    34.64
    ]
   },
   "ast|over|sup|0.8-0.95|x+": {
@@ -57445,10 +57457,10 @@
   },
   "pts|under|sup|0.95-1.05|x+": {
    "2026-12a": [
+    4,
     3,
-    3,
-    2.43,
-    1.66
+    1.43,
+    2.23
    ]
   },
   "reb|under|sup|<0.8|x+": {
@@ -398023,7 +398035,8 @@
      "open": [
       14.5,
       1.744
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398069,7 +398082,8 @@
      "open": [
       12.5,
       1.744
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398115,7 +398129,8 @@
      "open": [
       12.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     }
    ],
    "value_bets": [
@@ -398180,7 +398195,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398232,7 +398248,8 @@
      "open": [
       0.5,
       1.435
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398295,7 +398312,8 @@
       0.5,
       1.306
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398348,7 +398366,8 @@
       1.5,
       1.654
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     }
    ],
    "parlays": [
@@ -398366,7 +398385,9 @@
        "dec": 1.306,
        "ev": 0.004,
        "gid": "2026-12-15-DEN-at-POR",
-       "game": "DEN @ POR"
+       "game": "DEN @ POR",
+       "result": "lost",
+       "actual": 1
       },
       {
        "kind": "prop",
@@ -398380,7 +398401,9 @@
        "dec": 1.612,
        "ev": 0.0,
        "gid": "2026-12-15-DEN-at-POR",
-       "game": "DEN @ POR"
+       "game": "DEN @ POR",
+       "result": "won",
+       "actual": 0
       }
      ],
      "n": 2,
@@ -398390,7 +398413,8 @@
      "dec": 2.11,
      "fair": 2.1,
      "ev": 0.004,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "lost"
     },
     {
      "legs": [
@@ -398406,7 +398430,9 @@
        "dec": 1.445,
        "ev": 0.009,
        "gid": "2026-12-15-DEN-at-POR",
-       "game": "DEN @ POR"
+       "game": "DEN @ POR",
+       "result": "lost",
+       "actual": 0
       },
       {
        "kind": "prop",
@@ -398420,7 +398446,9 @@
        "dec": 1.661,
        "ev": 0.01,
        "gid": "2026-12-15-DEN-at-POR",
-       "game": "DEN @ POR"
+       "game": "DEN @ POR",
+       "result": "lost",
+       "actual": 2
       },
       {
        "kind": "prop",
@@ -398434,7 +398462,9 @@
        "dec": 1.76,
        "ev": 0.043,
        "gid": "2026-12-15-DEN-at-POR",
-       "game": "DEN @ POR"
+       "game": "DEN @ POR",
+       "result": "lost",
+       "actual": 17
       }
      ],
      "n": 3,
@@ -398444,7 +398474,8 @@
      "dec": 4.22,
      "fair": 3.98,
      "ev": 0.061,
-     "type": "sgp"
+     "type": "sgp",
+     "result": "lost"
     }
    ],
    "model_picks": [
@@ -398472,7 +398503,8 @@
        5
       ]
      },
-     "mean": 5.3
+     "mean": 5.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398498,7 +398530,8 @@
        5
       ]
      },
-     "mean": 18.2
+     "mean": 18.2,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398524,7 +398557,8 @@
        5
       ]
      },
-     "mean": 10.7
+     "mean": 10.7,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398550,7 +398584,8 @@
        4
       ]
      },
-     "mean": 7.4
+     "mean": 7.4,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398576,7 +398611,8 @@
        5
       ]
      },
-     "mean": 10.1
+     "mean": 10.1,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398602,7 +398638,8 @@
        5
       ]
      },
-     "mean": 6.3
+     "mean": 6.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398628,7 +398665,8 @@
        4
       ]
      },
-     "mean": 2.3
+     "mean": 2.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398654,7 +398692,8 @@
        5
       ]
      },
-     "mean": 17.1
+     "mean": 17.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398680,7 +398719,8 @@
        5
       ]
      },
-     "mean": 4.6
+     "mean": 4.6,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398706,7 +398746,8 @@
        4
       ]
      },
-     "mean": 13.4
+     "mean": 13.4,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398732,7 +398773,8 @@
        4
       ]
      },
-     "mean": 8.7
+     "mean": 8.7,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398758,7 +398800,8 @@
        5
       ]
      },
-     "mean": 13.6
+     "mean": 13.6,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398784,7 +398827,8 @@
        5
       ]
      },
-     "mean": 12.3
+     "mean": 12.3,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398810,7 +398854,8 @@
        5
       ]
      },
-     "mean": 8.3
+     "mean": 8.3,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398836,7 +398881,8 @@
        5
       ]
      },
-     "mean": 7.0
+     "mean": 7.0,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398862,7 +398908,8 @@
        5
       ]
      },
-     "mean": 18.2
+     "mean": 18.2,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398888,7 +398935,8 @@
        4
       ]
      },
-     "mean": 3.0
+     "mean": 3.0,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398921,7 +398969,8 @@
        "n": 30
       }
      },
-     "mean": 2.1
+     "mean": 2.1,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -398947,7 +398996,8 @@
        5
       ]
      },
-     "mean": 9.9
+     "mean": 9.9,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398973,7 +399023,8 @@
        4
       ]
      },
-     "mean": 3.1
+     "mean": 3.1,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -398999,7 +399050,8 @@
        5
       ]
      },
-     "mean": 4.5
+     "mean": 4.5,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399025,7 +399077,8 @@
        5
       ]
      },
-     "mean": 1.9
+     "mean": 1.9,
+     "result": "won"
     }
    ],
    "err_bets": [
@@ -399089,7 +399142,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -399152,11 +399206,12 @@
       0.5,
       1.7
      ],
+     "err_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -399218,7 +399273,8 @@
       0.5,
       1.306
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -399274,7 +399330,8 @@
       0.5,
       1.852
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399336,7 +399393,8 @@
       5.5,
       2.148
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399392,7 +399450,8 @@
       1.5,
       1.474
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399448,7 +399507,8 @@
       1.5,
       1.586
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     }
    ],
    "obs_bets": [
@@ -399500,7 +399560,8 @@
       6.5,
       1.653
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399556,7 +399617,8 @@
       0.5,
       1.765
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399606,7 +399668,8 @@
       1.5,
       1.794
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399656,7 +399719,8 @@
       7.5,
       1.987
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     }
    ],
    "watch_bets": [
@@ -399704,7 +399768,8 @@
       10.5,
       1.698
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399757,7 +399822,8 @@
       10.5,
       1.806
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -399810,7 +399876,8 @@
       11.5,
       1.799
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399862,7 +399929,8 @@
       1.5,
       1.654
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399914,7 +399982,8 @@
       2.5,
       1.847
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -399959,11 +400028,12 @@
       4.5,
       1.871
      ],
+     "watch_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
-     },
-     "watch_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -400008,7 +400078,8 @@
       5.5,
       2.085
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400060,7 +400131,8 @@
       9.5,
       1.848
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400105,7 +400177,8 @@
       2.5,
       1.621
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -400157,7 +400230,8 @@
       2.5,
       1.734
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400204,7 +400278,8 @@
       "fair": 0.286,
       "sc": 0.141
      },
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400251,7 +400326,8 @@
       "fair": 0.29,
       "sc": 0.294
      },
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     }
    ],
    "all_bets": [
@@ -400305,7 +400381,8 @@
      "open": [
       14.5,
       1.744
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400350,7 +400427,8 @@
      "open": [
       12.5,
       1.744
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400395,7 +400473,8 @@
      "open": [
       12.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400440,7 +400519,8 @@
      "open": [
       3.5,
       2.176
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400478,7 +400558,8 @@
      "open": [
       0.5,
       2.348
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400516,7 +400597,8 @@
      "open": [
       0.5,
       17.25
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400562,7 +400644,8 @@
      "open": [
       13.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400608,7 +400691,8 @@
      "open": [
       20.5,
       1.824
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400647,7 +400731,8 @@
      "open": [
       15.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400694,6 +400779,7 @@
       4.5,
       1.912
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -400736,7 +400822,8 @@
      "open": [
       18.5,
       1.799
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400774,7 +400861,8 @@
      "open": [
       0.5,
       5.367
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400820,7 +400908,8 @@
      "open": [
       27.5,
       1.824
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400859,7 +400948,8 @@
      "open": [
       14.5,
       1.69
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -400898,7 +400988,8 @@
      "open": [
       24.5,
       1.707
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400936,7 +401027,8 @@
      "open": [
       0.5,
       10.542
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -400982,7 +401074,8 @@
       10.5,
       1.698
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401028,7 +401121,8 @@
      "open": [
       6.5,
       1.714
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401067,7 +401161,8 @@
      "open": [
       10.5,
       1.714
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401113,7 +401208,8 @@
      "open": [
       12.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401152,7 +401248,8 @@
      "open": [
       11.5,
       1.816
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401199,6 +401296,7 @@
       4.5,
       1.654
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -401241,7 +401339,8 @@
      "open": [
       3.5,
       1.833
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401286,7 +401385,8 @@
      "open": [
       13.5,
       1.695
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401331,7 +401431,8 @@
      "open": [
       17.5,
       1.856
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401384,7 +401485,8 @@
       10.5,
       1.806
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "ml",
@@ -401425,7 +401527,8 @@
      "open": [
       null,
       2.077
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401475,7 +401578,8 @@
       6.5,
       1.653
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401521,7 +401625,8 @@
      "open": [
       8.5,
       1.856
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401573,7 +401678,8 @@
      "open": [
       13.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -401614,7 +401720,8 @@
      "open": [
       1.5,
       1.938
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401660,7 +401767,8 @@
      "open": [
       11.5,
       1.668
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401706,7 +401814,8 @@
      "open": [
       29.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401759,7 +401868,8 @@
       11.5,
       1.799
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -401797,7 +401907,8 @@
      "open": [
       0.5,
       1.696
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401859,7 +401970,8 @@
       0.5,
       1.7
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -401910,7 +402022,8 @@
      "open": [
       0.5,
       1.435
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "total",
@@ -401951,7 +402064,8 @@
      "open": [
       233.5,
       1.928
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402014,11 +402128,12 @@
       0.5,
       1.7
      ],
+     "err_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
-     },
-     "err_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -402057,7 +402172,8 @@
      "open": [
       22.5,
       1.75
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402119,7 +402235,8 @@
       0.5,
       1.306
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -402171,7 +402288,8 @@
      "open": [
       1.5,
       1.919
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -402223,7 +402341,8 @@
       1.5,
       1.654
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402275,7 +402394,8 @@
       2.5,
       1.847
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402326,7 +402446,8 @@
      "open": [
       14.5,
       1.864
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402371,11 +402492,12 @@
       4.5,
       1.871
      ],
+     "watch_pick": true,
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
-     },
-     "watch_pick": true
+     }
     },
     {
      "kind": "prop",
@@ -402420,7 +402542,8 @@
      "open": [
       5.5,
       1.627
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402465,7 +402588,8 @@
      "open": [
       0.5,
       2.048
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -402511,6 +402635,7 @@
       9.5,
       1.852
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -402552,7 +402677,8 @@
      "open": [
       16.5,
       1.791
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402591,6 +402717,7 @@
       8.5,
       1.983
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -402639,7 +402766,8 @@
      "open": [
       4.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402684,7 +402812,8 @@
      "open": [
       2.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402735,7 +402864,8 @@
      "open": [
       1.5,
       1.569
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402773,7 +402903,8 @@
      "open": [
       30.5,
       1.862
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402818,7 +402949,8 @@
      "open": [
       2.5,
       1.576
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402863,7 +402995,8 @@
      "open": [
       1.5,
       1.477
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402901,7 +403034,8 @@
      "open": [
       5.5,
       1.865
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -402939,7 +403073,8 @@
      "open": [
       14.5,
       1.99
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -402978,6 +403113,7 @@
       5.5,
       1.737
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -403026,7 +403162,8 @@
      "open": [
       18.5,
       1.846
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403071,7 +403208,8 @@
      "open": [
       2.5,
       1.546
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403116,7 +403254,8 @@
      "open": [
       16.5,
       1.836
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403161,7 +403300,8 @@
      "open": [
       25.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403199,7 +403339,8 @@
      "open": [
       9.5,
       1.784
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403237,7 +403378,8 @@
      "open": [
       32.5,
       1.82
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -403282,7 +403424,8 @@
      "open": [
       11.5,
       1.819
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403327,7 +403470,8 @@
      "open": [
       1.5,
       2.366
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403372,7 +403516,8 @@
      "open": [
       0.5,
       2.092
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403417,7 +403562,8 @@
      "open": [
       13.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -403462,7 +403608,8 @@
      "open": [
       2.5,
       1.898
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403508,6 +403655,7 @@
       0.5,
       1.491
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -403567,7 +403715,8 @@
       0.5,
       1.852
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403613,6 +403762,7 @@
       0.5,
       1.654
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -403661,7 +403811,8 @@
      "open": [
       0.5,
       2.136
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -403706,7 +403857,8 @@
      "open": [
       0.5,
       1.414
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -403751,7 +403903,8 @@
      "open": [
       20.5,
       1.816
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403789,7 +403942,8 @@
      "open": [
       12.5,
       1.833
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403827,7 +403981,8 @@
      "open": [
       15.5,
       1.894
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403872,7 +404027,8 @@
      "open": [
       0.5,
       1.184
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403923,7 +404079,8 @@
      "open": [
       0.5,
       1.107
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -403961,7 +404118,8 @@
      "open": [
       13.5,
       1.663
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404006,7 +404164,8 @@
       5.5,
       2.085
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404051,7 +404210,8 @@
      "open": [
       39.5,
       1.75
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404096,7 +404256,8 @@
      "open": [
       0.5,
       3.638
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404148,7 +404309,8 @@
       9.5,
       1.848
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404193,7 +404355,8 @@
      "open": [
       1.5,
       1.471
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404231,7 +404394,8 @@
      "open": [
       13.5,
       1.868
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404282,7 +404446,8 @@
      "open": [
       4.5,
       1.889
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404327,7 +404492,8 @@
      "open": [
       1.5,
       2.21
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404389,7 +404555,8 @@
       5.5,
       2.148
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404427,7 +404594,8 @@
      "open": [
       14.5,
       1.886
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404472,7 +404640,8 @@
      "open": [
       2.5,
       2.339
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404517,7 +404686,8 @@
      "open": [
       0.5,
       2.136
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404562,7 +404732,8 @@
      "open": [
       35.5,
       1.784
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404606,7 +404777,8 @@
      "open": [
       11.5,
       1.751
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404644,7 +404816,8 @@
      "open": [
       1.5,
       1.533
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404689,7 +404862,8 @@
      "open": [
       8.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404734,7 +404908,8 @@
      "open": [
       1.5,
       2.136
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404772,7 +404947,8 @@
      "open": [
       29.5,
       1.868
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404810,7 +404986,8 @@
      "open": [
       1.5,
       2.303
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404866,7 +405043,8 @@
       1.5,
       1.474
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404910,7 +405088,8 @@
      "open": [
       1.5,
       2.14
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -404948,7 +405127,8 @@
      "open": [
       6.5,
       1.873
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -404985,7 +405165,8 @@
      "open": [
       0.5,
       13.417
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405030,7 +405211,8 @@
       2.5,
       1.621
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405075,7 +405257,8 @@
      "open": [
       6.5,
       1.737
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405113,7 +405296,8 @@
      "open": [
       7.5,
       1.795
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405158,7 +405342,8 @@
      "open": [
       2.5,
       1.837
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405203,7 +405388,8 @@
      "open": [
       0.5,
       2.382
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405248,7 +405434,8 @@
      "open": [
       17.5,
       1.707
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405293,7 +405480,8 @@
      "open": [
       0.5,
       2.092
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405338,7 +405526,8 @@
      "open": [
       1.5,
       2.586
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405376,7 +405565,8 @@
      "open": [
       26.5,
       1.864
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405422,6 +405612,7 @@
       0.5,
       1.565
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -405470,7 +405661,8 @@
      "open": [
       2.5,
       2.183
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405526,7 +405718,8 @@
       1.5,
       1.586
      ],
-     "err_pick": true
+     "err_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405571,7 +405764,8 @@
      "open": [
       0.5,
       2.092
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405616,7 +405810,8 @@
      "open": [
       2.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405668,7 +405863,8 @@
       2.5,
       1.734
      ],
-     "watch_pick": true
+     "watch_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405713,7 +405909,8 @@
      "open": [
       1.5,
       1.865
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405764,7 +405961,8 @@
      "open": [
       11.5,
       1.877
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405809,7 +406007,8 @@
      "open": [
       0.5,
       1.539
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405854,7 +406053,8 @@
      "open": [
       4.5,
       2.025
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -405905,7 +406105,8 @@
      "open": [
       2.5,
       1.651
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405950,7 +406151,8 @@
      "open": [
       24.5,
       1.846
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -405988,7 +406190,8 @@
      "open": [
       17.5,
       1.828
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406033,7 +406236,8 @@
      "open": [
       0.5,
       2.526
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406084,7 +406288,8 @@
      "open": [
       1.5,
       1.574
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406129,7 +406334,8 @@
      "open": [
       0.5,
       1.248
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406167,7 +406373,8 @@
      "open": [
       20.5,
       1.844
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406205,7 +406412,8 @@
      "open": [
       9.5,
       1.79
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406250,7 +406458,8 @@
      "open": [
       4.5,
       1.813
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406294,7 +406503,8 @@
      "open": [
       6.5,
       1.706
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406339,7 +406549,8 @@
      "open": [
       6.5,
       1.965
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406384,7 +406595,8 @@
      "open": [
       8.5,
       2.006
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406429,7 +406641,8 @@
      "open": [
       19.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406467,7 +406680,8 @@
      "open": [
       7.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406505,7 +406719,8 @@
      "open": [
       11.5,
       1.84
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406561,7 +406776,8 @@
       0.5,
       1.765
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406606,7 +406822,8 @@
      "open": [
       0.5,
       1.99
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406644,7 +406861,8 @@
      "open": [
       2.5,
       1.919
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406693,7 +406911,8 @@
      "open": [
       2.5,
       2.09
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406744,7 +406963,8 @@
      "open": [
       3.5,
       2.058
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406794,7 +407014,8 @@
       1.5,
       1.794
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406838,7 +407059,8 @@
      "open": [
       1.5,
       1.94
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406883,7 +407105,8 @@
      "open": [
       0.5,
       2.526
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -406928,7 +407151,8 @@
      "open": [
       13.5,
       1.871
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -406966,7 +407190,8 @@
      "open": [
       36.5,
       1.811
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407011,7 +407236,8 @@
      "open": [
       0.5,
       1.315
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407056,7 +407282,8 @@
      "open": [
       0.5,
       1.242
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407101,7 +407328,8 @@
      "open": [
       25.5,
       1.824
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407139,7 +407367,8 @@
      "open": [
       34.5,
       1.744
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407177,7 +407406,8 @@
      "open": [
       1.5,
       1.887
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407222,7 +407452,8 @@
      "open": [
       0.5,
       1.491
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407267,7 +407498,8 @@
      "open": [
       7.5,
       1.734
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407312,7 +407544,8 @@
      "open": [
       1.5,
       1.62
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407357,7 +407590,8 @@
      "open": [
       0.5,
       1.661
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407395,7 +407629,8 @@
      "open": [
       33.5,
       1.792
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407433,7 +407668,8 @@
      "open": [
       5.5,
       1.712
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407478,7 +407714,8 @@
      "open": [
       0.5,
       1.418
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407523,7 +407760,8 @@
      "open": [
       0.5,
       1.481
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407561,7 +407799,8 @@
      "open": [
       1.5,
       2.532
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407599,7 +407838,8 @@
      "open": [
       1.5,
       1.46
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407644,7 +407884,8 @@
      "open": [
       0.5,
       2.469
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407689,7 +407930,8 @@
      "open": [
       0.5,
       2.668
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407734,7 +407976,8 @@
      "open": [
       45.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407778,7 +408021,8 @@
      "open": [
       5.5,
       2.016
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407828,7 +408072,8 @@
       7.5,
       1.987
      ],
-     "obs_pick": true
+     "obs_pick": true,
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407873,7 +408118,8 @@
      "open": [
       0.5,
       1.462
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407911,7 +408157,8 @@
      "open": [
       1.5,
       1.818
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -407956,7 +408203,8 @@
      "open": [
       25.5,
       1.881
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -407994,7 +408242,8 @@
      "open": [
       33.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408039,7 +408288,8 @@
      "open": [
       1.5,
       2.16
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408090,7 +408340,8 @@
      "open": [
       0.5,
       2.092
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408128,7 +408379,8 @@
      "open": [
       36.5,
       1.894
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408173,7 +408425,8 @@
      "open": [
       0.5,
       2.443
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408224,7 +408477,8 @@
      "open": [
       0.5,
       1.731
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408269,7 +408523,8 @@
      "open": [
       0.5,
       1.462
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408314,7 +408569,8 @@
      "open": [
       2.5,
       1.662
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408359,7 +408615,8 @@
      "open": [
       13.5,
       1.833
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408397,7 +408654,8 @@
      "open": [
       1.5,
       1.771
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408435,7 +408693,8 @@
      "open": [
       2.5,
       1.789
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408480,7 +408739,8 @@
      "open": [
       1.5,
       1.913
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408525,7 +408785,8 @@
      "open": [
       3.5,
       1.684
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408570,7 +408831,8 @@
      "open": [
       0.5,
       1.948
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408615,7 +408877,8 @@
      "open": [
       8.5,
       1.72
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408660,7 +408923,8 @@
      "open": [
       6.5,
       1.751
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408705,7 +408969,8 @@
      "open": [
       0.5,
       1.242
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408743,7 +409008,8 @@
      "open": [
       11.5,
       1.864
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408788,7 +409054,8 @@
      "open": [
       1.5,
       1.442
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408833,7 +409100,8 @@
      "open": [
       0.5,
       1.515
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408878,7 +409146,8 @@
      "open": [
       20.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -408923,7 +409192,8 @@
      "open": [
       0.5,
       1.661
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -408968,7 +409238,8 @@
      "open": [
       2.5,
       1.608
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409006,7 +409277,8 @@
      "open": [
       1.5,
       1.549
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409051,7 +409323,8 @@
      "open": [
       1.5,
       1.839
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409102,7 +409375,8 @@
      "open": [
       0.5,
       1.661
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409140,7 +409414,8 @@
      "open": [
       20.5,
       1.86
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409178,7 +409453,8 @@
      "open": [
       17.5,
       1.877
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409223,7 +409499,8 @@
      "open": [
       4.5,
       1.892
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409261,7 +409538,8 @@
      "open": [
       7.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409306,7 +409584,8 @@
      "open": [
       45.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409344,7 +409623,8 @@
      "open": [
       9.5,
       1.918
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409389,7 +409669,8 @@
      "open": [
       4.5,
       1.706
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409434,7 +409715,8 @@
      "open": [
       0.5,
       3.131
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409472,7 +409754,8 @@
      "open": [
       6.5,
       2.025
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409510,7 +409793,8 @@
      "open": [
       1.5,
       1.632
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409548,7 +409832,8 @@
      "open": [
       32.5,
       1.778
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409593,7 +409878,8 @@
      "open": [
       11.5,
       1.827
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409638,7 +409924,8 @@
      "open": [
       0.5,
       3.638
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409683,7 +409970,8 @@
      "open": [
       1.5,
       2.249
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409734,7 +410022,8 @@
      "open": [
       16.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409779,7 +410068,8 @@
      "open": [
       2.5,
       1.533
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409824,7 +410114,8 @@
      "open": [
       2.5,
       2.108
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409862,7 +410153,8 @@
      "open": [
       6.5,
       1.831
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "total",
@@ -409903,7 +410195,8 @@
      "open": [
       233.5,
       1.886
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -409948,7 +410241,8 @@
      "open": [
       2.5,
       1.987
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -409993,7 +410287,8 @@
      "open": [
       2.5,
       1.867
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410031,7 +410326,8 @@
      "open": [
       7.5,
       1.912
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410082,7 +410378,8 @@
      "open": [
       1.5,
       1.593
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410120,7 +410417,8 @@
      "open": [
       29.5,
       1.836
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410165,7 +410463,8 @@
      "open": [
       1.5,
       2.225
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410216,7 +410515,8 @@
      "open": [
       1.5,
       1.634
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410261,7 +410561,8 @@
      "open": [
       0.5,
       1.661
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410306,7 +410607,8 @@
      "open": [
       3.5,
       1.557
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410357,7 +410659,8 @@
      "open": [
       0.5,
       1.634
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410402,7 +410705,8 @@
      "open": [
       0.5,
       1.634
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410447,7 +410751,8 @@
      "open": [
       6.5,
       1.983
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410492,7 +410797,8 @@
      "open": [
       34.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410537,7 +410843,8 @@
      "open": [
       0.5,
       2.324
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410582,7 +410889,8 @@
      "open": [
       1.5,
       1.521
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410627,7 +410935,8 @@
      "open": [
       20.5,
       1.889
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410665,7 +410974,8 @@
      "open": [
       5.5,
       1.666
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410711,6 +411021,7 @@
       0.5,
       2.267
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -410752,7 +411063,8 @@
      "open": [
       2.5,
       2.159
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410790,7 +411102,8 @@
      "open": [
       14.5,
       1.819
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410835,7 +411148,8 @@
      "open": [
       9.5,
       1.856
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410873,7 +411187,8 @@
      "open": [
       13.5,
       1.836
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410911,7 +411226,8 @@
      "open": [
       11.5,
       1.965
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -410956,7 +411272,8 @@
      "open": [
       4.5,
       1.816
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -410994,7 +411311,8 @@
      "open": [
       14.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411032,7 +411350,8 @@
      "open": [
       26.5,
       1.839
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "ml",
@@ -411073,7 +411392,8 @@
      "open": [
       null,
       1.779
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411111,7 +411431,8 @@
      "open": [
       15.5,
       1.811
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411149,7 +411470,8 @@
      "open": [
       12.5,
       1.871
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411194,7 +411516,8 @@
      "open": [
       0.5,
       1.852
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411239,7 +411562,8 @@
      "open": [
       2.5,
       1.808
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411284,7 +411608,8 @@
      "open": [
       5.5,
       1.628
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411329,7 +411654,8 @@
      "open": [
       1.5,
       2.491
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411367,7 +411693,8 @@
      "open": [
       23.5,
       1.814
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411412,7 +411739,8 @@
      "open": [
       13.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411450,7 +411778,8 @@
      "open": [
       14.5,
       1.731
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411488,7 +411817,8 @@
      "open": [
       1.5,
       2.339
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "spread",
@@ -411529,7 +411859,8 @@
      "open": [
       -1.5,
       1.868
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411573,7 +411904,8 @@
      "open": [
       8.5,
       1.695
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411618,7 +411950,8 @@
      "open": [
       11.5,
       1.886
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411663,7 +411996,8 @@
      "open": [
       0.5,
       3.587
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411708,7 +412042,8 @@
      "open": [
       16.5,
       1.868
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411753,7 +412088,8 @@
      "open": [
       17.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411798,7 +412134,8 @@
      "open": [
       40.5,
       1.814
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411836,7 +412173,8 @@
      "open": [
       5.5,
       1.839
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -411882,6 +412220,7 @@
       0.5,
       2.104
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -411923,7 +412262,8 @@
      "open": [
       32.5,
       1.885
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -411974,7 +412314,8 @@
      "open": [
       0.5,
       1.69
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -412013,6 +412354,7 @@
       5.5,
       1.983
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -412062,6 +412404,7 @@
       9.5,
       1.852
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -412110,7 +412453,8 @@
      "open": [
       1.5,
       2.5
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412148,7 +412492,8 @@
      "open": [
       16.5,
       1.917
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412185,7 +412530,8 @@
      "open": [
       0.5,
       22.042
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412229,7 +412575,8 @@
      "open": [
       28.5,
       1.725
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412268,6 +412615,7 @@
       8.5,
       1.737
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -412310,6 +412658,7 @@
       4.5,
       1.833
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -412358,7 +412707,8 @@
      "open": [
       3.5,
       1.375
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412403,7 +412753,8 @@
      "open": [
       1.5,
       1.789
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -412448,7 +412799,8 @@
      "open": [
       2.5,
       1.857
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412493,7 +412845,8 @@
      "open": [
       2.5,
       2.31
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412538,7 +412891,8 @@
      "open": [
       30.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412584,6 +412938,7 @@
       0.5,
       2.443
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -412638,7 +412993,8 @@
      "open": [
       7.5,
       1.685
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -412683,7 +413039,8 @@
      "open": [
       3.5,
       1.557
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412728,7 +413085,8 @@
      "open": [
       3.5,
       1.539
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412773,7 +413131,8 @@
      "open": [
       11.5,
       1.908
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412811,7 +413170,8 @@
      "open": [
       17.5,
       1.848
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412856,7 +413216,8 @@
      "open": [
       1.5,
       2.26
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -412901,7 +413262,8 @@
      "open": [
       23.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -412946,7 +413308,8 @@
      "open": [
       1.5,
       1.307
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -412992,6 +413355,7 @@
       0.5,
       2.033
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -413040,7 +413404,8 @@
      "open": [
       1.5,
       2.103
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413091,7 +413456,8 @@
      "open": [
       5.5,
       2.149
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413136,7 +413502,8 @@
      "open": [
       0.5,
       2.033
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413187,7 +413554,8 @@
      "open": [
       24.5,
       1.757
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413224,7 +413592,8 @@
      "open": [
       0.5,
       1.14
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413269,7 +413638,8 @@
      "open": [
       9.5,
       1.668
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413314,7 +413684,8 @@
      "open": [
       2.5,
       1.576
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413352,7 +413723,8 @@
      "open": [
       7.5,
       1.643
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413396,7 +413768,8 @@
      "open": [
       3.5,
       1.871
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413441,7 +413814,8 @@
      "open": [
       14.5,
       1.839
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413479,7 +413853,8 @@
      "open": [
       14.5,
       1.792
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413524,7 +413899,8 @@
      "open": [
       13.5,
       1.852
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413562,7 +413938,8 @@
      "open": [
       10.5,
       2.036
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413606,7 +413983,8 @@
      "open": [
       11.5,
       1.889
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413651,7 +414029,8 @@
      "open": [
       0.5,
       4.244
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -413689,7 +414068,8 @@
      "open": [
       10.5,
       2.013
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413741,6 +414121,7 @@
       4.5,
       2.104
      ],
+     "result": "won",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -413789,7 +414170,8 @@
      "open": [
       0.5,
       2.609
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413834,7 +414216,8 @@
      "open": [
       14.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413879,7 +414262,8 @@
      "open": [
       12.5,
       1.643
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413917,7 +414301,8 @@
      "open": [
       16.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -413968,7 +414353,8 @@
      "open": [
       8.5,
       1.848
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414006,7 +414392,8 @@
      "open": [
       19.5,
       1.757
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414051,7 +414438,8 @@
      "open": [
       13.5,
       1.707
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414096,7 +414484,8 @@
      "open": [
       0.5,
       3.183
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414141,7 +414530,8 @@
      "open": [
       20.5,
       1.881
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414187,6 +414577,7 @@
       4.5,
       1.795
      ],
+     "result": "lost",
      "flag": {
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 23 partidos esta temporada"
@@ -414227,7 +414618,8 @@
      "open": [
       0.5,
       8.146
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -414272,7 +414664,8 @@
      "open": [
       0.5,
       5.658
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -414317,7 +414710,8 @@
      "open": [
       6.5,
       2.014
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414362,7 +414756,8 @@
      "open": [
       27.5,
       1.881
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414399,7 +414794,8 @@
      "open": [
       0.5,
       2.683
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -414437,7 +414833,8 @@
      "open": [
       14.5,
       2.048
-     ]
+     ],
+     "result": "lost"
     },
     {
      "kind": "prop",
@@ -414475,7 +414872,8 @@
      "open": [
       25.5,
       1.763
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414513,7 +414911,8 @@
      "open": [
       3.5,
       1.612
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414551,7 +414950,8 @@
      "open": [
       11.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414589,7 +414989,8 @@
      "open": [
       11.5,
       1.725
-     ]
+     ],
+     "result": "won"
     },
     {
      "kind": "prop",
@@ -414634,1084 +415035,338 @@
      "open": [
       13.5,
       1.725
-     ]
+     ],
+     "result": "won"
     }
    ],
-   "wo": {
-    "DEN": {
-     "model": {
-      "Nikola Jokić": [
-       [
-        "Jamal Murray",
-        5.2,
-        3.9
-       ],
-       [
-        "Aaron Gordon",
-        3.0,
-        4.6
-       ],
-       [
-        "Cameron Johnson",
-        2.9,
-        4.6
-       ]
-      ],
-      "Jamal Murray": [
-       [
-        "Nikola Jokić",
-        4.8,
-        3.4
-       ],
-       [
-        "Aaron Gordon",
-        2.8,
-        4.4
-       ],
-       [
-        "Cameron Johnson",
-        2.7,
-        4.3
-       ]
-      ],
-      "Christian Braun": [
-       [
-        "Jamal Murray",
-        1.9,
-        3.7
-       ],
-       [
-        "Nikola Jokić",
-        1.7,
-        3.4
-       ],
-       [
-        "Aaron Gordon",
-        1.3,
-        4.2
-       ]
-      ],
-      "Aaron Gordon": [
-       [
-        "Jamal Murray",
-        2.2,
-        3.2
-       ],
-       [
-        "Nikola Jokić",
-        2.0,
-        3.0
-       ],
-       [
-        "Cameron Johnson",
-        1.3,
-        3.5
-       ]
-      ],
-      "Cameron Johnson": [
-       [
-        "Jamal Murray",
-        2.2,
-        3.2
-       ],
-       [
-        "Nikola Jokić",
-        1.8,
-        3.0
-       ],
-       [
-        "Aaron Gordon",
-        1.4,
-        3.5
-       ]
-      ]
-     },
-     "real": {
-      "Spencer Jones": [
-       [
-        "Bryce Hopkins",
-        6.5,
-        4,
-        3
-       ],
-       [
-        "Julian Strawther",
-        5.7,
-        4,
-        2
-       ],
-       [
-        "Trevon Brazile",
-        4.0,
-        9,
-        11
-       ]
-      ]
-     },
-     "doubt": [],
-     "planb": {
-      "Nikola Jokić": {
-       "p_play": 1.0,
-       "min": 36.3,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 16.5 PTS+REB+AST",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.886,
-         "p": 0.642,
-         "base_p": 0.52,
-         "ev": 0.21,
-         "if_out": "Nikola Jokić",
-         "mean": 23.2,
-         "mean0": 19.0
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 5.5 REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.047,
-         "p": 0.561,
-         "base_p": 0.472,
-         "ev": 0.149,
-         "if_out": "Nikola Jokić",
-         "mean": 7.0,
-         "mean0": 6.0
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 16.5 PTS+REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.798,
-         "p": 0.639,
-         "base_p": 0.502,
-         "ev": 0.149,
-         "if_out": "Nikola Jokić",
-         "mean": 20.8,
-         "mean0": 16.9
-        },
-        {
-         "kind": "prop",
-         "label": "Jamal Murray Over 34.5 PTS+REB+AST",
-         "player": "Jamal Murray",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 34.5,
-         "dec": 1.835,
-         "p": 0.618,
-         "base_p": 0.487,
-         "ev": 0.134,
-         "if_out": "Nikola Jokić",
-         "mean": 40.5,
-         "mean0": 34.3
-        }
-       ]
-      },
-      "Jamal Murray": {
-       "p_play": 1.0,
-       "min": 35.3,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 16.5 PTS+REB+AST",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.886,
-         "p": 0.634,
-         "base_p": 0.52,
-         "ev": 0.196,
-         "if_out": "Jamal Murray",
-         "mean": 22.9,
-         "mean0": 19.0
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 5.5 REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.047,
-         "p": 0.555,
-         "base_p": 0.472,
-         "ev": 0.137,
-         "if_out": "Jamal Murray",
-         "mean": 6.9,
-         "mean0": 6.0
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 16.5 PTS+REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.798,
-         "p": 0.632,
-         "base_p": 0.502,
-         "ev": 0.136,
-         "if_out": "Jamal Murray",
-         "mean": 20.6,
-         "mean0": 16.9
-        },
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 36.5 PTS+REB",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "pr",
-         "side": "over",
-         "line": 36.5,
-         "dec": 1.824,
-         "p": 0.62,
-         "base_p": 0.503,
-         "ev": 0.131,
-         "if_out": "Jamal Murray",
-         "mean": 43.6,
-         "mean0": 37.7
-        }
-       ]
-      },
-      "Christian Braun": {
-       "p_play": 1.0,
-       "min": 32.7,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 5.5 REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 2.047,
-         "p": 0.554,
-         "base_p": 0.472,
-         "ev": 0.134,
-         "if_out": "Christian Braun",
-         "mean": 6.9,
-         "mean0": 6.0
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 16.5 PTS+REB+AST",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.886,
-         "p": 0.6,
-         "base_p": 0.52,
-         "ev": 0.131,
-         "if_out": "Christian Braun",
-         "mean": 21.4,
-         "mean0": 19.0
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 4.5 Rebotes",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.876,
-         "p": 0.577,
-         "base_p": 0.513,
-         "ev": 0.082,
-         "if_out": "Christian Braun",
-         "mean": 6.1,
-         "mean0": 5.3
-        },
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 20.5 REB+AST",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.886,
-         "p": 0.567,
-         "base_p": 0.482,
-         "ev": 0.07,
-         "if_out": "Christian Braun",
-         "mean": 22.1,
-         "mean0": 20.1
-        }
-       ]
-      },
-      "Aaron Gordon": {
-       "p_play": 1.0,
-       "min": 28.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Christian Braun Over 6.5 REB+AST",
-         "player": "Christian Braun",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.72,
-         "p": 0.614,
-         "base_p": 0.548,
-         "ev": 0.056,
-         "if_out": "Aaron Gordon",
-         "mean": 8.3,
-         "mean0": 7.5
-        },
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 20.5 REB+AST",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.886,
-         "p": 0.558,
-         "base_p": 0.482,
-         "ev": 0.053,
-         "if_out": "Aaron Gordon",
-         "mean": 21.9,
-         "mean0": 20.1
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 16.5 PTS+REB+AST",
-         "player": "Cameron Johnson",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.798,
-         "p": 0.581,
-         "base_p": 0.502,
-         "ev": 0.044,
-         "if_out": "Aaron Gordon",
-         "mean": 19.0,
-         "mean0": 16.9
-        },
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 36.5 PTS+REB",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "pr",
-         "side": "over",
-         "line": 36.5,
-         "dec": 1.824,
-         "p": 0.57,
-         "base_p": 0.503,
-         "ev": 0.039,
-         "if_out": "Aaron Gordon",
-         "mean": 40.7,
-         "mean0": 37.7
-        }
-       ]
-      },
-      "Cameron Johnson": {
-       "p_play": 1.0,
-       "min": 28.2,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 16.5 PTS+REB+AST",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "pra",
-         "side": "over",
-         "line": 16.5,
-         "dec": 1.886,
-         "p": 0.593,
-         "base_p": 0.52,
-         "ev": 0.118,
-         "if_out": "Cameron Johnson",
-         "mean": 21.3,
-         "mean0": 19.0
-        },
-        {
-         "kind": "prop",
-         "label": "Aaron Gordon Over 4.5 Rebotes",
-         "player": "Aaron Gordon",
-         "team": "DEN",
-         "stat": "reb",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.876,
-         "p": 0.567,
-         "base_p": 0.513,
-         "ev": 0.064,
-         "if_out": "Cameron Johnson",
-         "mean": 5.9,
-         "mean0": 5.3
-        },
-        {
-         "kind": "prop",
-         "label": "Christian Braun Over 6.5 REB+AST",
-         "player": "Christian Braun",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.72,
-         "p": 0.614,
-         "base_p": 0.548,
-         "ev": 0.056,
-         "if_out": "Cameron Johnson",
-         "mean": 8.3,
-         "mean0": 7.5
-        },
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 20.5 REB+AST",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 20.5,
-         "dec": 1.886,
-         "p": 0.554,
-         "base_p": 0.482,
-         "ev": 0.045,
-         "if_out": "Cameron Johnson",
-         "mean": 21.8,
-         "mean0": 20.1
-        }
-       ]
-      }
-     }
+   "result": {
+    "score": {
+     "DEN": 120,
+     "POR": 111
     },
-    "POR": {
-     "model": {
-      "Deni Avdija": [
-       [
-        "Ja Morant",
-        5.1,
-        4.3
-       ],
-       [
-        "Donovan Clingan",
-        4.3,
-        4.9
-       ],
-       [
-        "Scoot Henderson",
-        3.7,
-        4.6
-       ]
-      ],
-      "Ja Morant": [
-       [
-        "Deni Avdija",
-        4.4,
-        3.5
-       ],
-       [
-        "Donovan Clingan",
-        3.5,
-        4.6
-       ],
-       [
-        "Scoot Henderson",
-        3.1,
-        4.3
-       ]
-      ],
-      "Toumani Camara": [
-       [
-        "Deni Avdija",
-        1.6,
-        2.2
-       ],
-       [
-        "Ja Morant",
-        1.6,
-        2.4
-       ],
-       [
-        "Donovan Clingan",
-        1.2,
-        2.3
-       ]
-      ],
-      "Scoot Henderson": [
-       [
-        "Deni Avdija",
-        2.9,
-        3.0
-       ],
-       [
-        "Ja Morant",
-        2.8,
-        3.5
-       ],
-       [
-        "Donovan Clingan",
-        2.5,
-        3.8
-       ]
-      ],
-      "Donovan Clingan": [
-       [
-        "Deni Avdija",
-        3.1,
-        3.2
-       ],
-       [
-        "Ja Morant",
-        3.0,
-        3.7
-       ],
-       [
-        "Scoot Henderson",
-        2.4,
-        4.1
-       ]
-      ],
-      "Sidy Cissoko": [
-       [
-        "Ja Morant",
-        1.4,
-        3.2
-       ],
-       [
-        "Scoot Henderson",
-        1.4,
-        4.0
-       ],
-       [
-        "Donovan Clingan",
-        1.3,
-        3.5
-       ]
-      ]
-     },
-     "real": {
-      "Damian Lillard": [
-       [
-        "Scoot Henderson",
-        6.9,
-        7,
-        16
-       ],
-       [
-        "Toumani Camara",
-        5.3,
-        7,
-        16
-       ],
-       [
-        "Micah Potter",
-        1.6,
-        7,
-        8
-       ]
-      ],
-      "Jrue Holiday": [
-       [
-        "Scoot Henderson",
-        2.5,
-        3,
-        20
-       ],
-       [
-        "Toumani Camara",
-        1.9,
-        3,
-        20
-       ],
-       [
-        "Ja Morant",
-        1.9,
-        3,
-        5
-       ]
-      ],
-      "Vít Krejčí": [
-       [
-        "Scoot Henderson",
-        4.7,
-        18,
-        5
-       ],
-       [
-        "Sidy Cissoko",
-        3.3,
-        18,
-        5
-       ],
-       [
-        "Chris Youngblood",
-        1.9,
-        6,
-        3
-       ]
-      ],
-      "Yang Hansen": [
-       [
-        "Toumani Camara",
-        3.0,
-        13,
-        10
-       ],
-       [
-        "Donovan Clingan",
-        1.5,
-        13,
-        10
-       ]
-      ]
-     },
-     "doubt": [
-      [
-       "Toumani Camara",
-       0.5
-      ]
+    "ot": 0,
+    "winner": "DEN",
+    "winner_ok": false,
+    "picks_won": 1,
+    "picks_lost": 3,
+    "units": -2.39,
+    "err_won": 4,
+    "err_lost": 3,
+    "err_units": -0.42,
+    "watch_t": {
+     "comb|under|sup|0.95-1.05|sin": [
+      3,
+      0,
+      -3.0,
+      1.746
      ],
-     "planb": {
-      "Deni Avdija": {
-       "p_play": 1.0,
-       "min": 36.5,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 15.5 PTS+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pa",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.651,
-         "base_p": 0.528,
-         "ev": 0.192,
-         "if_out": "Deni Avdija",
-         "mean": 23.2,
-         "mean0": 18.5
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.906,
-         "p": 0.62,
-         "base_p": 0.479,
-         "ev": 0.182,
-         "if_out": "Deni Avdija",
-         "mean": 14.7,
-         "mean0": 11.7
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.99,
-         "p": 0.592,
-         "base_p": 0.494,
-         "ev": 0.179,
-         "if_out": "Deni Avdija",
-         "mean": 18.6,
-         "mean0": 16.1
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 19.5 Puntos",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 19.5,
-         "dec": 1.84,
-         "p": 0.626,
-         "base_p": 0.512,
-         "ev": 0.152,
-         "if_out": "Deni Avdija",
-         "mean": 26.9,
-         "mean0": 21.8
-        }
-       ]
-      },
-      "Ja Morant": {
-       "p_play": 1.0,
-       "min": 34.7,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.99,
-         "p": 0.589,
-         "base_p": 0.494,
-         "ev": 0.173,
-         "if_out": "Ja Morant",
-         "mean": 18.5,
-         "mean0": 16.1
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 15.5 PTS+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pa",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.632,
-         "base_p": 0.528,
-         "ev": 0.156,
-         "if_out": "Ja Morant",
-         "mean": 22.4,
-         "mean0": 18.5
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.906,
-         "p": 0.6,
-         "base_p": 0.479,
-         "ev": 0.145,
-         "if_out": "Ja Morant",
-         "mean": 14.3,
-         "mean0": 11.7
-        },
-        {
-         "kind": "prop",
-         "label": "Scoot Henderson Over 18.5 PTS+REB",
-         "player": "Scoot Henderson",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 18.5,
-         "dec": 1.875,
-         "p": 0.595,
-         "base_p": 0.484,
-         "ev": 0.116,
-         "if_out": "Ja Morant",
-         "mean": 22.6,
-         "mean0": 19.0
-        }
-       ]
-      },
-      "Toumani Camara": {
-       "p_play": 0.5,
-       "min": 34.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Scoot Henderson Over 5.5 REB+AST",
-         "player": "Scoot Henderson",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.861,
-         "p": 0.571,
-         "base_p": 0.528,
-         "ev": 0.062,
-         "if_out": "Toumani Camara",
-         "mean": 7.2,
-         "mean0": 6.7
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 14.5 REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.864,
-         "p": 0.566,
-         "base_p": 0.518,
-         "ev": 0.055,
-         "if_out": "Toumani Camara",
-         "mean": 16.8,
-         "mean0": 15.9
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 15.5 PTS+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pa",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.574,
-         "base_p": 0.528,
-         "ev": 0.051,
-         "if_out": "Toumani Camara",
-         "mean": 19.9,
-         "mean0": 18.5
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 9.5 REB+AST",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 9.5,
-         "dec": 1.771,
-         "p": 0.578,
-         "base_p": 0.533,
-         "ev": 0.024,
-         "if_out": "Toumani Camara",
-         "mean": 11.1,
-         "mean0": 10.4
-        }
-       ]
-      },
-      "Scoot Henderson": {
-       "p_play": 1.0,
-       "min": 32.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.99,
-         "p": 0.571,
-         "base_p": 0.494,
-         "ev": 0.135,
-         "if_out": "Scoot Henderson",
-         "mean": 18.0,
-         "mean0": 16.1
-        },
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 15.5 PTS+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "pa",
-         "side": "over",
-         "line": 15.5,
-         "dec": 1.831,
-         "p": 0.609,
-         "base_p": 0.528,
-         "ev": 0.115,
-         "if_out": "Scoot Henderson",
-         "mean": 21.3,
-         "mean0": 18.5
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 14.5 REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.864,
-         "p": 0.584,
-         "base_p": 0.518,
-         "ev": 0.089,
-         "if_out": "Scoot Henderson",
-         "mean": 17.1,
-         "mean0": 15.9
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.906,
-         "p": 0.57,
-         "base_p": 0.479,
-         "ev": 0.086,
-         "if_out": "Scoot Henderson",
-         "mean": 13.5,
-         "mean0": 11.7
-        }
-       ]
-      },
-      "Donovan Clingan": {
-       "p_play": 1.0,
-       "min": 31.8,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Scoot Henderson Over 5.5 REB+AST",
-         "player": "Scoot Henderson",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.861,
-         "p": 0.596,
-         "base_p": 0.528,
-         "ev": 0.108,
-         "if_out": "Donovan Clingan",
-         "mean": 7.5,
-         "mean0": 6.7
-        },
-        {
-         "kind": "prop",
-         "label": "Sidy Cissoko Over 11.5 PTS+REB",
-         "player": "Sidy Cissoko",
-         "team": "POR",
-         "stat": "pr",
-         "side": "over",
-         "line": 11.5,
-         "dec": 1.906,
-         "p": 0.576,
-         "base_p": 0.479,
-         "ev": 0.097,
-         "if_out": "Donovan Clingan",
-         "mean": 13.7,
-         "mean0": 11.7
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 14.5 REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.864,
-         "p": 0.587,
-         "base_p": 0.518,
-         "ev": 0.094,
-         "if_out": "Donovan Clingan",
-         "mean": 17.2,
-         "mean0": 15.9
-        },
-        {
-         "kind": "prop",
-         "label": "Ja Morant Over 19.5 Puntos",
-         "player": "Ja Morant",
-         "team": "POR",
-         "stat": "pts",
-         "side": "over",
-         "line": 19.5,
-         "dec": 1.84,
-         "p": 0.586,
-         "base_p": 0.512,
-         "ev": 0.077,
-         "if_out": "Donovan Clingan",
-         "mean": 24.8,
-         "mean0": 21.8
-        }
-       ]
-      },
-      "Sidy Cissoko": {
-       "p_play": 1.0,
-       "min": 28.6,
-       "picks": [
-        {
-         "kind": "prop",
-         "label": "Donovan Clingan Over 14.5 REB+AST",
-         "player": "Donovan Clingan",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.99,
-         "p": 0.565,
-         "base_p": 0.494,
-         "ev": 0.125,
-         "if_out": "Sidy Cissoko",
-         "mean": 17.9,
-         "mean0": 16.1
-        },
-        {
-         "kind": "prop",
-         "label": "Scoot Henderson Over 5.5 REB+AST",
-         "player": "Scoot Henderson",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 5.5,
-         "dec": 1.861,
-         "p": 0.598,
-         "base_p": 0.528,
-         "ev": 0.112,
-         "if_out": "Sidy Cissoko",
-         "mean": 7.5,
-         "mean0": 6.7
-        },
-        {
-         "kind": "prop",
-         "label": "Deni Avdija Over 14.5 REB+AST",
-         "player": "Deni Avdija",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 14.5,
-         "dec": 1.864,
-         "p": 0.579,
-         "base_p": 0.518,
-         "ev": 0.079,
-         "if_out": "Sidy Cissoko",
-         "mean": 17.0,
-         "mean0": 15.9
-        },
-        {
-         "kind": "prop",
-         "label": "Toumani Camara Over 6.5 REB+AST",
-         "player": "Toumani Camara",
-         "team": "POR",
-         "stat": "ra",
-         "side": "over",
-         "line": 6.5,
-         "dec": 1.926,
-         "p": 0.553,
-         "base_p": 0.495,
-         "ev": 0.065,
-         "if_out": "Sidy Cissoko",
-         "mean": 7.7,
-         "mean0": 7.1
-        }
-       ]
-      }
-     }
-    }
+     "comb|under|sup|0.8-0.95|sin": [
+      1,
+      0,
+      -1.0,
+      0.641
+     ],
+     "comb|under|tit|0.8-0.95|sin": [
+      2,
+      2,
+      1.5,
+      1.144
+     ],
+     "comb|over|tit|1.05-1.2|sin": [
+      4,
+      2,
+      -0.56,
+      2.331
+     ],
+     "comb|under|sup|<0.8|sin": [
+      1,
+      1,
+      0.76,
+      0.569
+     ],
+     "pts|under|sup|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.505
+     ],
+     "pts|under|tit|1.05-1.2|par": [
+      1,
+      1,
+      0.92,
+      0.521
+     ],
+     "stl|under|sup|<0.8|par": [
+      1,
+      0,
+      -1.0,
+      0.602
+     ],
+     "fg3m|over|tit|>=1.2|par": [
+      3,
+      0,
+      -3.0,
+      1.882
+     ],
+     "stl|under|sup|0.8-0.95|par": [
+      1,
+      0,
+      -1.0,
+      0.588
+     ],
+     "fg3m|under|sup|<0.8|par": [
+      1,
+      0,
+      -1.0,
+      0.766
+     ],
+     "ast|under|sup|>=1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.521
+     ],
+     "fg3m|under|sup|>=1.2|par": [
+      1,
+      1,
+      0.61,
+      0.62
+     ],
+     "reb|over|sup|1.05-1.2|par": [
+      1,
+      1,
+      0.85,
+      0.541
+     ],
+     "pts|under|sup|<0.8|sin": [
+      1,
+      1,
+      0.62,
+      0.617
+     ],
+     "comb|under|sup|0.95-1.05|par": [
+      1,
+      0,
+      -1.0,
+      0.523
+     ],
+     "fg3m|under|tit|1.05-1.2|par": [
+      1,
+      1,
+      0.53,
+      0.655
+     ],
+     "blk|under|sup|<0.8|par": [
+      1,
+      1,
+      0.12,
+      0.895
+     ],
+     "comb|over|tit|1.05-1.2|par": [
+      5,
+      1,
+      -3.28,
+      2.723
+     ],
+     "pts|over|tit|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.509
+     ],
+     "reb|over|tit|1.05-1.2|par": [
+      2,
+      2,
+      1.81,
+      1.052
+     ],
+     "pts|under|sup|0.8-0.95|par": [
+      1,
+      1,
+      0.63,
+      0.614
+     ],
+     "stocks|over|tit|1.05-1.2|par": [
+      1,
+      1,
+      1.14,
+      0.467
+     ],
+     "stocks|under|tit|0.8-0.95|par": [
+      1,
+      1,
+      0.62,
+      0.617
+     ],
+     "reb|under|tit|0.8-0.95|par": [
+      1,
+      1,
+      0.76,
+      0.569
+     ],
+     "ast|under|tit|0.8-0.95|par": [
+      1,
+      0,
+      -1.0,
+      0.606
+     ],
+     "blk|over|tit|>=1.2|par": [
+      3,
+      1,
+      -1.19,
+      1.755
+     ],
+     "stocks|over|tit|>=1.2|par": [
+      1,
+      1,
+      0.94,
+      0.515
+     ],
+     "stl|over|sup|>=1.2|par": [
+      3,
+      2,
+      0.46,
+      1.596
+     ],
+     "fg3m|over|tit|1.05-1.2|par": [
+      1,
+      0,
+      -1.0,
+      0.57
+     ],
+     "stl|over|tit|>=1.2|par": [
+      1,
+      1,
+      0.7,
+      0.588
+     ],
+     "pts|over|tit|1.05-1.2|sin": [
+      2,
+      1,
+      -0.15,
+      1.111
+     ],
+     "ast|over|tit|1.05-1.2|sin": [
+      1,
+      0,
+      -1.0,
+      0.616
+     ],
+     "comb|over|sup|>=1.2|sin": [
+      2,
+      2,
+      1.37,
+      1.188
+     ],
+     "reb|over|sup|>=1.2|sin": [
+      1,
+      1,
+      0.64,
+      0.611
+     ],
+     "pts|over|sup|>=1.2|sin": [
+      1,
+      1,
+      0.64,
+      0.609
+     ],
+     "comb|over|tit|<0.8|x+": [
+      3,
+      0,
+      -3.0,
+      0.866
+     ],
+     "reb|over|tit|<0.8|x+": [
+      3,
+      0,
+      -3.0,
+      0.722
+     ],
+     "ast|over|tit|<0.8|x+": [
+      2,
+      0,
+      -2.0,
+      0.511
+     ],
+     "pts|over|tit|<0.8|x+": [
+      3,
+      0,
+      -3.0,
+      0.82
+     ],
+     "comb|over|tit|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.426
+     ],
+     "reb|over|tit|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.37
+     ],
+     "ast|over|tit|0.8-0.95|x+": [
+      1,
+      0,
+      -1.0,
+      0.426
+     ],
+     "fg3m|over|tit|<0.8|x+": [
+      1,
+      0,
+      -1.0,
+      0.308
+     ],
+     "reb|over|sup|<0.8|x+": [
+      1,
+      1,
+      1.9,
+      0.345
+     ],
+     "pts|under|sup|0.95-1.05|x+": [
+      1,
+      0,
+      -1.0,
+      0.568
+     ],
+     "comb|under|tit|0.8-0.95|x+": [
+      1,
+      1,
+      0.71,
+      0.585
+     ],
+     "comb|over|tit|>=1.2|x+": [
+      2,
+      2,
+      1.25,
+      1.231
+     ],
+     "pts|over|tit|1.05-1.2|x+": [
+      1,
+      0,
+      -1.0,
+      0.588
+     ],
+     "comb|over|tit|1.05-1.2|x+": [
+      1,
+      0,
+      -1.0,
+      0.556
+     ],
+     "comb|over|sup|>=1.2|x+": [
+      1,
+      1,
+      0.64,
+      0.61
+     ]
+    },
+    "watch_won": 5,
+    "watch_lost": 7,
+    "watch_units": -3.21,
+    "obs_won": 3,
+    "obs_lost": 1,
+    "obs_units": 1.31
    }
   }
  ]
