@@ -450,7 +450,7 @@ def pbp_game(actions, names):
         if a.get("personId") and a.get("playerName") and a.get("teamTricode"):
             ni = (a.get("playerNameI") or "").split(". ", 1)[-1]  # "T. Young" -> "Young"
             for k in {a["playerName"], ni, names.get(a["personId"], "").split(" ", 1)[-1]} - {""}:
-                fam.setdefault((a["teamTricode"], k), set()).add(a["personId"])
+                fam.setdefault((a["teamTricode"], plain(k)), set()).add(a["personId"])
     out, miss = {}, None
     row = lambda pid: out.setdefault(names.get(pid, str(pid)), {"a": [0] * 5, "ro": [0] * 5, "rd": [0] * 5})
     for a in actions:
@@ -462,7 +462,7 @@ def pbp_game(actions, names):
             if a.get("shotResult") == "Made":
                 miss = None
                 m = AST_RE.search(desc)
-                ids = fam.get((typ, m.group(1).strip())) if m else None
+                ids = fam.get((typ, plain(m.group(1).strip()))) if m else None  # sin tildes: "Jokic" vs "Jokić"
                 if ids and len(ids) == 1:
                     row(next(iter(ids)))["a"][z] += 1
             else:
