@@ -8,6 +8,7 @@ Uso (desde la carpeta del repo, con el venv .venv-auto que tiene requests y nba_
     python pc/tarea_pc.py tracking [--fecha 2026-12-04] [--sin-push]   (también corre dentro de "rankings")
     python pc/tarea_pc.py roles    [--fecha 2026-12-04] [--sin-push] [--hist 2026-11-09,2026-11-16]  (también en "rankings")
     python pc/tarea_pc.py zonas    [--fecha 2026-12-04] [--sin-push]   (también en "rankings")
+    python pc/tarea_pc.py jugadas  [--fecha 2026-12-04] [--sin-push] [--max 500]   (también en "rankings")
 
 rankings: las 54 peticiones de nba/fuentes/fetch_nbacom.js (una a una, 1,5 s entre cada una; stats.nba.com bloquea la IP si
           recibe ráfagas) -> datos/db/raw/<fecha>/page_dump.txt -> `python nba/fuentes/ingest_dump.py <fecha> --no-build` (sumas de
@@ -24,6 +25,10 @@ roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play typ
 zonas:    tiros de la temporada por equipo (shotchartdetail, 30 consultas) -> datos/zonas/<temporada>.json con los tiros
           de cada jugador en cada partido por zona (aro, pintura, media, triple de esquina, triple frontal), para el
           mapa de zonas con/sin un compañero de la ficha de jugador (15-dic). También corre dentro de "rankings".
+jugadas:  jugada a jugada (playbyplayv3) de los partidos que falten -> datos/zonas/ar_<temporada>.json: por partido y
+          jugador, sus asistencias según la zona del tiro que asistió y sus rebotes según la zona del tiro fallado
+          (ofensivos/defensivos). La primera vez baja toda la temporada (~430 consultas, ~12 min); luego ~10 al día.
+          También corre dentro de "rankings", al final.
 Siempre: git pull --rebase antes, commit "NCData PC" y push a main (4 intentos). Registro en pc/logs/ (no se sube).
 """
 import json, math, os, shutil, subprocess, sys, time
@@ -414,6 +419,105 @@ def zonas(date, push):
         publish([f"datos/zonas/{SEASONS[0]}.json"], f"Zonas de tiro NBA.com {date} (tarea del PC, sin Claude)")
 
 
+# ---------------------------------------------------------------- asistencias y rebotes por zona (15-dic)
+def gamelog_url(season=None):
+    return (f"{BASE}leaguegamelog?Counter=0&DateFrom=&DateTo=&Direction=DESC&LeagueID=00&PlayerOrTeam=P"
+            f"&Season={season or SEASONS[0]}&SeasonType=Regular%20Season&Sorter=DATE")
+
+
+def zone_xy(x, y, dist, three):
+    """Zona (0 aro, 1 pintura, 2 media, 3 triple de esquina, 4 triple frontal) con coordenadas legacy de nba.com
+    (décimas de pie, aro en 0,0): misma partición que SHOT_ZONE_BASIC del shot chart."""
+    x, y, dist = x or 0, y or 0, dist or 0
+    if three:
+        return 3 if y <= 92 and abs(x) >= 220 else 4
+    if dist <= 4:
+        return 0
+    return 1 if abs(x) <= 80 and y <= 142 else 2
+
+
+AST_RE = None
+
+
+def pbp_game(actions, names):
+    """Por jugador (nombre completo de nba.com): a = asistencias por zona del tiro asistido; ro / rd = rebotes ofensivos /
+    defensivos por zona del tiro fallado. names: personId -> nombre completo."""
+    import re
+    global AST_RE
+    AST_RE = AST_RE or re.compile(r"\(([^()]+?) \d+ AST\)")
+    fam = {}  # (equipo, apellido) -> personId, para el pasador que solo sale por apellido en la descripción
+    for a in actions:
+        if a.get("personId") and a.get("playerName") and a.get("teamTricode"):
+            ni = (a.get("playerNameI") or "").split(". ", 1)[-1]  # "T. Young" -> "Young"
+            for k in {a["playerName"], ni, names.get(a["personId"], "").split(" ", 1)[-1]} - {""}:
+                fam.setdefault((a["teamTricode"], plain(k)), set()).add(a["personId"])
+    out, miss = {}, None
+    row = lambda pid: out.setdefault(names.get(pid, str(pid)), {"a": [0] * 5, "ro": [0] * 5, "rd": [0] * 5})
+    for a in actions:
+        t, typ = a.get("actionType") or "", a.get("teamTricode")
+        if a.get("isFieldGoal") == 1:
+            desc = a.get("description") or ""
+            three = (a.get("shotValue") == 3) or "3PT" in desc
+            z = zone_xy(a.get("xLegacy"), a.get("yLegacy"), a.get("shotDistance"), three)
+            if a.get("shotResult") == "Made":
+                miss = None
+                m = AST_RE.search(desc)
+                ids = fam.get((typ, plain(m.group(1).strip()))) if m else None  # sin tildes: "Jokic" vs "Jokić"
+                if ids and len(ids) == 1:
+                    row(next(iter(ids)))["a"][z] += 1
+            else:
+                miss = (typ, z)
+        elif t == "Rebound":
+            if miss and a.get("personId") and a["personId"] in names:
+                row(a["personId"])["ro" if typ == miss[0] else "rd"][miss[1]] += 1
+            miss = None
+        elif t not in ("Block", "Substitution", "Timeout", "Instant Replay", "Violation", "Jump Ball", ""):
+            miss = None  # libres, pérdidas, faltas, fin de periodo...
+    return out
+
+
+def jugadas(date, push, max_games=500):
+    H, ses = stats_headers(), requests.Session()
+    rows = _rs(ses, H, gamelog_url(), "gamelog")
+    names, games = {}, {}
+    for x in rows:
+        names[x["PLAYER_ID"]] = x["PLAYER_NAME"]
+        games.setdefault(x["GAME_ID"], (str(x["GAME_DATE"])[:10], set()))[1].add(x["TEAM_ABBREVIATION"])
+    p = os.path.join(HERE, "datos", "zonas", f"ar_{SEASONS[0]}.json")
+    D = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"season": SEASONS[0], "done": [], "games": {}}
+    done = set(D["done"])
+    todo = sorted((g for g in games if g not in done), key=lambda g: games[g][0])[:max_games]
+    log(f"jugadas: {len(todo)} partidos por bajar")
+    n = 0
+    for gid in todo:
+        try:
+            r = ses.get(f"{BASE}playbyplayv3?EndPeriod=0&GameID={gid}&StartPeriod=0", headers=H, timeout=30)
+            r.raise_for_status()
+            acts = r.json()["game"]["actions"]
+        except Exception as e:  # noqa: BLE001
+            log(f"jugadas {gid}: {e}")
+            time.sleep(5)
+            continue
+        d, teams = games[gid]
+        team_of = {}
+        for a in acts:
+            if a.get("personId") and a.get("teamTricode"):
+                team_of[names.get(a["personId"], str(a["personId"]))] = a["teamTricode"]
+        for nm, v in pbp_game(acts, names).items():
+            t = team_of.get(nm)
+            if t in teams:
+                D["games"].setdefault(f"{d}|{t}", {})[nm] = v
+        D["done"].append(gid)
+        n += 1
+        time.sleep(1.5)
+    D["fetched"] = f"{datetime.now(ET):%Y-%m-%d %H:%M} ET"
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(D, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    log(f"jugadas: {n} partidos nuevos -> datos/zonas/ar_{SEASONS[0]}.json")
+    if push and n:
+        publish([f"datos/zonas/ar_{SEASONS[0]}.json"], f"Jugada a jugada NBA.com {date}: {n} partidos (tarea del PC, sin Claude)")
+
+
 # ---------------------------------------------------------------- Betano (solo lectura)
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
@@ -550,17 +654,20 @@ def main():
             time.sleep(5)
             rankings(date, push)
             time.sleep(5)
-            try:  # al final: el borrador de las 10:45 no lo necesita
-                zonas(date, push)
-            except SystemExit as e:
-                log("ERROR zonas:", e.code)
-                code = 1
+            for fn in (zonas, jugadas):  # al final: el borrador de las 10:45 no los necesita
+                try:
+                    fn(date, push)
+                except SystemExit as e:
+                    log(f"ERROR {fn.__name__}:", e.code)
+                    code = 1
         elif what == "tracking":
             tracking(date, push)
         elif what == "roles":
             roles(date, push, a[a.index("--hist") + 1].split(",") if "--hist" in a else ())
         elif what == "zonas":
             zonas(date, push)
+        elif what == "jugadas":
+            jugadas(date, push, int(a[a.index("--max") + 1]) if "--max" in a else 500)
         elif what == "betano":
             betano(date, push)
         else:

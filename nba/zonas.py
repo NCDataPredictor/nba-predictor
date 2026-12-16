@@ -5,6 +5,8 @@ Entrada: datos/zonas/<temporada>.json (tiros por partido, jugador y zona; lo baj
 datos/results/<fecha>.json (box scores, para saber quién jugó y sus pts/reb/ast/min).
 Salida: docs/data/zonas.json = {"zones": [...], "players": {jugador: {"t": equipo, "n": partidos, "z": [[int, anot] x 5],
          "b": [min, pts, reb, ast], "sp": [{"m": compañero, "con": {...}, "sin": {...}}]}}}, cada lado con n, z y b.
+Si existe datos/zonas/ar_<temporada>.json (jugada a jugada, 16-dic), cada lado lleva además na (partidos con jugada a
+jugada), a (asistencias por zona del tiro asistido), ro / rd (rebotes ofensivos / defensivos por zona del tiro fallado).
 Compañeros: los de su equipo con 20+ min de media que faltaron al menos SP_MIN partidos de los que jugó él (y jugaron al
 menos SP_MIN con él), los SP_MAX de más minutos. Rebotes y asistencias no tienen zona en nba.com: van como promedio
 con/sin. Solo web: no toca el modelo.
@@ -33,7 +35,7 @@ def _box(date):
     return out
 
 
-def _agg(games, Z, B):
+def _agg(games, Z, B, A=None):
     z = [[0, 0] for _ in range(5)]
     b = [0.0, 0.0, 0.0, 0.0]
     nb = 0
@@ -46,14 +48,23 @@ def _agg(games, Z, B):
             for i, j in enumerate((0, 1, 2, 3)):
                 b[i] += v[j] or 0
             nb += 1
-    return dict(n=len(games), z=z, b=[round(x / nb, 1) for x in b] if nb else None)
+    out = dict(n=len(games), z=z, b=[round(x / nb, 1) for x in b] if nb else None)
+    ar = [A[k] for k in games if A and A.get(k)]  # jugada a jugada: asistencias y rebotes por zona (16-dic)
+    if ar:
+        out.update(na=len(ar), **{f: [sum(x[f][i] for x in ar) for i in range(5)] for f in ("a", "ro", "rd")})
+    return out
 
 
 def build():
     files = sorted(glob.glob(os.path.join(HERE, "datos", "zonas", "*.json")))
     if not files:
         return None
+    files = [f for f in files if not os.path.basename(f).startswith("ar_")]
+    if not files:
+        return None
     S = json.load(open(files[-1]))
+    pa = os.path.join(os.path.dirname(files[-1]), "ar_" + os.path.basename(files[-1]))
+    AR = json.load(open(pa)).get("games", {}) if os.path.exists(pa) else {}
     games = S["games"]
     boxes = {}
     team_of, Z, B, played = {}, {}, {}, {}   # jugador -> último equipo; (jugador, clave) -> zonas / box
@@ -80,7 +91,8 @@ def build():
             continue
         Zn = {k: Z[(n, k)] for k in ks}
         Bn = {k: B.get((n, k)) for k in ks}
-        P = dict(t=t, **_agg(ks, Zn, Bn))
+        An = {k: (AR.get(k) or {}).get(n) for k in ks}
+        P = dict(t=t, **_agg(ks, Zn, Bn, An))
         sp = []
         for m in roster.get(t, []):
             if m == n or mpg.get(m, 0) < MATE_MPG:
@@ -92,12 +104,12 @@ def build():
             con = [k for k in ks if jugo(k)]
             sin = [k for k in ks if not jugo(k) and (boxes.get(k.split("|")[0]) or {}).get(t)]
             if len(con) >= SP_MIN and len(sin) >= SP_MIN:
-                sp.append((mpg[m], dict(m=m, con=_agg(con, Zn, Bn), sin=_agg(sin, Zn, Bn))))
+                sp.append((mpg[m], dict(m=m, con=_agg(con, Zn, Bn, An), sin=_agg(sin, Zn, Bn, An))))
         if sp:
             P["sp"] = [x for _, x in sorted(sp, key=lambda y: -y[0])[:SP_MAX]]
         out[n] = P
     os.makedirs(os.path.join(HERE, "docs", "data"), exist_ok=True)
-    json.dump(dict(season=S.get("season"), fetched=S.get("fetched"), zones=S["zones"], players=out),
+    json.dump(dict(season=S.get("season"), fetched=S.get("fetched"), ar=bool(AR), zones=S["zones"], players=out),
               open(os.path.join(HERE, "docs", "data", "zonas.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     return out
 
