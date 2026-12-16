@@ -432,6 +432,13 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .pt-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) 120px; gap: 6px 12px; align-items: center;
   padding: 8px 0; border-bottom: 1px solid var(--line) }
 .pt-row:last-child { border-bottom: 0 }
+.zn-det summary { cursor: pointer; color: var(--accent); font: 600 13px var(--body); padding: 6px 0 }
+.zn-row { display: grid; grid-template-columns: 170px minmax(0, 1fr) 125px; gap: 6px 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--line) }
+.zn-row:last-child { border-bottom: 0 } .zn-row .pill { justify-self: end } .zn-row b { font-weight: 600; min-width: 0 }
+.zn-mix { display: grid; gap: 3px; min-width: 0 } .zn-txt { font: 12px var(--mono); color: var(--muted) }
+.zn-bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: var(--line) }
+.zn-bar .zp { background: var(--accent) } .zn-bar .zm { background: var(--muted) } .zn-bar .zt { background: color-mix(in srgb, var(--accent) 40%, var(--surface)) }
+@media (max-width: 560px) { .zn-row { grid-template-columns: 1fr auto } .zn-mix { grid-column: 1 / -1; grid-row: 2 } }
 .pt-name { display: grid; gap: 4px; min-width: 0 }
 .pt-name b { font-weight: 600 }
 .pt-freq { display: flex; align-items: center; gap: 8px; font: 12px var(--mono); color: var(--muted) }
@@ -2727,7 +2734,34 @@ function mvDraw(d, t, v) {
         <div class="pt-cell"><span class="k">${esc(o)} concede</span><span class="num ${rankCls(k.def_rank, true)}">${fmtV(k.deff)} · #${k.def_rank}</span></div>
         ${ad ? `<span class="pill value">Ventaja ${esc(t)}</span>` : dd ? `<span class="pill neg">Ventaja ${esc(o)}</span>` : '<span class="pill flat">Sin ventaja clara</span>'}</div>`; }).join("")}</div>
     <p class="foot">Promedios por partido (rebote en %). Ventaja = un lado está entre los 10 mejores y el otro entre los 10 peores.</p></div>` : "";
-  $("#mv-body").innerHTML = ({ sty: styles, pos: dvp, keys }[v]) || `<div class="empty">Sin datos de rankings para esta vista.</div>`;
+  $("#mv-body").innerHTML = ({ sty: styles + zonesHtml(A, t, o, rep), pos: dvp, keys }[v]) || `<div class="empty">Sin datos de rankings para esta vista.</div>`;
+}
+
+// Fortalezas y debilidades por zona (build_site.zones_view, 16-dic): pintura / media / triples del que ataca vs lo que
+// concede el rival, y de dónde salen los puntos de cada jugador. Solo análisis: no cambia proyecciones.
+function zonesHtml(A, t, o, rep) {
+  const Z = A.zones; if (!Z) return "";
+  const pct = x => (x * 100).toFixed(1) + "%";
+  const zr = k => { const ad = k.off_rank <= 10 && k.def_rank >= 21, dd = k.off_rank >= 21 && k.def_rank <= 10,
+      lean = !ad && !dd && k.def_rank >= 24 ? "Débil de " + esc(o) : !ad && !dd && k.def_rank <= 7 ? "Fuerte de " + esc(o) : "";
+    return `<div class="pt-row"><div class="pt-name"><b>${esc(k.label)}</b><span class="muted" style="font-size:12px">liga ${k.lg.toFixed(1)} pts</span></div>
+      <div class="pt-cell"><span class="k">${esc(t)} anota</span><span class="num ${rankCls(k.off_rank)}">${k.off.toFixed(1)} pts · #${k.off_rank}</span><span class="muted" style="font-size:12px">${k.off_fga.toFixed(1)} tiros · ${pct(k.off_pct)}</span></div>
+      <div class="pt-cell"><span class="k">${esc(o)} concede</span><span class="num ${rankCls(k.def_rank, true)}">${k.deff.toFixed(1)} pts · #${k.def_rank}</span><span class="muted" style="font-size:12px">${k.def_fga.toFixed(1)} tiros (#${k.def_fga_rank}) · ${pct(k.def_pct)} (#${k.def_pct_rank})</span></div>
+      ${ad ? `<span class="pill value">Ventaja ${esc(t)}</span>` : dd ? `<span class="pill neg">Ventaja ${esc(o)}</span>` : lean ? `<span class="pill ${k.def_rank >= 24 ? "value" : "neg"}">${lean}</span>` : '<span class="pill flat">Parejo</span>'}</div>`; };
+  const tag = x => x.tag === "favor" ? `<span class="pill value">A favor +${Math.round((x.fac - 1) * 100)}%</span>`
+    : x.tag === "contra" ? `<span class="pill neg">En contra ${Math.round((x.fac - 1) * 100)}%</span>` : `<span class="pill flat">Neutro</span>`;
+  const seg = x => { const p = x.share[0] + x.share[1], m = x.share[2], tr = x.share[3] + x.share[4];
+    return `<span class="zn-bar" aria-hidden="true"><i class="zp" style="width:${p * 100}%"></i><i class="zm" style="width:${m * 100}%"></i><i class="zt" style="width:${tr * 100}%"></i></span>
+      <span class="zn-txt">Pintura ${Math.round(p * 100)}% · Media ${Math.round(m * 100)}% · Triples ${Math.round(tr * 100)}%</span>`; };
+  const pl = Z.players.length ? `<h3 style="margin-top:8px">De dónde anotan los de ${esc(t)} <small>· parte de sus puntos de campo por zona esta temporada</small></h3>
+    <div>${Z.players.map(x => `<div class="zn-row"><b>${esc(x.name)}</b><div class="zn-mix">${seg(x)}</div>${tag(x)}</div>`).join("")}</div>
+    <p class="foot">A favor / en contra = cuánto más (o menos) que la media de liga concede ${esc(o)} en las zonas desde donde anota cada jugador, pesadas por sus puntos de cada zona (±4% o más).</p>` : "";
+  return `<div class="mv-block"><h3>Fortalezas y debilidades por zona: ataque de ${esc(t)} vs defensa de ${esc(o)} <small>· puntos de campo por partido</small></h3>
+    <div>${Z.groups.map(zr).join("")}</div>
+    <details class="zn-det"><summary>Ver por zona (aro, pintura, media, triple de esquina y frontal)</summary><div>${Z.zones.map(zr).join("")}</div></details>
+    ${pl}
+    <p class="foot">Tiros de campo por zona de NBA.com esta temporada (sin libres). #1 = el ataque que más anota desde esa zona / la defensa que menos concede ahí. Ventaja = un lado entre los 10 mejores y el otro entre los 10 peores; "Débil de ${esc(o)}" = está entre las 7 defensas que más conceden en esa zona.
+    Solo análisis: el modelo ya ajusta los triples de ${esc(t)} por lo que concede ${esc(o)}${rep?.fg3_mult ? ` (×${rep.fg3_mult.toFixed(2)})` : ""} y los puntos por su defensa y por posición; repartir además por zona no mejoró las proyecciones en el backtest (16-dic).</p></div>`;
 }
 
 // Enfrentamientos de esta temporada y la anterior, de liga y de Copa (d.h2h, de results/ y h2h/<temporada>.json vía build_site.py)
