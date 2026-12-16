@@ -2667,6 +2667,11 @@ def main():
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
                    history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+    try:  # widget de iPhone (16-dic): docs/data/widget.json, picks con valor de las 2 últimas jornadas
+        import widget_feed
+        widget_feed.build(games, OUT, now)
+    except Exception as e:
+        print(f"ERROR widget_feed: {e}")
     if stage == "morning":  # aviso "ya están los picks del día" (uno por jornada; avisos.py lo omite si ya existe)
         try:
             import avisos
