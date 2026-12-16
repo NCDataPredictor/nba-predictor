@@ -924,7 +924,7 @@ dialog.pcard .g-body > p.muted { margin-top: 8px }
 .zn-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 13px }
 .zn-l li { display: grid; grid-template-columns: 1fr auto 3.2em 3.6em; gap: 6px; align-items: baseline } .zn-l b.pos, .zn-l b.neg { font-size: 11px } .zn .pos { color: var(--good) } .zn .neg { color: var(--bad) }
 .zn-b { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px } .zn-b small { font-weight: 700 }
-.zn-f { flex-wrap: nowrap; overflow-x: auto } .zn-f button { white-space: nowrap }
+.zn-f, .zn-m { flex-wrap: nowrap; overflow-x: auto } .zn-f button { white-space: nowrap }
 @media (max-width: 480px) { .zn-w { grid-template-columns: 1fr } .zn-court { max-width: 300px; margin: 0 auto } }
 .pc-role { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; font-size: 14px }
 .pc-role .k { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
@@ -4338,29 +4338,41 @@ function roleBlock(P, st) {
 let ZONAS = null;
 const zonasLoad = () => ZONAS || (ZONAS = getJSON("data/zonas.json").catch(() => null));
 const ZN_SHORT = ["Aro", "Pintura", "Media", "Esquina 3", "Triple"];
+// 16-dic: pestañas Tiros / Asistencias / Rebotes. Asistencias = zona del tiro que anotó el compañero con su pase;
+// rebotes = zona del tiro fallado que agarró (ofensivos y defensivos), de la jugada a jugada de nba.com.
+const ZN_MODES = { t: ["Tiros", "tiros"], a: ["Asistencias", "asist."], r: ["Rebotes", "reb."] };
 function zoneBlock(name, P) {
   const Z = PC.zonas && PC.zonas.players[name]; if (!Z) return "";
   const out = new Set(((P.ro || {}).out) || []);
   if (PC.zsp === undefined) PC.zsp = (Z.sp || []).findIndex(x => out.has(x.m)) >= 0 ? `s${(Z.sp || []).findIndex(x => out.has(x.m))}` : "all";
+  const hasAR = !!Z.na, md = hasAR && PC.zm in ZN_MODES ? PC.zm : "t";
   const sel = PC.zsp, sp = sel === "all" ? null : (Z.sp || [])[+sel.slice(1)], side = sp ? (sel[0] === "s" ? sp.sin : sp.con) : Z;
   if (!side || !side.n) return "";
-  const per = (S, i) => S.z[i][0] / S.n, tot = S => S.z.reduce((a, x) => a + x[0], 0) / S.n;
-  const T = tot(side), mxs = Math.max(...side.z.map((_, i) => per(side, i) / (T || 1)), .01);
+  const cnt = (S, i) => md === "t" ? S.z[i][0] : md === "a" ? (S.a || [])[i] || 0 : ((S.ro || [])[i] || 0) + ((S.rd || [])[i] || 0);
+  const den = S => md === "t" ? S.n : S.na || 0;
+  const per = (S, i) => den(S) ? cnt(S, i) / den(S) : 0, tot = S => [0, 1, 2, 3, 4].reduce((a, i) => a + per(S, i), 0);
+  if (md !== "t" && !den(side)) return "";
+  const T = tot(side), mxs = Math.max(...[0, 1, 2, 3, 4].map(i => per(side, i) / (T || 1)), .01);
   const fill = i => `color-mix(in srgb, var(--accent) ${Math.round(12 + 70 * (per(side, i) / (T || 1)) / mxs)}%, var(--surface))`;
   const sh = i => T ? Math.round(100 * per(side, i) / T) + "%" : "—";
-  const dl = i => { if (!sp) return ""; const d = per(side, i) - per(Z, i); return Math.abs(d) >= .6 ? `<b class="${d > 0 ? "pos" : "neg"}">${d > 0 ? "▲" : "▼"}${Math.abs(d).toFixed(1)}</b>` : ""; };
-  const court = `<svg class="zn-court" viewBox="0 0 300 200" role="img" aria-label="Reparto de sus tiros por zona">
+  const dl = i => { if (!sp) return ""; const d = per(side, i) - per(Z, i); return Math.abs(d) >= (md === "t" ? .6 : .4) ? `<b class="${d > 0 ? "pos" : "neg"}">${d > 0 ? "▲" : "▼"}${Math.abs(d).toFixed(1)}</b>` : ""; };
+  const sub = i => md === "t" ? (side.z[i][0] ? Math.round(100 * side.z[i][1] / side.z[i][0]) + "%" : "—")
+    : md === "a" ? sh(i) : `${((side.ro || [])[i] / den(side)).toFixed(1)} of.`;
+  const court = `<svg class="zn-court" viewBox="0 0 300 200" role="img" aria-label="Reparto por zona">
     <rect x="0" y="0" width="300" height="200" rx="6" fill="${fill(4)}"/><rect x="0" y="140" width="22" height="60" fill="${fill(3)}"/><rect x="278" y="140" width="22" height="60" fill="${fill(3)}"/>
     <path d="M22 200V140A135 135 0 0 1 278 140V200Z" fill="${fill(2)}"/><rect x="100" y="80" width="100" height="120" fill="${fill(1)}"/><path d="M122 200A28 28 0 0 1 178 200Z" fill="${fill(0)}"/>
     <g class="zn-lines" fill="none"><path d="M22 200V140A135 135 0 0 1 278 140V200M100 200V80H200V200M122 200A28 28 0 0 1 178 200"/><circle cx="150" cy="186" r="4"/></g>
     <g class="zn-pct"><text x="150" y="166">${sh(0)}</text><text x="150" y="120">${sh(1)}</text><text x="150" y="70">${sh(2)}</text><text x="11" y="176" class="sm">${sh(3)}</text><text x="150" y="30">${sh(4)}</text></g></svg>`;
   const chips = [["all", "Temporada"], ...(Z.sp || []).flatMap((x, i) => [[`s${i}`, `Sin ${x.m}`], [`c${i}`, `Con ${x.m}`]])];
   const b = side.b, b0 = Z.b, bd = (k, l) => b && b0 ? `<span>${l} <b>${b[k]}</b>${sp && Math.abs(b[k] - b0[k]) >= 1 ? ` <small class="${b[k] > b0[k] ? "pos" : "neg"}">${b[k] > b0[k] ? "+" : ""}${(b[k] - b0[k]).toFixed(1)}</small>` : ""}</span>` : "";
-  return `<div class="pc-role zn"><span class="k">Dónde tira${sp ? ` · ${sel[0] === "s" ? "sin" : "con"} ${esc(sp.m)}` : ""} · ${side.n} PJ</span>
+  const what = { t: "Tiros por partido en cada zona y su acierto", a: "Asistencias por partido según la zona desde la que anotó el compañero (el % es su reparto)", r: "Rebotes por partido según la zona del tiro fallado que agarró, y cuántos fueron ofensivos" }[md];
+  const n = md === "t" ? side.n : side.na;
+  return `<div class="pc-role zn"><span class="k">Dónde ${md === "t" ? "tira" : md === "a" ? "asiste" : "rebotea"}${sp ? ` · ${sel[0] === "s" ? "sin" : "con"} ${esc(sp.m)}` : ""} · ${n} PJ</span>
+    ${hasAR ? `<div class="filters zn-m" role="group" aria-label="Qué ver">${Object.entries(ZN_MODES).map(([k, [t]]) => `<button type="button" data-zm="${k}" aria-pressed="${k === md}">${sti(k === "t" ? "pts" : k === "a" ? "ast" : "reb")}${t}</button>`).join("")}</div>` : ""}
     ${(Z.sp || []).length ? `<div class="filters zn-f" role="group" aria-label="Con o sin un compañero">${chips.map(([v, t]) => `<button type="button" data-zsp="${v}" aria-pressed="${v === sel}">${esc(t)}${v !== "all" && out.has((Z.sp[+v.slice(1)] || {}).m) && v[0] === "s" ? " · hoy" : ""}</button>`).join("")}</div>` : ""}
-    <div class="zn-w">${court}<ul class="zn-l">${ZN_SHORT.map((z, i) => `<li><span>${z}</span><b class="num">${per(side, i).toFixed(1)}</b><small class="muted">${side.z[i][0] ? Math.round(100 * side.z[i][1] / side.z[i][0]) + "%" : "—"}</small>${dl(i)}</li>`).join("")}</ul></div>
+    <div class="zn-w">${court}<ul class="zn-l">${ZN_SHORT.map((z, i) => `<li><span>${z}</span><b class="num">${per(side, i).toFixed(1)}</b><small class="muted">${sub(i)}</small>${dl(i)}</li>`).join("")}</ul></div>
     ${b ? `<div class="zn-b">${bd(0, "Min")}${bd(1, "Pts")}${bd(2, "Reb")}${bd(3, "Ast")}</div>` : ""}
-    <span class="muted">Tiros por partido en cada zona y su acierto (nba.com${ZONAS_F()}). El color y el % del mapa son el reparto de sus tiros (media distancia rodea la pintura; triple de esquina a los lados).${sp ? " ▲▼: cambio de tiros por partido frente a toda la temporada." : ""} Rebotes y asistencias no tienen zona: van como promedio.</span></div>`;
+    <span class="muted">${what} (nba.com${ZONAS_F()}). El color y el % del mapa son el reparto por zona (media distancia rodea la pintura; triple de esquina a los lados).${sp ? ` ▲▼: cambio por partido frente a toda la temporada.` : ""}${hasAR ? "" : " Rebotes y asistencias por zona llegan con la jugada a jugada; mientras, van como promedio."}</span></div>`;
 }
 const ZONAS_F = () => PC.zonas && PC.zonas.fetched ? `, ${esc(PC.zonas.fetched.slice(0, 10))}` : "";
 function drawCard() {
@@ -4417,9 +4429,10 @@ function drawCard() {
   li.addEventListener("change", () => { const v = parseFloat(li.value.replace(",", ".")); if (!isNaN(v) && v >= 0) PC.line = v; drawCard(); });
 }
 $("#pc-body").addEventListener("click", e => {
-  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go], [data-zsp]"); if (!t || !PC) return;
+  const t = e.target.closest("[data-pcst], [data-pcf], [data-pcl], [data-pc-go], [data-zsp], [data-zm]"); if (!t || !PC) return;
   if (t.hasAttribute("data-pc-go")) { $("#pcard").close(); return; }
   if (t.dataset.zsp) { PC.zsp = t.dataset.zsp; drawCard(); return; }
+  if (t.dataset.zm) { PC.zm = t.dataset.zm; drawCard(); return; }
   if (t.dataset.pcst) { PC.st = t.dataset.pcst; PC.line = null; }
   else if (t.dataset.pcf) { const k = t.dataset.pcf, v = t.dataset.v; PC[k] = k === "min" || k === "n" ? +v : v; }
   else if (t.dataset.pcl === "mkt") PC.line = null;
