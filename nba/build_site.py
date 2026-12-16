@@ -1923,7 +1923,95 @@ def matchup_view(R, g, players, db_report=None):
             dvp[pos] = dict(stats={c: dict(value=row[c]["value"], rank=row[c]["rank"], lg=dvp_lg[f"{pos}|{c}"])
                                    for c in DVP_COLS if c in row}, players=sorted(who, key=lambda x: -x["min"]))
         out["attack"][t] = dict(vs=o, keys=keys, styles=styles, dvp=dvp)
+        zv = zones_view(R, t, o, players, g["date"])
+        if zv:
+            out["attack"][t]["zones"] = zv
     return out
+
+
+# Fortalezas y debilidades por zona (pedido de Nicolas, 16-dic, SAS-CLE: "CLE es de los peores defendiendo el perímetro").
+# Equipo: puntos por partido desde cada zona (tiros de campo, NBA.com) que anota el que ataca y que concede el rival.
+# Jugadores: de dónde salen sus puntos de campo (datos/zonas/, partidos anteriores al de hoy) y si el rival concede
+# más o menos que la media justo en esas zonas. Solo análisis: el backtest bt_zonas.py (16-dic, 3.185 jugador-partido)
+# no mejoró puntos ni triples por encima de lo que ya usa el modelo (DRtg, triples que concede el rival y DvP).
+ZONES = [("RA", "Aro", 2), ("PaintNonRA", "Pintura (fuera del aro)", 2), ("MidRange", "Media distancia", 2),
+         ("Corner3", "Triple de esquina", 3), ("ATB3", "Triple frontal", 3)]
+ZONE_GROUPS = [("Pintura", (0, 1)), ("Media distancia", (2,)), ("Triples", (3, 4))]
+ZONE_TILT = 0.04  # factor del jugador fuera de 1 ± esto = zona a favor / en contra
+_ZPROF = {}
+
+
+def _zone_profiles(season, date):
+    """jugador normalizado -> [[intentados, anotados] x 5 zonas] en partidos anteriores a la fecha (datos/zonas/)."""
+    key = (season, date)
+    if key not in _ZPROF:
+        f = os.path.join(HERE, "datos", "zonas", f"{season}.json")
+        P = {}
+        if os.path.exists(f):
+            Z = _ZPROF.setdefault(("_raw", season), None) or json.load(open(f))
+            _ZPROF[("_raw", season)] = Z
+            for k, pl in Z["games"].items():
+                if k.split("|")[0] >= date:
+                    continue
+                for n, z in pl.items():
+                    acc = P.setdefault(_norm(n), [[0, 0] for _ in range(5)])
+                    for i, (a, m) in enumerate(z):
+                        acc[i][0] += a
+                        acc[i][1] += m
+        _ZPROF[key] = P
+    return _ZPROF[key]
+
+
+def zones_view(R, t, o, players, date):
+    S = R["season"]
+    zs = lambda team, side, z: ((R["teams"][team].get("shot_zones") or {}).get(f"{z}|{side}") or {}).get(S)
+    if not zs(t, "off", "RA") or not zs(o, "def", "RA"):
+        return None
+    teams = [x for x in R["teams"] if zs(x, "off", "RA") and zs(x, "def", "RA")]
+    pts = {(x, side): [zs(x, side, z)["fga"] * zs(x, side, z)["fg_pct"] * v for z, _, v in ZONES]
+           for x in teams for side in ("off", "def")}
+    fga = {(x, side): [zs(x, side, z)["fga"] for z, _, _ in ZONES] for x in teams for side in ("off", "def")}
+    lg = [float(np.mean([pts[(x, "def")][i] for x in teams])) for i in range(5)]
+
+    def rank(side, val, best_high):  # 1 = mejor ataque (más puntos) / mejor defensa (menos concede)
+        vals = sorted((val(x) for x in teams), reverse=best_high)
+        return vals.index(val(t if side == "off" else o)) + 1
+
+    def row(label, idx, kind):
+        sp = lambda x, side: sum(pts[(x, side)][i] for i in idx)
+        sa = lambda x, side: sum(fga[(x, side)][i] for i in idx)
+        r = dict(label=label, kind=kind,
+                 off=round(sp(t, "off"), 1), off_rank=rank("off", lambda x: sp(x, "off"), True),
+                 deff=round(sp(o, "def"), 1), def_rank=rank("def", lambda x: sp(x, "def"), False),
+                 lg=round(float(np.mean([sp(x, "def") for x in teams])), 1),
+                 off_fga=round(sa(t, "off"), 1), def_fga=round(sa(o, "def"), 1),
+                 off_pct=round(sum(pts[(t, "off")][i] / ZONES[i][2] for i in idx) / max(sa(t, "off"), 1e-6), 3),
+                 def_pct=round(sum(pts[(o, "def")][i] / ZONES[i][2] for i in idx) / max(sa(o, "def"), 1e-6), 3))
+        r["def_pct_rank"] = rank("def", lambda x: sum(pts[(x, "def")][i] / ZONES[i][2] for i in idx) / sa(x, "def"), False)
+        r["def_fga_rank"] = rank("def", lambda x: sa(x, "def"), False)
+        return r
+
+    groups = [row(lab, idx, "grupo") for lab, idx in ZONE_GROUPS]
+    zones = [row(lab, (i,), "zona") for i, (_, lab, _) in enumerate(ZONES)]
+    # jugadores de la rotación: de dónde salen sus puntos de campo y si el rival concede más en esas zonas
+    P = _zone_profiles(S, date)
+    ratio = [pts[(o, "def")][i] / lg[i] for i in range(5)]
+    pl = []
+    for p in players:
+        if p["team"] != t or p.get("min", 0) < 15 or p.get("p_play", 1) < 0.5:
+            continue
+        prof = P.get(_norm(p["name"]))
+        if not prof or sum(a for a, _ in prof) < 40:
+            continue
+        zp = [prof[i][1] * ZONES[i][2] for i in range(5)]
+        if sum(zp) <= 0:
+            continue
+        share = [x / sum(zp) for x in zp]
+        f = sum(w * r for w, r in zip(share, ratio))
+        pl.append(dict(name=p["name"], min=p["min"], share=[round(x, 3) for x in share], fac=round(f, 3),
+                       tag="favor" if f >= 1 + ZONE_TILT else "contra" if f <= 1 - ZONE_TILT else "neutro"))
+    pl.sort(key=lambda x: -x["min"])
+    return dict(groups=groups, zones=zones, players=pl[:9])
 
 
 def _norm(name):
