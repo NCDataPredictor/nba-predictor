@@ -16,14 +16,13 @@
    "Revisión 14:16 ET: Kyrie Irving OUT; ml_home -337→-353",
    "Revisión 15:16 ET: spread_home -9.5→-8.5; ml_home -353→-323; ml_away 282→260",
    "Revisión 17:16 ET: spread_home -8.5→-7.5; total 224.5→223.5",
-   "Revisión 18:16 ET: Jabari Walker OUT"
+   "Revisión 18:16 ET: Jabari Walker OUT",
+   "18:35 ET (Nicolas): Dean Wade y Jaylen Brown DISPONIBLES; Brown titular"
   ],
   "out": [
    "Ariel Hukporti",
-   "Dean Wade",
    "Dereck Lively II",
    "Jabari Walker",
-   "Jaylen Brown",
    "Jett Howard",
    "Kyrie Irving",
    "P.J. Washington",
@@ -102,13 +101,13 @@
     "pace": 100.67
    },
    "adj": {
-    "o": -0.5,
-    "d": 0.25,
+    "o": -0.15,
+    "d": 0.0,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "criterio 17-dic: Brown (21.4) lleva 8 PJ fuera (ya en los últ.10) y está en duda con opción de volver; Wade en duda; Revisión 12:16 ET: +15.9 ppg (regla); Revisión 13:16 ET: +2.9 ppg (regla); Revisión 18:16 ET: +2.9 ppg (regla)"
+    "roster_note": "17-dic 18:35 ET (Nicolas): Brown y Wade disponibles, Brown titular -> se quita el +15.9 ppg de la regla; queda base -0.1 + J. Walker OUT (2.9 ppg)"
    }
   },
   "DAL": {
@@ -144,7 +143,7 @@
    "name": "Tyrese Maxey",
    "pos": "PG",
    "starter": true,
-   "min": 38.0,
+   "min": 30.9,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -186,7 +185,7 @@
    "name": "VJ Edgecombe",
    "pos": "SG",
    "starter": true,
-   "min": 38.0,
+   "min": 30.0,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -225,10 +224,52 @@
   },
   {
    "team": "PHI",
+   "name": "Jaylen Brown",
+   "pos": "SF",
+   "starter": true,
+   "min": 29.2,
+   "g_cur": 16,
+   "p_play": 1.0,
+   "cur": {
+    "min": 33.2,
+    "pts": 21.4,
+    "reb": 6.0,
+    "ast": 3.4,
+    "fg3m": 1.8,
+    "fgm": 7.9,
+    "fga": 16.2,
+    "fg3a": 4.6,
+    "stl": 1.3,
+    "blk": 0.4,
+    "tov": 2.3,
+    "pf": 2.6,
+    "ftm": 3.8,
+    "fta": 5.3
+   },
+   "prior": {
+    "min": 34.4,
+    "pts": 28.7,
+    "reb": 6.93,
+    "ast": 5.13,
+    "fg3m": 1.97,
+    "fgm": 10.37,
+    "fga": 21.73,
+    "fg3a": 5.69,
+    "stl": 1.01,
+    "blk": 0.38,
+    "tov": 3.65,
+    "pf": 2.69,
+    "ftm": 6.0,
+    "fta": 7.55
+   },
+   "slot": "SF"
+  },
+  {
+   "team": "PHI",
    "name": "LeBron James",
    "pos": "PF",
    "starter": true,
-   "min": 36.7,
+   "min": 28.7,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -263,14 +304,14 @@
     "ftm": 3.88,
     "fta": 5.27
    },
-   "slot": "SF"
+   "slot": "PF"
   },
   {
    "team": "PHI",
    "name": "Joel Embiid",
    "pos": "C",
    "starter": true,
-   "min": 35.9,
+   "min": 28.0,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -309,10 +350,51 @@
   },
   {
    "team": "PHI",
+   "name": "Dean Wade",
+   "pos": "PF",
+   "starter": false,
+   "min": 23.4,
+   "g_cur": 15,
+   "p_play": 1.0,
+   "cur": {
+    "min": 26.6,
+    "pts": 4.7,
+    "reb": 4.4,
+    "ast": 1.7,
+    "fg3m": 0.9,
+    "fgm": 1.6,
+    "fga": 3.9,
+    "fg3a": 2.7,
+    "stl": 1.1,
+    "blk": 0.5,
+    "tov": 0.3,
+    "pf": 1.7,
+    "ftm": 0.5,
+    "fta": 0.9
+   },
+   "prior": {
+    "min": 22.4,
+    "pts": 5.8,
+    "reb": 4.19,
+    "ast": 1.49,
+    "fg3m": 1.2,
+    "fgm": 2.07,
+    "fga": 4.71,
+    "fg3a": 3.32,
+    "stl": 0.75,
+    "blk": 0.39,
+    "tov": 0.27,
+    "pf": 1.53,
+    "ftm": 0.46,
+    "fta": 0.64
+   }
+  },
+  {
+   "team": "PHI",
    "name": "Kentavious Caldwell-Pope",
    "pos": "SF",
    "starter": false,
-   "min": 27.4,
+   "min": 21.4,
    "g_cur": 27,
    "p_play": 1.0,
    "cur": {
@@ -353,7 +435,7 @@
    "name": "Anfernee Simons",
    "pos": "SG",
    "starter": false,
-   "min": 25.0,
+   "min": 19.5,
    "g_cur": 27,
    "p_play": 1.0,
    "cur": {
@@ -393,8 +475,8 @@
    "team": "PHI",
    "name": "Dominick Barlow",
    "pos": "C",
-   "starter": true,
-   "min": 21.1,
+   "starter": false,
+   "min": 16.4,
    "g_cur": 9,
    "p_play": 1.0,
    "cur": {
@@ -428,15 +510,14 @@
     "pf": 2.11,
     "ftm": 1.32,
     "fta": 1.85
-   },
-   "slot": "PF"
+   }
   },
   {
    "team": "PHI",
    "name": "Adem Bona",
    "pos": "C",
    "starter": false,
-   "min": 16.1,
+   "min": 12.6,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -1181,6 +1262,72 @@
     -111.11
    ]
   },
+  "Jaylen Brown": {
+   "pts": [
+    15.5,
+    -115,
+    -114,
+    16.5
+   ],
+   "reb": [
+    4.5,
+    -135,
+    118
+   ],
+   "fg3m": [
+    1.5,
+    135,
+    -150
+   ],
+   "stl": [
+    0.5,
+    -179,
+    165
+   ],
+   "blk": [
+    0.5,
+    155,
+    -210
+   ],
+   "pr": [
+    20.5,
+    -112,
+    -111,
+    21.5
+   ],
+   "pa": [
+    18.5,
+    -112,
+    -120,
+    19.5
+   ],
+   "ra": [
+    7.5,
+    -105,
+    105
+   ],
+   "pra": [
+    23.5,
+    -110,
+    -115,
+    24.5
+   ],
+   "ast": [
+    2.5,
+    -140.85,
+    105.0
+   ],
+   "dd": [
+    0.5,
+    800.0,
+    null
+   ],
+   "stocks": [
+    1.5,
+    110.0,
+    -149.25
+   ]
+  },
   "VJ Edgecombe": {
    "pts": [
     11.5,
@@ -1699,6 +1846,58 @@
     7.5,
     -112,
     -112
+   ]
+  },
+  "Dean Wade": {
+   "pts": [
+    3.5,
+    110,
+    -140
+   ],
+   "reb": [
+    3.5,
+    102,
+    -130
+   ],
+   "ast": [
+    0.5,
+    -220,
+    170
+   ],
+   "fg3m": [
+    0.5,
+    -130,
+    102
+   ],
+   "blk": [
+    0.5,
+    230,
+    -330
+   ],
+   "pr": [
+    6.5,
+    -130,
+    102
+   ],
+   "pa": [
+    4.5,
+    -112,
+    -112
+   ],
+   "ra": [
+    4.5,
+    -105,
+    -120
+   ],
+   "pra": [
+    7.5,
+    -130,
+    102
+   ],
+   "stl": [
+    0.5,
+    105,
+    -140
    ]
   },
   "Daniel Gafford": {
@@ -4262,6 +4461,250 @@
     [
      1.5,
      245.0,
+     null
+    ]
+   ]
+  },
+  "Jaylen Brown": {
+   "reb": [
+    [
+     2.5,
+     -909.09,
+     null
+    ],
+    [
+     3.5,
+     -333.33,
+     null
+    ],
+    [
+     4.5,
+     -163.93,
+     null
+    ],
+    [
+     5.5,
+     112.0,
+     -149.25
+    ],
+    [
+     6.5,
+     190.0,
+     null
+    ],
+    [
+     7.5,
+     320.0,
+     null
+    ],
+    [
+     8.5,
+     510.0,
+     null
+    ]
+   ],
+   "ra": [
+    [
+     4.5,
+     -909.09,
+     null
+    ],
+    [
+     8.5,
+     110.0,
+     -149.25
+    ],
+    [
+     9.5,
+     170.0,
+     null
+    ]
+   ],
+   "pra": [
+    [
+     19.5,
+     -333.33,
+     null
+    ],
+    [
+     24.5,
+     -123.46,
+     null
+    ],
+    [
+     25.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     29.5,
+     195.0,
+     null
+    ]
+   ],
+   "pts": [
+    [
+     9.5,
+     -833.33,
+     null
+    ],
+    [
+     11.5,
+     -416.67,
+     null
+    ],
+    [
+     13.5,
+     -238.1,
+     null
+    ],
+    [
+     15.5,
+     -147.06,
+     null
+    ],
+    [
+     16.5,
+     -117.65,
+     -114.94
+    ],
+    [
+     17.5,
+     106.0,
+     null
+    ],
+    [
+     19.5,
+     160.0,
+     null
+    ],
+    [
+     21.5,
+     240.0,
+     null
+    ],
+    [
+     23.5,
+     350.0,
+     null
+    ],
+    [
+     25.5,
+     510.0,
+     null
+    ]
+   ],
+   "pa": [
+    [
+     14.5,
+     -370.37,
+     null
+    ],
+    [
+     19.5,
+     -116.28,
+     -116.28
+    ],
+    [
+     24.5,
+     230.0,
+     null
+    ]
+   ],
+   "ast": [
+    [
+     1.5,
+     -416.67,
+     null
+    ],
+    [
+     2.5,
+     -140.85,
+     105.0
+    ],
+    [
+     3.5,
+     170.0,
+     null
+    ],
+    [
+     4.5,
+     350.0,
+     null
+    ]
+   ],
+   "fg3m": [
+    [
+     0.5,
+     -400.0,
+     null
+    ],
+    [
+     1.5,
+     110.0,
+     -147.06
+    ],
+    [
+     2.5,
+     310.0,
+     null
+    ]
+   ],
+   "pr": [
+    [
+     19.5,
+     -188.68,
+     null
+    ],
+    [
+     22.5,
+     -103.09,
+     -129.87
+    ],
+    [
+     24.5,
+     140.0,
+     null
+    ],
+    [
+     29.5,
+     335.0,
+     null
+    ]
+   ],
+   "stocks": [
+    [
+     0.5,
+     -400.0,
+     null
+    ],
+    [
+     1.5,
+     110.0,
+     -149.25
+    ],
+    [
+     2.5,
+     320.0,
+     null
+    ]
+   ],
+   "stl": [
+    [
+     0.5,
+     -208.33,
+     150.0
+    ],
+    [
+     1.5,
+     215.0,
+     null
+    ]
+   ],
+   "blk": [
+    [
+     0.5,
+     148.0,
      null
     ]
    ]
