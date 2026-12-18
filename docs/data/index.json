@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:18+00:00",
+ "generated": "2026-12-18T20:33+00:00",
  "value_ev": 0.0,
  "min_p": 0.55,
  "model": "1.8.2",
@@ -74,7 +74,7 @@
   },
   "2026-12-18": {
    "morning": "2026-12-18T16:30+00:00",
-   "pregame": "2026-12-18T20:18+00:00"
+   "pregame": "2026-12-18T20:33+00:00"
   }
  },
  "history": [
@@ -54961,9 +54961,9 @@
     "line": 20.5,
     "stat": "ra",
     "side": "over",
-    "p": 0.345,
-    "dec": 2.56,
-    "ev": -0.115,
+    "p": 0.347,
+    "dec": 2.55,
+    "ev": -0.118,
     "alt": true,
     "est": true,
     "ceil": true,
@@ -54972,7 +54972,7 @@
     "gid": "2026-12-18-LAC-at-MIA",
     "game": "LAC @ MIA",
     "noq": true,
-    "dec_min": 2.9,
+    "dec_min": 2.88,
     "l10": [
      23,
      23,
@@ -491292,55 +491292,48 @@
     },
     {
      "kind": "prop",
-     "label": "Ace Bailey Under 12.5 Puntos",
+     "label": "Ace Bailey Under 17.5 PTS+REB",
      "player": "Ace Bailey",
      "team": "UTA",
-     "line": 12.5,
-     "odds": -115,
-     "dec": 1.871,
+     "line": 17.5,
+     "odds": -118,
+     "dec": 1.846,
      "odds_assumed": false,
-     "p": 0.73,
-     "implied": 0.535,
-     "fair": -270,
-     "edge": 0.196,
-     "ev": 0.366,
+     "p": 0.737,
+     "implied": 0.542,
+     "fair": -280,
+     "edge": 0.195,
+     "ev": 0.361,
      "value": false,
-     "stat": "pts",
+     "stat": "pr",
      "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.73,
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.737,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       2,
+       4,
        10
       ],
       "h2h": [
        1,
        1
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 4,
-       "value": 22.2,
-       "lg": 23.7,
-       "n": 30
-      }
+      ]
      },
-     "mean": 9.8,
-     "streak": 0,
+     "mean": 14.0,
+     "streak": 1,
      "watch": {
-      "t": "pts|under|tit|1.05-1.2|sin",
-      "why": "titular: promedia 14.1 puntos en 31 min y la línea es 12.5; el modelo proyecta 9.8; la casa paga 1.87 (52% sin margen, estimado); el modelo le da 73%; Over y Under en líneas distintas",
-      "fair": 0.516,
+      "t": "comb|under|tit|1.05-1.2|sin",
+      "why": "titular: promedia 19.6 pts+reb en 31 min y la línea es 17.5; el modelo proyecta 14.0; la casa paga 1.85 (52% sin margen, estimado); el modelo le da 74%; Over y Under en líneas distintas",
+      "fair": 0.523,
       "sc": 0.214
      },
      "open": [
-      12.5,
-      1.871
+      17.5,
+      1.792
      ]
     }
    ],
@@ -491539,26 +491532,26 @@
       },
       {
        "kind": "prop",
-       "label": "Lauri Markkanen Under 18.5 Puntos",
-       "player": "Lauri Markkanen",
-       "team": "UTA",
-       "line": 18.5,
+       "label": "Mitchell Robinson Under 6.5 Puntos",
+       "player": "Mitchell Robinson",
+       "team": "BOS",
+       "line": 6.5,
        "stat": "pts",
        "side": "under",
-       "p": 0.563,
-       "dec": 1.85,
-       "ev": 0.042,
+       "p": 0.576,
+       "dec": 1.79,
+       "ev": 0.031,
        "gid": "2026-12-18-UTA-at-BOS",
        "game": "UTA @ BOS"
       }
      ],
      "n": 4,
-     "p": 0.119,
-     "p_indep": 0.117,
-     "corr": 1.02,
-     "dec": 10.03,
-     "fair": 8.38,
-     "ev": 0.196,
+     "p": 0.118,
+     "p_indep": 0.119,
+     "corr": 0.99,
+     "dec": 9.7,
+     "fair": 8.45,
+     "ev": 0.148,
      "type": "sgp"
     }
    ],
@@ -492420,58 +492413,6 @@
     },
     {
      "kind": "prop",
-     "label": "Ace Bailey Under 12.5 Puntos",
-     "player": "Ace Bailey",
-     "team": "UTA",
-     "line": 12.5,
-     "odds": -115,
-     "dec": 1.871,
-     "odds_assumed": false,
-     "p": 0.73,
-     "implied": 0.535,
-     "edge": 0.196,
-     "ev": 0.366,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.73,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 4,
-       "value": 22.2,
-       "lg": 23.7,
-       "n": 30
-      }
-     },
-     "mean": 9.8,
-     "streak": 0,
-     "watch": {
-      "t": "pts|under|tit|1.05-1.2|sin",
-      "why": "titular: promedia 14.1 puntos en 31 min y la línea es 12.5; el modelo proyecta 9.8; la casa paga 1.87 (52% sin margen, estimado); el modelo le da 73%; Over y Under en líneas distintas",
-      "fair": 0.516,
-      "sc": 0.214
-     },
-     "open": [
-      12.5,
-      1.871
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Ace Bailey Under 17.5 PTS+REB",
      "player": "Ace Bailey",
      "team": "UTA",
@@ -492558,6 +492499,58 @@
      "open": [
       14.5,
       1.744
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ace Bailey Under 12.5 Puntos",
+     "player": "Ace Bailey",
+     "team": "UTA",
+     "line": 12.5,
+     "odds": -118,
+     "dec": 1.846,
+     "odds_assumed": false,
+     "p": 0.73,
+     "implied": 0.542,
+     "edge": 0.188,
+     "ev": 0.348,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.73,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 4,
+       "value": 22.2,
+       "lg": 23.7,
+       "n": 30
+      }
+     },
+     "mean": 9.8,
+     "streak": 0,
+     "watch": {
+      "t": "pts|under|tit|1.05-1.2|sin",
+      "why": "titular: promedia 14.1 puntos en 31 min y la línea es 12.5; el modelo proyecta 9.8; la casa paga 1.85 (52% sin margen, estimado); el modelo le da 73%; Over y Under en líneas distintas",
+      "fair": 0.523,
+      "sc": 0.207
+     },
+     "open": [
+      12.5,
+      1.871
      ]
     },
     {
@@ -492742,58 +492735,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brice Sensabaugh Under 11.5 Puntos",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 11.5,
-     "odds": -126,
-     "dec": 1.792,
-     "odds_assumed": false,
-     "p": 0.709,
-     "implied": 0.558,
-     "edge": 0.151,
-     "ev": 0.271,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.709,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 11,
-       "value": 19.8,
-       "lg": 20.5,
-       "n": 30
-      }
-     },
-     "mean": 9.2,
-     "streak": 0,
-     "watch": {
-      "t": "pts|under|sup|1.05-1.2|sin",
-      "why": "suplente: promedia 12.1 puntos en 21 min y la línea es 11.5; el modelo proyecta 9.2; la casa paga 1.79 (54% sin margen, estimado); el modelo le da 71%; Over y Under en líneas distintas",
-      "fair": 0.539,
-      "sc": 0.17
-     },
-     "open": [
-      11.5,
-      1.757
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Lauri Markkanen Under 18.5 Puntos",
      "player": "Lauri Markkanen",
      "team": "UTA",
@@ -492850,18 +492791,18 @@
      "player": "Brice Sensabaugh",
      "team": "UTA",
      "line": 13.5,
-     "odds": -132,
-     "dec": 1.757,
+     "odds": -131,
+     "dec": 1.763,
      "odds_assumed": false,
      "p": 0.697,
-     "implied": 0.569,
-     "edge": 0.128,
-     "ev": 0.225,
+     "implied": 0.567,
+     "edge": 0.13,
+     "ev": 0.229,
      "value": false,
      "stat": "pa",
      "side": "under",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
+     "odds_ref": -119,
+     "dec_ref": 1.84,
      "p_model": 0.697,
      "p_mkt": null,
      "cand": false,
@@ -492881,8 +492822,8 @@
      "watch": {
       "t": "comb|under|sup|0.95-1.05|sin",
       "why": "suplente: promedia 13.8 pts+ast en 21 min y la línea es 13.5; el modelo proyecta 11.2; la casa paga 1.76 (55% sin margen, estimado); el modelo le da 70%; Over y Under en líneas distintas",
-      "fair": 0.55,
-      "sc": 0.147
+      "fair": 0.548,
+      "sc": 0.149
      },
      "open": [
       13.5,
@@ -493077,18 +493018,18 @@
      "player": "Brice Sensabaugh",
      "team": "UTA",
      "line": 15.5,
-     "odds": -134,
-     "dec": 1.744,
+     "odds": -136,
+     "dec": 1.737,
      "odds_assumed": false,
      "p": 0.664,
-     "implied": 0.573,
-     "edge": 0.091,
-     "ev": 0.158,
+     "implied": 0.576,
+     "edge": 0.088,
+     "ev": 0.153,
      "value": false,
      "stat": "pr",
      "side": "under",
-     "odds_ref": -122,
-     "dec_ref": 1.82,
+     "odds_ref": -123,
+     "dec_ref": 1.813,
      "p_model": 0.664,
      "p_mkt": null,
      "cand": false,
@@ -493186,51 +493127,6 @@
      "open": [
       24.5,
       1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keyonte George Over 21.5 PTS+REB",
-     "player": "Keyonte George",
-     "team": "UTA",
-     "line": 21.5,
-     "odds": -116,
-     "dec": 1.862,
-     "odds_assumed": false,
-     "p": 0.606,
-     "implied": 0.537,
-     "edge": 0.069,
-     "ev": 0.128,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
-     "p_model": 0.606,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 25.8,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|1.05-1.2|sin",
-      "why": "titular: promedia 24.6 pts+reb en 34 min y la línea es 21.5; el modelo proyecta 25.8; la casa paga 1.86 (52% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.519,
-      "sc": 0.087
-     },
-     "open": [
-      21.5,
-      1.874
      ]
     },
     {
@@ -493446,6 +493342,51 @@
      "open": [
       25.5,
       1.725
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Over 21.5 PTS+REB",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 21.5,
+     "odds": -121,
+     "dec": 1.829,
+     "odds_assumed": false,
+     "p": 0.606,
+     "implied": 0.547,
+     "edge": 0.059,
+     "ev": 0.108,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.606,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 25.8,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|1.05-1.2|sin",
+      "why": "titular: promedia 24.6 pts+reb en 34 min y la línea es 21.5; el modelo proyecta 25.8; la casa paga 1.83 (53% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.528,
+      "sc": 0.078
+     },
+     "open": [
+      21.5,
+      1.874
      ]
     },
     {
@@ -493735,19 +493676,19 @@
      "team": "UTA",
      "line": 9.5,
      "odds": -126,
-     "dec": 1.795,
+     "dec": 1.791,
      "odds_assumed": false,
-     "p": 0.587,
-     "implied": 0.557,
-     "edge": 0.03,
-     "ev": 0.054,
+     "p": 0.588,
+     "implied": 0.558,
+     "edge": 0.029,
+     "ev": 0.053,
      "value": false,
      "stat": "pa",
      "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
      "p_model": 0.753,
-     "p_mkt": 0.516,
+     "p_mkt": 0.517,
      "cand": true,
      "hr": {
       "l10": [
@@ -493764,8 +493705,8 @@
      "watch": {
       "t": "comb|under|sup|0.8-0.95|par",
       "why": "suplente: promedia 8.7 pts+ast en 20 min y la línea es 9.5; el modelo proyecta 7.0; la casa paga 1.79 (52% sin margen); el modelo le da 75%",
-      "fair": 0.516,
-      "sc": 0.237
+      "fair": 0.517,
+      "sc": 0.236
      },
      "open": [
       9.5,
@@ -494067,6 +494008,57 @@
     },
     {
      "kind": "prop",
+     "label": "Brice Sensabaugh Under 11.5 Puntos",
+     "player": "Brice Sensabaugh",
+     "team": "UTA",
+     "line": 11.5,
+     "odds": -123,
+     "dec": 1.816,
+     "odds_assumed": false,
+     "p": 0.57,
+     "implied": 0.551,
+     "edge": 0.019,
+     "ev": 0.034,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -114,
+     "dec_ref": 1.877,
+     "p_model": 0.709,
+     "p_mkt": 0.51,
+     "cand": true,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 11,
+       "value": 19.8,
+       "lg": 20.5,
+       "n": 30
+      }
+     },
+     "mean": 9.2,
+     "streak": 0,
+     "watch": {
+      "t": "pts|under|sup|1.05-1.2|par",
+      "why": "suplente: promedia 12.1 puntos en 21 min y la línea es 11.5; el modelo proyecta 9.2; la casa paga 1.82 (51% sin margen); el modelo le da 71%",
+      "fair": 0.51,
+      "sc": 0.199
+     },
+     "open": [
+      11.5,
+      1.757
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jaren Jackson Jr. Under 11.5 PTS+AST",
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
@@ -494153,58 +494145,6 @@
      "open": [
       14.5,
       1.821
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keyonte George Over 27.5 PTS+REB+AST",
-     "player": "Keyonte George",
-     "team": "UTA",
-     "line": 27.5,
-     "odds": -134,
-     "dec": 1.744,
-     "odds_assumed": false,
-     "p": 0.591,
-     "implied": 0.573,
-     "edge": 0.018,
-     "ev": 0.031,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -122,
-     "dec_ref": 1.82,
-     "p_model": 0.591,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 1,
-       "value": 34.8,
-       "lg": 40.0,
-       "n": 30
-      }
-     },
-     "mean": 31.5,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|1.05-1.2|sin",
-      "why": "titular: promedia 31.2 pts+reb+ast en 34 min y la línea es 27.5; el modelo proyecta 31.5; la casa paga 1.74 (55% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.554,
-      "sc": 0.037
-     },
-     "open": [
-      27.5,
-      1.77
      ]
     },
     {
@@ -494311,58 +494251,6 @@
     },
     {
      "kind": "prop",
-     "label": "Svi Mykhailiuk Under 1.5 Triples",
-     "player": "Svi Mykhailiuk",
-     "team": "UTA",
-     "line": 1.5,
-     "odds": 114,
-     "dec": 2.136,
-     "odds_assumed": false,
-     "p": 0.482,
-     "implied": 0.468,
-     "edge": 0.014,
-     "ev": 0.029,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 124,
-     "dec_ref": 2.24,
-     "p_model": 0.595,
-     "p_mkt": 0.433,
-     "cand": false,
-     "no_value_why": "probabilidad menor al 55%",
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 25,
-       "value": 3.2,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 1.5,
-     "streak": 2,
-     "watch": {
-      "t": "fg3m|under|sup|1.05-1.2|par",
-      "why": "suplente: promedia 1.6 triples en 20 min y la línea es 1.5; el modelo proyecta 1.5; la casa paga 2.14 (43% sin margen); el modelo le da 60%",
-      "fair": 0.433,
-      "sc": 0.162
-     },
-     "open": [
-      1.5,
-      2.147
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Baylor Scheierman Under 11.5 PTS+REB",
      "player": "Baylor Scheierman",
      "team": "BOS",
@@ -494398,6 +494286,58 @@
      "open": [
       11.5,
       1.814
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Svi Mykhailiuk Under 1.5 Triples",
+     "player": "Svi Mykhailiuk",
+     "team": "UTA",
+     "line": 1.5,
+     "odds": 113,
+     "dec": 2.125,
+     "odds_assumed": false,
+     "p": 0.484,
+     "implied": 0.471,
+     "edge": 0.013,
+     "ev": 0.027,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 122,
+     "dec_ref": 2.22,
+     "p_model": 0.595,
+     "p_mkt": 0.436,
+     "cand": false,
+     "no_value_why": "probabilidad menor al 55%",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 25,
+       "value": 3.2,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 1.5,
+     "streak": 2,
+     "watch": {
+      "t": "fg3m|under|sup|1.05-1.2|par",
+      "why": "suplente: promedia 1.6 triples en 20 min y la línea es 1.5; el modelo proyecta 1.5; la casa paga 2.12 (44% sin margen); el modelo le da 60%",
+      "fair": 0.436,
+      "sc": 0.159
+     },
+     "open": [
+      1.5,
+      2.147
      ]
     },
     {
@@ -494489,20 +494429,20 @@
      "player": "Mitchell Robinson",
      "team": "BOS",
      "line": 5.5,
-     "odds": -100,
-     "dec": 1.999,
+     "odds": 100,
+     "dec": 2.004,
      "odds_assumed": false,
      "p": 0.509,
-     "implied": 0.5,
-     "edge": 0.009,
-     "ev": 0.018,
+     "implied": 0.499,
+     "edge": 0.01,
+     "ev": 0.019,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
+     "odds_ref": 106,
+     "dec_ref": 2.06,
      "p_model": 0.617,
-     "p_mkt": 0.463,
+     "p_mkt": 0.462,
      "cand": false,
      "no_value_why": "probabilidad menor al 55%",
      "hr": {
@@ -494527,8 +494467,8 @@
      "watch": {
       "t": "pts|under|sup|0.95-1.05|par",
       "why": "suplente: promedia 5.3 puntos en 19 min y la línea es 5.5; el modelo proyecta 5.1; la casa paga 2.00 (46% sin margen); el modelo le da 62%",
-      "fair": 0.463,
-      "sc": 0.154
+      "fair": 0.462,
+      "sc": 0.155
      },
      "open": [
       6.5,
@@ -494879,6 +494819,58 @@
     },
     {
      "kind": "prop",
+     "label": "Ace Bailey Under 4.5 Rebotes",
+     "player": "Ace Bailey",
+     "team": "UTA",
+     "line": 4.5,
+     "odds": 101,
+     "dec": 2.015,
+     "odds_assumed": false,
+     "p": 0.5,
+     "implied": 0.496,
+     "edge": 0.004,
+     "ev": 0.008,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 108,
+     "dec_ref": 2.08,
+     "p_model": 0.596,
+     "p_mkt": 0.459,
+     "cand": false,
+     "no_value_why": "probabilidad menor al 55%",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 9,
+       "value": 6.4,
+       "lg": 6.7,
+       "n": 30
+      }
+     },
+     "mean": 4.2,
+     "streak": 4,
+     "watch": {
+      "t": "reb|under|tit|>=1.2|par",
+      "why": "titular: promedia 5.5 rebotes en 31 min y la línea es 4.5; el modelo proyecta 4.2; la casa paga 2.02 (46% sin margen); el modelo le da 60%",
+      "fair": 0.459,
+      "sc": 0.137
+     },
+     "open": [
+      4.5,
+      1.946
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jayson Tatum Under 1.5 Robos",
      "player": "Jayson Tatum",
      "team": "BOS",
@@ -494959,6 +494951,51 @@
      "open": [
       0.5,
       6.708
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jusuf Nurkić Over 11.5 REB+AST",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 11.5,
+     "odds": -151,
+     "dec": 1.663,
+     "odds_assumed": false,
+     "p": 0.605,
+     "implied": 0.601,
+     "edge": 0.004,
+     "ev": 0.006,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -136,
+     "dec_ref": 1.735,
+     "p_model": 0.605,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 13.6,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|>=1.2|sin",
+      "why": "titular: promedia 15.1 reb+ast en 21 min y la línea es 11.5; el modelo proyecta 13.6; la casa paga 1.66 (58% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.581,
+      "sc": 0.024
+     },
+     "open": [
+      12.5,
+      1.792
      ]
     },
     {
@@ -495056,58 +495093,6 @@
      "open": [
       23.5,
       1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ace Bailey Under 4.5 Rebotes",
-     "player": "Ace Bailey",
-     "team": "UTA",
-     "line": 4.5,
-     "odds": -100,
-     "dec": 1.996,
-     "odds_assumed": false,
-     "p": 0.504,
-     "implied": 0.501,
-     "edge": 0.003,
-     "ev": 0.005,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 108,
-     "dec_ref": 2.08,
-     "p_model": 0.596,
-     "p_mkt": 0.464,
-     "cand": false,
-     "no_value_why": "probabilidad menor al 55%",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 9,
-       "value": 6.4,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 4.2,
-     "streak": 4,
-     "watch": {
-      "t": "reb|under|tit|>=1.2|par",
-      "why": "titular: promedia 5.5 rebotes en 31 min y la línea es 4.5; el modelo proyecta 4.2; la casa paga 2.00 (46% sin margen); el modelo le da 60%",
-      "fair": 0.464,
-      "sc": 0.132
-     },
-     "open": [
-      4.5,
-      1.946
      ]
     },
     {
@@ -495545,22 +495530,22 @@
      "player": null,
      "team": null,
      "line": 223.5,
-     "odds": -112,
-     "dec": 1.89,
+     "odds": -111,
+     "dec": 1.9,
      "odds_assumed": false,
-     "p": 0.523,
-     "implied": 0.529,
-     "edge": -0.006,
-     "ev": -0.011,
+     "p": 0.521,
+     "implied": 0.526,
+     "edge": -0.005,
+     "ev": -0.01,
      "value": false,
-     "n_books": 3,
+     "n_books": 2,
      "best": {
       "book": "BetPlay",
       "line": 223.5,
       "odds": -111.11,
       "dec": 1.9,
-      "p": 0.523,
-      "ev": -0.006,
+      "p": 0.521,
+      "ev": -0.01,
       "region": "CO"
      },
      "best_co": {
@@ -495568,12 +495553,12 @@
       "line": 223.5,
       "odds": -111.11,
       "dec": 1.9,
-      "p": 0.523,
-      "ev": -0.006,
+      "p": 0.521,
+      "ev": -0.01,
       "region": "CO"
      },
      "p_model": 0.567,
-     "p_mkt": 0.504,
+     "p_mkt": 0.501,
      "cand": false,
      "open": [
       223.5,
@@ -495756,6 +495741,51 @@
     },
     {
      "kind": "prop",
+     "label": "Jaxson Hayes Under 6.5 Puntos",
+     "player": "Jaxson Hayes",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": -106,
+     "dec": 1.946,
+     "odds_assumed": false,
+     "p": 0.506,
+     "implied": 0.514,
+     "edge": -0.007,
+     "ev": -0.014,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.578,
+     "p_mkt": 0.476,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.9,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 6.5,
+     "streak": 1,
+     "open": [
+      6.5,
+      1.847
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Derrick White Over 23.5 PTS+REB+AST",
      "player": "Derrick White",
      "team": "BOS",
@@ -495839,6 +495869,57 @@
     },
     {
      "kind": "prop",
+     "label": "Mitchell Robinson Under 13.5 PTS+REB+AST",
+     "player": "Mitchell Robinson",
+     "team": "BOS",
+     "line": 13.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.529,
+     "implied": 0.538,
+     "edge": -0.008,
+     "ev": -0.015,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.603,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 10,
+       "value": 39.0,
+       "lg": 40.8,
+       "n": 30
+      }
+     },
+     "mean": 12.6,
+     "streak": 0,
+     "watch": {
+      "t": "comb|under|sup|0.8-0.95|par",
+      "why": "suplente: promedia 12.1 pts+reb+ast en 19 min y la línea es 13.5; el modelo proyecta 12.6; la casa paga 1.86 (50% sin margen)",
+      "fair": 0.498,
+      "sc": 0.105
+     },
+     "open": [
+      14.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Derrick White Over 18.5 PTS+REB",
      "player": "Derrick White",
      "team": "BOS",
@@ -495916,57 +495997,6 @@
      },
      "open": [
       13.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Mitchell Robinson Under 13.5 PTS+REB+AST",
-     "player": "Mitchell Robinson",
-     "team": "BOS",
-     "line": 13.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.54,
-     "edge": -0.009,
-     "ev": -0.017,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.603,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 10,
-       "value": 39.0,
-       "lg": 40.8,
-       "n": 30
-      }
-     },
-     "mean": 12.6,
-     "streak": 0,
-     "watch": {
-      "t": "comb|under|sup|0.8-0.95|par",
-      "why": "suplente: promedia 12.1 pts+reb+ast en 19 min y la línea es 13.5; el modelo proyecta 12.6; la casa paga 1.85 (50% sin margen)",
-      "fair": 0.5,
-      "sc": 0.103
-     },
-     "open": [
-      14.5,
       1.792
      ]
     },
@@ -496095,6 +496125,51 @@
      "open": [
       0.5,
       1.117
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Under 6.5 Asistencias",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": -138,
+     "dec": 1.722,
+     "odds_assumed": false,
+     "p": 0.568,
+     "implied": 0.581,
+     "edge": -0.012,
+     "ev": -0.021,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -124,
+     "dec_ref": 1.806,
+     "p_model": 0.64,
+     "p_mkt": 0.538,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 5,
+       "value": 7.2,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 5.7,
+     "streak": 1,
+     "open": [
+      6.5,
+      1.72
      ]
     },
     {
@@ -496234,51 +496309,6 @@
     },
     {
      "kind": "prop",
-     "label": "Keyonte George Under 6.5 Asistencias",
-     "player": "Keyonte George",
-     "team": "UTA",
-     "line": 6.5,
-     "odds": -139,
-     "dec": 1.72,
-     "odds_assumed": false,
-     "p": 0.569,
-     "implied": 0.582,
-     "edge": -0.013,
-     "ev": -0.022,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.64,
-     "p_mkt": 0.538,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 5,
-       "value": 7.2,
-       "lg": 7.9,
-       "n": 30
-      }
-     },
-     "mean": 5.7,
-     "streak": 1,
-     "open": [
-      6.5,
-      1.72
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jaxson Hayes Under 13.5 PTS+REB+AST",
      "player": "Jaxson Hayes",
      "team": "UTA",
@@ -496369,24 +496399,75 @@
     },
     {
      "kind": "prop",
+     "label": "Jusuf Nurkić Over 6.5 Puntos",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": -103,
+     "dec": 1.969,
+     "odds_assumed": false,
+     "p": 0.496,
+     "implied": 0.508,
+     "edge": -0.012,
+     "ev": -0.023,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": 105,
+     "dec_ref": 2.05,
+     "p_model": 0.557,
+     "p_mkt": 0.47,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.9,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 8.0,
+     "streak": 0,
+     "watch": {
+      "t": "pts|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 7.3 puntos en 21 min y la línea es 6.5; el modelo proyecta 8.0; la casa paga 1.97 (47% sin margen)",
+      "fair": 0.47,
+      "sc": 0.087
+     },
+     "open": [
+      6.5,
+      1.922
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Keyonte George Over 2.5 Triples",
      "player": "Keyonte George",
      "team": "UTA",
      "line": 2.5,
      "odds": 120,
-     "dec": 2.203,
+     "dec": 2.197,
      "odds_assumed": false,
-     "p": 0.443,
-     "implied": 0.454,
+     "p": 0.444,
+     "implied": 0.455,
      "edge": -0.011,
-     "ev": -0.024,
+     "ev": -0.025,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": 130,
      "dec_ref": 2.3,
      "p_model": 0.496,
-     "p_mkt": 0.42,
+     "p_mkt": 0.422,
      "cand": false,
      "hr": {
       "l10": [
@@ -496410,57 +496491,6 @@
      "open": [
       2.5,
       2.203
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jusuf Nurkić Over 6.5 Puntos",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 6.5,
-     "odds": -105,
-     "dec": 1.949,
-     "odds_assumed": false,
-     "p": 0.5,
-     "implied": 0.513,
-     "edge": -0.013,
-     "ev": -0.026,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.557,
-     "p_mkt": 0.475,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.9,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 8.0,
-     "streak": 0,
-     "watch": {
-      "t": "pts|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 7.3 puntos en 21 min y la línea es 6.5; el modelo proyecta 8.0; la casa paga 1.95 (48% sin margen)",
-      "fair": 0.475,
-      "sc": 0.082
-     },
-     "open": [
-      6.5,
-      1.922
      ]
     },
     {
@@ -496778,51 +496808,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jaxson Hayes Under 6.5 Puntos",
-     "player": "Jaxson Hayes",
-     "team": "UTA",
-     "line": 6.5,
-     "odds": -118,
-     "dec": 1.847,
-     "odds_assumed": false,
-     "p": 0.524,
-     "implied": 0.541,
-     "edge": -0.017,
-     "ev": -0.032,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -116.28,
-     "dec_ref": 1.86,
-     "p_model": 0.578,
-     "p_mkt": 0.501,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.9,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 6.5,
-     "streak": 1,
-     "open": [
-      6.5,
-      1.847
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Lauri Markkanen Under 2.5 Triples",
      "player": "Lauri Markkanen",
      "team": "UTA",
@@ -497091,89 +497076,6 @@
     },
     {
      "kind": "prop",
-     "label": "Neemias Queta Under 10.5 Puntos",
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "line": 10.5,
-     "odds": -112,
-     "dec": 1.892,
-     "odds_assumed": false,
-     "p": 0.508,
-     "implied": 0.528,
-     "edge": -0.02,
-     "ev": -0.038,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.553,
-     "p_mkt": 0.489,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 7,
-       "value": 20.0,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 10.7,
-     "streak": 0,
-     "open": [
-      11.5,
-      1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Baylor Scheierman Over 5.5 REB+AST",
-     "player": "Baylor Scheierman",
-     "team": "BOS",
-     "line": 5.5,
-     "odds": -102,
-     "dec": 1.98,
-     "odds_assumed": false,
-     "p": 0.486,
-     "implied": 0.505,
-     "edge": -0.019,
-     "ev": -0.038,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.529,
-     "p_mkt": 0.468,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 6.3,
-     "streak": 4,
-     "open": [
-      5.5,
-      1.946
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jordan Walsh Under 0.5 Triples",
      "player": "Jordan Walsh",
      "team": "BOS",
@@ -497291,6 +497193,140 @@
      "open": [
       35.5,
       1.725
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Over 28.5 PTS+REB+AST",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 28.5,
+     "odds": -115,
+     "dec": 1.873,
+     "odds_assumed": false,
+     "p": 0.513,
+     "implied": 0.534,
+     "edge": -0.021,
+     "ev": -0.039,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.556,
+     "p_mkt": 0.494,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 1,
+       "value": 34.8,
+       "lg": 40.0,
+       "n": 30
+      }
+     },
+     "mean": 31.5,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 31.2 pts+reb+ast en 34 min y la línea es 28.5; el modelo proyecta 31.5; la casa paga 1.87 (49% sin margen)",
+      "fair": 0.494,
+      "sc": 0.062
+     },
+     "open": [
+      27.5,
+      1.77
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Neemias Queta Under 10.5 Puntos",
+     "player": "Neemias Queta",
+     "team": "BOS",
+     "line": 10.5,
+     "odds": -114,
+     "dec": 1.881,
+     "odds_assumed": false,
+     "p": 0.511,
+     "implied": 0.532,
+     "edge": -0.021,
+     "ev": -0.04,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.553,
+     "p_mkt": 0.492,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 7,
+       "value": 20.0,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 10.7,
+     "streak": 0,
+     "open": [
+      11.5,
+      1.757
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Baylor Scheierman Over 5.5 REB+AST",
+     "player": "Baylor Scheierman",
+     "team": "BOS",
+     "line": 5.5,
+     "odds": -104,
+     "dec": 1.965,
+     "odds_assumed": false,
+     "p": 0.489,
+     "implied": 0.509,
+     "edge": -0.02,
+     "ev": -0.04,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": 102,
+     "dec_ref": 2.02,
+     "p_model": 0.529,
+     "p_mkt": 0.471,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 6.3,
+     "streak": 4,
+     "open": [
+      5.5,
+      1.946
      ]
     },
     {
@@ -497435,24 +497471,24 @@
     },
     {
      "kind": "prop",
-     "label": "Jayson Tatum Under 14.5 REB+AST",
-     "player": "Jayson Tatum",
+     "label": "Paul George Under 1.5 Robos",
+     "player": "Paul George",
      "team": "BOS",
-     "line": 14.5,
-     "odds": -126,
-     "dec": 1.792,
+     "line": 1.5,
+     "odds": -105,
+     "dec": 1.953,
      "odds_assumed": false,
-     "p": 0.533,
-     "implied": 0.558,
-     "edge": -0.025,
-     "ev": -0.045,
+     "p": 0.489,
+     "implied": 0.512,
+     "edge": -0.023,
+     "ev": -0.044,
      "value": false,
-     "stat": "ra",
+     "stat": "stl",
      "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.533,
-     "p_mkt": null,
+     "odds_ref": 110,
+     "dec_ref": 2.1,
+     "p_model": 0.525,
+     "p_mkt": 0.474,
      "cand": false,
      "hr": {
       "l10": [
@@ -497462,13 +497498,20 @@
       "h2h": [
        0,
        0
-      ]
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 30,
+       "value": 2.6,
+       "lg": 1.8,
+       "n": 30
+      }
      },
-     "mean": 14.4,
-     "streak": 1,
+     "mean": 1.7,
+     "streak": 2,
      "open": [
-      14.5,
-      1.801
+      1.5,
+      1.929
      ]
     },
     {
@@ -497569,51 +497612,6 @@
     },
     {
      "kind": "prop",
-     "label": "Paul George Under 1.5 Robos",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 1.5,
-     "odds": -106,
-     "dec": 1.944,
-     "odds_assumed": false,
-     "p": 0.491,
-     "implied": 0.514,
-     "edge": -0.023,
-     "ev": -0.046,
-     "value": false,
-     "stat": "stl",
-     "side": "under",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.525,
-     "p_mkt": 0.476,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 30,
-       "value": 2.6,
-       "lg": 1.8,
-       "n": 30
-      }
-     },
-     "mean": 1.7,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.929
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Ace Bailey Under 1.5 Robos+Tapones",
      "player": "Ace Bailey",
      "team": "UTA",
@@ -497697,6 +497695,51 @@
     },
     {
      "kind": "prop",
+     "label": "Jayson Tatum Over 41.5 PTS+REB+AST",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "line": 41.5,
+     "odds": -136,
+     "dec": 1.737,
+     "odds_assumed": false,
+     "p": 0.548,
+     "implied": 0.576,
+     "edge": -0.028,
+     "ev": -0.048,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -123,
+     "dec_ref": 1.813,
+     "p_model": 0.548,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 4,
+       "value": 33.8,
+       "lg": 36.1,
+       "n": 30
+      }
+     },
+     "mean": 44.8,
+     "streak": 2,
+     "open": [
+      42.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Paul George Under 5.5 Rebotes",
      "player": "Paul George",
      "team": "BOS",
@@ -497744,50 +497787,6 @@
      "open": [
       5.5,
       1.643
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jusuf Nurkić Over 12.5 REB+AST",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 12.5,
-     "odds": -113,
-     "dec": 1.884,
-     "odds_assumed": false,
-     "p": 0.505,
-     "implied": 0.531,
-     "edge": -0.026,
-     "ev": -0.048,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": 102,
-     "dec_ref": 2.02,
-     "p_model": 0.537,
-     "p_mkt": 0.491,
-     "cand": false,
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 13.6,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|>=1.2|par",
-      "why": "titular: promedia 15.1 reb+ast en 21 min y la línea es 12.5; el modelo proyecta 13.6; la casa paga 1.88 (49% sin margen)",
-      "fair": 0.491,
-      "sc": 0.046
-     },
-     "open": [
-      12.5,
-      1.792
      ]
     },
     {
@@ -497916,6 +497915,57 @@
      "open": [
       3.5,
       1.881
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jusuf Nurkić Over 4.5 Asistencias",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 4.5,
+     "odds": -144,
+     "dec": 1.693,
+     "odds_assumed": false,
+     "p": 0.562,
+     "implied": 0.591,
+     "edge": -0.029,
+     "ev": -0.049,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -128,
+     "dec_ref": 1.781,
+     "p_model": 0.597,
+     "p_mkt": 0.547,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 11,
+       "value": 4.0,
+       "lg": 4.3,
+       "n": 30
+      }
+     },
+     "mean": 5.7,
+     "streak": 0,
+     "watch": {
+      "t": "ast|over|tit|>=1.2|par",
+      "why": "titular: promedia 6.9 asistencias en 21 min y la línea es 4.5; el modelo proyecta 5.7; la casa paga 1.69 (55% sin margen)",
+      "fair": 0.547,
+      "sc": 0.05
+     },
+     "open": [
+      4.5,
+      1.643
      ]
     },
     {
@@ -498137,57 +498187,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jusuf Nurkić Over 4.5 Asistencias",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 4.5,
-     "odds": -145,
-     "dec": 1.688,
-     "odds_assumed": false,
-     "p": 0.563,
-     "implied": 0.592,
-     "edge": -0.029,
-     "ev": -0.05,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.597,
-     "p_mkt": 0.549,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 11,
-       "value": 4.0,
-       "lg": 4.3,
-       "n": 30
-      }
-     },
-     "mean": 5.7,
-     "streak": 0,
-     "watch": {
-      "t": "ast|over|tit|>=1.2|par",
-      "why": "titular: promedia 6.9 asistencias en 21 min y la línea es 4.5; el modelo proyecta 5.7; la casa paga 1.69 (55% sin margen)",
-      "fair": 0.549,
-      "sc": 0.048
-     },
-     "open": [
-      4.5,
-      1.643
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jayson Tatum Over 34.5 PTS+AST",
      "player": "Jayson Tatum",
      "team": "BOS",
@@ -498360,44 +498359,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brice Sensabaugh Over 5.5 REB+AST",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 5.5,
-     "odds": -111,
-     "dec": 1.899,
-     "odds_assumed": false,
-     "p": 0.499,
-     "implied": 0.527,
-     "edge": -0.028,
-     "ev": -0.053,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -101,
-     "dec_ref": 1.99,
-     "p_model": 0.524,
-     "p_mkt": 0.488,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ]
-     },
-     "mean": 6.1,
-     "streak": 4,
-     "open": [
-      5.5,
-      1.956
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Neemias Queta Under 1.5 Asistencias",
      "player": "Neemias Queta",
      "team": "BOS",
@@ -498533,24 +498494,24 @@
     },
     {
      "kind": "prop",
-     "label": "Neemias Queta Under 9.5 REB+AST",
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "line": 9.5,
-     "odds": -115,
-     "dec": 1.869,
+     "label": "Brice Sensabaugh Over 5.5 REB+AST",
+     "player": "Brice Sensabaugh",
+     "team": "UTA",
+     "line": 5.5,
+     "odds": -112,
+     "dec": 1.894,
      "odds_assumed": false,
-     "p": 0.506,
-     "implied": 0.535,
+     "p": 0.499,
+     "implied": 0.528,
      "edge": -0.029,
-     "ev": -0.055,
+     "ev": -0.054,
      "value": false,
      "stat": "ra",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.53,
-     "p_mkt": 0.495,
+     "side": "over",
+     "odds_ref": -102,
+     "dec_ref": 1.98,
+     "p_model": 0.524,
+     "p_mkt": 0.489,
      "cand": false,
      "hr": {
       "l10": [
@@ -498558,15 +498519,15 @@
        10
       ],
       "h2h": [
-       2,
-       2
+       1,
+       1
       ]
      },
-     "mean": 9.7,
-     "streak": 0,
+     "mean": 6.1,
+     "streak": 4,
      "open": [
-      9.5,
-      1.839
+      5.5,
+      1.956
      ]
     },
     {
@@ -498575,20 +498536,20 @@
      "player": "Jaxson Hayes",
      "team": "UTA",
      "line": 11.5,
-     "odds": -115,
-     "dec": 1.872,
+     "odds": -114,
+     "dec": 1.876,
      "odds_assumed": false,
-     "p": 0.505,
-     "implied": 0.534,
+     "p": 0.504,
+     "implied": 0.533,
      "edge": -0.029,
-     "ev": -0.055,
+     "ev": -0.054,
      "value": false,
      "stat": "pr",
      "side": "under",
-     "odds_ref": -107,
-     "dec_ref": 1.935,
+     "odds_ref": -106,
+     "dec_ref": 1.943,
      "p_model": 0.529,
-     "p_mkt": 0.495,
+     "p_mkt": 0.494,
      "cand": false,
      "hr": {
       "l10": [
@@ -498643,6 +498604,44 @@
      "open": [
       1.5,
       2.244
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Neemias Queta Under 9.5 REB+AST",
+     "player": "Neemias Queta",
+     "team": "BOS",
+     "line": 9.5,
+     "odds": -116,
+     "dec": 1.86,
+     "odds_assumed": false,
+     "p": 0.507,
+     "implied": 0.538,
+     "edge": -0.03,
+     "ev": -0.056,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.53,
+     "p_mkt": 0.498,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 9.7,
+     "streak": 0,
+     "open": [
+      9.5,
+      1.839
      ]
     },
     {
@@ -498743,51 +498742,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jayson Tatum Over 42.5 PTS+REB+AST",
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "line": 42.5,
-     "odds": -115,
-     "dec": 1.868,
-     "odds_assumed": false,
-     "p": 0.504,
-     "implied": 0.535,
-     "edge": -0.032,
-     "ev": -0.059,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
-     "p_model": 0.522,
-     "p_mkt": 0.496,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 4,
-       "value": 33.8,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 44.8,
-     "streak": 2,
-     "open": [
-      42.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Neemias Queta Under 20.5 PTS+REB+AST",
      "player": "Neemias Queta",
      "team": "BOS",
@@ -498829,50 +498783,6 @@
      "open": [
       20.5,
       1.78
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jaxson Hayes Over 5.5 REB+AST",
-     "player": "Jaxson Hayes",
-     "team": "UTA",
-     "line": 5.5,
-     "odds": -151,
-     "dec": 1.663,
-     "odds_assumed": false,
-     "p": 0.566,
-     "implied": 0.601,
-     "edge": -0.035,
-     "ev": -0.059,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -136,
-     "dec_ref": 1.735,
-     "p_model": 0.566,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 6.6,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|sup|>=1.2|sin",
-      "why": "suplente: promedia 8.0 reb+ast en 23 min y la línea es 5.5; el modelo proyecta 6.6; la casa paga 1.66 (58% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.581,
-      "sc": -0.015
-     },
-     "open": [
-      6.5,
-      2.011
      ]
     },
     {
@@ -498926,20 +498836,20 @@
      "player": "Paul George",
      "team": "BOS",
      "line": 2.5,
-     "odds": -111,
-     "dec": 1.901,
+     "odds": -109,
+     "dec": 1.915,
      "odds_assumed": false,
-     "p": 0.494,
-     "implied": 0.526,
-     "edge": -0.032,
-     "ev": -0.062,
+     "p": 0.491,
+     "implied": 0.522,
+     "edge": -0.031,
+     "ev": -0.06,
      "value": false,
      "stat": "fg3m",
      "side": "under",
-     "odds_ref": 101,
-     "dec_ref": 2.01,
+     "odds_ref": 104,
+     "dec_ref": 2.04,
      "p_model": 0.509,
-     "p_mkt": 0.487,
+     "p_mkt": 0.483,
      "cand": false,
      "hr": {
       "l10": [
@@ -499108,6 +499018,44 @@
     },
     {
      "kind": "prop",
+     "label": "Jayson Tatum Under 14.5 REB+AST",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "line": 14.5,
+     "odds": -132,
+     "dec": 1.757,
+     "odds_assumed": false,
+     "p": 0.533,
+     "implied": 0.569,
+     "edge": -0.036,
+     "ev": -0.064,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.533,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 14.4,
+     "streak": 1,
+     "open": [
+      14.5,
+      1.801
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jusuf Nurkić Under 1.5 Robos+Tapones",
      "player": "Jusuf Nurkić",
      "team": "UTA",
@@ -499180,6 +499128,50 @@
      "open": [
       1.5,
       1.887
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jaxson Hayes Over 5.5 REB+AST",
+     "player": "Jaxson Hayes",
+     "team": "UTA",
+     "line": 5.5,
+     "odds": -153,
+     "dec": 1.653,
+     "odds_assumed": false,
+     "p": 0.566,
+     "implied": 0.605,
+     "edge": -0.039,
+     "ev": -0.064,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -138,
+     "dec_ref": 1.725,
+     "p_model": 0.566,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 6.6,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|sup|>=1.2|sin",
+      "why": "suplente: promedia 8.0 reb+ast en 23 min y la línea es 5.5; el modelo proyecta 6.6; la casa paga 1.65 (58% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.585,
+      "sc": -0.019
+     },
+     "open": [
+      6.5,
+      2.011
      ]
     },
     {
@@ -499270,51 +499262,6 @@
      "open": [
       2.5,
       1.592
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jayson Tatum Under 7.5 Rebotes",
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "line": 7.5,
-     "odds": -116,
-     "dec": 1.864,
-     "odds_assumed": false,
-     "p": 0.501,
-     "implied": 0.536,
-     "edge": -0.035,
-     "ev": -0.066,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.512,
-     "p_mkt": 0.497,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 7,
-       "value": 6.3,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 7.8,
-     "streak": 2,
-     "open": [
-      7.5,
-      1.856
      ]
     },
     {
@@ -499411,6 +499358,51 @@
      "open": [
       0.5,
       2.267
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jayson Tatum Under 7.5 Rebotes",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "line": 7.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.504,
+     "implied": 0.54,
+     "edge": -0.036,
+     "ev": -0.067,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.512,
+     "p_mkt": 0.5,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 7,
+       "value": 6.3,
+       "lg": 6.7,
+       "n": 30
+      }
+     },
+     "mean": 7.8,
+     "streak": 2,
+     "open": [
+      7.5,
+      1.856
      ]
     },
     {
@@ -499590,6 +499582,57 @@
      "open": [
       1.5,
       1.714
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brice Sensabaugh Over 1.5 Triples",
+     "player": "Brice Sensabaugh",
+     "team": "UTA",
+     "line": 1.5,
+     "odds": -136,
+     "dec": 1.735,
+     "odds_assumed": false,
+     "p": 0.536,
+     "implied": 0.576,
+     "edge": -0.04,
+     "ev": -0.07,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.542,
+     "p_mkt": 0.534,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 25,
+       "value": 3.2,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 2.0,
+     "streak": 0,
+     "watch": {
+      "t": "fg3m|over|sup|>=1.2|par",
+      "why": "suplente: promedia 2.1 triples en 21 min y la línea es 1.5; el modelo proyecta 2.0; la casa paga 1.74 (53% sin margen)",
+      "fair": 0.534,
+      "sc": 0.008
+     },
+     "open": [
+      1.5,
+      1.775
      ]
     },
     {
@@ -499819,57 +499862,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brice Sensabaugh Over 1.5 Triples",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 1.5,
-     "odds": -139,
-     "dec": 1.72,
-     "odds_assumed": false,
-     "p": 0.539,
-     "implied": 0.582,
-     "edge": -0.042,
-     "ev": -0.072,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.542,
-     "p_mkt": 0.538,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 25,
-       "value": 3.2,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 2.0,
-     "streak": 0,
-     "watch": {
-      "t": "fg3m|over|sup|>=1.2|par",
-      "why": "suplente: promedia 2.1 triples en 21 min y la línea es 1.5; el modelo proyecta 2.0; la casa paga 1.72 (54% sin margen)",
-      "fair": 0.538,
-      "sc": 0.004
-     },
-     "open": [
-      1.5,
-      1.775
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Neemias Queta Under 7.5 Rebotes",
      "player": "Neemias Queta",
      "team": "BOS",
@@ -499966,51 +499958,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jusuf Nurkić Under 7.5 Rebotes",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 7.5,
-     "odds": -124,
-     "dec": 1.803,
-     "odds_assumed": false,
-     "p": 0.514,
-     "implied": 0.555,
-     "edge": -0.04,
-     "ev": -0.073,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.516,
-     "p_mkt": 0.513,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 13.3,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 7.9,
-     "streak": 1,
-     "open": [
-      7.5,
-      1.877
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jordan Walsh Under 2.5 Rebotes",
      "player": "Jordan Walsh",
      "team": "BOS",
@@ -500052,6 +499999,102 @@
      "open": [
       2.5,
       1.983
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jusuf Nurkić Over 7.5 Rebotes",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 7.5,
+     "odds": -110,
+     "dec": 1.913,
+     "odds_assumed": false,
+     "p": 0.484,
+     "implied": 0.523,
+     "edge": -0.039,
+     "ev": -0.074,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": 108,
+     "dec_ref": 2.08,
+     "p_model": 0.484,
+     "p_mkt": 0.484,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 13.3,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 7.9,
+     "streak": 0,
+     "watch": {
+      "t": "reb|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 8.2 rebotes en 21 min y la línea es 7.5; el modelo proyecta 7.9; la casa paga 1.91 (48% sin margen)",
+      "fair": 0.484,
+      "sc": 0.0
+     },
+     "open": [
+      7.5,
+      1.828
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jusuf Nurkić Under 7.5 Rebotes",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 7.5,
+     "odds": -126,
+     "dec": 1.795,
+     "odds_assumed": false,
+     "p": 0.516,
+     "implied": 0.557,
+     "edge": -0.041,
+     "ev": -0.074,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.516,
+     "p_mkt": 0.516,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 13.3,
+       "lg": 14.7,
+       "n": 30
+      }
+     },
+     "mean": 7.9,
+     "streak": 1,
+     "open": [
+      7.5,
+      1.877
      ]
     },
     {
@@ -500152,51 +500195,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brice Sensabaugh Under 1.5 Triples",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 1.5,
-     "odds": 101,
-     "dec": 2.006,
-     "odds_assumed": false,
-     "p": 0.461,
-     "implied": 0.498,
-     "edge": -0.038,
-     "ev": -0.076,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.458,
-     "p_mkt": 0.462,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 25,
-       "value": 3.2,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 2.0,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.936
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Neemias Queta Over 0.5 Tapones",
      "player": "Neemias Queta",
      "team": "BOS",
@@ -500238,57 +500236,6 @@
      "open": [
       0.5,
       1.455
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jusuf Nurkić Over 7.5 Rebotes",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 7.5,
-     "odds": -111,
-     "dec": 1.903,
-     "odds_assumed": false,
-     "p": 0.486,
-     "implied": 0.525,
-     "edge": -0.04,
-     "ev": -0.076,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": 106,
-     "dec_ref": 2.06,
-     "p_model": 0.484,
-     "p_mkt": 0.487,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 13.3,
-       "lg": 14.7,
-       "n": 30
-      }
-     },
-     "mean": 7.9,
-     "streak": 0,
-     "watch": {
-      "t": "reb|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 8.2 rebotes en 21 min y la línea es 7.5; el modelo proyecta 7.9; la casa paga 1.90 (49% sin margen)",
-      "fair": 0.487,
-      "sc": -0.003
-     },
-     "open": [
-      7.5,
-      1.828
      ]
     },
     {
@@ -500556,6 +500503,51 @@
     },
     {
      "kind": "prop",
+     "label": "Brice Sensabaugh Under 1.5 Triples",
+     "player": "Brice Sensabaugh",
+     "team": "UTA",
+     "line": 1.5,
+     "odds": -101,
+     "dec": 1.986,
+     "odds_assumed": false,
+     "p": 0.464,
+     "implied": 0.504,
+     "edge": -0.04,
+     "ev": -0.079,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 106,
+     "dec_ref": 2.06,
+     "p_model": 0.458,
+     "p_mkt": 0.466,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 25,
+       "value": 3.2,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 2.0,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.936
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Lauri Markkanen Over 1.5 Asistencias",
      "player": "Lauri Markkanen",
      "team": "UTA",
@@ -500701,20 +500693,20 @@
      "player": "Jayson Tatum",
      "team": "BOS",
      "line": 7.5,
-     "odds": -119,
-     "dec": 1.84,
+     "odds": -117,
+     "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.499,
-     "implied": 0.544,
-     "edge": -0.045,
-     "ev": -0.082,
+     "p": 0.496,
+     "implied": 0.54,
+     "edge": -0.044,
+     "ev": -0.081,
      "value": false,
      "stat": "reb",
      "side": "over",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
+     "odds_ref": -105,
+     "dec_ref": 1.952,
      "p_model": 0.488,
-     "p_mkt": 0.503,
+     "p_mkt": 0.5,
      "cand": false,
      "hr": {
       "l10": [
@@ -500828,46 +500820,6 @@
      "open": [
       0.5,
       1.587
-     ]
-    },
-    {
-     "kind": "total",
-     "label": "Over 223.5",
-     "player": null,
-     "team": null,
-     "line": 223.5,
-     "odds": -108,
-     "dec": 1.924,
-     "odds_assumed": false,
-     "p": 0.477,
-     "implied": 0.52,
-     "edge": -0.043,
-     "ev": -0.083,
-     "value": false,
-     "n_books": 3,
-     "best": {
-      "book": "DraftKings (ESPN)",
-      "line": 223.5,
-      "odds": -105,
-      "dec": 1.952,
-      "p": 0.477,
-      "ev": -0.069
-     },
-     "best_co": {
-      "book": "BetPlay",
-      "line": 223.5,
-      "odds": -109.89,
-      "dec": 1.91,
-      "p": 0.477,
-      "ev": -0.089,
-      "region": "CO"
-     },
-     "p_model": 0.433,
-     "p_mkt": 0.496,
-     "cand": false,
-     "open": [
-      223.5,
-      1.91
      ]
     },
     {
@@ -501043,54 +500995,43 @@
      ]
     },
     {
-     "kind": "prop",
-     "label": "Paul George Over 2.5 Triples",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 2.5,
-     "odds": -124,
-     "dec": 1.805,
+     "kind": "total",
+     "label": "Over 223.5",
+     "player": null,
+     "team": null,
+     "line": 223.5,
+     "odds": -110,
+     "dec": 1.91,
      "odds_assumed": false,
-     "p": 0.506,
-     "implied": 0.554,
-     "edge": -0.048,
-     "ev": -0.086,
+     "p": 0.479,
+     "implied": 0.524,
+     "edge": -0.045,
+     "ev": -0.085,
      "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.491,
-     "p_mkt": 0.513,
+     "n_books": 2,
+     "best": {
+      "book": "DraftKings (ESPN)",
+      "line": 222.5,
+      "odds": -115,
+      "dec": 1.87,
+      "p": 0.499,
+      "ev": -0.067
+     },
+     "best_co": {
+      "book": "BetPlay",
+      "line": 223.5,
+      "odds": -109.89,
+      "dec": 1.91,
+      "p": 0.479,
+      "ev": -0.085,
+      "region": "CO"
+     },
+     "p_model": 0.433,
+     "p_mkt": 0.499,
      "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 8,
-       "value": 2.4,
-       "lg": 2.7,
-       "n": 30
-      }
-     },
-     "mean": 2.8,
-     "streak": 0,
-     "watch": {
-      "t": "fg3m|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 2.9 triples en 30 min y la línea es 2.5; el modelo proyecta 2.8; la casa paga 1.80 (51% sin margen)",
-      "fair": 0.513,
-      "sc": -0.022
-     },
      "open": [
-      2.5,
-      1.794
+      223.5,
+      1.91
      ]
     },
     {
@@ -501312,6 +501253,57 @@
     },
     {
      "kind": "prop",
+     "label": "Paul George Over 2.5 Triples",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 2.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.509,
+     "implied": 0.558,
+     "edge": -0.049,
+     "ev": -0.088,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.491,
+     "p_mkt": 0.517,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 8,
+       "value": 2.4,
+       "lg": 2.7,
+       "n": 30
+      }
+     },
+     "mean": 2.8,
+     "streak": 0,
+     "watch": {
+      "t": "fg3m|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 2.9 triples en 30 min y la línea es 2.5; el modelo proyecta 2.8; la casa paga 1.79 (52% sin margen)",
+      "fair": 0.517,
+      "sc": -0.026
+     },
+     "open": [
+      2.5,
+      1.794
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Ace Bailey Over 0.5 Tapones",
      "player": "Ace Bailey",
      "team": "UTA",
@@ -501359,51 +501351,6 @@
      "open": [
       0.5,
       1.731
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jayson Tatum Under 42.5 PTS+REB+AST",
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "line": 42.5,
-     "odds": -120,
-     "dec": 1.836,
-     "odds_assumed": false,
-     "p": 0.496,
-     "implied": 0.545,
-     "edge": -0.048,
-     "ev": -0.089,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.478,
-     "p_mkt": 0.504,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 4,
-       "value": 33.8,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 44.8,
-     "streak": 0,
-     "open": [
-      44.5,
-      1.757
      ]
     },
     {
@@ -501543,6 +501490,44 @@
     },
     {
      "kind": "prop",
+     "label": "Neemias Queta Over 9.5 REB+AST",
+     "player": "Neemias Queta",
+     "team": "BOS",
+     "line": 9.5,
+     "odds": -119,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.493,
+     "implied": 0.542,
+     "edge": -0.05,
+     "ev": -0.092,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -107,
+     "dec_ref": 1.935,
+     "p_model": 0.47,
+     "p_mkt": 0.502,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 9.7,
+     "streak": 2,
+     "open": [
+      9.5,
+      1.864
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jayson Tatum Over 0.5 Tapones",
      "player": "Jayson Tatum",
      "team": "BOS",
@@ -501633,24 +501618,24 @@
     },
     {
      "kind": "prop",
-     "label": "Neemias Queta Over 9.5 REB+AST",
-     "player": "Neemias Queta",
-     "team": "BOS",
-     "line": 9.5,
-     "odds": -120,
-     "dec": 1.835,
+     "label": "Brice Sensabaugh Under 5.5 REB+AST",
+     "player": "Brice Sensabaugh",
+     "team": "UTA",
+     "line": 5.5,
+     "odds": -123,
+     "dec": 1.811,
      "odds_assumed": false,
-     "p": 0.494,
-     "implied": 0.545,
-     "edge": -0.051,
+     "p": 0.501,
+     "implied": 0.552,
+     "edge": -0.052,
      "ev": -0.093,
      "value": false,
      "stat": "ra",
-     "side": "over",
-     "odds_ref": -109,
-     "dec_ref": 1.917,
-     "p_model": 0.47,
-     "p_mkt": 0.505,
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.476,
+     "p_mkt": 0.511,
      "cand": false,
      "hr": {
       "l10": [
@@ -501659,14 +501644,14 @@
       ],
       "h2h": [
        0,
-       2
+       1
       ]
      },
-     "mean": 9.7,
-     "streak": 2,
+     "mean": 6.1,
+     "streak": 0,
      "open": [
-      9.5,
-      1.864
+      5.5,
+      1.758
      ]
     },
     {
@@ -501720,20 +501705,20 @@
      "player": "Jaxson Hayes",
      "team": "UTA",
      "line": 11.5,
-     "odds": -120,
-     "dec": 1.832,
+     "odds": -121,
+     "dec": 1.828,
      "odds_assumed": false,
-     "p": 0.495,
-     "implied": 0.546,
+     "p": 0.496,
+     "implied": 0.547,
      "edge": -0.051,
-     "ev": -0.093,
+     "ev": -0.094,
      "value": false,
      "stat": "pr",
      "side": "over",
      "odds_ref": -112,
      "dec_ref": 1.893,
      "p_model": 0.471,
-     "p_mkt": 0.505,
+     "p_mkt": 0.506,
      "cand": false,
      "hr": {
       "l10": [
@@ -501749,51 +501734,13 @@
      "streak": 0,
      "watch": {
       "t": "comb|over|sup|>=1.2|par",
-      "why": "suplente: promedia 16.0 pts+reb en 23 min y la línea es 11.5; el modelo proyecta 11.8; la casa paga 1.83 (50% sin margen)",
-      "fair": 0.505,
-      "sc": -0.034
+      "why": "suplente: promedia 16.0 pts+reb en 23 min y la línea es 11.5; el modelo proyecta 11.8; la casa paga 1.83 (51% sin margen)",
+      "fair": 0.506,
+      "sc": -0.035
      },
      "open": [
       11.5,
       1.839
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brice Sensabaugh Under 5.5 REB+AST",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 5.5,
-     "odds": -124,
-     "dec": 1.807,
-     "odds_assumed": false,
-     "p": 0.501,
-     "implied": 0.553,
-     "edge": -0.052,
-     "ev": -0.094,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.476,
-     "p_mkt": 0.512,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ]
-     },
-     "mean": 6.1,
-     "streak": 0,
-     "open": [
-      5.5,
-      1.758
      ]
     },
     {
@@ -502309,44 +502256,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jusuf Nurkić Under 12.5 REB+AST",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 12.5,
-     "odds": -122,
-     "dec": 1.821,
-     "odds_assumed": false,
-     "p": 0.495,
-     "implied": 0.549,
-     "edge": -0.054,
-     "ev": -0.099,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.463,
-     "p_mkt": 0.509,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 13.6,
-     "streak": 1,
-     "open": [
-      13.5,
-      1.663
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Mitchell Robinson Over 6.5 Rebotes",
      "player": "Mitchell Robinson",
      "team": "BOS",
@@ -502526,57 +502435,6 @@
     },
     {
      "kind": "prop",
-     "label": "Paul George Over 1.5 Robos",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 1.5,
-     "odds": -130,
-     "dec": 1.768,
-     "odds_assumed": false,
-     "p": 0.509,
-     "implied": 0.566,
-     "edge": -0.057,
-     "ev": -0.1,
-     "value": false,
-     "stat": "stl",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.475,
-     "p_mkt": 0.524,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 30,
-       "value": 2.6,
-       "lg": 1.8,
-       "n": 30
-      }
-     },
-     "mean": 1.7,
-     "streak": 0,
-     "watch": {
-      "t": "stl|over|tit|>=1.2|par",
-      "why": "titular: promedia 1.9 robos en 30 min y la línea es 1.5; el modelo proyecta 1.7; la casa paga 1.77 (52% sin margen)",
-      "fair": 0.524,
-      "sc": -0.049
-     },
-     "open": [
-      1.5,
-      1.781
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jayson Tatum Under 28.5 Puntos",
      "player": "Jayson Tatum",
      "team": "BOS",
@@ -502618,6 +502476,57 @@
      "open": [
       29.5,
       1.814
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Paul George Over 1.5 Robos",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 1.5,
+     "odds": -131,
+     "dec": 1.761,
+     "odds_assumed": false,
+     "p": 0.511,
+     "implied": 0.568,
+     "edge": -0.057,
+     "ev": -0.101,
+     "value": false,
+     "stat": "stl",
+     "side": "over",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.475,
+     "p_mkt": 0.526,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 30,
+       "value": 2.6,
+       "lg": 1.8,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "streak": 0,
+     "watch": {
+      "t": "stl|over|tit|>=1.2|par",
+      "why": "titular: promedia 1.9 robos en 30 min y la línea es 1.5; el modelo proyecta 1.7; la casa paga 1.76 (53% sin margen)",
+      "fair": 0.526,
+      "sc": -0.051
+     },
+     "open": [
+      1.5,
+      1.781
      ]
     },
     {
@@ -502833,24 +502742,62 @@
     },
     {
      "kind": "prop",
+     "label": "Baylor Scheierman Under 5.5 REB+AST",
+     "player": "Baylor Scheierman",
+     "team": "BOS",
+     "line": 5.5,
+     "odds": -133,
+     "dec": 1.751,
+     "odds_assumed": false,
+     "p": 0.511,
+     "implied": 0.571,
+     "edge": -0.06,
+     "ev": -0.104,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.471,
+     "p_mkt": 0.529,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 6.3,
+     "streak": 0,
+     "open": [
+      5.5,
+      1.766
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jusuf Nurkić Under 4.5 Asistencias",
      "player": "Jusuf Nurkić",
      "team": "UTA",
      "line": 4.5,
-     "odds": 105,
-     "dec": 2.051,
+     "odds": 104,
+     "dec": 2.044,
      "odds_assumed": false,
-     "p": 0.437,
-     "implied": 0.488,
+     "p": 0.438,
+     "implied": 0.489,
      "edge": -0.051,
-     "ev": -0.104,
+     "ev": -0.105,
      "value": false,
      "stat": "ast",
      "side": "under",
      "odds_ref": 115,
      "dec_ref": 2.15,
      "p_model": 0.403,
-     "p_mkt": 0.451,
+     "p_mkt": 0.453,
      "cand": false,
      "hr": {
       "l10": [
@@ -502923,62 +502870,24 @@
     },
     {
      "kind": "prop",
-     "label": "Baylor Scheierman Under 5.5 REB+AST",
-     "player": "Baylor Scheierman",
-     "team": "BOS",
-     "line": 5.5,
-     "odds": -135,
-     "dec": 1.739,
-     "odds_assumed": false,
-     "p": 0.514,
-     "implied": 0.575,
-     "edge": -0.061,
-     "ev": -0.106,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.471,
-     "p_mkt": 0.532,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 6.3,
-     "streak": 0,
-     "open": [
-      5.5,
-      1.766
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Neemias Queta Over 10.5 Puntos",
      "player": "Neemias Queta",
      "team": "BOS",
      "line": 10.5,
-     "odds": -123,
-     "dec": 1.813,
+     "odds": -121,
+     "dec": 1.824,
      "odds_assumed": false,
-     "p": 0.492,
-     "implied": 0.552,
-     "edge": -0.06,
-     "ev": -0.109,
+     "p": 0.489,
+     "implied": 0.548,
+     "edge": -0.059,
+     "ev": -0.107,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
+     "odds_ref": -112,
+     "dec_ref": 1.893,
      "p_model": 0.447,
-     "p_mkt": 0.511,
+     "p_mkt": 0.508,
      "cand": false,
      "hr": {
       "l10": [
@@ -503001,13 +502910,58 @@
      "streak": 2,
      "watch": {
       "t": "pts|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 11.1 puntos en 24 min y la línea es 10.5; el modelo proyecta 10.7; la casa paga 1.81 (51% sin margen)",
-      "fair": 0.511,
-      "sc": -0.064
+      "why": "titular: promedia 11.1 puntos en 24 min y la línea es 10.5; el modelo proyecta 10.7; la casa paga 1.82 (51% sin margen)",
+      "fair": 0.508,
+      "sc": -0.061
      },
      "open": [
       10.5,
       1.792
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Under 28.5 PTS+REB+AST",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 28.5,
+     "odds": -120,
+     "dec": 1.831,
+     "odds_assumed": false,
+     "p": 0.487,
+     "implied": 0.546,
+     "edge": -0.059,
+     "ev": -0.108,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.444,
+     "p_mkt": 0.506,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 1,
+       "value": 34.8,
+       "lg": 40.0,
+       "n": 30
+      }
+     },
+     "mean": 31.5,
+     "streak": 1,
+     "open": [
+      28.5,
+      1.763
      ]
     },
     {
@@ -503061,20 +503015,20 @@
      "player": "Keyonte George",
      "team": "UTA",
      "line": 2.5,
-     "odds": -167,
-     "dec": 1.597,
+     "odds": -166,
+     "dec": 1.601,
      "odds_assumed": false,
-     "p": 0.557,
-     "implied": 0.626,
-     "edge": -0.069,
+     "p": 0.556,
+     "implied": 0.625,
+     "edge": -0.068,
      "ev": -0.11,
      "value": false,
      "stat": "fg3m",
      "side": "under",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
+     "odds_ref": -148,
+     "dec_ref": 1.676,
      "p_model": 0.504,
-     "p_mkt": 0.58,
+     "p_mkt": 0.578,
      "cand": false,
      "hr": {
       "l10": [
@@ -503537,95 +503491,6 @@
     },
     {
      "kind": "prop",
-     "label": "Paul George Over 8.5 REB+AST",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 8.5,
-     "odds": -151,
-     "dec": 1.663,
-     "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.601,
-     "edge": -0.07,
-     "ev": -0.117,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -136,
-     "dec_ref": 1.735,
-     "p_model": 0.531,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 9.2,
-     "streak": 2,
-     "watch": {
-      "t": "comb|over|tit|1.05-1.2|sin",
-      "why": "titular: promedia 9.1 reb+ast en 30 min y la línea es 8.5; el modelo proyecta 9.2; la casa paga 1.66 (58% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.581,
-      "sc": -0.05
-     },
-     "open": [
-      9.5,
-      2.006
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jusuf Nurkić Under 6.5 Puntos",
-     "player": "Jusuf Nurkić",
-     "team": "UTA",
-     "line": 6.5,
-     "odds": -131,
-     "dec": 1.764,
-     "odds_assumed": false,
-     "p": 0.5,
-     "implied": 0.567,
-     "edge": -0.067,
-     "ev": -0.117,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -117,
-     "dec_ref": 1.855,
-     "p_model": 0.443,
-     "p_mkt": 0.525,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.9,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 8.0,
-     "streak": 2,
-     "open": [
-      6.5,
-      1.786
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Mitchell Robinson Over 0.5 Robos",
      "player": "Mitchell Robinson",
      "team": "BOS",
@@ -503677,51 +503542,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jaxson Hayes Over 6.5 Puntos",
-     "player": "Jaxson Hayes",
-     "team": "UTA",
-     "line": 6.5,
-     "odds": -117,
-     "dec": 1.857,
-     "odds_assumed": false,
-     "p": 0.476,
-     "implied": 0.539,
-     "edge": -0.063,
-     "ev": -0.117,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -114.94,
-     "dec_ref": 1.87,
-     "p_model": 0.422,
-     "p_mkt": 0.499,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 4,
-       "value": 19.9,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 6.5,
-     "streak": 0,
-     "open": [
-      6.5,
-      1.857
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Baylor Scheierman Under 3.5 Rebotes",
      "player": "Baylor Scheierman",
      "team": "BOS",
@@ -503767,6 +503587,95 @@
     },
     {
      "kind": "prop",
+     "label": "Jusuf Nurkić Under 6.5 Puntos",
+     "player": "Jusuf Nurkić",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": -134,
+     "dec": 1.748,
+     "odds_assumed": false,
+     "p": 0.504,
+     "implied": 0.572,
+     "edge": -0.068,
+     "ev": -0.12,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -122,
+     "dec_ref": 1.82,
+     "p_model": 0.443,
+     "p_mkt": 0.53,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.9,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 8.0,
+     "streak": 2,
+     "open": [
+      6.5,
+      1.786
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Paul George Over 8.5 REB+AST",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 8.5,
+     "odds": -153,
+     "dec": 1.653,
+     "odds_assumed": false,
+     "p": 0.531,
+     "implied": 0.605,
+     "edge": -0.074,
+     "ev": -0.122,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -138,
+     "dec_ref": 1.725,
+     "p_model": 0.531,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 9.2,
+     "streak": 2,
+     "watch": {
+      "t": "comb|over|tit|1.05-1.2|sin",
+      "why": "titular: promedia 9.1 reb+ast en 30 min y la línea es 8.5; el modelo proyecta 9.2; la casa paga 1.65 (58% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.585,
+      "sc": -0.054
+     },
+     "open": [
+      9.5,
+      2.006
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jaren Jackson Jr. Over 1.5 Robos+Tapones",
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
@@ -503801,44 +503710,6 @@
      "open": [
       1.5,
       1.877
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Paul George Over 23.5 PTS+REB",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 23.5,
-     "odds": -134,
-     "dec": 1.744,
-     "odds_assumed": false,
-     "p": 0.501,
-     "implied": 0.573,
-     "edge": -0.072,
-     "ev": -0.126,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -122,
-     "dec_ref": 1.82,
-     "p_model": 0.501,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 24.7,
-     "streak": 0,
-     "open": [
-      24.5,
-      1.89
      ]
     },
     {
@@ -504015,6 +503886,51 @@
     },
     {
      "kind": "prop",
+     "label": "Jaxson Hayes Over 6.5 Puntos",
+     "player": "Jaxson Hayes",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": -131,
+     "dec": 1.766,
+     "odds_assumed": false,
+     "p": 0.494,
+     "implied": 0.566,
+     "edge": -0.073,
+     "ev": -0.128,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.422,
+     "p_mkt": 0.524,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 4,
+       "value": 19.9,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 6.5,
+     "streak": 0,
+     "open": [
+      6.5,
+      1.857
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Svi Mykhailiuk Over 0.5 Robos",
      "player": "Svi Mykhailiuk",
      "team": "UTA",
@@ -504056,89 +503972,6 @@
      "open": [
       0.5,
       1.852
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jayson Tatum Under 36.5 PTS+REB",
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "line": 36.5,
-     "odds": -132,
-     "dec": 1.757,
-     "odds_assumed": false,
-     "p": 0.496,
-     "implied": 0.569,
-     "edge": -0.073,
-     "ev": -0.129,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.496,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 38.2,
-     "streak": 0,
-     "open": [
-      37.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Paul George Over 27.5 PTS+REB+AST",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 27.5,
-     "odds": -132,
-     "dec": 1.757,
-     "odds_assumed": false,
-     "p": 0.496,
-     "implied": 0.569,
-     "edge": -0.073,
-     "ev": -0.129,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.496,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 27,
-       "value": 36.3,
-       "lg": 33.0,
-       "n": 30
-      }
-     },
-     "mean": 28.6,
-     "streak": 0,
-     "open": [
-      28.5,
-      1.872
      ]
     },
     {
@@ -504223,20 +504056,20 @@
      "player": "Mitchell Robinson",
      "team": "BOS",
      "line": 13.5,
-     "odds": -117,
-     "dec": 1.852,
+     "odds": -118,
+     "dec": 1.844,
      "odds_assumed": false,
-     "p": 0.469,
-     "implied": 0.54,
-     "edge": -0.071,
-     "ev": -0.131,
+     "p": 0.471,
+     "implied": 0.542,
+     "edge": -0.072,
+     "ev": -0.132,
      "value": false,
      "stat": "pra",
      "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -112,
+     "dec_ref": 1.893,
      "p_model": 0.397,
-     "p_mkt": 0.5,
+     "p_mkt": 0.502,
      "cand": false,
      "hr": {
       "l10": [
@@ -504260,6 +504093,51 @@
      "open": [
       13.5,
       1.731
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jayson Tatum Under 42.5 PTS+REB+AST",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "line": 42.5,
+     "odds": -123,
+     "dec": 1.814,
+     "odds_assumed": false,
+     "p": 0.478,
+     "implied": 0.551,
+     "edge": -0.073,
+     "ev": -0.133,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.478,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 4,
+       "value": 33.8,
+       "lg": 36.1,
+       "n": 30
+      }
+     },
+     "mean": 44.8,
+     "streak": 0,
+     "open": [
+      44.5,
+      1.757
      ]
     },
     {
@@ -504350,47 +504228,123 @@
     },
     {
      "kind": "prop",
-     "label": "Keyonte George Over 6.5 Asistencias",
-     "player": "Keyonte George",
+     "label": "Jusuf Nurkić Under 12.5 REB+AST",
+     "player": "Jusuf Nurkić",
      "team": "UTA",
-     "line": 6.5,
-     "odds": 101,
-     "dec": 2.006,
+     "line": 12.5,
+     "odds": -115,
+     "dec": 1.871,
      "odds_assumed": false,
-     "p": 0.431,
-     "implied": 0.498,
-     "edge": -0.067,
-     "ev": -0.135,
+     "p": 0.463,
+     "implied": 0.535,
+     "edge": -0.071,
+     "ev": -0.134,
      "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.36,
-     "p_mkt": 0.462,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.463,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       2,
        10
       ],
       "h2h": [
-       1,
+       0,
        2
+      ]
+     },
+     "mean": 13.6,
+     "streak": 1,
+     "open": [
+      13.5,
+      1.663
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jayson Tatum Under 36.5 PTS+REB",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "line": 36.5,
+     "odds": -134,
+     "dec": 1.744,
+     "odds_assumed": false,
+     "p": 0.496,
+     "implied": 0.573,
+     "edge": -0.077,
+     "ev": -0.135,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -122,
+     "dec_ref": 1.82,
+     "p_model": 0.496,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 38.2,
+     "streak": 0,
+     "open": [
+      37.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Paul George Over 27.5 PTS+REB+AST",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 27.5,
+     "odds": -134,
+     "dec": 1.744,
+     "odds_assumed": false,
+     "p": 0.496,
+     "implied": 0.573,
+     "edge": -0.077,
+     "ev": -0.135,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -122,
+     "dec_ref": 1.82,
+     "p_model": 0.496,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 5,
-       "value": 7.2,
-       "lg": 7.9,
+       "pos": "SF",
+       "rank": 27,
+       "value": 36.3,
+       "lg": 33.0,
        "n": 30
       }
      },
-     "mean": 5.7,
+     "mean": 28.6,
      "streak": 0,
      "open": [
-      6.5,
-      2.006
+      28.5,
+      1.872
      ]
     },
     {
@@ -504436,6 +504390,89 @@
      "open": [
       1.5,
       1.823
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Paul George Over 23.5 PTS+REB",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 23.5,
+     "odds": -138,
+     "dec": 1.725,
+     "odds_assumed": false,
+     "p": 0.501,
+     "implied": 0.58,
+     "edge": -0.079,
+     "ev": -0.136,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.501,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 24.7,
+     "streak": 0,
+     "open": [
+      24.5,
+      1.89
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Over 6.5 Asistencias",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 6.5,
+     "odds": 100,
+     "dec": 2.003,
+     "odds_assumed": false,
+     "p": 0.432,
+     "implied": 0.499,
+     "edge": -0.068,
+     "ev": -0.136,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": 110,
+     "dec_ref": 2.1,
+     "p_model": 0.36,
+     "p_mkt": 0.462,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 5,
+       "value": 7.2,
+       "lg": 7.9,
+       "n": 30
+      }
+     },
+     "mean": 5.7,
+     "streak": 0,
+     "open": [
+      6.5,
+      2.006
      ]
     },
     {
@@ -504610,20 +504647,20 @@
      "player": "Ace Bailey",
      "team": "UTA",
      "line": 4.5,
-     "odds": -138,
-     "dec": 1.727,
+     "odds": -140,
+     "dec": 1.713,
      "odds_assumed": false,
-     "p": 0.496,
-     "implied": 0.579,
-     "edge": -0.083,
-     "ev": -0.143,
+     "p": 0.5,
+     "implied": 0.584,
+     "edge": -0.084,
+     "ev": -0.144,
      "value": false,
      "stat": "reb",
      "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
+     "odds_ref": -130,
+     "dec_ref": 1.769,
      "p_model": 0.404,
-     "p_mkt": 0.536,
+     "p_mkt": 0.541,
      "cand": false,
      "hr": {
       "l10": [
@@ -504647,44 +504684,6 @@
      "open": [
       4.5,
       1.766
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Paul George Over 22.5 PTS+AST",
-     "player": "Paul George",
-     "team": "BOS",
-     "line": 22.5,
-     "odds": -125,
-     "dec": 1.799,
-     "odds_assumed": false,
-     "p": 0.476,
-     "implied": 0.556,
-     "edge": -0.08,
-     "ev": -0.144,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.476,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 23.2,
-     "streak": 0,
-     "open": [
-      22.5,
-      1.725
      ]
     },
     {
@@ -504945,57 +504944,6 @@
     },
     {
      "kind": "prop",
-     "label": "Jaxson Hayes Over 12.5 PTS+REB+AST",
-     "player": "Jaxson Hayes",
-     "team": "UTA",
-     "line": 12.5,
-     "odds": -137,
-     "dec": 1.731,
-     "odds_assumed": false,
-     "p": 0.491,
-     "implied": 0.578,
-     "edge": -0.087,
-     "ev": -0.15,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -124,
-     "dec_ref": 1.806,
-     "p_model": 0.491,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 2,
-       "value": 37.1,
-       "lg": 40.8,
-       "n": 30
-      }
-     },
-     "mean": 13.1,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|sup|>=1.2|sin",
-      "why": "suplente: promedia 17.7 pts+reb+ast en 23 min y la línea es 12.5; el modelo proyecta 13.1; la casa paga 1.73 (56% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.558,
-      "sc": -0.067
-     },
-     "open": [
-      12.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Baylor Scheierman Over 1.5 Triples",
      "player": "Baylor Scheierman",
      "team": "BOS",
@@ -505045,20 +504993,20 @@
      "player": "Svi Mykhailiuk",
      "team": "UTA",
      "line": 1.5,
-     "odds": -158,
-     "dec": 1.634,
+     "odds": -156,
+     "dec": 1.641,
      "odds_assumed": false,
-     "p": 0.518,
-     "implied": 0.612,
-     "edge": -0.094,
-     "ev": -0.153,
+     "p": 0.516,
+     "implied": 0.609,
+     "edge": -0.093,
+     "ev": -0.152,
      "value": false,
      "stat": "fg3m",
      "side": "over",
      "odds_ref": -140,
      "dec_ref": 1.714,
      "p_model": 0.405,
-     "p_mkt": 0.567,
+     "p_mkt": 0.564,
      "cand": false,
      "hr": {
       "l10": [
@@ -505180,12 +505128,12 @@
      "player": "Mitchell Robinson",
      "team": "BOS",
      "line": 5.5,
-     "odds": -138,
-     "dec": 1.725,
+     "odds": -139,
+     "dec": 1.721,
      "odds_assumed": false,
      "p": 0.491,
-     "implied": 0.58,
-     "edge": -0.089,
+     "implied": 0.581,
+     "edge": -0.09,
      "ev": -0.154,
      "value": false,
      "stat": "pts",
@@ -505193,7 +505141,7 @@
      "odds_ref": -130,
      "dec_ref": 1.769,
      "p_model": 0.383,
-     "p_mkt": 0.537,
+     "p_mkt": 0.538,
      "cand": false,
      "hr": {
       "l10": [
@@ -505217,6 +505165,44 @@
      "open": [
       5.5,
       1.695
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Paul George Over 22.5 PTS+AST",
+     "player": "Paul George",
+     "team": "BOS",
+     "line": 22.5,
+     "odds": -130,
+     "dec": 1.77,
+     "odds_assumed": false,
+     "p": 0.476,
+     "implied": 0.565,
+     "edge": -0.089,
+     "ev": -0.157,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -118,
+     "dec_ref": 1.847,
+     "p_model": 0.476,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 23.2,
+     "streak": 0,
+     "open": [
+      22.5,
+      1.725
      ]
     },
     {
@@ -505435,6 +505421,57 @@
     },
     {
      "kind": "prop",
+     "label": "Jaxson Hayes Over 12.5 PTS+REB+AST",
+     "player": "Jaxson Hayes",
+     "team": "UTA",
+     "line": 12.5,
+     "odds": -141,
+     "dec": 1.707,
+     "odds_assumed": false,
+     "p": 0.491,
+     "implied": 0.586,
+     "edge": -0.095,
+     "ev": -0.162,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -128,
+     "dec_ref": 1.781,
+     "p_model": 0.491,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 2,
+       "value": 37.1,
+       "lg": 40.8,
+       "n": 30
+      }
+     },
+     "mean": 13.1,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|sup|>=1.2|sin",
+      "why": "suplente: promedia 17.7 pts+reb+ast en 23 min y la línea es 12.5; el modelo proyecta 13.1; la casa paga 1.71 (57% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.566,
+      "sc": -0.075
+     },
+     "open": [
+      12.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Lauri Markkanen Under 7.5 REB+AST",
      "player": "Lauri Markkanen",
      "team": "UTA",
@@ -505556,6 +505593,44 @@
     },
     {
      "kind": "prop",
+     "label": "Keyonte George Under 25.5 PTS+AST",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 25.5,
+     "odds": -136,
+     "dec": 1.737,
+     "odds_assumed": false,
+     "p": 0.475,
+     "implied": 0.576,
+     "edge": -0.101,
+     "ev": -0.175,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -123,
+     "dec_ref": 1.813,
+     "p_model": 0.475,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 27.7,
+     "streak": 1,
+     "open": [
+      24.5,
+      1.881
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Jaren Jackson Jr. Over 11.5 PTS+AST",
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
@@ -505635,6 +505710,44 @@
      "open": [
       15.5,
       1.792
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keyonte George Over 9.5 REB+AST",
+     "player": "Keyonte George",
+     "team": "UTA",
+     "line": 9.5,
+     "odds": -132,
+     "dec": 1.757,
+     "odds_assumed": false,
+     "p": 0.468,
+     "implied": 0.569,
+     "edge": -0.101,
+     "ev": -0.178,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.468,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 9.5,
+     "streak": 0,
+     "open": [
+      9.5,
+      1.757
      ]
     },
     {
@@ -505729,44 +505842,6 @@
     },
     {
      "kind": "prop",
-     "label": "Keyonte George Under 25.5 PTS+AST",
-     "player": "Keyonte George",
-     "team": "UTA",
-     "line": 25.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.475,
-     "implied": 0.58,
-     "edge": -0.105,
-     "ev": -0.181,
-     "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.475,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ]
-     },
-     "mean": 27.7,
-     "streak": 1,
-     "open": [
-      24.5,
-      1.881
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jaren Jackson Jr. Over 15.5 PTS+REB+AST",
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
@@ -505812,123 +505887,47 @@
     },
     {
      "kind": "prop",
-     "label": "Keyonte George Under 28.5 PTS+REB+AST",
-     "player": "Keyonte George",
+     "label": "Brice Sensabaugh Over 11.5 Puntos",
+     "player": "Brice Sensabaugh",
      "team": "UTA",
-     "line": 28.5,
-     "odds": -121,
-     "dec": 1.829,
+     "line": 11.5,
+     "odds": -113,
+     "dec": 1.889,
      "odds_assumed": false,
-     "p": 0.444,
-     "implied": 0.547,
-     "edge": -0.103,
-     "ev": -0.188,
+     "p": 0.43,
+     "implied": 0.529,
+     "edge": -0.099,
+     "ev": -0.187,
      "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.444,
-     "p_mkt": null,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.291,
+     "p_mkt": 0.49,
      "cand": false,
      "hr": {
       "l10": [
-       5,
+       8,
        10
       ],
       "h2h": [
        0,
-       2
+       1
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 1,
-       "value": 34.8,
-       "lg": 40.0,
+       "pos": "SF",
+       "rank": 11,
+       "value": 19.8,
+       "lg": 20.5,
        "n": 30
       }
      },
-     "mean": 31.5,
+     "mean": 9.2,
      "streak": 1,
      "open": [
-      28.5,
-      1.763
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keyonte George Over 9.5 REB+AST",
-     "player": "Keyonte George",
-     "team": "UTA",
-     "line": 9.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.468,
-     "implied": 0.58,
-     "edge": -0.112,
-     "ev": -0.193,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.468,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 9.5,
-     "streak": 0,
-     "open": [
-      9.5,
-      1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Mitchell Robinson Over 7.5 REB+AST",
-     "player": "Mitchell Robinson",
-     "team": "BOS",
-     "line": 7.5,
-     "odds": -117,
-     "dec": 1.854,
-     "odds_assumed": false,
-     "p": 0.432,
-     "implied": 0.539,
-     "edge": -0.107,
-     "ev": -0.199,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -107,
-     "dec_ref": 1.935,
-     "p_model": 0.432,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 7.4,
-     "streak": 0,
-     "open": [
-      7.5,
-      1.792
+      10.5,
+      1.725
      ]
     },
     {
@@ -505966,6 +505965,44 @@
      "open": [
       0.5,
       12.458
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Mitchell Robinson Over 7.5 REB+AST",
+     "player": "Mitchell Robinson",
+     "team": "BOS",
+     "line": 7.5,
+     "odds": -119,
+     "dec": 1.837,
+     "odds_assumed": false,
+     "p": 0.432,
+     "implied": 0.544,
+     "edge": -0.112,
+     "ev": -0.206,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -109,
+     "dec_ref": 1.917,
+     "p_model": 0.432,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 7.4,
+     "streak": 0,
+     "open": [
+      7.5,
+      1.792
      ]
     },
     {
@@ -506018,20 +506055,20 @@
      "player": "Svi Mykhailiuk",
      "team": "UTA",
      "line": 9.5,
-     "odds": -110,
-     "dec": 1.912,
+     "odds": -109,
+     "dec": 1.917,
      "odds_assumed": false,
-     "p": 0.413,
-     "implied": 0.523,
-     "edge": -0.11,
+     "p": 0.412,
+     "implied": 0.522,
+     "edge": -0.109,
      "ev": -0.21,
      "value": false,
      "stat": "pa",
      "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
+     "odds_ref": -104,
+     "dec_ref": 1.962,
      "p_model": 0.247,
-     "p_mkt": 0.484,
+     "p_mkt": 0.483,
      "cand": false,
      "hr": {
       "l10": [
@@ -507127,51 +507164,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brice Sensabaugh Over 10.5 Puntos",
-     "player": "Brice Sensabaugh",
-     "team": "UTA",
-     "line": 10.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.347,
-     "implied": 0.58,
-     "edge": -0.233,
-     "ev": -0.401,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.347,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 11,
-       "value": 19.8,
-       "lg": 20.5,
-       "n": 30
-      }
-     },
-     "mean": 9.2,
-     "streak": 1,
-     "open": [
-      10.5,
-      1.725
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jaren Jackson Jr. Over 13.5 PTS+REB",
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
@@ -507678,32 +507670,16 @@
         },
         {
          "kind": "prop",
-         "label": "Jusuf Nurkić Over 12.5 REB+AST",
-         "player": "Jusuf Nurkić",
-         "team": "UTA",
-         "stat": "ra",
-         "side": "over",
-         "line": 12.5,
-         "dec": 1.884,
-         "p": 0.605,
-         "base_p": 0.505,
-         "ev": 0.139,
-         "if_out": "Keyonte George",
-         "mean": 15.9,
-         "mean0": 13.6
-        },
-        {
-         "kind": "prop",
          "label": "Brice Sensabaugh Over 5.5 REB+AST",
          "player": "Brice Sensabaugh",
          "team": "UTA",
          "stat": "ra",
          "side": "over",
          "line": 5.5,
-         "dec": 1.899,
+         "dec": 1.894,
          "p": 0.587,
          "base_p": 0.499,
-         "ev": 0.114,
+         "ev": 0.111,
          "if_out": "Keyonte George",
          "mean": 7.3,
          "mean0": 6.1
@@ -507723,6 +507699,22 @@
          "if_out": "Keyonte George",
          "mean": 7.5,
          "mean0": 6.5
+        },
+        {
+         "kind": "prop",
+         "label": "Jaxson Hayes Over 11.5 PTS+REB",
+         "player": "Jaxson Hayes",
+         "team": "UTA",
+         "stat": "pr",
+         "side": "over",
+         "line": 11.5,
+         "dec": 1.828,
+         "p": 0.603,
+         "base_p": 0.496,
+         "ev": 0.103,
+         "if_out": "Keyonte George",
+         "mean": 14.5,
+         "mean0": 11.8
         }
        ]
       },
@@ -507748,19 +507740,19 @@
         },
         {
          "kind": "prop",
-         "label": "Jusuf Nurkić Over 12.5 REB+AST",
-         "player": "Jusuf Nurkić",
+         "label": "Keyonte George Over 28.5 PTS+REB+AST",
+         "player": "Keyonte George",
          "team": "UTA",
-         "stat": "ra",
+         "stat": "pra",
          "side": "over",
-         "line": 12.5,
-         "dec": 1.884,
-         "p": 0.597,
-         "base_p": 0.505,
-         "ev": 0.124,
+         "line": 28.5,
+         "dec": 1.873,
+         "p": 0.595,
+         "base_p": 0.513,
+         "ev": 0.114,
          "if_out": "Lauri Markkanen",
-         "mean": 15.7,
-         "mean0": 13.6
+         "mean": 35.1,
+         "mean0": 31.5
         },
         {
          "kind": "prop",
@@ -507770,29 +507762,29 @@
          "stat": "ra",
          "side": "over",
          "line": 5.5,
-         "dec": 1.899,
+         "dec": 1.894,
          "p": 0.573,
          "base_p": 0.499,
-         "ev": 0.087,
+         "ev": 0.084,
          "if_out": "Lauri Markkanen",
          "mean": 7.0,
          "mean0": 6.1
         },
         {
          "kind": "prop",
-         "label": "Jaxson Hayes Over 4.5 Rebotes",
-         "player": "Jaxson Hayes",
+         "label": "Jusuf Nurkić Over 7.5 Rebotes",
+         "player": "Jusuf Nurkić",
          "team": "UTA",
          "stat": "reb",
          "side": "over",
-         "line": 4.5,
-         "dec": 1.852,
-         "p": 0.571,
-         "base_p": 0.512,
-         "ev": 0.058,
+         "line": 7.5,
+         "dec": 1.913,
+         "p": 0.562,
+         "base_p": 0.484,
+         "ev": 0.075,
          "if_out": "Lauri Markkanen",
-         "mean": 6.1,
-         "mean0": 5.4
+         "mean": 9.1,
+         "mean0": 7.9
         }
        ]
       },
@@ -507800,22 +507792,6 @@
        "p_play": 1.0,
        "min": 27.8,
        "picks": [
-        {
-         "kind": "prop",
-         "label": "Jusuf Nurkić Over 12.5 REB+AST",
-         "player": "Jusuf Nurkić",
-         "team": "UTA",
-         "stat": "ra",
-         "side": "over",
-         "line": 12.5,
-         "dec": 1.884,
-         "p": 0.581,
-         "base_p": 0.505,
-         "ev": 0.094,
-         "if_out": "Ace Bailey",
-         "mean": 15.4,
-         "mean0": 13.6
-        },
         {
          "kind": "prop",
          "label": "Jusuf Nurkić Over 11.5 PTS+AST",
@@ -507840,10 +507816,10 @@
          "stat": "ra",
          "side": "over",
          "line": 5.5,
-         "dec": 1.899,
+         "dec": 1.894,
          "p": 0.57,
          "base_p": 0.499,
-         "ev": 0.081,
+         "ev": 0.079,
          "if_out": "Ace Bailey",
          "mean": 7.0,
          "mean0": 6.1
@@ -507863,6 +507839,22 @@
          "if_out": "Ace Bailey",
          "mean": 7.2,
          "mean0": 6.5
+        },
+        {
+         "kind": "prop",
+         "label": "Jaxson Hayes Over 4.5 Rebotes",
+         "player": "Jaxson Hayes",
+         "team": "UTA",
+         "stat": "reb",
+         "side": "over",
+         "line": 4.5,
+         "dec": 1.852,
+         "p": 0.573,
+         "base_p": 0.512,
+         "ev": 0.061,
+         "if_out": "Ace Bailey",
+         "mean": 6.1,
+         "mean0": 5.4
         }
        ]
       },
@@ -507888,19 +507880,19 @@
         },
         {
          "kind": "prop",
-         "label": "Jusuf Nurkić Over 12.5 REB+AST",
-         "player": "Jusuf Nurkić",
+         "label": "Keyonte George Over 28.5 PTS+REB+AST",
+         "player": "Keyonte George",
          "team": "UTA",
-         "stat": "ra",
+         "stat": "pra",
          "side": "over",
-         "line": 12.5,
-         "dec": 1.884,
-         "p": 0.562,
-         "base_p": 0.505,
-         "ev": 0.059,
+         "line": 28.5,
+         "dec": 1.873,
+         "p": 0.569,
+         "base_p": 0.513,
+         "ev": 0.065,
          "if_out": "Brice Sensabaugh",
-         "mean": 14.9,
-         "mean0": 13.6
+         "mean": 33.8,
+         "mean0": 31.5
         },
         {
          "kind": "prop",
@@ -507958,6 +507950,22 @@
         },
         {
          "kind": "prop",
+         "label": "Keyonte George Over 28.5 PTS+REB+AST",
+         "player": "Keyonte George",
+         "team": "UTA",
+         "stat": "pra",
+         "side": "over",
+         "line": 28.5,
+         "dec": 1.873,
+         "p": 0.563,
+         "base_p": 0.513,
+         "ev": 0.055,
+         "if_out": "Jusuf Nurkić",
+         "mean": 33.7,
+         "mean0": 31.5
+        },
+        {
+         "kind": "prop",
          "label": "Jaxson Hayes Over 4.5 Rebotes",
          "player": "Jaxson Hayes",
          "team": "UTA",
@@ -507980,22 +507988,6 @@
        "picks": [
         {
          "kind": "prop",
-         "label": "Jusuf Nurkić Over 12.5 REB+AST",
-         "player": "Jusuf Nurkić",
-         "team": "UTA",
-         "stat": "ra",
-         "side": "over",
-         "line": 12.5,
-         "dec": 1.884,
-         "p": 0.554,
-         "base_p": 0.505,
-         "ev": 0.045,
-         "if_out": "Svi Mykhailiuk",
-         "mean": 14.7,
-         "mean0": 13.6
-        },
-        {
-         "kind": "prop",
          "label": "Lauri Markkanen Over 5.5 Rebotes",
          "player": "Lauri Markkanen",
          "team": "UTA",
@@ -508009,6 +508001,22 @@
          "if_out": "Svi Mykhailiuk",
          "mean": 7.0,
          "mean0": 6.5
+        },
+        {
+         "kind": "prop",
+         "label": "Keyonte George Over 28.5 PTS+REB+AST",
+         "player": "Keyonte George",
+         "team": "UTA",
+         "stat": "pra",
+         "side": "over",
+         "line": 28.5,
+         "dec": 1.873,
+         "p": 0.554,
+         "base_p": 0.513,
+         "ev": 0.038,
+         "if_out": "Svi Mykhailiuk",
+         "mean": 33.1,
+         "mean0": 31.5
         }
        ]
       }
@@ -508256,22 +508264,6 @@
         },
         {
          "kind": "prop",
-         "label": "Jayson Tatum Over 42.5 PTS+REB+AST",
-         "player": "Jayson Tatum",
-         "team": "BOS",
-         "stat": "pra",
-         "side": "over",
-         "line": 42.5,
-         "dec": 1.868,
-         "p": 0.594,
-         "base_p": 0.504,
-         "ev": 0.11,
-         "if_out": "Derrick White",
-         "mean": 49.5,
-         "mean0": 44.8
-        },
-        {
-         "kind": "prop",
          "label": "Neemias Queta Over 7.5 Rebotes",
          "player": "Neemias Queta",
          "team": "BOS",
@@ -508285,6 +508277,22 @@
          "if_out": "Derrick White",
          "mean": 8.9,
          "mean0": 7.7
+        },
+        {
+         "kind": "prop",
+         "label": "Baylor Scheierman Over 3.5 Rebotes",
+         "player": "Baylor Scheierman",
+         "team": "BOS",
+         "stat": "reb",
+         "side": "over",
+         "line": 3.5,
+         "dec": 1.839,
+         "p": 0.577,
+         "base_p": 0.527,
+         "ev": 0.062,
+         "if_out": "Derrick White",
+         "mean": 5.2,
+         "mean0": 4.6
         }
        ]
       },
@@ -508326,22 +508334,6 @@
         },
         {
          "kind": "prop",
-         "label": "Jayson Tatum Over 42.5 PTS+REB+AST",
-         "player": "Jayson Tatum",
-         "team": "BOS",
-         "stat": "pra",
-         "side": "over",
-         "line": 42.5,
-         "dec": 1.868,
-         "p": 0.596,
-         "base_p": 0.504,
-         "ev": 0.114,
-         "if_out": "Paul George",
-         "mean": 49.9,
-         "mean0": 44.8
-        },
-        {
-         "kind": "prop",
          "label": "Sam Hauser Over 3.5 REB+AST",
          "player": "Sam Hauser",
          "team": "BOS",
@@ -508355,6 +508347,22 @@
          "if_out": "Paul George",
          "mean": 5.8,
          "mean0": 5.1
+        },
+        {
+         "kind": "prop",
+         "label": "Derrick White Over 8.5 REB+AST",
+         "player": "Derrick White",
+         "team": "BOS",
+         "stat": "ra",
+         "side": "over",
+         "line": 8.5,
+         "dec": 1.816,
+         "p": 0.606,
+         "base_p": 0.531,
+         "ev": 0.1,
+         "if_out": "Paul George",
+         "mean": 10.8,
+         "mean0": 9.7
         }
        ]
       },
@@ -508396,32 +508404,16 @@
         },
         {
          "kind": "prop",
-         "label": "Jayson Tatum Over 42.5 PTS+REB+AST",
-         "player": "Jayson Tatum",
-         "team": "BOS",
-         "stat": "pra",
-         "side": "over",
-         "line": 42.5,
-         "dec": 1.868,
-         "p": 0.551,
-         "base_p": 0.504,
-         "ev": 0.03,
-         "if_out": "Sam Hauser",
-         "mean": 47.2,
-         "mean0": 44.8
-        },
-        {
-         "kind": "prop",
          "label": "Neemias Queta Over 9.5 REB+AST",
          "player": "Neemias Queta",
          "team": "BOS",
          "stat": "ra",
          "side": "over",
          "line": 9.5,
-         "dec": 1.835,
-         "p": 0.556,
-         "base_p": 0.494,
-         "ev": 0.021,
+         "dec": 1.844,
+         "p": 0.555,
+         "base_p": 0.493,
+         "ev": 0.024,
          "if_out": "Sam Hauser",
          "mean": 10.6,
          "mean0": 9.7
@@ -542482,20 +542474,20 @@
      "player": "Ryan Conwell",
      "team": "MIA",
      "line": 11.5,
-     "odds": -108,
-     "dec": 1.924,
+     "odds": -109,
+     "dec": 1.92,
      "odds_assumed": false,
      "p": 0.584,
-     "implied": 0.52,
+     "implied": 0.521,
      "edge": 0.064,
-     "ev": 0.123,
+     "ev": 0.122,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": 105,
      "dec_ref": 2.05,
      "p_model": 0.823,
-     "p_mkt": 0.481,
+     "p_mkt": 0.482,
      "cand": false,
      "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
@@ -542520,8 +542512,8 @@
      "watch": {
       "t": "pts|under|sup|<0.8|par",
       "why": "suplente: promedia 8.7 puntos en 20 min y la línea es 11.5; el modelo proyecta 7.3; la casa paga 1.92 (48% sin margen); el modelo le da 82%",
-      "fair": 0.481,
-      "sc": 0.342
+      "fair": 0.482,
+      "sc": 0.341
      },
      "open": [
       8.5,
@@ -542771,58 +542763,6 @@
     },
     {
      "kind": "prop",
-     "label": "Bam Adebayo Over 32.5 PTS+REB+AST",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 32.5,
-     "odds": -125,
-     "dec": 1.799,
-     "odds_assumed": false,
-     "p": 0.757,
-     "implied": 0.556,
-     "edge": 0.201,
-     "ev": 0.362,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.757,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 28,
-       "value": 44.7,
-       "lg": 40.8,
-       "n": 30
-      }
-     },
-     "mean": 43.2,
-     "streak": 2,
-     "watch": {
-      "t": "comb|over|tit|0.95-1.05|sin",
-      "why": "titular: promedia 31.5 pts+reb+ast en 33 min y la línea es 32.5; el modelo proyecta 43.2; la casa paga 1.80 (54% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas",
-      "fair": 0.537,
-      "sc": 0.22
-     },
-     "open": [
-      31.5,
-      1.725
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Bam Adebayo Doble-doble: Sí",
      "player": "Bam Adebayo",
      "team": "MIA",
@@ -542857,6 +542797,58 @@
      "open": [
       0.5,
       2.348
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Bam Adebayo Over 32.5 PTS+REB+AST",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 32.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.757,
+     "implied": 0.558,
+     "edge": 0.199,
+     "ev": 0.357,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.757,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 28,
+       "value": 44.7,
+       "lg": 40.8,
+       "n": 30
+      }
+     },
+     "mean": 43.2,
+     "streak": 2,
+     "watch": {
+      "t": "comb|over|tit|0.95-1.05|sin",
+      "why": "titular: promedia 31.5 pts+reb+ast en 33 min y la línea es 32.5; el modelo proyecta 43.2; la casa paga 1.79 (54% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas",
+      "fair": 0.539,
+      "sc": 0.218
+     },
+     "open": [
+      31.5,
+      1.725
      ]
     },
     {
@@ -543059,18 +543051,18 @@
      "player": "Bam Adebayo",
      "team": "MIA",
      "line": 23.5,
-     "odds": -123,
-     "dec": 1.814,
+     "odds": -125,
+     "dec": 1.799,
      "odds_assumed": false,
      "p": 0.718,
-     "implied": 0.551,
-     "edge": 0.167,
-     "ev": 0.302,
+     "implied": 0.556,
+     "edge": 0.162,
+     "ev": 0.292,
      "value": false,
      "stat": "pa",
      "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
+     "odds_ref": -114,
+     "dec_ref": 1.877,
      "p_model": 0.718,
      "p_mkt": null,
      "cand": false,
@@ -543089,9 +543081,9 @@
      "streak": 2,
      "watch": {
       "t": "comb|over|tit|0.95-1.05|sin",
-      "why": "titular: promedia 23.1 pts+ast en 33 min y la línea es 23.5; el modelo proyecta 32.2; la casa paga 1.81 (53% sin margen, estimado); el modelo le da 72%; Over y Under en líneas distintas",
-      "fair": 0.533,
-      "sc": 0.185
+      "why": "titular: promedia 23.1 pts+ast en 33 min y la línea es 23.5; el modelo proyecta 32.2; la casa paga 1.80 (54% sin margen, estimado); el modelo le da 72%; Over y Under en líneas distintas",
+      "fair": 0.537,
+      "sc": 0.181
      },
      "open": [
       22.5,
@@ -543149,18 +543141,18 @@
      "player": "Pelle Larsson",
      "team": "MIA",
      "line": 11.5,
-     "odds": -121,
-     "dec": 1.829,
+     "odds": -122,
+     "dec": 1.822,
      "odds_assumed": false,
      "p": 0.685,
-     "implied": 0.547,
-     "edge": 0.138,
-     "ev": 0.253,
+     "implied": 0.549,
+     "edge": 0.136,
+     "ev": 0.248,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -111,
+     "dec_ref": 1.901,
      "p_model": 0.685,
      "p_mkt": null,
      "cand": false,
@@ -543186,9 +543178,9 @@
      "streak": 3,
      "watch": {
       "t": "pts|under|tit|0.8-0.95|sin",
-      "why": "titular: promedia 10.6 puntos en 28 min y la línea es 11.5; el modelo proyecta 9.6; la casa paga 1.83 (53% sin margen, estimado); el modelo le da 68%; Over y Under en líneas distintas",
-      "fair": 0.528,
-      "sc": 0.157
+      "why": "titular: promedia 10.6 puntos en 28 min y la línea es 11.5; el modelo proyecta 9.6; la casa paga 1.82 (53% sin margen, estimado); el modelo le da 68%; Over y Under en líneas distintas",
+      "fair": 0.53,
+      "sc": 0.155
      },
      "open": [
       10.5,
@@ -543666,45 +543658,6 @@
     },
     {
      "kind": "prop",
-     "label": "Bam Adebayo Over 12.5 REB+AST",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 12.5,
-     "odds": -125,
-     "dec": 1.799,
-     "odds_assumed": false,
-     "p": 0.652,
-     "implied": 0.556,
-     "edge": 0.096,
-     "ev": 0.173,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.652,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 15.0,
-     "streak": 0,
-     "open": [
-      12.5,
-      1.895
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Isaiah Jackson Under 12.5 PTS+REB",
      "player": "Isaiah Jackson",
      "team": "LAC",
@@ -543740,6 +543693,45 @@
      "open": [
       12.5,
       1.903
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Bam Adebayo Over 12.5 REB+AST",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 12.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.652,
+     "implied": 0.558,
+     "edge": 0.094,
+     "ev": 0.168,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.652,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 15.0,
+     "streak": 0,
+     "open": [
+      12.5,
+      1.895
      ]
     },
     {
@@ -543929,20 +543921,20 @@
      "player": "Ryan Conwell",
      "team": "MIA",
      "line": 11.5,
-     "odds": -108,
-     "dec": 1.924,
+     "odds": -109,
+     "dec": 1.92,
      "odds_assumed": false,
      "p": 0.584,
-     "implied": 0.52,
+     "implied": 0.521,
      "edge": 0.064,
-     "ev": 0.123,
+     "ev": 0.122,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": 105,
      "dec_ref": 2.05,
      "p_model": 0.823,
-     "p_mkt": 0.481,
+     "p_mkt": 0.482,
      "cand": false,
      "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
@@ -543967,8 +543959,8 @@
      "watch": {
       "t": "pts|under|sup|<0.8|par",
       "why": "suplente: promedia 8.7 puntos en 20 min y la línea es 11.5; el modelo proyecta 7.3; la casa paga 1.92 (48% sin margen); el modelo le da 82%",
-      "fair": 0.481,
-      "sc": 0.342
+      "fair": 0.482,
+      "sc": 0.341
      },
      "open": [
       8.5,
@@ -544304,6 +544296,51 @@
     },
     {
      "kind": "prop",
+     "label": "Brook Lopez Over 14.5 PTS+REB",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 14.5,
+     "odds": -125,
+     "dec": 1.799,
+     "odds_assumed": false,
+     "p": 0.592,
+     "implied": 0.556,
+     "edge": 0.036,
+     "ev": 0.065,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -114,
+     "dec_ref": 1.877,
+     "p_model": 0.592,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 17.3,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|>=1.2|sin",
+      "why": "titular: promedia 18.0 pts+reb en 24 min y la línea es 14.5; el modelo proyecta 17.3; la casa paga 1.80 (54% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.537,
+      "sc": 0.055
+     },
+     "open": [
+      14.5,
+      1.894
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Giannis Antetokounmpo Over 27.5 Puntos",
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
@@ -544548,110 +544585,6 @@
     },
     {
      "kind": "prop",
-     "label": "Pelle Larsson Under 3.5 Asistencias",
-     "player": "Pelle Larsson",
-     "team": "MIA",
-     "line": 3.5,
-     "odds": -154,
-     "dec": 1.647,
-     "odds_assumed": false,
-     "p": 0.628,
-     "implied": 0.607,
-     "edge": 0.021,
-     "ev": 0.034,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -139,
-     "dec_ref": 1.719,
-     "p_model": 0.628,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 22,
-       "value": 6.0,
-       "lg": 5.7,
-       "n": 30
-      }
-     },
-     "mean": 3.1,
-     "streak": 0,
-     "watch": {
-      "t": "ast|under|tit|0.8-0.95|sin",
-      "why": "titular: promedia 3.2 asistencias en 28 min y la línea es 3.5; el modelo proyecta 3.1; la casa paga 1.65 (59% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.587,
-      "sc": 0.041
-     },
-     "open": [
-      2.5,
-      1.935
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Over 9.5 Puntos",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 9.5,
-     "odds": -141,
-     "dec": 1.707,
-     "odds_assumed": false,
-     "p": 0.605,
-     "implied": 0.586,
-     "edge": 0.019,
-     "ev": 0.033,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -128,
-     "dec_ref": 1.781,
-     "p_model": 0.605,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 17,
-       "value": 23.5,
-       "lg": 23.4,
-       "n": 30
-      }
-     },
-     "mean": 12.3,
-     "streak": 0,
-     "watch": {
-      "t": "pts|over|tit|>=1.2|sin",
-      "why": "titular: promedia 12.9 puntos en 24 min y la línea es 9.5; el modelo proyecta 12.3; la casa paga 1.71 (57% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.566,
-      "sc": 0.039
-     },
-     "open": [
-      9.5,
-      1.77
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Isaiah Jackson Under 6.5 Puntos",
      "player": "Isaiah Jackson",
      "team": "LAC",
@@ -544704,6 +544637,51 @@
     },
     {
      "kind": "prop",
+     "label": "Brook Lopez Over 11.5 PTS+AST",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 11.5,
+     "odds": -123,
+     "dec": 1.814,
+     "odds_assumed": false,
+     "p": 0.568,
+     "implied": 0.551,
+     "edge": 0.017,
+     "ev": 0.03,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.568,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 13.7,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|>=1.2|sin",
+      "why": "titular: promedia 14.6 pts+ast en 24 min y la línea es 11.5; el modelo proyecta 13.7; la casa paga 1.81 (53% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.533,
+      "sc": 0.035
+     },
+     "open": [
+      11.5,
+      1.916
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Kobe Sanders Under 5.5 REB+AST",
      "player": "Kobe Sanders",
      "team": "LAC",
@@ -544744,6 +544722,58 @@
      "open": [
       5.5,
       1.754
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Over 9.5 Puntos",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 9.5,
+     "odds": -144,
+     "dec": 1.695,
+     "odds_assumed": false,
+     "p": 0.605,
+     "implied": 0.59,
+     "edge": 0.015,
+     "ev": 0.025,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.605,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 17,
+       "value": 23.5,
+       "lg": 23.4,
+       "n": 30
+      }
+     },
+     "mean": 12.3,
+     "streak": 0,
+     "watch": {
+      "t": "pts|over|tit|>=1.2|sin",
+      "why": "titular: promedia 12.9 puntos en 24 min y la línea es 9.5; el modelo proyecta 12.3; la casa paga 1.70 (57% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.57,
+      "sc": 0.035
+     },
+     "open": [
+      9.5,
+      1.77
      ]
     },
     {
@@ -544840,6 +544870,58 @@
      "open": [
       3.5,
       2.064
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Pelle Larsson Under 3.5 Asistencias",
+     "player": "Pelle Larsson",
+     "team": "MIA",
+     "line": 3.5,
+     "odds": -160,
+     "dec": 1.623,
+     "odds_assumed": false,
+     "p": 0.628,
+     "implied": 0.616,
+     "edge": 0.012,
+     "ev": 0.019,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": -144,
+     "dec_ref": 1.694,
+     "p_model": 0.628,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 22,
+       "value": 6.0,
+       "lg": 5.7,
+       "n": 30
+      }
+     },
+     "mean": 3.1,
+     "streak": 0,
+     "watch": {
+      "t": "ast|under|tit|0.8-0.95|sin",
+      "why": "titular: promedia 3.2 asistencias en 28 min y la línea es 3.5; el modelo proyecta 3.1; la casa paga 1.62 (60% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.595,
+      "sc": 0.033
+     },
+     "open": [
+      2.5,
+      1.935
      ]
     },
     {
@@ -545060,58 +545142,6 @@
     },
     {
      "kind": "prop",
-     "label": "Giannis Antetokounmpo Over 46.5 PTS+REB+AST",
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "line": 46.5,
-     "odds": -118,
-     "dec": 1.848,
-     "odds_assumed": false,
-     "p": 0.542,
-     "implied": 0.541,
-     "edge": 0.001,
-     "ev": 0.002,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
-     "p_model": 0.638,
-     "p_mkt": 0.501,
-     "cand": false,
-     "no_value_why": "probabilidad menor al 55%",
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 37.6,
-       "lg": 38.1,
-       "n": 30
-      }
-     },
-     "mean": 53.3,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|0.95-1.05|par",
-      "why": "titular: promedia 45.5 pts+reb+ast en 32 min y la línea es 46.5; el modelo proyecta 53.3; la casa paga 1.85 (50% sin margen); el modelo le da 64%",
-      "fair": 0.501,
-      "sc": 0.137
-     },
-     "open": [
-      45.5,
-      1.864
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Darius Garland Under 0.5 Robos",
      "player": "Darius Garland",
      "team": "LAC",
@@ -545311,6 +545341,114 @@
     },
     {
      "kind": "prop",
+     "label": "Giannis Antetokounmpo Over 46.5 PTS+REB+AST",
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "line": 46.5,
+     "odds": -119,
+     "dec": 1.84,
+     "odds_assumed": false,
+     "p": 0.544,
+     "implied": 0.544,
+     "edge": 0.0,
+     "ev": 0.0,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.638,
+     "p_mkt": 0.503,
+     "cand": false,
+     "no_value_why": "probabilidad menor al 55%",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 14,
+       "value": 37.6,
+       "lg": 38.1,
+       "n": 30
+      }
+     },
+     "mean": 53.3,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|0.95-1.05|par",
+      "why": "titular: promedia 45.5 pts+reb+ast en 32 min y la línea es 46.5; el modelo proyecta 53.3; la casa paga 1.84 (50% sin margen); el modelo le da 64%",
+      "fair": 0.503,
+      "sc": 0.135
+     },
+     "open": [
+      45.5,
+      1.864
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Ryan Conwell Under 2.5 Triples",
+     "player": "Ryan Conwell",
+     "team": "MIA",
+     "line": 2.5,
+     "odds": -158,
+     "dec": 1.631,
+     "odds_assumed": false,
+     "p": 0.613,
+     "implied": 0.613,
+     "edge": 0.0,
+     "ev": 0.0,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.72,
+     "p_mkt": 0.568,
+     "cand": false,
+     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 26,
+       "value": 3.8,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 1.8,
+     "streak": 0,
+     "watch": {
+      "t": "fg3m|under|sup|<0.8|par",
+      "why": "suplente: promedia 1.9 triples en 20 min y la línea es 2.5; el modelo proyecta 1.8; la casa paga 1.63 (57% sin margen); el modelo le da 72%",
+      "fair": 0.568,
+      "sc": 0.152
+     },
+     "open": [
+      1.5,
+      2.149
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 24 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
      "label": "Giannis Antetokounmpo Under 6.5 Asistencias",
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
@@ -545403,61 +545541,6 @@
       13.5,
       1.792
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Ryan Conwell Under 2.5 Triples",
-     "player": "Ryan Conwell",
-     "team": "MIA",
-     "line": 2.5,
-     "odds": -161,
-     "dec": 1.622,
-     "odds_assumed": false,
-     "p": 0.616,
-     "implied": 0.617,
-     "edge": -0.001,
-     "ev": -0.001,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.72,
-     "p_mkt": 0.571,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 26,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.8,
-     "streak": 0,
-     "watch": {
-      "t": "fg3m|under|sup|<0.8|par",
-      "why": "suplente: promedia 1.9 triples en 20 min y la línea es 2.5; el modelo proyecta 1.8; la casa paga 1.62 (57% sin margen); el modelo le da 72%",
-      "fair": 0.571,
-      "sc": 0.149
-     },
-     "open": [
-      1.5,
-      2.149
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 24 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -545606,6 +545689,50 @@
     },
     {
      "kind": "prop",
+     "label": "Klay Thompson Over 4.5 REB+AST",
+     "player": "Klay Thompson",
+     "team": "MIA",
+     "line": 4.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.537,
+     "implied": 0.54,
+     "edge": -0.003,
+     "ev": -0.006,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.622,
+     "p_mkt": 0.5,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       5
+      ]
+     },
+     "mean": 5.7,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|0.8-0.95|par",
+      "why": "titular: promedia 4.2 reb+ast en 24 min y la línea es 4.5; el modelo proyecta 5.7; la casa paga 1.85 (50% sin margen); el modelo le da 62%",
+      "fair": 0.5,
+      "sc": 0.122
+     },
+     "open": [
+      3.5,
+      1.553
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Giannis Antetokounmpo Under 1.5 Robos",
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
@@ -545651,82 +545778,6 @@
     },
     {
      "kind": "prop",
-     "label": "Giannis Antetokounmpo Over 18.5 REB+AST",
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "line": 18.5,
-     "odds": -123,
-     "dec": 1.815,
-     "odds_assumed": false,
-     "p": 0.545,
-     "implied": 0.551,
-     "edge": -0.005,
-     "ev": -0.01,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.628,
-     "p_mkt": 0.51,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ]
-     },
-     "mean": 21.3,
-     "streak": 3,
-     "open": [
-      17.5,
-      1.695
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Klay Thompson Over 4.5 REB+AST",
-     "player": "Klay Thompson",
-     "team": "MIA",
-     "line": 4.5,
-     "odds": -121,
-     "dec": 1.824,
-     "odds_assumed": false,
-     "p": 0.542,
-     "implied": 0.548,
-     "edge": -0.006,
-     "ev": -0.011,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.622,
-     "p_mkt": 0.508,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       5
-      ]
-     },
-     "mean": 5.7,
-     "streak": 0,
-     "open": [
-      3.5,
-      1.553
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Brook Lopez Over 5.5 REB+AST",
      "player": "Brook Lopez",
      "team": "LAC",
@@ -545767,6 +545818,44 @@
      "open": [
       5.5,
       1.771
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Giannis Antetokounmpo Over 18.5 REB+AST",
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "line": 18.5,
+     "odds": -124,
+     "dec": 1.805,
+     "odds_assumed": false,
+     "p": 0.547,
+     "implied": 0.554,
+     "edge": -0.007,
+     "ev": -0.012,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.628,
+     "p_mkt": 0.513,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ]
+     },
+     "mean": 21.3,
+     "streak": 3,
+     "open": [
+      17.5,
+      1.695
      ]
     },
     {
@@ -546318,50 +546407,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Over 14.5 PTS+REB",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 14.5,
-     "odds": -123,
-     "dec": 1.816,
-     "odds_assumed": false,
-     "p": 0.534,
-     "implied": 0.551,
-     "edge": -0.016,
-     "ev": -0.029,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.592,
-     "p_mkt": 0.51,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 17.3,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|>=1.2|par",
-      "why": "titular: promedia 18.0 pts+reb en 24 min y la línea es 14.5; el modelo proyecta 17.3; la casa paga 1.82 (51% sin margen)",
-      "fair": 0.51,
-      "sc": 0.082
-     },
-     "open": [
-      14.5,
-      1.894
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Ryan Conwell Under 0.5 Tapones",
      "player": "Ryan Conwell",
      "team": "MIA",
@@ -546845,6 +546890,46 @@
      ]
     },
     {
+     "kind": "total",
+     "label": "Under 229.5",
+     "player": null,
+     "team": null,
+     "line": 229.5,
+     "odds": -107,
+     "dec": 1.937,
+     "odds_assumed": false,
+     "p": 0.494,
+     "implied": 0.516,
+     "edge": -0.022,
+     "ev": -0.043,
+     "value": false,
+     "n_books": 3,
+     "best": {
+      "book": "DraftKings (ESPN)",
+      "line": 229.5,
+      "odds": -105,
+      "dec": 1.952,
+      "p": 0.494,
+      "ev": -0.036
+     },
+     "best_co": {
+      "book": "BetPlay",
+      "line": 229.5,
+      "odds": -107.53,
+      "dec": 1.93,
+      "p": 0.494,
+      "ev": -0.047,
+      "region": "CO"
+     },
+     "p_model": 0.498,
+     "p_mkt": 0.492,
+     "cand": false,
+     "open": [
+      229.5,
+      1.93
+     ]
+    },
+    {
      "kind": "prop",
      "label": "Davion Mitchell Over 21.5 PTS+AST",
      "player": "Davion Mitchell",
@@ -546880,135 +546965,6 @@
      "open": [
       21.5,
       1.757
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Over 11.5 PTS+AST",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 11.5,
-     "odds": -123,
-     "dec": 1.815,
-     "odds_assumed": false,
-     "p": 0.527,
-     "implied": 0.551,
-     "edge": -0.023,
-     "ev": -0.043,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.568,
-     "p_mkt": 0.51,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 13.7,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|>=1.2|par",
-      "why": "titular: promedia 14.6 pts+ast en 24 min y la línea es 11.5; el modelo proyecta 13.7; la casa paga 1.81 (51% sin margen)",
-      "fair": 0.51,
-      "sc": 0.058
-     },
-     "open": [
-      11.5,
-      1.916
-     ]
-    },
-    {
-     "kind": "total",
-     "label": "Under 229.5",
-     "player": null,
-     "team": null,
-     "line": 229.5,
-     "odds": -108,
-     "dec": 1.93,
-     "odds_assumed": false,
-     "p": 0.495,
-     "implied": 0.518,
-     "edge": -0.023,
-     "ev": -0.045,
-     "value": false,
-     "n_books": 2,
-     "best": {
-      "book": "DraftKings (ESPN)",
-      "line": 230.5,
-      "odds": -115,
-      "dec": 1.87,
-      "p": 0.513,
-      "ev": -0.041
-     },
-     "best_co": {
-      "book": "BetPlay",
-      "line": 229.5,
-      "odds": -107.53,
-      "dec": 1.93,
-      "p": 0.495,
-      "ev": -0.045,
-      "region": "CO"
-     },
-     "p_model": 0.498,
-     "p_mkt": 0.493,
-     "cand": false,
-     "open": [
-      229.5,
-      1.93
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Bam Adebayo Over 3.5 Asistencias",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 3.5,
-     "odds": -125,
-     "dec": 1.799,
-     "odds_assumed": false,
-     "p": 0.531,
-     "implied": 0.556,
-     "edge": -0.025,
-     "ev": -0.045,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -114,
-     "dec_ref": 1.877,
-     "p_model": 0.531,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 26,
-       "value": 5.2,
-       "lg": 4.3,
-       "n": 30
-      }
-     },
-     "mean": 4.0,
-     "streak": 0,
-     "open": [
-      3.5,
-      1.965
      ]
     },
     {
@@ -547063,90 +547019,40 @@
      ]
     },
     {
-     "kind": "prop",
-     "label": "Brook Lopez Over 4.5 Rebotes",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 4.5,
-     "odds": -101,
-     "dec": 1.987,
-     "odds_assumed": false,
-     "p": 0.479,
-     "implied": 0.503,
-     "edge": -0.024,
-     "ev": -0.048,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.509,
-     "p_mkt": 0.466,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 22,
-       "value": 10.5,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 5.0,
-     "streak": 0,
-     "watch": {
-      "t": "reb|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 5.1 rebotes en 24 min y la línea es 4.5; el modelo proyecta 5.0; la casa paga 1.99 (47% sin margen)",
-      "fair": 0.466,
-      "sc": 0.043
-     },
-     "open": [
-      4.5,
-      2.084
-     ]
-    },
-    {
      "kind": "total",
      "label": "Over 229.5",
      "player": null,
      "team": null,
      "line": 229.5,
      "odds": -114,
-     "dec": 1.88,
+     "dec": 1.877,
      "odds_assumed": false,
-     "p": 0.505,
-     "implied": 0.532,
+     "p": 0.506,
+     "implied": 0.533,
      "edge": -0.027,
      "ev": -0.05,
      "value": false,
-     "n_books": 2,
+     "n_books": 3,
      "best": {
-      "book": "DraftKings (ESPN)",
-      "line": 230.5,
-      "odds": -105,
-      "dec": 1.952,
-      "p": 0.487,
-      "ev": -0.049
+      "book": "BetPlay",
+      "line": 229.5,
+      "odds": -113.64,
+      "dec": 1.88,
+      "p": 0.506,
+      "ev": -0.049,
+      "region": "CO"
      },
      "best_co": {
       "book": "BetPlay",
       "line": 229.5,
       "odds": -113.64,
       "dec": 1.88,
-      "p": 0.505,
-      "ev": -0.051,
+      "p": 0.506,
+      "ev": -0.049,
       "region": "CO"
      },
      "p_model": 0.502,
-     "p_mkt": 0.507,
+     "p_mkt": 0.508,
      "cand": false,
      "open": [
       229.5,
@@ -547202,6 +547108,57 @@
      "open": [
       0.5,
       1.99
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Over 4.5 Rebotes",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 4.5,
+     "odds": -102,
+     "dec": 1.979,
+     "odds_assumed": false,
+     "p": 0.48,
+     "implied": 0.505,
+     "edge": -0.025,
+     "ev": -0.05,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": 110,
+     "dec_ref": 2.1,
+     "p_model": 0.509,
+     "p_mkt": 0.468,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 22,
+       "value": 10.5,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.0,
+     "streak": 0,
+     "watch": {
+      "t": "reb|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 5.1 rebotes en 24 min y la línea es 4.5; el modelo proyecta 5.0; la casa paga 1.98 (47% sin margen)",
+      "fair": 0.468,
+      "sc": 0.041
+     },
+     "open": [
+      4.5,
+      2.084
      ]
     },
     {
@@ -547462,51 +547419,6 @@
     },
     {
      "kind": "prop",
-     "label": "Pelle Larsson Over 3.5 Rebotes",
-     "player": "Pelle Larsson",
-     "team": "MIA",
-     "line": 3.5,
-     "odds": 118,
-     "dec": 2.183,
-     "odds_assumed": false,
-     "p": 0.432,
-     "implied": 0.458,
-     "edge": -0.026,
-     "ev": -0.057,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": 130,
-     "dec_ref": 2.3,
-     "p_model": 0.45,
-     "p_mkt": 0.424,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 7.3,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 3.5,
-     "streak": 1,
-     "open": [
-      2.5,
-      1.608
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Davion Mitchell Under 0.5 Robos",
      "player": "Davion Mitchell",
      "team": "MIA",
@@ -547591,6 +547503,51 @@
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 25 partidos esta temporada"
      }
+    },
+    {
+     "kind": "prop",
+     "label": "Pelle Larsson Over 3.5 Rebotes",
+     "player": "Pelle Larsson",
+     "team": "MIA",
+     "line": 3.5,
+     "odds": 117,
+     "dec": 2.168,
+     "odds_assumed": false,
+     "p": 0.434,
+     "implied": 0.461,
+     "edge": -0.027,
+     "ev": -0.059,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": 130,
+     "dec_ref": 2.3,
+     "p_model": 0.45,
+     "p_mkt": 0.427,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 24,
+       "value": 7.3,
+       "lg": 6.7,
+       "n": 30
+      }
+     },
+     "mean": 3.5,
+     "streak": 1,
+     "open": [
+      2.5,
+      1.608
+     ]
     },
     {
      "kind": "prop",
@@ -548273,6 +548230,51 @@
     },
     {
      "kind": "prop",
+     "label": "Bam Adebayo Over 3.5 Asistencias",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 3.5,
+     "odds": -132,
+     "dec": 1.76,
+     "odds_assumed": false,
+     "p": 0.528,
+     "implied": 0.568,
+     "edge": -0.041,
+     "ev": -0.071,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -118,
+     "dec_ref": 1.847,
+     "p_model": 0.531,
+     "p_mkt": 0.526,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 26,
+       "value": 5.2,
+       "lg": 4.3,
+       "n": 30
+      }
+     },
+     "mean": 4.0,
+     "streak": 0,
+     "open": [
+      3.5,
+      1.965
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Giannis Antetokounmpo Over 1.5 Tapones",
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
@@ -548665,6 +548667,51 @@
      "open": [
       16.5,
       1.799
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Bam Adebayo Under 3.5 Asistencias",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 3.5,
+     "odds": -105,
+     "dec": 1.954,
+     "odds_assumed": false,
+     "p": 0.472,
+     "implied": 0.512,
+     "edge": -0.039,
+     "ev": -0.077,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 105,
+     "dec_ref": 2.05,
+     "p_model": 0.469,
+     "p_mkt": 0.474,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 26,
+       "value": 5.2,
+       "lg": 4.3,
+       "n": 30
+      }
+     },
+     "mean": 4.0,
+     "streak": 3,
+     "open": [
+      3.5,
+      1.751
      ]
     },
     {
@@ -549069,6 +549116,51 @@
     },
     {
      "kind": "prop",
+     "label": "Pelle Larsson Under 3.5 Rebotes",
+     "player": "Pelle Larsson",
+     "team": "MIA",
+     "line": 3.5,
+     "odds": -162,
+     "dec": 1.616,
+     "odds_assumed": false,
+     "p": 0.566,
+     "implied": 0.619,
+     "edge": -0.053,
+     "ev": -0.085,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.55,
+     "p_mkt": 0.573,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 24,
+       "value": 7.3,
+       "lg": 6.7,
+       "n": 30
+      }
+     },
+     "mean": 3.5,
+     "streak": 0,
+     "open": [
+      2.5,
+      2.183
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Ryan Conwell Under 1.5 Asistencias",
      "player": "Ryan Conwell",
      "team": "MIA",
@@ -549242,51 +549334,6 @@
      "open": [
       2.5,
       1.533
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Pelle Larsson Under 3.5 Rebotes",
-     "player": "Pelle Larsson",
-     "team": "MIA",
-     "line": 3.5,
-     "odds": -165,
-     "dec": 1.608,
-     "odds_assumed": false,
-     "p": 0.568,
-     "implied": 0.622,
-     "edge": -0.054,
-     "ev": -0.087,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -144,
-     "dec_ref": 1.694,
-     "p_model": 0.55,
-     "p_mkt": 0.576,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 24,
-       "value": 7.3,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 3.5,
-     "streak": 0,
-     "open": [
-      2.5,
-      2.183
      ]
     },
     {
@@ -549472,20 +549519,20 @@
      "player": "Brook Lopez",
      "team": "LAC",
      "line": 4.5,
-     "odds": -136,
-     "dec": 1.734,
+     "odds": -135,
+     "dec": 1.74,
      "odds_assumed": false,
-     "p": 0.521,
-     "implied": 0.577,
-     "edge": -0.056,
+     "p": 0.52,
+     "implied": 0.575,
+     "edge": -0.055,
      "ev": -0.096,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
+     "odds_ref": -118,
+     "dec_ref": 1.847,
      "p_model": 0.491,
-     "p_mkt": 0.534,
+     "p_mkt": 0.532,
      "cand": false,
      "hr": {
       "l10": [
@@ -550027,44 +550074,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Under 11.5 PTS+AST",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 11.5,
-     "odds": -112,
-     "dec": 1.89,
-     "odds_assumed": false,
-     "p": 0.473,
-     "implied": 0.529,
-     "edge": -0.057,
-     "ev": -0.107,
-     "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -103,
-     "dec_ref": 1.971,
-     "p_model": 0.432,
-     "p_mkt": 0.49,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 13.7,
-     "streak": 5,
-     "open": [
-      11.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Davion Mitchell Under 21.5 PTS+AST",
      "player": "Davion Mitchell",
      "team": "MIA",
@@ -550182,51 +550191,6 @@
      "open": [
       1.5,
       1.521
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Bam Adebayo Under 4.5 Asistencias",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 4.5,
-     "odds": -241,
-     "dec": 1.414,
-     "odds_assumed": false,
-     "p": 0.63,
-     "implied": 0.707,
-     "edge": -0.077,
-     "ev": -0.109,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": -210,
-     "dec_ref": 1.476,
-     "p_model": 0.63,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 26,
-       "value": 5.2,
-       "lg": 4.3,
-       "n": 30
-      }
-     },
-     "mean": 4.0,
-     "streak": 3,
-     "open": [
-      3.5,
-      1.751
      ]
     },
     {
@@ -550630,44 +550594,6 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Under 14.5 PTS+REB",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 14.5,
-     "odds": -113,
-     "dec": 1.889,
-     "odds_assumed": false,
-     "p": 0.466,
-     "implied": 0.529,
-     "edge": -0.064,
-     "ev": -0.121,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.408,
-     "p_mkt": 0.49,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 17.3,
-     "streak": 5,
-     "open": [
-      14.5,
-      1.811
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 0.5 Robos",
      "player": "Kobe Sanders",
      "team": "LAC",
@@ -550807,6 +550733,51 @@
     },
     {
      "kind": "prop",
+     "label": "Giannis Antetokounmpo Over 5.5 Asistencias",
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "line": 5.5,
+     "odds": -165,
+     "dec": 1.606,
+     "odds_assumed": false,
+     "p": 0.544,
+     "implied": 0.623,
+     "edge": -0.079,
+     "ev": -0.126,
+     "value": false,
+     "stat": "ast",
+     "side": "over",
+     "odds_ref": -148,
+     "dec_ref": 1.676,
+     "p_model": 0.544,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 13,
+       "value": 4.4,
+       "lg": 4.6,
+       "n": 30
+      }
+     },
+     "mean": 6.2,
+     "streak": 0,
+     "open": [
+      5.5,
+      1.698
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Davion Mitchell Under 2.5 Rebotes",
      "player": "Davion Mitchell",
      "team": "MIA",
@@ -550935,51 +550906,6 @@
     },
     {
      "kind": "prop",
-     "label": "Giannis Antetokounmpo Over 5.5 Asistencias",
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "line": 5.5,
-     "odds": -170,
-     "dec": 1.589,
-     "odds_assumed": false,
-     "p": 0.544,
-     "implied": 0.629,
-     "edge": -0.085,
-     "ev": -0.136,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -152,
-     "dec_ref": 1.658,
-     "p_model": 0.544,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       1
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 13,
-       "value": 4.4,
-       "lg": 4.6,
-       "n": 30
-      }
-     },
-     "mean": 6.2,
-     "streak": 0,
-     "open": [
-      5.5,
-      1.698
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Pelle Larsson Over 1.5 Triples",
      "player": "Pelle Larsson",
      "team": "MIA",
@@ -551025,62 +550951,24 @@
     },
     {
      "kind": "prop",
-     "label": "Klay Thompson Under 4.5 REB+AST",
-     "player": "Klay Thompson",
-     "team": "MIA",
-     "line": 4.5,
-     "odds": -114,
-     "dec": 1.881,
-     "odds_assumed": false,
-     "p": 0.458,
-     "implied": 0.532,
-     "edge": -0.074,
-     "ev": -0.138,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.378,
-     "p_mkt": 0.492,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ]
-     },
-     "mean": 5.7,
-     "streak": 1,
-     "open": [
-      4.5,
-      1.62
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Giannis Antetokounmpo Under 18.5 REB+AST",
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
      "line": 18.5,
-     "odds": -112,
-     "dec": 1.89,
+     "odds": -111,
+     "dec": 1.901,
      "odds_assumed": false,
-     "p": 0.455,
-     "implied": 0.529,
-     "edge": -0.075,
-     "ev": -0.141,
+     "p": 0.453,
+     "implied": 0.526,
+     "edge": -0.074,
+     "ev": -0.14,
      "value": false,
      "stat": "ra",
      "side": "under",
-     "odds_ref": -103,
-     "dec_ref": 1.971,
+     "odds_ref": 101,
+     "dec_ref": 2.01,
      "p_model": 0.372,
-     "p_mkt": 0.49,
+     "p_mkt": 0.487,
      "cand": false,
      "hr": {
       "l10": [
@@ -551147,6 +551035,44 @@
       "t": "rookie",
       "note": "Rookie 2026-27: sin temporada NBA previa, 25 partidos esta temporada"
      }
+    },
+    {
+     "kind": "prop",
+     "label": "Klay Thompson Under 4.5 REB+AST",
+     "player": "Klay Thompson",
+     "team": "MIA",
+     "line": 4.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.463,
+     "implied": 0.54,
+     "edge": -0.077,
+     "ev": -0.142,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.378,
+     "p_mkt": 0.5,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ]
+     },
+     "mean": 5.7,
+     "streak": 1,
+     "open": [
+      4.5,
+      1.62
+     ]
     },
     {
      "kind": "prop",
@@ -551286,20 +551212,20 @@
      "player": "Giannis Antetokounmpo",
      "team": "MIA",
      "line": 46.5,
-     "odds": -117,
-     "dec": 1.856,
+     "odds": -116,
+     "dec": 1.864,
      "odds_assumed": false,
-     "p": 0.458,
-     "implied": 0.539,
-     "edge": -0.081,
-     "ev": -0.15,
+     "p": 0.456,
+     "implied": 0.536,
+     "edge": -0.08,
+     "ev": -0.149,
      "value": false,
      "stat": "pra",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
      "p_model": 0.362,
-     "p_mkt": 0.499,
+     "p_mkt": 0.497,
      "cand": false,
      "hr": {
       "l10": [
@@ -551617,6 +551543,44 @@
     },
     {
      "kind": "prop",
+     "label": "Brook Lopez Under 12.5 PTS+AST",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 12.5,
+     "odds": -144,
+     "dec": 1.695,
+     "odds_assumed": false,
+     "p": 0.49,
+     "implied": 0.59,
+     "edge": -0.1,
+     "ev": -0.169,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.49,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 13.7,
+     "streak": 5,
+     "open": [
+      11.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Isaiah Jackson Over 6.5 Puntos",
      "player": "Isaiah Jackson",
      "team": "LAC",
@@ -551666,20 +551630,20 @@
      "player": "Ryan Conwell",
      "team": "MIA",
      "line": 2.5,
-     "odds": 116,
-     "dec": 2.158,
+     "odds": 114,
+     "dec": 2.141,
      "odds_assumed": false,
-     "p": 0.384,
-     "implied": 0.463,
-     "edge": -0.079,
-     "ev": -0.171,
+     "p": 0.387,
+     "implied": 0.467,
+     "edge": -0.08,
+     "ev": -0.172,
      "value": false,
      "stat": "fg3m",
      "side": "over",
-     "odds_ref": 128,
-     "dec_ref": 2.28,
+     "odds_ref": 125,
+     "dec_ref": 2.25,
      "p_model": 0.28,
-     "p_mkt": 0.429,
+     "p_mkt": 0.432,
      "cand": false,
      "hr": {
       "l10": [
@@ -552092,23 +552056,23 @@
     },
     {
      "kind": "prop",
-     "label": "Giannis Antetokounmpo Under 28.5 Puntos",
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "line": 28.5,
-     "odds": -138,
-     "dec": 1.725,
+     "label": "Brook Lopez Under 15.5 PTS+REB",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 15.5,
+     "odds": -143,
+     "dec": 1.701,
      "odds_assumed": false,
-     "p": 0.454,
-     "implied": 0.58,
-     "edge": -0.126,
-     "ev": -0.217,
+     "p": 0.463,
+     "implied": 0.588,
+     "edge": -0.125,
+     "ev": -0.212,
      "value": false,
-     "stat": "pts",
+     "stat": "pr",
      "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.454,
+     "odds_ref": -129,
+     "dec_ref": 1.775,
+     "p_model": 0.463,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -552118,21 +552082,14 @@
       ],
       "h2h": [
        1,
-       1
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 20,
-       "value": 24.1,
-       "lg": 23.4,
-       "n": 30
-      }
+       2
+      ]
      },
-     "mean": 32.0,
-     "streak": 4,
+     "mean": 17.3,
+     "streak": 5,
      "open": [
-      27.5,
-      1.792
+      14.5,
+      1.811
      ]
     },
     {
@@ -552362,44 +552319,6 @@
     },
     {
      "kind": "prop",
-     "label": "Bam Adebayo Under 13.5 REB+AST",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 13.5,
-     "odds": -123,
-     "dec": 1.814,
-     "odds_assumed": false,
-     "p": 0.418,
-     "implied": 0.551,
-     "edge": -0.133,
-     "ev": -0.242,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.418,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ]
-     },
-     "mean": 15.0,
-     "streak": 2,
-     "open": [
-      12.5,
-      1.81
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Ryan Conwell Over 14.5 PTS+REB",
      "player": "Ryan Conwell",
      "team": "MIA",
@@ -552442,24 +552361,69 @@
     },
     {
      "kind": "prop",
+     "label": "Giannis Antetokounmpo Under 28.5 Puntos",
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "line": 28.5,
+     "odds": -156,
+     "dec": 1.643,
+     "odds_assumed": false,
+     "p": 0.454,
+     "implied": 0.609,
+     "edge": -0.155,
+     "ev": -0.254,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.454,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       1
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 20,
+       "value": 24.1,
+       "lg": 23.4,
+       "n": 30
+      }
+     },
+     "mean": 32.0,
+     "streak": 4,
+     "open": [
+      27.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Ryan Conwell Over 11.5 Puntos",
      "player": "Ryan Conwell",
      "team": "MIA",
      "line": 11.5,
      "odds": -127,
-     "dec": 1.785,
+     "dec": 1.788,
      "odds_assumed": false,
      "p": 0.416,
-     "implied": 0.56,
+     "implied": 0.559,
      "edge": -0.144,
      "ev": -0.257,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -111,
-     "dec_ref": 1.901,
+     "odds_ref": -110,
+     "dec_ref": 1.909,
      "p_model": 0.177,
-     "p_mkt": 0.519,
+     "p_mkt": 0.518,
      "cand": false,
      "hr": {
       "l10": [
@@ -552616,44 +552580,6 @@
     },
     {
      "kind": "prop",
-     "label": "Klay Thompson Under 17.5 PTS+AST",
-     "player": "Klay Thompson",
-     "team": "MIA",
-     "line": 17.5,
-     "odds": -118,
-     "dec": 1.846,
-     "odds_assumed": false,
-     "p": 0.384,
-     "implied": 0.542,
-     "edge": -0.158,
-     "ev": -0.291,
-     "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -108,
-     "dec_ref": 1.926,
-     "p_model": 0.384,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ]
-     },
-     "mean": 21.9,
-     "streak": 5,
-     "open": [
-      15.5,
-      1.852
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Pelle Larsson Over 17.5 PTS+REB+AST",
      "player": "Pelle Larsson",
      "team": "MIA",
@@ -552695,6 +552621,44 @@
      "open": [
       15.5,
       1.778
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Klay Thompson Under 17.5 PTS+AST",
+     "player": "Klay Thompson",
+     "team": "MIA",
+     "line": 17.5,
+     "odds": -121,
+     "dec": 1.829,
+     "odds_assumed": false,
+     "p": 0.384,
+     "implied": 0.547,
+     "edge": -0.163,
+     "ev": -0.298,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.384,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ]
+     },
+     "mean": 21.9,
+     "streak": 5,
+     "open": [
+      15.5,
+      1.852
      ]
     },
     {
@@ -552744,22 +552708,98 @@
     },
     {
      "kind": "prop",
+     "label": "Bam Adebayo Under 13.5 REB+AST",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 13.5,
+     "odds": -156,
+     "dec": 1.643,
+     "odds_assumed": false,
+     "p": 0.418,
+     "implied": 0.609,
+     "edge": -0.191,
+     "ev": -0.313,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -140,
+     "dec_ref": 1.714,
+     "p_model": 0.418,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ]
+     },
+     "mean": 15.0,
+     "streak": 2,
+     "open": [
+      12.5,
+      1.81
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Giannis Antetokounmpo Under 40.5 PTS+REB",
+     "player": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "line": 40.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.366,
+     "implied": 0.535,
+     "edge": -0.168,
+     "ev": -0.315,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.366,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       1
+      ]
+     },
+     "mean": 47.1,
+     "streak": 1,
+     "open": [
+      39.5,
+      1.864
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Bam Adebayo Under 9.5 Rebotes",
      "player": "Bam Adebayo",
      "team": "MIA",
      "line": 9.5,
-     "odds": -150,
-     "dec": 1.668,
+     "odds": -156,
+     "dec": 1.643,
      "odds_assumed": false,
      "p": 0.413,
-     "implied": 0.599,
-     "edge": -0.187,
-     "ev": -0.311,
+     "implied": 0.609,
+     "edge": -0.196,
+     "ev": -0.321,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
+     "odds_ref": -140,
+     "dec_ref": 1.714,
      "p_model": 0.413,
      "p_mkt": null,
      "cand": false,
@@ -552785,44 +552825,6 @@
      "open": [
       9.5,
       1.695
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Giannis Antetokounmpo Under 40.5 PTS+REB",
-     "player": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "line": 40.5,
-     "odds": -121,
-     "dec": 1.829,
-     "odds_assumed": false,
-     "p": 0.366,
-     "implied": 0.547,
-     "edge": -0.181,
-     "ev": -0.331,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.366,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       1
-      ]
-     },
-     "mean": 47.1,
-     "streak": 1,
-     "open": [
-      39.5,
-      1.864
      ]
     },
     {
@@ -552903,51 +552905,6 @@
     },
     {
      "kind": "prop",
-     "label": "Klay Thompson Under 20.5 PTS+REB+AST",
-     "player": "Klay Thompson",
-     "team": "MIA",
-     "line": 20.5,
-     "odds": -141,
-     "dec": 1.707,
-     "odds_assumed": false,
-     "p": 0.388,
-     "implied": 0.586,
-     "edge": -0.198,
-     "ev": -0.338,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -128,
-     "dec_ref": 1.781,
-     "p_model": 0.388,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       3,
-       5
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 24,
-       "value": 34.5,
-       "lg": 33.0,
-       "n": 30
-      }
-     },
-     "mean": 24.9,
-     "streak": 3,
-     "open": [
-      18.5,
-      1.714
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Klay Thompson Under 17.5 PTS+REB",
      "player": "Klay Thompson",
      "team": "MIA",
@@ -552982,6 +552939,51 @@
      "open": [
       15.5,
       1.831
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Klay Thompson Under 20.5 PTS+REB+AST",
+     "player": "Klay Thompson",
+     "team": "MIA",
+     "line": 20.5,
+     "odds": -144,
+     "dec": 1.695,
+     "odds_assumed": false,
+     "p": 0.388,
+     "implied": 0.59,
+     "edge": -0.202,
+     "ev": -0.342,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.388,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       3,
+       5
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 24,
+       "value": 34.5,
+       "lg": 33.0,
+       "n": 30
+      }
+     },
+     "mean": 24.9,
+     "streak": 3,
+     "open": [
+      18.5,
+      1.714
      ]
     },
     {
@@ -553197,44 +553199,6 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Over 11.5 PTS+REB",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 11.5,
-     "odds": -122,
-     "dec": 1.822,
-     "odds_assumed": false,
-     "p": 0.306,
-     "implied": 0.549,
-     "edge": -0.243,
-     "ev": -0.442,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -111,
-     "dec_ref": 1.901,
-     "p_model": 0.306,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 9.4,
-     "streak": 1,
-     "open": [
-      12.5,
-      1.835
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Bam Adebayo Under 20.5 Puntos",
      "player": "Bam Adebayo",
      "team": "MIA",
@@ -553276,6 +553240,44 @@
      "open": [
       19.5,
       1.844
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kobe Sanders Over 11.5 PTS+REB",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 11.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.306,
+     "implied": 0.558,
+     "edge": -0.252,
+     "ev": -0.452,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.306,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 9.4,
+     "streak": 1,
+     "open": [
+      12.5,
+      1.835
      ]
     },
     {
@@ -553325,51 +553327,6 @@
     },
     {
      "kind": "prop",
-     "label": "Bam Adebayo Under 34.5 PTS+REB+AST",
-     "player": "Bam Adebayo",
-     "team": "MIA",
-     "line": 34.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.292,
-     "implied": 0.58,
-     "edge": -0.288,
-     "ev": -0.496,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.292,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 28,
-       "value": 44.7,
-       "lg": 40.8,
-       "n": 30
-      }
-     },
-     "mean": 43.2,
-     "streak": 0,
-     "open": [
-      32.5,
-      1.829
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 13.5 PTS+REB+AST",
      "player": "Kobe Sanders",
      "team": "LAC",
@@ -553415,22 +553372,60 @@
     },
     {
      "kind": "prop",
+     "label": "Kobe Sanders Over 10.5 PTS+AST",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 10.5,
+     "odds": -138,
+     "dec": 1.725,
+     "odds_assumed": false,
+     "p": 0.275,
+     "implied": 0.58,
+     "edge": -0.305,
+     "ev": -0.526,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.275,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       1,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 8.1,
+     "streak": 1,
+     "open": [
+      11.5,
+      1.814
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Bam Adebayo Under 29.5 PTS+REB",
      "player": "Bam Adebayo",
      "team": "MIA",
      "line": 29.5,
-     "odds": -115,
-     "dec": 1.871,
+     "odds": -123,
+     "dec": 1.814,
      "odds_assumed": false,
      "p": 0.261,
-     "implied": 0.535,
-     "edge": -0.273,
-     "ev": -0.512,
+     "implied": 0.551,
+     "edge": -0.29,
+     "ev": -0.527,
      "value": false,
      "stat": "pr",
      "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
+     "odds_ref": -112,
+     "dec_ref": 1.893,
      "p_model": 0.261,
      "p_mkt": null,
      "cand": false,
@@ -553453,40 +553448,47 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Over 10.5 PTS+AST",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 10.5,
+     "label": "Bam Adebayo Under 33.5 PTS+REB+AST",
+     "player": "Bam Adebayo",
+     "team": "MIA",
+     "line": 33.5,
      "odds": -132,
      "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.275,
+     "p": 0.267,
      "implied": 0.569,
-     "edge": -0.294,
-     "ev": -0.517,
+     "edge": -0.302,
+     "ev": -0.531,
      "value": false,
-     "stat": "pa",
-     "side": "over",
+     "stat": "pra",
+     "side": "under",
      "odds_ref": -120,
      "dec_ref": 1.833,
-     "p_model": 0.275,
+     "p_model": 0.267,
      "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       1,
+       6,
        10
       ],
       "h2h": [
-       1,
-       2
-      ]
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 28,
+       "value": 44.7,
+       "lg": 40.8,
+       "n": 30
+      }
      },
-     "mean": 8.1,
-     "streak": 1,
+     "mean": 43.2,
+     "streak": 0,
      "open": [
-      11.5,
-      1.814
+      32.5,
+      1.829
      ]
     },
     {
@@ -553696,10 +553698,10 @@
          "stat": "reb",
          "side": "over",
          "line": 4.5,
-         "dec": 1.987,
-         "p": 0.577,
-         "base_p": 0.479,
-         "ev": 0.146,
+         "dec": 1.979,
+         "p": 0.578,
+         "base_p": 0.48,
+         "ev": 0.143,
          "if_out": "Brandon Ingram",
          "mean": 6.1,
          "mean0": 5.0
@@ -553750,10 +553752,10 @@
          "stat": "reb",
          "side": "over",
          "line": 4.5,
-         "dec": 1.987,
-         "p": 0.573,
-         "base_p": 0.479,
-         "ev": 0.138,
+         "dec": 1.979,
+         "p": 0.574,
+         "base_p": 0.48,
+         "ev": 0.135,
          "if_out": "Darius Garland",
          "mean": 6.0,
          "mean0": 5.0
@@ -553820,10 +553822,10 @@
          "stat": "reb",
          "side": "over",
          "line": 4.5,
-         "dec": 1.987,
-         "p": 0.557,
-         "base_p": 0.479,
-         "ev": 0.107,
+         "dec": 1.979,
+         "p": 0.558,
+         "base_p": 0.48,
+         "ev": 0.104,
          "if_out": "Max Strus",
          "mean": 5.8,
          "mean0": 5.0
@@ -554120,10 +554122,10 @@
          "stat": "pra",
          "side": "over",
          "line": 46.5,
-         "dec": 1.848,
-         "p": 0.637,
-         "base_p": 0.542,
-         "ev": 0.176,
+         "dec": 1.84,
+         "p": 0.639,
+         "base_p": 0.544,
+         "ev": 0.175,
          "if_out": "Bam Adebayo",
          "mean": 60.4,
          "mean0": 53.3
@@ -554168,10 +554170,10 @@
          "stat": "ra",
          "side": "over",
          "line": 4.5,
-         "dec": 1.824,
-         "p": 0.622,
-         "base_p": 0.542,
-         "ev": 0.134,
+         "dec": 1.852,
+         "p": 0.617,
+         "base_p": 0.537,
+         "ev": 0.142,
          "if_out": "Bam Adebayo",
          "mean": 6.7,
          "mean0": 5.7
@@ -554216,6 +554218,22 @@
         },
         {
          "kind": "prop",
+         "label": "Klay Thompson Over 4.5 REB+AST",
+         "player": "Klay Thompson",
+         "team": "MIA",
+         "stat": "ra",
+         "side": "over",
+         "line": 4.5,
+         "dec": 1.852,
+         "p": 0.62,
+         "base_p": 0.537,
+         "ev": 0.147,
+         "if_out": "Giannis Antetokounmpo",
+         "mean": 6.7,
+         "mean0": 5.7
+        },
+        {
+         "kind": "prop",
          "label": "Klay Thompson Over 3.5 Triples",
          "player": "Klay Thompson",
          "team": "MIA",
@@ -554229,22 +554247,6 @@
          "if_out": "Giannis Antetokounmpo",
          "mean": 5.8,
          "mean0": 5.0
-        },
-        {
-         "kind": "prop",
-         "label": "Klay Thompson Over 4.5 REB+AST",
-         "player": "Klay Thompson",
-         "team": "MIA",
-         "stat": "ra",
-         "side": "over",
-         "line": 4.5,
-         "dec": 1.824,
-         "p": 0.625,
-         "base_p": 0.542,
-         "ev": 0.139,
-         "if_out": "Giannis Antetokounmpo",
-         "mean": 6.7,
-         "mean0": 5.7
         }
        ]
       },
@@ -554270,6 +554272,22 @@
         },
         {
          "kind": "prop",
+         "label": "Klay Thompson Over 4.5 REB+AST",
+         "player": "Klay Thompson",
+         "team": "MIA",
+         "stat": "ra",
+         "side": "over",
+         "line": 4.5,
+         "dec": 1.852,
+         "p": 0.597,
+         "base_p": 0.537,
+         "ev": 0.106,
+         "if_out": "Pelle Larsson",
+         "mean": 6.4,
+         "mean0": 5.7
+        },
+        {
+         "kind": "prop",
          "label": "Davion Mitchell Over 8.5 Asistencias",
          "player": "Davion Mitchell",
          "team": "MIA",
@@ -554286,35 +554304,19 @@
         },
         {
          "kind": "prop",
-         "label": "Klay Thompson Over 4.5 REB+AST",
-         "player": "Klay Thompson",
+         "label": "Davion Mitchell Over 10.5 REB+AST",
+         "player": "Davion Mitchell",
          "team": "MIA",
          "stat": "ra",
          "side": "over",
-         "line": 4.5,
-         "dec": 1.824,
-         "p": 0.602,
-         "base_p": 0.542,
-         "ev": 0.098,
-         "if_out": "Pelle Larsson",
-         "mean": 6.4,
-         "mean0": 5.7
-        },
-        {
-         "kind": "prop",
-         "label": "Giannis Antetokounmpo Over 46.5 PTS+REB+AST",
-         "player": "Giannis Antetokounmpo",
-         "team": "MIA",
-         "stat": "pra",
-         "side": "over",
-         "line": 46.5,
-         "dec": 1.848,
-         "p": 0.587,
-         "base_p": 0.542,
+         "line": 10.5,
+         "dec": 1.711,
+         "p": 0.634,
+         "base_p": 0.59,
          "ev": 0.085,
          "if_out": "Pelle Larsson",
-         "mean": 56.0,
-         "mean0": 53.3
+         "mean": 14.4,
+         "mean0": 13.6
         }
        ]
       },
@@ -554330,10 +554332,10 @@
          "stat": "pra",
          "side": "over",
          "line": 46.5,
-         "dec": 1.848,
-         "p": 0.62,
-         "base_p": 0.542,
-         "ev": 0.146,
+         "dec": 1.84,
+         "p": 0.622,
+         "base_p": 0.544,
+         "ev": 0.144,
          "if_out": "Klay Thompson",
          "mean": 58.8,
          "mean0": 53.3
@@ -554378,10 +554380,10 @@
          "stat": "ra",
          "side": "over",
          "line": 18.5,
-         "dec": 1.815,
-         "p": 0.595,
-         "base_p": 0.545,
-         "ev": 0.079,
+         "dec": 1.805,
+         "p": 0.597,
+         "base_p": 0.547,
+         "ev": 0.077,
          "if_out": "Klay Thompson",
          "mean": 22.5,
          "mean0": 21.3
@@ -554400,10 +554402,10 @@
          "stat": "ra",
          "side": "over",
          "line": 4.5,
-         "dec": 1.824,
-         "p": 0.585,
-         "base_p": 0.542,
-         "ev": 0.067,
+         "dec": 1.852,
+         "p": 0.58,
+         "base_p": 0.537,
+         "ev": 0.074,
          "if_out": "Ryan Conwell",
          "mean": 6.2,
          "mean0": 5.7
