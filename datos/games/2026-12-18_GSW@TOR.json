@@ -10,24 +10,25 @@
    "GSW: Draymond Green questionable; De'Anthony Melton questionable; Stephen Curry questionable; Moses Moody OUT (knee); Jimmy Butler III OUT (knee); Kristaps Porzingis OUT (lesión)",
    "TOR: Collin Murray-Boyles OUT (shin); Jamison Battle questionable; Scottie Barnes OUT (knee); Kawhi Leonard OUT (knee); Kevin McCullar Jr. day-to-day; Trayce Jackson-Davis OUT (ankle)",
    "Criterio 18-dic: oficial pone a Murray-Boyles questionable (ESPN OUT) y a McCullar Jr. fuera (two-way en G League)",
-   "Autopiloto 2026-12-18 10:46 ET (ESPN) + revisión manual 11:40 con parte oficial 8:15 ET (TalkBasket) y CBS"
+   "Autopiloto 2026-12-18 10:46 ET (ESPN) + revisión manual 11:40 con parte oficial 8:15 ET (TalkBasket) y CBS",
+   "Revisión 12:15 ET: Collin Murray-Boyles OUT; spread_home -1.5→2.5; total 223.5→224.5; ml_home -112→114; ml_away -105→-134"
   ],
   "out": [
+   "Collin Murray-Boyles",
+   "Jaden Bradley",
    "Jimmy Butler III",
    "Kawhi Leonard",
+   "Kevin McCullar Jr.",
    "Kristaps Porzingis",
    "Moses Moody",
    "Scottie Barnes",
-   "Trayce Jackson-Davis",
-   "Kevin McCullar Jr.",
-   "Jaden Bradley"
+   "Trayce Jackson-Davis"
   ],
   "gtd": {
    "Draymond Green": 0.5,
    "De'Anthony Melton": 0.5,
    "Stephen Curry": 0.5,
-   "Jamison Battle": 0.5,
-   "Collin Murray-Boyles": 0.5
+   "Jamison Battle": 0.5
   },
   "reserves": {
    "GSW": [
@@ -73,13 +74,13 @@
     "pace": 99.5
    },
    "adj": {
-    "o": -0.7,
+    "o": -0.75,
     "d": 0.25,
     "pace": 0.0
    },
    "context": {
     "b2b": false,
-    "roster_note": "Scottie Barnes (28,1 ppg) baja reciente; Leonard (2 PJ) ya reflejado; Murray-Boyles en duda por p_play"
+    "roster_note": "Scottie Barnes (28,1 ppg) baja reciente; Leonard (2 PJ) ya reflejado; Murray-Boyles en duda por p_play; Revisión 12:15 ET: +5.0 ppg (regla)"
    }
   },
   "GSW": {
@@ -115,7 +116,7 @@
    "name": "RJ Barrett",
    "pos": "SF",
    "starter": true,
-   "min": 33.2,
+   "min": 36.8,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -157,7 +158,7 @@
    "name": "Immanuel Quickley",
    "pos": "PG",
    "starter": true,
-   "min": 32.4,
+   "min": 35.9,
    "g_cur": 23,
    "p_play": 1.0,
    "cur": {
@@ -199,7 +200,7 @@
    "name": "Ja'Kobe Walter",
    "pos": "SG",
    "starter": true,
-   "min": 31.3,
+   "min": 34.7,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -241,7 +242,7 @@
    "name": "Jakob Poeltl",
    "pos": "C",
    "starter": true,
-   "min": 26.5,
+   "min": 29.4,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -280,52 +281,10 @@
   },
   {
    "team": "TOR",
-   "name": "Collin Murray-Boyles",
-   "pos": "PF",
-   "starter": true,
-   "min": 23.6,
-   "g_cur": 20,
-   "p_play": 0.5,
-   "cur": {
-    "min": 23.5,
-    "pts": 10.0,
-    "reb": 5.1,
-    "ast": 1.6,
-    "fg3m": 0.5,
-    "fgm": 3.6,
-    "fga": 7.6,
-    "fg3a": 1.7,
-    "stl": 1.4,
-    "blk": 1.1,
-    "tov": 1.7,
-    "pf": 3.2,
-    "ftm": 2.4,
-    "fta": 3.0
-   },
-   "prior": {
-    "min": 21.8,
-    "pts": 8.49,
-    "reb": 5.0,
-    "ast": 1.86,
-    "fg3m": 0.3,
-    "fgm": 3.47,
-    "fga": 6.0,
-    "fg3a": 0.88,
-    "stl": 0.91,
-    "blk": 0.93,
-    "tov": 1.04,
-    "pf": 2.58,
-    "ftm": 1.25,
-    "fta": 1.89
-   },
-   "slot": "PF"
-  },
-  {
-   "team": "TOR",
    "name": "Jamal Shead",
    "pos": "PG",
    "starter": false,
-   "min": 23.1,
+   "min": 25.6,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -366,7 +325,7 @@
    "name": "Jamison Battle",
    "pos": "SF",
    "starter": false,
-   "min": 20.3,
+   "min": 22.5,
    "g_cur": 25,
    "p_play": 0.5,
    "cur": {
@@ -406,8 +365,8 @@
    "team": "TOR",
    "name": "Allen Graves",
    "pos": "PF",
-   "starter": false,
-   "min": 19.6,
+   "starter": true,
+   "min": 21.7,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -441,14 +400,15 @@
     "pf": 1.74,
     "ftm": 1.0,
     "fta": 1.3
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "TOR",
    "name": "Alijah Martin",
    "pos": "SG",
    "starter": false,
-   "min": 13.0,
+   "min": 14.5,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -489,7 +449,7 @@
    "name": "Malachi Smith",
    "pos": "SG",
    "starter": false,
-   "min": 8.6,
+   "min": 9.6,
    "g_cur": 7,
    "p_play": 1.0,
    "cur": {
@@ -530,7 +490,7 @@
    "name": "Nate Bittle",
    "pos": "C",
    "starter": false,
-   "min": 8.5,
+   "min": 9.5,
    "g_cur": 4,
    "p_play": 1.0,
    "cur": {
@@ -1148,12 +1108,12 @@
  ],
  "market": {
   "source": "ESPN scoreboard API (12 partidos, ids 401910133, 401910135, 401910139, 401910136, 401910137, 401910138, 401910134, 401910140, 401910141, 401910142, 401910143, 401910144); cuotas DraftKings vía ESPN",
-  "ml_home": -112,
-  "ml_away": -105,
-  "spread_home": -1.5,
-  "spread_odds_home": -104,
-  "spread_odds_away": -116,
-  "total": 223.5,
+  "ml_home": 114,
+  "ml_away": -134,
+  "spread_home": 2.5,
+  "spread_odds_home": -112,
+  "spread_odds_away": -108,
+  "total": 224.5,
   "over_odds": -110,
   "under_odds": -110
  },
@@ -1162,23 +1122,23 @@
    "pts": [
     24.5,
     -120,
-    -115,
+    -117,
     25.5
    ],
    "reb": [
     3.5,
-    130,
-    -150
+    135,
+    -149
    ],
    "ast": [
     3.5,
-    -158,
-    -146,
+    -160,
+    -147,
     4.5
    ],
    "fg3m": [
     3.5,
-    -155,
+    -150,
     -150,
     4.5
    ],
@@ -1189,19 +1149,18 @@
    ],
    "blk": [
     0.5,
-    185,
-    -250
+    190,
+    -260
    ],
    "pr": [
     28.5,
-    -108,
-    -112
+    -110,
+    -110
    ],
    "pa": [
-    28.5,
-    -125,
-    -111,
-    29.5
+    29.5,
+    -108,
+    -112
    ],
    "ra": [
     7.5,
@@ -1210,8 +1169,8 @@
    ],
    "pra": [
     32.5,
-    -110,
-    -122,
+    -114,
+    -121,
     33.5
    ],
    "dd": [
@@ -1228,20 +1187,20 @@
   "RJ Barrett": {
    "pts": [
     21.5,
-    -114,
+    -120,
     -112,
     22.5
    ],
    "reb": [
     5.5,
     -125,
-    -145,
+    -152,
     6.5
    ],
    "ast": [
     4.5,
-    105,
-    -108
+    110,
+    -118
    ],
    "fg3m": [
     1.5,
@@ -1261,25 +1220,24 @@
    "pr": [
     27.5,
     -120,
-    -120,
+    -118,
     28.5
    ],
    "pa": [
     26.5,
-    -114,
-    -126,
-    27.5
+    -110,
+    -105
    ],
    "ra": [
-    10.5,
-    -110,
-    105
+    9.5,
+    -140,
+    -102,
+    10.5
    ],
    "pra": [
     32.5,
-    -112,
-    -124,
-    33.5
+    -110,
+    -106
    ],
    "dd": [
     0.5,
@@ -1295,19 +1253,19 @@
   "Yaxel Lendeborg": {
    "pts": [
     18.5,
-    -122,
-    -110,
+    -106,
+    -112,
     19.5
    ],
    "reb": [
     6.5,
     -150,
-    -140,
+    -136,
     7.5
    ],
    "ast": [
     3.5,
-    -140,
+    -150,
     -155,
     4.5
    ],
@@ -1318,8 +1276,8 @@
    ],
    "stl": [
     0.5,
-    -170,
-    130
+    -175,
+    132
    ],
    "blk": [
     0.5,
@@ -1327,14 +1285,14 @@
     -110
    ],
    "pr": [
-    26.5,
-    -106,
-    -120,
-    27.5
+    25.5,
+    -122,
+    -105,
+    26.5
    ],
    "pa": [
-    23.5,
-    -104,
+    22.5,
+    -112,
     -120,
     24.5
    ],
@@ -1345,7 +1303,7 @@
    ],
    "pra": [
     30.5,
-    -110,
+    -104,
     -112,
     31.5
    ],
@@ -1369,7 +1327,7 @@
    "reb": [
     3.5,
     -155,
-    -160,
+    -154,
     4.5
    ],
    "ast": [
@@ -1379,7 +1337,7 @@
    ],
    "fg3m": [
     2.5,
-    102,
+    110,
     -117
    ],
    "stl": [
@@ -1401,11 +1359,11 @@
    "pa": [
     26.5,
     -105,
-    -110
+    -112
    ],
    "ra": [
     11.5,
-    -106,
+    -105,
     -105
    ],
    "pra": [
@@ -1422,25 +1380,25 @@
   "Brandin Podziemski": {
    "pts": [
     14.5,
-    -125,
+    -112,
     -114,
     15.5
    ],
    "reb": [
     4.5,
     -140,
-    -162,
+    -158,
     5.5
    ],
    "ast": [
     3.5,
-    -136,
-    122
+    -138,
+    123
    ],
    "fg3m": [
     2.5,
     140,
-    -154
+    -150
    ],
    "stl": [
     0.5,
@@ -1454,19 +1412,19 @@
    ],
    "pr": [
     19.5,
-    -120,
+    -118,
     -112,
     20.5
    ],
    "pa": [
     18.5,
-    -130,
+    -114,
     -112,
     19.5
    ],
    "ra": [
     8.5,
-    -120,
+    -125,
     -143,
     9.5
    ],
@@ -1490,14 +1448,14 @@
   "Jakob Poeltl": {
    "pts": [
     12.5,
-    -112,
-    -115,
+    -114,
+    -120,
     13.5
    ],
    "reb": [
     7.5,
     -135,
-    -128,
+    -132,
     8.5
    ],
    "stl": [
@@ -1512,19 +1470,19 @@
    ],
    "pr": [
     21.5,
-    -104,
+    -102,
     -112
    ],
    "pa": [
     14.5,
-    -108,
+    -112,
     -115,
     15.5
    ],
    "ra": [
     9.5,
     -134,
-    -122,
+    -132,
     10.5
    ],
    "pra": [
@@ -1538,9 +1496,9 @@
     null
    ],
    "ast": [
-    2.5,
-    140.0,
-    -188.68
+    1.5,
+    -140,
+    147
    ],
    "stocks": [
     1.5,
@@ -1551,36 +1509,36 @@
   "Ja'Kobe Walter": {
    "pts": [
     11.5,
-    -102,
+    -100,
     -115,
     12.5
    ],
    "reb": [
     3.5,
-    -140,
+    -135,
     -150,
     4.5
    ],
    "fg3m": [
     1.5,
     -180,
-    -175,
+    -185,
     2.5
    ],
    "stl": [
     1.5,
-    178,
-    -190
+    182,
+    -200
    ],
    "blk": [
     0.5,
-    220,
-    -320
+    230,
+    -330
    ],
    "pr": [
     15.5,
     -106,
-    -120,
+    -125,
     16.5
    ],
    "pa": [
@@ -1591,27 +1549,26 @@
    ],
    "ra": [
     5.5,
-    -120,
+    -115,
     105
    ],
    "pra": [
     17.5,
-    -102,
+    -100,
     -111,
     18.5
    ],
    "ast": [
     1.5,
-    -161.29,
-    120.0
+    -112,
+    119
    ]
   },
   "Charles Bassey": {
    "pts": [
-    8.5,
+    9.5,
     -112,
-    -109,
-    9.5
+    -109
    ],
    "reb": [
     6.5,
@@ -1621,8 +1578,8 @@
    ],
    "stl": [
     0.5,
-    135,
-    -180
+    132,
+    -175
    ],
    "blk": [
     0.5,
@@ -1632,13 +1589,13 @@
    "ra": [
     7.5,
     -135,
-    -112,
+    -110,
     8.5
    ],
    "pra": [
     17.5,
     -112,
-    -109
+    -110
    ],
    "dd": [
     0.5,
@@ -1646,22 +1603,33 @@
     null
    ],
    "pr": [
-    16.5,
-    -129.87,
-    -103.09
+    15.5,
+    -125,
+    -106,
+    16.5
+   ],
+   "ast": [
+    1.5,
+    151,
+    -160
+   ],
+   "pa": [
+    10.5,
+    102,
+    -110
    ]
   },
   "Allen Graves": {
    "pts": [
     8.5,
-    -130,
+    -115,
     -129,
     9.5
    ],
    "reb": [
     5.5,
-    102,
-    -112
+    105,
+    -125
    ],
    "ast": [
     0.5,
@@ -1676,8 +1644,8 @@
    ],
    "stl": [
     0.5,
-    -200,
-    150
+    -190,
+    140
    ],
    "blk": [
     0.5,
@@ -1686,12 +1654,12 @@
    ],
    "pr": [
     14.5,
-    -112,
-    -112
+    -105,
+    -104
    ],
    "pa": [
-    10.5,
-    105,
+    9.5,
+    -120,
     -127,
     11.5
    ],
@@ -1702,7 +1670,7 @@
    ],
    "pra": [
     15.5,
-    -115,
+    -110,
     -108,
     16.5
    ],
@@ -1721,7 +1689,7 @@
    "pts": [
     4.5,
     -132,
-    -115,
+    -139,
     5.5
    ],
    "reb": [
@@ -1738,12 +1706,12 @@
    "fg3m": [
     0.5,
     -140,
-    111
+    112
    ],
    "blk": [
     0.5,
-    115,
-    -155
+    120,
+    -160
    ],
    "pr": [
     9.5,
@@ -1753,7 +1721,7 @@
    ],
    "ra": [
     9.5,
-    -110,
+    -112,
     -108
    ],
    "pra": [
