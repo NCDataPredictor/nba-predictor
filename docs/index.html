@@ -901,14 +901,16 @@ dialog.pcard .g-body > p.muted { margin-top: 8px }
 .pc-hr .c.hi { background: var(--good-soft); border-color: transparent } .pc-hr .c.hi .v { color: var(--good) }
 .pc-hr .c.lo { background: var(--bad-soft); border-color: transparent } .pc-hr .c.lo .v { color: var(--bad) }
 .pc-chart { overflow-x: auto; max-width: 100%; padding-bottom: 4px; scrollbar-width: thin }
-.pc-plot { position: relative; height: 170px; padding-left: 36px; display: flex; align-items: flex-end; gap: 4px; border-bottom: 1px solid var(--line); min-width: min-content }
-.pc-bar { flex: 1 0 22px; max-width: 46px; position: relative; border-radius: 4px 4px 0 0; background: var(--muted); opacity: .9 }
+/* 18-dic: barras y etiquetas comparten la misma rejilla (--n columnas) para que no se corran con 20 o 40 partidos */
+.pc-plot, .pc-xl { display: grid; grid-template-columns: repeat(var(--n, 10), minmax(30px, 46px)); gap: 4px; padding-left: 36px; min-width: calc(36px + var(--n, 10) * 34px - 4px) }
+.pc-plot { position: relative; height: 170px; grid-template-rows: 100%; align-items: end; border-bottom: 1px solid var(--line) }
+.pc-bar { min-width: 0; position: relative; border-radius: 4px 4px 0 0; background: var(--muted); opacity: .9 }
 .pc-bar.ov { background: var(--good) } .pc-bar.un { background: var(--bad) }
 .pc-bar span { position: absolute; bottom: 100%; left: 0; right: 0; text-align: center; font: 600 11px var(--mono); color: var(--ink); padding-bottom: 2px }
 .pc-ln { position: absolute; left: 34px; right: 0; border-top: 2px dashed var(--ink); pointer-events: none; z-index: 1 }
 .pc-ln b { position: absolute; right: 100%; bottom: -9px; margin-right: 2px; font: 600 11px var(--mono); background: var(--surface); padding: 0 4px; border-radius: 4px }
-.pc-xl { display: flex; gap: 4px; min-width: min-content; margin-top: 4px; padding-left: 36px }
-.pc-xl div { flex: 1 0 22px; max-width: 46px; text-align: center; font: 10px/1.25 var(--mono); color: var(--muted); white-space: nowrap; overflow: hidden }
+.pc-xl { margin-top: 4px }
+.pc-xl div { min-width: 0; text-align: center; font: 10px/1.25 var(--mono); color: var(--muted); white-space: nowrap; overflow: hidden }
 .pc-xl div b { display: block; color: var(--ink); font-weight: 600 }
 /* 26-nov (pedido de Nicolas): bajo cada barra, logo del rival + L (de local) o V (de visitante) */
 .tlogo.xs { width: 16px; height: 16px } .tlogo.xs b { font-size: 6px; border-radius: 4px }
@@ -4442,9 +4444,9 @@ function drawCard() {
       ${m && m[0] != null ? `<span class="muted">Casa: <b>${m[0]}</b>${m[1] ? ` · Over ${m[1].toFixed(2)}` : ""}${m[2] ? ` · Under ${m[2].toFixed(2)}` : ""}${m[5] ? ` · <span class="agree">pick con valor: ${m[5] === "over" ? "Over" : "Under"}</span>` : ""}</span>${!isMkt ? ` <button type="button" class="more" data-pcl="mkt">Usar la línea de la casa</button>` : ""}` : `<span class="muted">Sin línea de casa hoy: prueba la que te dé tu casa.</span>`}</div>
     <div class="pc-hr">${cell("Últ. 5", rows.slice(0, 5), "Últimos 5 partidos con los filtros elegidos", la(5))}${cell("Últ. 10", rows.slice(0, 10), "Últimos 10 partidos con los filtros elegidos", la(10))}${cell("Últ. 20", rows.slice(0, 20), "Últimos 20 partidos con los filtros elegidos", la(20))}${cell(seasonTxt(date), rows.filter(x => x.r[F.ix.date] >= cur), "Esta temporada, con los filtros elegidos", la("ss"))}${cell("H2H " + P.opp, rows.filter(x => x.r[F.ix.opp] === P.opp), `Contra ${P.opp} (esta temporada y la pasada)`, h2hAttrs(name, PC.gid || P.gid, st, L, true, P.opp))}</div>
     <p class="muted">% de partidos por <b>encima</b> de ${L} (Over). ${sk.n >= 2 ? `Racha: <b class="rk-streak ${sk.side === "over" ? "ov" : "un"}">${sk.n} seguidos ${sk.side === "over" ? "por encima" : "por debajo"}</b>.` : ""}</p>
-    ${shown.length ? `<div class="pc-chart"><div class="pc-plot">
+    ${shown.length ? `<div class="pc-chart" style="--n:${shown.length}"><div class="pc-plot">
       <div class="pc-ln" style="bottom:${(L / mx) * 100}%"><b>${L}</b></div>
-      ${shown.map(x => `<div class="pc-bar ${x.v > L ? "ov" : x.v < L ? "un" : ""}" style="height:${Math.max(1.5, (x.v / mx) * 100)}%"${x.r[F.ix.k] != null ? ` data-bx="${esc(date)}|${x.r[F.ix.k]}|${esc(name)}" role="button" tabindex="0"` : ""} title="${esc(x.r[F.ix.date])} ${lvTxt(x.r[F.ix.home])} ${esc(x.r[F.ix.opp] || "")}: ${x.v} ${STAT_SHORT[st] || st} en ${x.r[F.ix.min]} min"><span>${x.v}</span></div>`).join("")}
+      ${shown.map(x => `<div class="pc-bar ${x.v > L ? "ov" : x.v < L ? "un" : ""}" style="height:${Math.max(1.5, (x.v / mx) * 100)}%"${x.r[F.ix.k] != null ? ` data-bx="${esc(date)}|${x.r[F.ix.k]}|${esc(name)}|${esc(x.r[F.ix.date])}|${esc(x.r[F.ix.opp] || "")}" role="button" tabindex="0"` : ""} title="${esc(x.r[F.ix.date])} ${lvTxt(x.r[F.ix.home])} ${esc(x.r[F.ix.opp] || "")}: ${x.v} ${STAT_SHORT[st] || st} en ${x.r[F.ix.min]} min"><span>${x.v}</span></div>`).join("")}
     </div><div class="pc-xl">${shown.map(x => `<div title="${lvTxt(x.r[F.ix.home])} ${esc(x.r[F.ix.opp] || "")}">${logo(x.r[F.ix.opp], "xs")}<b>${esc(x.r[F.ix.opp] || "?")}</b>${lvTag(x.r[F.ix.home])}${dd(x.r[F.ix.date])}</div>`).join("")}</div></div>${lvKey}
     <p class="muted">${rows.length} partido${rows.length === 1 ? "" : "s"} con estos filtros · media <b>${avg.toFixed(1)}</b> · mediana <b>${med}</b> · ${mins.toFixed(1)} min de media${PC.rival !== "all" ? ` · rival según lo que concede de ${STAT_SHORT[st] || st} a su posición (${esc(P.dv || "")}) esta temporada` : ""}.</p>`
     : `<div class="panel empty">Ningún partido con estos filtros.</div>`}
@@ -4479,11 +4481,15 @@ const BXF = {};
 const boxesOf = date => BXF[date] || (BXF[date] = getJSON(`data/boxes/${date}.json`).then(B => { B.ix = Object.fromEntries(B.cols.map((c, i) => [c, i])); return B; }).catch(() => null));
 const GB = { t: null };
 async function openBox(key) {
-  const [date, k, name] = key.split("|"), dlg = $("#gbox");
+  // 18-dic: players/ y boxes/ se reescriben en cada revisión y el índice k cambia; la clave lleva también fecha y rival
+  // del partido para no abrir otro partido si los dos archivos vienen de pasadas distintas (página abierta desde antes)
+  const [date, k, name, gd, op] = key.split("|"), dlg = $("#gbox");
+  const ok = G => !!G && (!gd || G[0] === gd) && (!op || G[1] === op || G[2] === op), find = B => B ? B.games.find(ok) : null;
   GB.extra = ""; GB.draw = null;
   $("#gb-title").textContent = "Partido"; $("#gb-sub").textContent = ""; $("#gb-body").innerHTML = `<p class="muted">Cargando…</p>`;
   if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
-  const B = await boxesOf(date), G = B && B.games[+k];
+  let B = await boxesOf(date), G = B && B.games[+k];
+  if (!ok(G)) { G = find(B); if (!G) { delete BXF[date]; B = await boxesOf(date); G = ok(B && B.games[+k]) ? B.games[+k] : find(B); } }
   if (!G) { $("#gb-body").innerHTML = `<p class="muted">No hay box score de ese partido.</p>`; return; }
   const [d, a, h, pa, ph, T] = G, me = pnorm(name);
   const myT = Object.keys(T).find(t => T[t].some(r => pnorm(r[0]) === me)) || a;
@@ -4566,7 +4572,7 @@ async function openH2H(a) {
   const st = a.s, L = a.l === "" ? null : +a.l, over = a.o !== "u";
   const sv = x => (PC_SUM[st] || [st]).reduce((t, c) => t == null || x[c] == null ? null : t + x[c], 0);
   // filas de la ficha (esta temporada y parte de la pasada, con tiros y box score)
-  const fr = P ? P.g.filter(r => r[F.ix.opp] === opp && r[F.ix.min] > 0).map(r => { const o = Object.fromEntries(F.cols.map((c, i) => [c, r[i]])); return { ...o, bx: o.k == null ? null : `${date}|${o.k}|${a.p}` }; }) : [];
+  const fr = P ? P.g.filter(r => r[F.ix.opp] === opp && r[F.ix.min] > 0).map(r => { const o = Object.fromEntries(F.cols.map((c, i) => [c, r[i]])); return { ...o, bx: o.k == null ? null : `${date}|${o.k}|${a.p}|${o.date}|${o.opp || ""}` }; }) : [];
   const near = (x, y) => Math.abs(new Date(x) - new Date(y)) <= 864e5;
   const rows = ((d && d.h2h && d.h2h.players && d.h2h.players[a.p]) || []).map(x => ({ ...x, ...(fr.find(f => near(f.date, x.date)) || {}), date: x.date, season: x.season, cup: x.cup, team: x.team }));
   fr.forEach(f => { if (!rows.some(x => near(x.date, f.date))) rows.push({ ...f, season: seasonTxt(f.date) }); });
@@ -4649,7 +4655,7 @@ async function openL10(a) {
   const st = a.s || "pts", L = a.l === "" || a.l == null ? null : +a.l, over = a.o !== "u", ss = a.n === "ss", n = ss ? 999 : +a.n || 10;
   const cur = seasonStart(date), pc = a.f === "pc" && PC && PC.F === F && PC.P === P;
   const all = P ? P.g.filter(r => pcVal(F, r, st) != null && (!pc || pcKeep(F, r, cur)) && (!ss || r[F.ix.date] >= cur)) : [];
-  const rows = all.slice(0, n).map(r => { const o = Object.fromEntries(F.cols.map((c, i) => [c, r[i]])); return { ...o, v: pcVal(F, r, st), bx: o.k == null ? null : `${date}|${o.k}|${a.p}` }; });
+  const rows = all.slice(0, n).map(r => { const o = Object.fromEntries(F.cols.map((c, i) => [c, r[i]])); return { ...o, v: pcVal(F, r, st), bx: o.k == null ? null : `${date}|${o.k}|${a.p}|${o.date}|${o.opp || ""}` }; });
   const what = ss ? `esta temporada (${seasonTxt(date)})` : `últimos ${rows.length || n}`;
   $("#gb-sub").textContent = `${STAT_LABEL[st] || st} · ${what}${L != null ? ` · línea ${L} (${over ? "Over" : "Under"})` : ""}`;
   if (!rows.length) { $("#gb-body").innerHTML = `<p class="muted">No tenemos partidos de ${esc(a.p)}${pc ? " con esos filtros" : ""}.</p>`; return; }
@@ -4973,7 +4979,7 @@ async function hydrateSparks(root) {
     const st = e.dataset.st, L = +e.dataset.ln, over = e.dataset.sd === "o", mini = e.classList.contains("spk-mini"), md = e.classList.contains("aa-viz");
     const gaugeOr = () => { if (!mini && e.dataset.p) { e.classList.add("is-gauge"); e.innerHTML = pgauge(+e.dataset.p, e.dataset.ip ? +e.dataset.ip : null); } else e.remove(); };
     if (!P) { gaugeOr(); continue; }
-    const bk = r => r[F.ix.k] == null ? null : `${e.dataset.dt}|${r[F.ix.k]}|${e.dataset.spk}`;
+    const bk = r => r[F.ix.k] == null ? null : `${e.dataset.dt}|${r[F.ix.k]}|${e.dataset.spk}|${r[F.ix.date]}|${r[F.ix.opp] || ""}`;
     const xs = P.g.map(r => ({ v: pcVal(F, r, st), d: r[F.ix.date], opp: r[F.ix.opp], home: r[F.ix.home], min: r[F.ix.min], bx: bk(r) }))
       .filter(x => x.v != null && x.min > 0);
     const last = xs.slice(0, 10).reverse();
