@@ -14,7 +14,8 @@
    "Criterio 19-dic: Claxton (CHI) y Aldama (DAL) sin partidos con su equipo nuevo en los últ.10 (minutos raros): sin_props",
    "Revisión 12:16 ET: Noa Essengue OUT; Sergio de Larrea OUT; Tarik Biberovic OUT",
    "Revisión 14:50 ET: Josh Giddey duda 1.00→0.60; total 227.5→226.5",
-   "Revisión 15:16 ET: Norman Powell duda 1.00→0.50; Jalen Smith duda 1.00→0.20; Tre Jones duda 1.00→0.50; Josh Giddey duda 0.60→0.85"
+   "Revisión 15:16 ET: Norman Powell duda 1.00→0.50; Jalen Smith duda 1.00→0.20; Tre Jones duda 1.00→0.50; Josh Giddey duda 0.60→0.85",
+   "Revisión 18:15 ET: total 226.5→227.5"
   ],
   "out": [
    "Caleb Wilson",
@@ -1159,13 +1160,13 @@
  "market": {
   "source": "ESPN scoreboard API (4 partidos, ids 401910145, 401910146, 401910147, 401910148); cuotas DraftKings vía ESPN",
   "ml_home": -238,
-  "ml_away": 196,
+  "ml_away": 197,
   "spread_home": -6.5,
   "spread_odds_home": -110,
   "spread_odds_away": -110,
-  "total": 226.5,
-  "over_odds": -110,
-  "under_odds": -110
+  "total": 227.5,
+  "over_odds": -107,
+  "under_odds": -113
  },
  "prop_lines": {
   "Cooper Flagg": {
@@ -1243,7 +1244,7 @@
   "Norman Powell": {
    "pts": [
     20.5,
-    -128,
+    -125,
     -115,
     21.5
    ],
@@ -1304,13 +1305,14 @@
     17.5
    ],
    "reb": [
-    5.5,
-    115,
-    -140
+    4.5,
+    -155,
+    -140,
+    5.5
    ],
    "fg3m": [
     2.5,
-    130,
+    128,
     -150
    ],
    "stl": [
@@ -1344,13 +1346,13 @@
    "ast": [
     1.5,
     -135,
-    -180,
+    -170,
     2.5
    ],
    "ra": [
     6.5,
     -111,
-    -135,
+    -125,
     7.5
    ],
    "dd": [
@@ -1432,18 +1434,18 @@
   "Naji Marshall": {
    "pts": [
     12.5,
-    -110,
+    -112,
     -110
    ],
    "ast": [
     2.5,
     -160,
-    -165,
+    -170,
     3.5
    ],
    "pr": [
     15.5,
-    -114,
+    -115,
     -102
    ],
    "pa": [
@@ -1453,13 +1455,13 @@
    ],
    "ra": [
     5.5,
-    -148,
+    -146,
     -132,
     6.5
    ],
    "pra": [
     18.5,
-    -118,
+    -119,
     -122,
     19.5
    ],
@@ -1496,17 +1498,17 @@
    "reb": [
     6.5,
     -140,
-    -123,
+    -124,
     7.5
    ],
    "ast": [
     8.5,
     -105,
-    102
+    101
    ],
    "fg3m": [
     1.5,
-    132,
+    130,
     -155
    ],
    "stl": [
@@ -1522,26 +1524,26 @@
    "pr": [
     19.5,
     -125,
-    -109,
+    -106,
     20.5
    ],
    "pa": [
     21.5,
     -120,
-    -120,
+    -117,
     22.5
    ],
    "ra": [
     15.5,
     -120,
-    -120,
+    -119,
     16.5
    ],
    "pra": [
     28.5,
     -112,
-    -107,
-    29.5
+    -126,
+    30.5
    ],
    "dd": [
     0.5,
@@ -1632,7 +1634,7 @@
    "ast": [
     3.5,
     -162,
-    -140,
+    -148,
     4.5
    ],
    "pa": [
@@ -1666,7 +1668,7 @@
    "pr": [
     11.5,
     -125,
-    -119,
+    -114,
     12.5
    ],
    "pa": [
@@ -1712,7 +1714,7 @@
    "reb": [
     3.5,
     -142,
-    -159,
+    -160,
     4.5
    ],
    "fg3m": [
@@ -1746,7 +1748,7 @@
    "ra": [
     6.5,
     -112,
-    -148,
+    -150,
     7.5
    ],
    "pra": [
@@ -1764,7 +1766,7 @@
   "Zaccharie Risacher": {
    "fg3m": [
     1.5,
-    152,
+    146,
     -160
    ],
    "stl": [
@@ -1779,7 +1781,7 @@
    ],
    "pr": [
     14.5,
-    -124,
+    -129,
     -111,
     15.5
    ],
@@ -1796,7 +1798,7 @@
    ],
    "pts": [
     10.5,
-    -102,
+    -105,
     -102
    ],
    "reb": [
