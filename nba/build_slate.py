@@ -27,7 +27,7 @@ Los partidos que ya tienen JSON hecho a mano en games/ (p. ej. IND@MIL) no se re
 """
 import csv, json, os, sys
 import numpy as np
-from model import load_game, simulate, summarize, american_to_prob, prob_to_american
+from model import name_key, load_game, simulate, summarize, american_to_prob, prob_to_american
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del repo
 LG = {"ortg": 115.0, "pace": 100.5, "home_adv_per100": 1.0}
@@ -101,6 +101,25 @@ def assign_slots(starters):
         if c < bc:
             best, bc = perm, c
     return {starters[i]["name"]: SLOTS[k] for k, i in enumerate(best)}
+
+
+PRIOR_KEY_FROM = "2026-12-23"  # las jornadas anteriores se publicaron con el nombre exacto
+
+
+def match_prior(cur, prior):
+    """prior con el nombre de cur.csv para quien está escrito distinto en prior.csv ("Alperen Şengün" / "Alperen
+    Sengun", "Bobby Portis" / "Bobby Portis Jr."): apellido + 3 letras del nombre, solo si no hay otro parecido."""
+    names, by, seen = {r["Player"] for r in cur}, {}, {}
+    for n in names:
+        seen.setdefault(name_key(n), set()).add(n)
+    for n in prior:
+        by.setdefault(name_key(n), []).append(n)
+    out = dict(prior)
+    for n in names - set(prior):
+        c = by.get(name_key(n), [])
+        if len(c) == 1 and len(seen[name_key(n)]) == 1:
+            out[n] = prior[c[0]]
+    return out
 
 
 def team_players(team, cur, prior, out, gtd, prates=None, listed=None):
@@ -242,6 +261,8 @@ def main():
     raw = os.path.join(HERE, "datos", "raw", date)
     cur = read_csv(os.path.join(raw, "cur.csv"))
     prior = {r["Player"]: r for r in read_csv(os.path.join(raw, "prior.csv"))}
+    if slate["date"] >= PRIOR_KEY_FROM:
+        prior = match_prior(cur, prior)
     R = json.load(open(os.path.join(HERE, "datos", "db", "rankings_latest.json")))
     gdir = os.path.join(HERE, "datos", "games")
     paths = []

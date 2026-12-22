@@ -1,5 +1,11 @@
 # Cambios del modelo
 
+## Temporada anterior con el nombre escrito distinto — desde el 23-dic-2026 (aprobado por Nicolas)
+- `build_slate.py` buscaba a cada jugador en `prior.csv` por nombre exacto; 12 (Şengün, Portis, Clayton...) salían sin
+  temporada anterior. `match_prior` los une por apellido + 3 letras del nombre si no hay otro parecido.
+- Medido del 3 al 21-dic (52 actuaciones, 254 props): casi neutro. Error medio en puntos 4,16 -> 4,13; log loss
+  0,674 -> 0,676, dentro del azar.
+
 ## Nombres — 22-dic-2026: Ron Holland (aprobado por Nicolas)
 - Los box scores lo llaman "Ronald Holland II" y el roster "Ron Holland": `minutes.py` no encontraba sus partidos, lo
   daba por fuera de la rotación (p_play 0,15) y su historial salía vacío. `evaluate.norm` une los dos nombres (`ALIAS`).
