@@ -44,7 +44,7 @@ jobs:
           # con un PR (la sesión no tiene claves de R2). Tarda ~5 s por partido: si main avanzó mientras tanto, se repite.
           for i in 1 2 3; do
             python nba/build_site.py --samples-only || echo "::warning::No se pudieron rehacer las simulaciones."
-            antes=$(git rev-parse HEAD); git pull -q --ff-only origin main
+            antes=$(git rev-parse HEAD); git pull -q --ff-only origin main || break
             [ "$antes" = "$(git rev-parse HEAD)" ] && break
           done
           python auto/subir_r2.py
