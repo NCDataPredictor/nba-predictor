@@ -1,0 +1,40 @@
+# Sube docs/data/ a R2 cada vez que cambia (22-dic): la web lee los datos de ahí y no hace falta un build de Cloudflare
+# Pages por cada revisión. Mientras se prueba, el build sigue saliendo como siempre y sirve de respaldo.
+# Mismos disparadores que ncdata.yml (los push con el token de Actions no disparan push). Sin los secretos no hace nada.
+name: Datos a R2
+on:
+  push:
+    branches: [main]
+    paths: [docs/data/**]
+  workflow_run:
+    workflows:
+      - "Autopiloto NBA - picks de la mañana"
+      - "Autopiloto NBA - resultados"
+      - "Autopiloto NBA - revisión de bajas y cuotas"
+      - "Merge automático (rutinas)"
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: datos-r2
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q boto3==1.45.6
+      - name: Subir lo que cambió
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET || 'ncdata' }}
+        run: python auto/subir_r2.py
