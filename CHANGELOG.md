@@ -1,5 +1,9 @@
 # Cambios del modelo
 
+## Nombres — 22-dic-2026: Ron Holland (aprobado por Nicolas)
+- Los box scores lo llaman "Ronald Holland II" y el roster "Ron Holland": `minutes.py` no encontraba sus partidos, lo
+  daba por fuera de la rotación (p_play 0,15) y su historial salía vacío. `evaluate.norm` une los dos nombres (`ALIAS`).
+
 
 ## Re-medición 15-dic (jornadas 1-14 dic) y cambios desde el 16-dic (Nicolas eligió "Sí, los tres cambios")
 - Picks con valor: 102-56 (64,6%), +10,4 u, ROI +6,6% (Unders 88-47 +9,2 u, Overs 14-9 +1,2 u). Sin cambios de modelo:
