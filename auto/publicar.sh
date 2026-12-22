@@ -2,7 +2,8 @@
 # Sube a main lo que dejó una rutina automática (GitHub Actions), sin PR ni sesión de Claude.
 # Uso: auto/publicar.sh "mensaje del commit" ruta1 [ruta2 ...]
 # - commit como "NCData autopiloto"; si main avanzó mientras tanto, rebase y reintento (hasta 4 veces)
-# - los datos (docs/data/) los sube a R2 datos-r2.yml al terminar la rutina: no gastan builds de Cloudflare (22-dic)
+# - si cambió docs/data/: sube los datos a R2 aquí mismo, antes de los avisos (22-dic). No basta datos-r2.yml: lo que
+#   lanza el reloj con el token de Actions no dispara otras acciones. Si R2 falla 3 veces, termina en error sin avisar.
 # - si cambió docs/ fuera de docs/data/: pide el redespliegue de ncdatapredictor.pages.dev (/nba) con CF_DEPLOY_HOOK_NCDATA
 #   (el push con el token de Actions no dispara ncdata.yml ni avisos.yml); Cloudflare Pages (nba-predictor-9hf)
 #   publica solo con cada push
@@ -22,6 +23,17 @@ for i in 1 2 3 4; do
   BEFORE=$(git rev-parse HEAD~1)
 done
 echo "Publicado: $(git rev-parse HEAD)"
+if ! git diff --quiet "$BEFORE" HEAD -- docs/data; then
+  if [ -n "${R2_ACCESS_KEY_ID:-}" ]; then
+    for i in 1 2 3; do
+      if pip install -q boto3==1.45.6 && python auto/subir_r2.py; then echo "Datos en R2: ya se ven en la web."; break; fi
+      [ "$i" = 3 ] && { echo "::error::Los datos quedaron en main pero no en R2: la web sigue con los anteriores. Correr la acción \"Datos a R2\"."; exit 1; }
+      sleep $((i * 10))
+    done
+  else
+    echo "::warning::Sin claves de R2: los datos no se subieron a la web."
+  fi
+fi
 if ! git diff --quiet "$BEFORE" HEAD -- docs ':(exclude)docs/data'; then
   if [ -n "${HOOK:-}" ]; then
     curl -fsS -X POST "$HOOK" > /dev/null && echo "Redespliegue pedido (/nba)." || echo "::warning::El deploy hook de Cloudflare falló"
