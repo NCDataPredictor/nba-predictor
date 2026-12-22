@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:17+00:00",
+ "generated": "2026-12-22T02:16+00:00",
  "value_ev": 0.0,
  "min_p": 0.55,
  "model": "1.8.2",
@@ -74,7 +74,7 @@
   },
   "2026-12-21": {
    "morning": "2026-12-21T16:29+00:00",
-   "pregame": "2026-12-22T01:17+00:00"
+   "pregame": "2026-12-22T02:16+00:00"
   }
  },
  "history": [
@@ -586822,69 +586822,23 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Under 12.5 PTS+REB",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 12.5,
-     "odds": -123,
-     "dec": 1.814,
-     "odds_assumed": false,
-     "p": 0.757,
-     "implied": 0.551,
-     "fair": -312,
-     "edge": 0.206,
-     "ev": 0.373,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.757,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       10,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 9.2,
-     "streak": 18,
-     "watch": {
-      "t": "comb|under|sup|<0.8|sin",
-      "why": "suplente: promedia 8.7 pts+reb en 19 min y la línea es 12.5; el modelo proyecta 9.2; la casa paga 1.81 (53% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.533,
-      "sc": 0.224
-     },
-     "open": [
-      11.5,
-      1.837
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Under 15.5 PTS+REB+AST",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 15.5,
-     "odds": -144,
-     "dec": 1.695,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
      "p": 0.797,
-     "implied": 0.59,
+     "implied": 0.58,
      "fair": -393,
-     "edge": 0.207,
-     "ev": 0.351,
+     "edge": 0.217,
+     "ev": 0.375,
      "value": false,
      "stat": "pra",
      "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
      "p_model": 0.797,
      "p_mkt": null,
      "cand": false,
@@ -586910,13 +586864,59 @@
      "streak": 15,
      "watch": {
       "t": "comb|under|sup|<0.8|sin",
-      "why": "suplente: promedia 10.4 pts+reb+ast en 19 min y la línea es 15.5; el modelo proyecta 10.8; la casa paga 1.70 (57% sin margen, estimado); el modelo le da 80%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.57,
-      "sc": 0.227
+      "why": "suplente: promedia 10.4 pts+reb+ast en 19 min y la línea es 15.5; el modelo proyecta 10.8; la casa paga 1.73 (56% sin margen, estimado); el modelo le da 80%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.56,
+      "sc": 0.237
      },
      "open": [
       14.5,
       1.814
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Nikola Jokić Over 35.5 PTS+REB",
+     "player": "Nikola Jokić",
+     "team": "DEN",
+     "line": 35.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.711,
+     "implied": 0.535,
+     "fair": -246,
+     "edge": 0.177,
+     "ev": 0.33,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.711,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 46.0,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|0.95-1.05|sin",
+      "why": "titular: promedia 34.2 pts+reb en 36 min y la línea es 35.5; el modelo proyecta 46.0; la casa paga 1.87 (52% sin margen, estimado); el modelo le da 71%; Over y Under en líneas distintas",
+      "fair": 0.516,
+      "sc": 0.195
+     },
+     "open": [
+      35.5,
+      1.792
      ]
     }
    ],
@@ -586972,21 +586972,21 @@
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 3.5,
-     "odds": -167,
-     "dec": 1.597,
+     "odds": -169,
+     "dec": 1.593,
      "odds_assumed": false,
-     "p": 0.635,
-     "implied": 0.626,
-     "fair": -174,
+     "p": 0.636,
+     "implied": 0.628,
+     "fair": -175,
      "edge": 0.009,
-     "ev": 0.015,
+     "ev": 0.014,
      "value": true,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
+     "odds_ref": -152,
+     "dec_ref": 1.658,
      "p_model": 0.765,
-     "p_mkt": 0.58,
+     "p_mkt": 0.581,
      "cand": true,
      "hr": {
       "l10": [
@@ -587009,9 +587009,9 @@
      "streak": 13,
      "watch": {
       "t": "reb|under|sup|<0.8|par",
-      "why": "suplente: promedia 2.2 rebotes en 19 min y la línea es 3.5; el modelo proyecta 2.4; la casa paga 1.60 (58% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.58,
-      "sc": 0.185
+      "why": "suplente: promedia 2.2 rebotes en 19 min y la línea es 3.5; el modelo proyecta 2.4; la casa paga 1.59 (58% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.581,
+      "sc": 0.184
      },
      "open": [
       3.5,
@@ -587044,9 +587044,9 @@
        "line": 3.5,
        "stat": "reb",
        "side": "under",
-       "p": 0.635,
-       "dec": 1.597,
-       "ev": 0.015,
+       "p": 0.636,
+       "dec": 1.593,
+       "ev": 0.014,
        "gid": "2026-12-21-DEN-at-LAC",
        "game": "DEN @ LAC"
       }
@@ -587056,8 +587056,8 @@
      "p_indep": 0.413,
      "corr": 1.0,
      "dec": 2.65,
-     "fair": 2.42,
-     "ev": 0.097,
+     "fair": 2.41,
+     "ev": 0.096,
      "type": "sgp"
     },
     {
@@ -587078,40 +587078,40 @@
       },
       {
        "kind": "prop",
-       "label": "Nikola Jokić 35+ PTS+REB",
+       "label": "Nikola Jokić 24+ Puntos",
        "player": "Nikola Jokić",
        "team": "DEN",
-       "line": 34.5,
-       "stat": "pr",
+       "line": 23.5,
+       "stat": "pts",
        "side": "over",
-       "p": 0.608,
-       "dec": 1.67,
-       "ev": 0.015,
+       "p": 0.602,
+       "dec": 1.68,
+       "ev": 0.011,
        "gid": "2026-12-21-DEN-at-LAC",
        "game": "DEN @ LAC"
       },
       {
        "kind": "prop",
-       "label": "Kobe Sanders Under 11.5 PTS+AST",
+       "label": "Kobe Sanders Under 12.5 PTS+REB",
        "player": "Kobe Sanders",
        "team": "LAC",
-       "line": 11.5,
-       "stat": "pa",
+       "line": 12.5,
+       "stat": "pr",
        "side": "under",
-       "p": 0.58,
-       "dec": 1.831,
-       "ev": 0.063,
+       "p": 0.582,
+       "dec": 1.824,
+       "ev": 0.062,
        "gid": "2026-12-21-DEN-at-LAC",
        "game": "DEN @ LAC"
       }
      ],
      "n": 3,
-     "p": 0.219,
-     "p_indep": 0.217,
+     "p": 0.217,
+     "p_indep": 0.215,
      "corr": 1.01,
-     "dec": 5.55,
-     "fair": 4.57,
-     "ev": 0.215,
+     "dec": 5.56,
+     "fair": 4.6,
+     "ev": 0.208,
      "type": "sgp"
     },
     {
@@ -587127,20 +587127,6 @@
        "p": 0.603,
        "dec": 1.78,
        "ev": 0.073,
-       "gid": "2026-12-21-DEN-at-LAC",
-       "game": "DEN @ LAC"
-      },
-      {
-       "kind": "prop",
-       "label": "Nikola Jokić 24+ Puntos",
-       "player": "Nikola Jokić",
-       "team": "DEN",
-       "line": 23.5,
-       "stat": "pts",
-       "side": "over",
-       "p": 0.602,
-       "dec": 1.68,
-       "ev": 0.011,
        "gid": "2026-12-21-DEN-at-LAC",
        "game": "DEN @ LAC"
       },
@@ -587167,19 +587153,33 @@
        "stat": "ra",
        "side": "under",
        "p": 0.577,
-       "dec": 1.848,
-       "ev": 0.066,
+       "dec": 1.844,
+       "ev": 0.065,
+       "gid": "2026-12-21-DEN-at-LAC",
+       "game": "DEN @ LAC"
+      },
+      {
+       "kind": "prop",
+       "label": "Nikola Jokić Over 24.5 Puntos",
+       "player": "Nikola Jokić",
+       "team": "DEN",
+       "line": 24.5,
+       "stat": "pts",
+       "side": "over",
+       "p": 0.563,
+       "dec": 1.828,
+       "ev": 0.029,
        "gid": "2026-12-21-DEN-at-LAC",
        "game": "DEN @ LAC"
       }
      ],
      "n": 4,
-     "p": 0.125,
-     "p_indep": 0.121,
+     "p": 0.117,
+     "p_indep": 0.113,
      "corr": 1.03,
-     "dec": 9.56,
-     "fair": 8.02,
-     "ev": 0.192,
+     "dec": 10.38,
+     "fair": 8.56,
+     "ev": 0.212,
      "type": "sgp"
     }
    ],
@@ -588092,20 +588092,20 @@
      "player": "Baba Miller",
      "team": "LAC",
      "line": 14.5,
-     "odds": -108,
-     "dec": 1.93,
+     "odds": -117,
+     "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.598,
-     "implied": 0.518,
-     "edge": 0.08,
-     "ev": 0.154,
+     "p": 0.612,
+     "implied": 0.54,
+     "edge": 0.072,
+     "ev": 0.134,
      "value": false,
      "stat": "pra",
      "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
      "p_model": 0.874,
-     "p_mkt": 0.48,
+     "p_mkt": 0.5,
      "cand": false,
      "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
@@ -588129,9 +588129,9 @@
      "streak": 0,
      "watch": {
       "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 7.9 pts+reb+ast en 10 min y la línea es 14.5; el modelo proyecta 7.6; la casa paga 1.93 (48% sin margen); el modelo le da 87%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.48,
-      "sc": 0.394
+      "why": "suplente: promedia 7.9 pts+reb+ast en 10 min y la línea es 14.5; el modelo proyecta 7.6; la casa paga 1.85 (50% sin margen); el modelo le da 87%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.5,
+      "sc": 0.374
      },
      "open": [
       14.5,
@@ -588237,67 +588237,22 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Under 12.5 PTS+REB",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 12.5,
-     "odds": -123,
-     "dec": 1.814,
-     "odds_assumed": false,
-     "p": 0.757,
-     "implied": 0.551,
-     "edge": 0.206,
-     "ev": 0.373,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.757,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       10,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 9.2,
-     "streak": 18,
-     "watch": {
-      "t": "comb|under|sup|<0.8|sin",
-      "why": "suplente: promedia 8.7 pts+reb en 19 min y la línea es 12.5; el modelo proyecta 9.2; la casa paga 1.81 (53% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.533,
-      "sc": 0.224
-     },
-     "open": [
-      11.5,
-      1.837
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Under 15.5 PTS+REB+AST",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 15.5,
-     "odds": -144,
-     "dec": 1.695,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
      "p": 0.797,
-     "implied": 0.59,
-     "edge": 0.207,
-     "ev": 0.351,
+     "implied": 0.58,
+     "edge": 0.217,
+     "ev": 0.375,
      "value": false,
      "stat": "pra",
      "side": "under",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
      "p_model": 0.797,
      "p_mkt": null,
      "cand": false,
@@ -588323,9 +588278,9 @@
      "streak": 15,
      "watch": {
       "t": "comb|under|sup|<0.8|sin",
-      "why": "suplente: promedia 10.4 pts+reb+ast en 19 min y la línea es 15.5; el modelo proyecta 10.8; la casa paga 1.70 (57% sin margen, estimado); el modelo le da 80%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.57,
-      "sc": 0.227
+      "why": "suplente: promedia 10.4 pts+reb+ast en 19 min y la línea es 15.5; el modelo proyecta 10.8; la casa paga 1.73 (56% sin margen, estimado); el modelo le da 80%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.56,
+      "sc": 0.237
      },
      "open": [
       14.5,
@@ -588334,22 +588289,67 @@
     },
     {
      "kind": "prop",
+     "label": "Nikola Jokić Over 35.5 PTS+REB",
+     "player": "Nikola Jokić",
+     "team": "DEN",
+     "line": 35.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.711,
+     "implied": 0.535,
+     "edge": 0.177,
+     "ev": 0.33,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.711,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ]
+     },
+     "mean": 46.0,
+     "streak": 0,
+     "watch": {
+      "t": "comb|over|tit|0.95-1.05|sin",
+      "why": "titular: promedia 34.2 pts+reb en 36 min y la línea es 35.5; el modelo proyecta 46.0; la casa paga 1.87 (52% sin margen, estimado); el modelo le da 71%; Over y Under en líneas distintas",
+      "fair": 0.516,
+      "sc": 0.195
+     },
+     "open": [
+      35.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Kobe Sanders Under 9.5 Puntos",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 9.5,
-     "odds": -138,
-     "dec": 1.725,
+     "odds": -132,
+     "dec": 1.757,
      "odds_assumed": false,
      "p": 0.755,
-     "implied": 0.58,
-     "edge": 0.175,
-     "ev": 0.302,
+     "implied": 0.569,
+     "edge": 0.186,
+     "ev": 0.327,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
+     "odds_ref": -120,
+     "dec_ref": 1.833,
      "p_model": 0.755,
      "p_mkt": null,
      "cand": false,
@@ -588375,14 +588375,217 @@
      "streak": 18,
      "watch": {
       "t": "pts|under|sup|<0.8|sin",
-      "why": "suplente: promedia 6.5 puntos en 19 min y la línea es 9.5; el modelo proyecta 6.9; la casa paga 1.73 (56% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.56,
-      "sc": 0.195
+      "why": "suplente: promedia 6.5 puntos en 19 min y la línea es 9.5; el modelo proyecta 6.9; la casa paga 1.76 (55% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.55,
+      "sc": 0.205
      },
      "open": [
       8.5,
       1.808
      ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Under 25.5 PTS+REB+AST",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 25.5,
+     "odds": -130,
+     "dec": 1.77,
+     "odds_assumed": false,
+     "p": 0.748,
+     "implied": 0.565,
+     "edge": 0.183,
+     "ev": 0.324,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -118,
+     "dec_ref": 1.847,
+     "p_model": 0.748,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       10,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 20,
+       "value": 36.7,
+       "lg": 36.1,
+       "n": 30
+      }
+     },
+     "mean": 19.9,
+     "streak": 22,
+     "watch": {
+      "t": "comb|under|sup|<0.8|sin",
+      "why": "suplente: promedia 17.1 pts+reb+ast en 21 min y la línea es 25.5; el modelo proyecta 19.9; la casa paga 1.77 (55% sin margen, estimado); el modelo le da 75%; Over y Under en líneas distintas; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.546,
+      "sc": 0.202
+     },
+     "open": [
+      19.5,
+      1.892
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Under 21.5 PTS+REB",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 21.5,
+     "odds": -133,
+     "dec": 1.75,
+     "odds_assumed": false,
+     "p": 0.736,
+     "implied": 0.571,
+     "edge": 0.165,
+     "ev": 0.288,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -121,
+     "dec_ref": 1.826,
+     "p_model": 0.736,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 16.9,
+     "streak": 1,
+     "watch": {
+      "t": "comb|under|sup|<0.8|sin",
+      "why": "suplente: promedia 14.7 pts+reb en 21 min y la línea es 21.5; el modelo proyecta 16.9; la casa paga 1.75 (55% sin margen, estimado); el modelo le da 74%; Over y Under en líneas distintas; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.552,
+      "sc": 0.184
+     },
+     "open": [
+      16.5,
+      1.904
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Under 20.5 PTS+AST",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 20.5,
+     "odds": -140,
+     "dec": 1.713,
+     "odds_assumed": false,
+     "p": 0.747,
+     "implied": 0.584,
+     "edge": 0.163,
+     "ev": 0.28,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -127,
+     "dec_ref": 1.787,
+     "p_model": 0.747,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 15.8,
+     "streak": 1,
+     "watch": {
+      "t": "comb|under|sup|<0.8|sin",
+      "why": "suplente: promedia 13.8 pts+ast en 21 min y la línea es 20.5; el modelo proyecta 15.8; la casa paga 1.71 (56% sin margen, estimado); el modelo le da 75%; Over y Under en líneas distintas; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.564,
+      "sc": 0.183
+     },
+     "open": [
+      15.5,
+      1.873
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Under 9.5 REB+AST",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 9.5,
+     "odds": -153,
+     "dec": 1.653,
+     "odds_assumed": false,
+     "p": 0.756,
+     "implied": 0.605,
+     "edge": 0.151,
+     "ev": 0.25,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -138,
+     "dec_ref": 1.725,
+     "p_model": 0.756,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       10,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 7.1,
+     "streak": 11,
+     "watch": {
+      "t": "comb|under|sup|<0.8|sin",
+      "why": "suplente: promedia 5.7 reb+ast en 21 min y la línea es 9.5; el modelo proyecta 7.1; la casa paga 1.65 (58% sin margen, estimado); el modelo le da 76%; Over y Under en líneas distintas; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.585,
+      "sc": 0.171
+     },
+     "open": [
+      6.5,
+      1.912
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -588442,18 +588645,18 @@
      "player": "Nikola Jokić",
      "team": "DEN",
      "line": 44.5,
-     "odds": -138,
-     "dec": 1.725,
+     "odds": -132,
+     "dec": 1.757,
      "odds_assumed": false,
      "p": 0.69,
-     "implied": 0.58,
-     "edge": 0.11,
-     "ev": 0.19,
+     "implied": 0.569,
+     "edge": 0.121,
+     "ev": 0.212,
      "value": false,
      "stat": "pra",
      "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
+     "odds_ref": -120,
+     "dec_ref": 1.833,
      "p_model": 0.69,
      "p_mkt": null,
      "cand": false,
@@ -588479,9 +588682,9 @@
      "streak": 0,
      "watch": {
       "t": "comb|over|tit|0.95-1.05|sin",
-      "why": "titular: promedia 42.9 pts+reb+ast en 36 min y la línea es 44.5; el modelo proyecta 54.4; la casa paga 1.73 (56% sin margen, estimado); el modelo le da 69%; Over y Under en líneas distintas",
-      "fair": 0.56,
-      "sc": 0.13
+      "why": "titular: promedia 42.9 pts+reb+ast en 36 min y la línea es 44.5; el modelo proyecta 54.4; la casa paga 1.76 (55% sin margen, estimado); el modelo le da 69%; Over y Under en líneas distintas",
+      "fair": 0.55,
+      "sc": 0.14
      },
      "open": [
       44.5,
@@ -588490,135 +588693,22 @@
     },
     {
      "kind": "prop",
-     "label": "Baba Miller Under 1.5 Asistencias",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 1.5,
-     "odds": 129,
-     "dec": 2.295,
-     "odds_assumed": false,
-     "p": 0.508,
-     "implied": 0.436,
-     "edge": 0.073,
-     "ev": 0.167,
-     "value": false,
-     "stat": "ast",
-     "side": "under",
-     "odds_ref": 130,
-     "dec_ref": 2.3,
-     "p_model": 0.753,
-     "p_mkt": 0.403,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 20,
-       "value": 4.8,
-       "lg": 4.5,
-       "n": 30
-      }
-     },
-     "mean": 1.0,
-     "streak": 0,
-     "watch": {
-      "t": "ast|under|sup|<0.8|par",
-      "why": "suplente: promedia 1.0 asistencias en 10 min y la línea es 1.5; el modelo proyecta 1.0; la casa paga 2.29 (40% sin margen); el modelo le da 75%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.403,
-      "sc": 0.35
-     },
-     "open": [
-      1.5,
-      2.295
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Baba Miller Under 14.5 PTS+REB+AST",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 14.5,
-     "odds": -108,
-     "dec": 1.93,
-     "odds_assumed": false,
-     "p": 0.598,
-     "implied": 0.518,
-     "edge": 0.08,
-     "ev": 0.154,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.874,
-     "p_mkt": 0.48,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 20,
-       "value": 33.8,
-       "lg": 33.0,
-       "n": 30
-      }
-     },
-     "mean": 7.6,
-     "streak": 0,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 7.9 pts+reb+ast en 10 min y la línea es 14.5; el modelo proyecta 7.6; la casa paga 1.93 (48% sin margen); el modelo le da 87%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.48,
-      "sc": 0.394
-     },
-     "open": [
-      14.5,
-      1.93
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     },
-     "watch_pick": true
-    },
-    {
-     "kind": "prop",
      "label": "Nikola Jokić Over 33.5 PTS+AST",
      "player": "Nikola Jokić",
      "team": "DEN",
      "line": 33.5,
-     "odds": -144,
-     "dec": 1.695,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
      "p": 0.67,
-     "implied": 0.59,
-     "edge": 0.08,
-     "ev": 0.136,
+     "implied": 0.58,
+     "edge": 0.09,
+     "ev": 0.156,
      "value": false,
      "stat": "pa",
      "side": "over",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
      "p_model": 0.67,
      "p_mkt": null,
      "cand": false,
@@ -588642,29 +588732,79 @@
     },
     {
      "kind": "prop",
-     "label": "Baba Miller Under 9.5 PTS+AST",
+     "label": "Keaton Wagler Under 5.5 Rebotes",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 5.5,
+     "odds": -175,
+     "dec": 1.573,
+     "odds_assumed": false,
+     "p": 0.731,
+     "implied": 0.636,
+     "edge": 0.095,
+     "ev": 0.15,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": -156,
+     "dec_ref": 1.641,
+     "p_model": 0.731,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 21,
+       "value": 7.0,
+       "lg": 6.7,
+       "n": 30
+      }
+     },
+     "mean": 4.1,
+     "streak": 4,
+     "open": [
+      3.5,
+      2.152
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Baba Miller Under 6.5 REB+AST",
      "player": "Baba Miller",
      "team": "LAC",
-     "line": 9.5,
-     "odds": -112,
-     "dec": 1.89,
+     "line": 6.5,
+     "odds": -108,
+     "dec": 1.93,
      "odds_assumed": false,
-     "p": 0.598,
-     "implied": 0.529,
-     "edge": 0.069,
-     "ev": 0.131,
+     "p": 0.592,
+     "implied": 0.518,
+     "edge": 0.074,
+     "ev": 0.142,
      "value": false,
-     "stat": "pa",
+     "stat": "ra",
      "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.851,
-     "p_mkt": 0.49,
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.853,
+     "p_mkt": 0.48,
      "cand": false,
      "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
       "l10": [
-       6,
+       8,
        10
       ],
       "h2h": [
@@ -588672,17 +588812,130 @@
        0
       ]
      },
-     "mean": 5.1,
+     "mean": 3.5,
      "streak": 0,
      "watch": {
       "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 5.6 pts+ast en 10 min y la línea es 9.5; el modelo proyecta 5.1; la casa paga 1.89 (49% sin margen); el modelo le da 85%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.49,
-      "sc": 0.361
+      "why": "suplente: promedia 3.3 reb+ast en 10 min y la línea es 6.5; el modelo proyecta 3.5; la casa paga 1.93 (48% sin margen); el modelo le da 85%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.48,
+      "sc": 0.373
      },
      "open": [
-      9.5,
-      1.89
+      7.5,
+      1.7
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Baba Miller Under 14.5 PTS+REB+AST",
+     "player": "Baba Miller",
+     "team": "LAC",
+     "line": 14.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.612,
+     "implied": 0.54,
+     "edge": 0.072,
+     "ev": 0.134,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.874,
+     "p_mkt": 0.5,
+     "cand": false,
+     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 20,
+       "value": 33.8,
+       "lg": 33.0,
+       "n": 30
+      }
+     },
+     "mean": 7.6,
+     "streak": 0,
+     "watch": {
+      "t": "comb|under|sup|<0.8|par",
+      "why": "suplente: promedia 7.9 pts+reb+ast en 10 min y la línea es 14.5; el modelo proyecta 7.6; la casa paga 1.85 (50% sin margen); el modelo le da 87%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.5,
+      "sc": 0.374
+     },
+     "open": [
+      14.5,
+      1.93
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     },
+     "watch_pick": true
+    },
+    {
+     "kind": "prop",
+     "label": "Baba Miller Under 1.5 Asistencias",
+     "player": "Baba Miller",
+     "team": "LAC",
+     "line": 1.5,
+     "odds": 114,
+     "dec": 2.136,
+     "odds_assumed": false,
+     "p": 0.529,
+     "implied": 0.468,
+     "edge": 0.061,
+     "ev": 0.131,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 115,
+     "dec_ref": 2.15,
+     "p_model": 0.753,
+     "p_mkt": 0.433,
+     "cand": false,
+     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SF",
+       "rank": 20,
+       "value": 4.8,
+       "lg": 4.5,
+       "n": 30
+      }
+     },
+     "mean": 1.0,
+     "streak": 0,
+     "watch": {
+      "t": "ast|under|sup|<0.8|par",
+      "why": "suplente: promedia 1.0 asistencias en 10 min y la línea es 1.5; el modelo proyecta 1.0; la casa paga 2.14 (43% sin margen); el modelo le da 75%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.433,
+      "sc": 0.32
+     },
+     "open": [
+      1.5,
+      2.295
      ],
      "flag": {
       "t": "rookie",
@@ -588810,7 +589063,7 @@
      "value": false,
      "n_books": 3,
      "best": {
-      "book": "Draft Kings (ESPN)",
+      "book": "DraftKings (ESPN)",
       "line": null,
       "odds": 349,
       "dec": 4.49,
@@ -588837,42 +589090,52 @@
     },
     {
      "kind": "prop",
-     "label": "Christian Braun Under 14.5 PTS+AST",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 14.5,
-     "odds": -141,
-     "dec": 1.707,
+     "label": "Baba Miller Under 9.5 PTS+AST",
+     "player": "Baba Miller",
+     "team": "LAC",
+     "line": 9.5,
+     "odds": -117,
+     "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.655,
-     "implied": 0.586,
-     "edge": 0.069,
-     "ev": 0.118,
+     "p": 0.605,
+     "implied": 0.54,
+     "edge": 0.065,
+     "ev": 0.121,
      "value": false,
      "stat": "pa",
      "side": "under",
-     "odds_ref": -128,
-     "dec_ref": 1.781,
-     "p_model": 0.655,
-     "p_mkt": null,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.851,
+     "p_mkt": 0.5,
      "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
+     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
       "l10": [
-       5,
+       6,
        10
       ],
       "h2h": [
-       2,
-       2
+       0,
+       0
       ]
      },
-     "mean": 12.8,
-     "streak": 3,
+     "mean": 5.1,
+     "streak": 0,
+     "watch": {
+      "t": "comb|under|sup|<0.8|par",
+      "why": "suplente: promedia 5.6 pts+ast en 10 min y la línea es 9.5; el modelo proyecta 5.1; la casa paga 1.85 (50% sin margen); el modelo le da 85%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.5,
+      "sc": 0.351
+     },
      "open": [
-      14.5,
-      1.685
-     ]
+      9.5,
+      1.89
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -588928,6 +589191,45 @@
     },
     {
      "kind": "prop",
+     "label": "Christian Braun Under 14.5 PTS+AST",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 14.5,
+     "odds": -144,
+     "dec": 1.695,
+     "odds_assumed": false,
+     "p": 0.655,
+     "implied": 0.59,
+     "edge": 0.065,
+     "ev": 0.11,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.655,
+     "p_mkt": null,
+     "cand": false,
+     "no_value_why": "sin cuota de la casa para el otro lado",
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 12.8,
+     "streak": 3,
+     "open": [
+      14.5,
+      1.685
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Nikola Jokić Under 9.5 Asistencias",
      "player": "Nikola Jokić",
      "team": "DEN",
@@ -588977,55 +589279,6 @@
       9.5,
       1.871
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Baba Miller Under 7.5 REB+AST",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 7.5,
-     "odds": -143,
-     "dec": 1.7,
-     "odds_assumed": false,
-     "p": 0.651,
-     "implied": 0.588,
-     "edge": 0.063,
-     "ev": 0.107,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -140,
-     "dec_ref": 1.714,
-     "p_model": 0.9,
-     "p_mkt": 0.545,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 3.5,
-     "streak": 0,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 3.3 reb+ast en 10 min y la línea es 7.5; el modelo proyecta 3.5; la casa paga 1.70 (55% sin margen); el modelo le da 90%; minutos: sube de 13 a 24 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.545,
-      "sc": 0.355
-     },
-     "open": [
-      7.5,
-      1.7
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -589085,45 +589338,6 @@
     },
     {
      "kind": "prop",
-     "label": "Christian Braun Under 16.5 PTS+REB",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 16.5,
-     "odds": -143,
-     "dec": 1.701,
-     "odds_assumed": false,
-     "p": 0.645,
-     "implied": 0.588,
-     "edge": 0.057,
-     "ev": 0.097,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -129,
-     "dec_ref": 1.775,
-     "p_model": 0.645,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ]
-     },
-     "mean": 14.7,
-     "streak": 3,
-     "open": [
-      15.5,
-      1.916
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Darius Garland Over 6.5 Asistencias",
      "player": "Darius Garland",
      "team": "LAC",
@@ -589176,87 +589390,41 @@
     },
     {
      "kind": "prop",
-     "label": "Jamal Murray Under 29.5 PTS+REB",
-     "player": "Jamal Murray",
+     "label": "Christian Braun Under 16.5 PTS+REB",
+     "player": "Christian Braun",
      "team": "DEN",
-     "line": 29.5,
-     "odds": -132,
-     "dec": 1.757,
+     "line": 16.5,
+     "odds": -144,
+     "dec": 1.695,
      "odds_assumed": false,
-     "p": 0.619,
-     "implied": 0.569,
-     "edge": 0.05,
-     "ev": 0.088,
+     "p": 0.645,
+     "implied": 0.59,
+     "edge": 0.055,
+     "ev": 0.093,
      "value": false,
      "stat": "pr",
      "side": "under",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.619,
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.645,
      "p_mkt": null,
      "cand": false,
      "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 27.3,
-     "streak": 0,
-     "open": [
-      28.5,
-      1.876
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Under 35.5 PTS+REB+AST",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 35.5,
-     "odds": -132,
-     "dec": 1.757,
-     "odds_assumed": false,
-     "p": 0.617,
-     "implied": 0.569,
-     "edge": 0.048,
-     "ev": 0.084,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.617,
-     "p_mkt": null,
-     "cand": false,
-     "no_value_why": "sin cuota de la casa para el otro lado",
-     "hr": {
-      "l10": [
-       5,
+       6,
        10
       ],
       "h2h": [
        2,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 9,
-       "value": 37.7,
-       "lg": 40.0,
-       "n": 30
-      }
+       2
+      ]
      },
-     "mean": 32.9,
-     "streak": 0,
+     "mean": 14.7,
+     "streak": 3,
      "open": [
-      34.5,
-      1.877
+      15.5,
+      1.916
      ]
     },
     {
@@ -589346,6 +589514,62 @@
       6.5,
       1.661
      ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Under 3.5 Asistencias",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 3.5,
+     "odds": 118,
+     "dec": 2.181,
+     "odds_assumed": false,
+     "p": 0.493,
+     "implied": 0.458,
+     "edge": 0.035,
+     "ev": 0.075,
+     "value": false,
+     "stat": "ast",
+     "side": "under",
+     "odds_ref": 126,
+     "dec_ref": 2.26,
+     "p_model": 0.653,
+     "p_mkt": 0.425,
+     "cand": false,
+     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 26,
+       "value": 6.3,
+       "lg": 5.7,
+       "n": 30
+      }
+     },
+     "mean": 3.0,
+     "streak": 7,
+     "watch": {
+      "t": "ast|under|sup|<0.8|par",
+      "why": "suplente: promedia 2.4 asistencias en 21 min y la línea es 3.5; el modelo proyecta 3.0; la casa paga 2.18 (42% sin margen); el modelo le da 65%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.425,
+      "sc": 0.228
+     },
+     "open": [
+      2.5,
+      1.919
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -589450,102 +589674,41 @@
     },
     {
      "kind": "prop",
-     "label": "Keaton Wagler Under 3.5 Asistencias",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 3.5,
-     "odds": 114,
-     "dec": 2.141,
+     "label": "Jamal Murray Under 29.5 PTS+REB",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 29.5,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
-     "p": 0.499,
-     "implied": 0.467,
-     "edge": 0.032,
-     "ev": 0.067,
+     "p": 0.619,
+     "implied": 0.58,
+     "edge": 0.039,
+     "ev": 0.068,
      "value": false,
-     "stat": "ast",
+     "stat": "pr",
      "side": "under",
-     "odds_ref": 120,
-     "dec_ref": 2.2,
-     "p_model": 0.653,
-     "p_mkt": 0.432,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.619,
+     "p_mkt": null,
      "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "no_value_why": "sin cuota de la casa para el otro lado",
      "hr": {
       "l10": [
-       9,
+       5,
        10
       ],
       "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 26,
-       "value": 6.3,
-       "lg": 5.7,
-       "n": 30
-      }
-     },
-     "mean": 3.0,
-     "streak": 7,
-     "watch": {
-      "t": "ast|under|sup|<0.8|par",
-      "why": "suplente: promedia 2.4 asistencias en 21 min y la línea es 3.5; el modelo proyecta 3.0; la casa paga 2.14 (43% sin margen); el modelo le da 65%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.432,
-      "sc": 0.221
-     },
-     "open": [
-      2.5,
-      1.919
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Kobe Sanders Under 5.5 REB+AST",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 5.5,
-     "odds": -118,
-     "dec": 1.848,
-     "odds_assumed": false,
-     "p": 0.577,
-     "implied": 0.541,
-     "edge": 0.036,
-     "ev": 0.066,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -111,
-     "dec_ref": 1.901,
-     "p_model": 0.753,
-     "p_mkt": 0.501,
-     "cand": true,
-     "hr": {
-      "l10": [
-       10,
-       10
-      ],
-      "h2h": [
-       2,
-       2
+       3,
+       3
       ]
      },
-     "mean": 4.0,
-     "streak": 13,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 3.9 reb+ast en 19 min y la línea es 5.5; el modelo proyecta 4.0; la casa paga 1.85 (50% sin margen); el modelo le da 75%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.501,
-      "sc": 0.252
-     },
+     "mean": 27.3,
+     "streak": 0,
      "open": [
-      5.5,
-      1.795
+      28.5,
+      1.876
      ]
     },
     {
@@ -589554,20 +589717,20 @@
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 11.5,
-     "odds": -120,
-     "dec": 1.831,
+     "odds": -117,
+     "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.58,
-     "implied": 0.546,
-     "edge": 0.034,
-     "ev": 0.063,
+     "p": 0.577,
+     "implied": 0.54,
+     "edge": 0.037,
+     "ev": 0.068,
      "value": false,
      "stat": "pa",
      "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -105,
+     "dec_ref": 1.952,
      "p_model": 0.755,
-     "p_mkt": 0.506,
+     "p_mkt": 0.5,
      "cand": true,
      "hr": {
       "l10": [
@@ -589583,13 +589746,101 @@
      "streak": 15,
      "watch": {
       "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 8.2 pts+ast en 19 min y la línea es 11.5; el modelo proyecta 8.5; la casa paga 1.83 (51% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.506,
-      "sc": 0.249
+      "why": "suplente: promedia 8.2 pts+ast en 19 min y la línea es 11.5; el modelo proyecta 8.5; la casa paga 1.85 (50% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.5,
+      "sc": 0.255
      },
      "open": [
       11.5,
       1.725
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kobe Sanders Under 5.5 REB+AST",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 5.5,
+     "odds": -118,
+     "dec": 1.844,
+     "odds_assumed": false,
+     "p": 0.577,
+     "implied": 0.542,
+     "edge": 0.035,
+     "ev": 0.065,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.753,
+     "p_mkt": 0.502,
+     "cand": true,
+     "hr": {
+      "l10": [
+       10,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 4.0,
+     "streak": 13,
+     "watch": {
+      "t": "comb|under|sup|<0.8|par",
+      "why": "suplente: promedia 3.9 reb+ast en 19 min y la línea es 5.5; el modelo proyecta 4.0; la casa paga 1.84 (50% sin margen); el modelo le da 75%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.502,
+      "sc": 0.251
+     },
+     "open": [
+      5.5,
+      1.795
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kobe Sanders Under 12.5 PTS+REB",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 12.5,
+     "odds": -121,
+     "dec": 1.824,
+     "odds_assumed": false,
+     "p": 0.582,
+     "implied": 0.548,
+     "edge": 0.034,
+     "ev": 0.062,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.757,
+     "p_mkt": 0.508,
+     "cand": true,
+     "hr": {
+      "l10": [
+       10,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ]
+     },
+     "mean": 9.2,
+     "streak": 18,
+     "watch": {
+      "t": "comb|under|sup|<0.8|par",
+      "why": "suplente: promedia 8.7 pts+reb en 19 min y la línea es 12.5; el modelo proyecta 9.2; la casa paga 1.82 (51% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.508,
+      "sc": 0.249
+     },
+     "open": [
+      11.5,
+      1.837
      ]
     },
     {
@@ -589640,275 +589891,29 @@
     },
     {
      "kind": "prop",
-     "label": "Keaton Wagler Under 19.5 PTS+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 19.5,
-     "odds": -111,
-     "dec": 1.897,
+     "label": "DeMar DeRozan Under 11.5 PTS+REB",
+     "player": "DeMar DeRozan",
+     "team": "DEN",
+     "line": 11.5,
+     "odds": -108,
+     "dec": 1.93,
      "odds_assumed": false,
-     "p": 0.556,
-     "implied": 0.527,
-     "edge": 0.029,
-     "ev": 0.054,
-     "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.714,
-     "p_mkt": 0.488,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 15.8,
-     "streak": 1,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 13.8 pts+ast en 21 min y la línea es 19.5; el modelo proyecta 15.8; la casa paga 1.90 (49% sin margen); el modelo le da 71%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.488,
-      "sc": 0.226
-     },
-     "open": [
-      15.5,
-      1.873
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Under 24.5 PTS+REB+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 24.5,
-     "odds": -114,
-     "dec": 1.878,
-     "odds_assumed": false,
-     "p": 0.561,
-     "implied": 0.533,
-     "edge": 0.028,
-     "ev": 0.053,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.718,
-     "p_mkt": 0.493,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 36.7,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 19.9,
-     "streak": 1,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 17.1 pts+reb+ast en 21 min y la línea es 24.5; el modelo proyecta 19.9; la casa paga 1.88 (49% sin margen); el modelo le da 72%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.493,
-      "sc": 0.225
-     },
-     "open": [
-      19.5,
-      1.892
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Under 20.5 PTS+REB",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 20.5,
-     "odds": -113,
-     "dec": 1.885,
-     "odds_assumed": false,
-     "p": 0.555,
-     "implied": 0.531,
+     "p": 0.542,
+     "implied": 0.518,
      "edge": 0.024,
-     "ev": 0.046,
+     "ev": 0.045,
      "value": false,
      "stat": "pr",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
-     "p_model": 0.703,
-     "p_mkt": 0.491,
+     "p_model": 0.686,
+     "p_mkt": 0.48,
      "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
+     "no_value_why": "probabilidad menor al 55%",
      "hr": {
       "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 16.9,
-     "streak": 1,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 14.7 pts+reb en 21 min y la línea es 20.5; el modelo proyecta 16.9; la casa paga 1.89 (49% sin margen); el modelo le da 70%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.491,
-      "sc": 0.212
-     },
-     "open": [
-      16.5,
-      1.904
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Under 8.5 REB+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 8.5,
-     "odds": -107,
-     "dec": 1.934,
-     "odds_assumed": false,
-     "p": 0.539,
-     "implied": 0.517,
-     "edge": 0.022,
-     "ev": 0.043,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": 106,
-     "dec_ref": 2.06,
-     "p_model": 0.68,
-     "p_mkt": 0.479,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 7.1,
-     "streak": 4,
-     "watch": {
-      "t": "comb|under|sup|<0.8|par",
-      "why": "suplente: promedia 5.7 reb+ast en 21 min y la línea es 8.5; el modelo proyecta 7.1; la casa paga 1.93 (48% sin margen); el modelo le da 68%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.479,
-      "sc": 0.201
-     },
-     "open": [
-      6.5,
-      1.912
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Nikola Jokić Over 35.5 PTS+REB",
-     "player": "Nikola Jokić",
-     "team": "DEN",
-     "line": 35.5,
-     "odds": -120,
-     "dec": 1.831,
-     "odds_assumed": false,
-     "p": 0.567,
-     "implied": 0.546,
-     "edge": 0.021,
-     "ev": 0.039,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.711,
-     "p_mkt": 0.506,
-     "cand": true,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 46.0,
-     "streak": 0,
-     "watch": {
-      "t": "comb|over|tit|0.95-1.05|par",
-      "why": "titular: promedia 34.2 pts+reb en 36 min y la línea es 35.5; el modelo proyecta 46.0; la casa paga 1.83 (51% sin margen); el modelo le da 71%",
-      "fair": 0.506,
-      "sc": 0.205
-     },
-     "open": [
-      35.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "DeMar DeRozan Under 12.5 PTS+REB",
-     "player": "DeMar DeRozan",
-     "team": "DEN",
-     "line": 12.5,
-     "odds": -128,
-     "dec": 1.78,
-     "odds_assumed": false,
-     "p": 0.583,
-     "implied": 0.562,
-     "edge": 0.022,
-     "ev": 0.039,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.731,
-     "p_mkt": 0.52,
-     "cand": true,
-     "hr": {
-      "l10": [
-       5,
+       4,
        10
       ],
       "h2h": [
@@ -589919,10 +589924,10 @@
      "mean": 9.5,
      "streak": 1,
      "watch": {
-      "t": "comb|under|sup|0.95-1.05|par",
-      "why": "suplente: promedia 12.5 pts+reb en 22 min y la línea es 12.5; el modelo proyecta 9.5; la casa paga 1.78 (52% sin margen); el modelo le da 73%",
-      "fair": 0.52,
-      "sc": 0.211
+      "t": "comb|under|sup|1.05-1.2|par",
+      "why": "suplente: promedia 12.5 pts+reb en 22 min y la línea es 11.5; el modelo proyecta 9.5; la casa paga 1.93 (48% sin margen); el modelo le da 69%",
+      "fair": 0.48,
+      "sc": 0.206
      },
      "open": [
       12.5,
@@ -589935,20 +589940,20 @@
      "player": "Keaton Wagler",
      "team": "LAC",
      "line": 15.5,
-     "odds": -115,
-     "dec": 1.868,
+     "odds": -111,
+     "dec": 1.897,
      "odds_assumed": false,
-     "p": 0.555,
-     "implied": 0.535,
-     "edge": 0.02,
-     "ev": 0.037,
+     "p": 0.55,
+     "implied": 0.527,
+     "edge": 0.023,
+     "ev": 0.043,
      "value": false,
      "stat": "pts",
      "side": "under",
-     "odds_ref": -106,
-     "dec_ref": 1.943,
+     "odds_ref": -104,
+     "dec_ref": 1.962,
      "p_model": 0.694,
-     "p_mkt": 0.496,
+     "p_mkt": 0.488,
      "cand": false,
      "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
      "hr": {
@@ -589972,9 +589977,9 @@
      "streak": 1,
      "watch": {
       "t": "pts|under|sup|<0.8|par",
-      "why": "suplente: promedia 11.4 puntos en 21 min y la línea es 15.5; el modelo proyecta 12.8; la casa paga 1.87 (50% sin margen); el modelo le da 69%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.496,
-      "sc": 0.198
+      "why": "suplente: promedia 11.4 puntos en 21 min y la línea es 15.5; el modelo proyecta 12.8; la casa paga 1.90 (49% sin margen); el modelo le da 69%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.488,
+      "sc": 0.206
      },
      "open": [
       12.5,
@@ -590072,6 +590077,57 @@
     },
     {
      "kind": "prop",
+     "label": "Nikola Jokić Over 24.5 Puntos",
+     "player": "Nikola Jokić",
+     "team": "DEN",
+     "line": 24.5,
+     "odds": -121,
+     "dec": 1.828,
+     "odds_assumed": false,
+     "p": 0.563,
+     "implied": 0.547,
+     "edge": 0.016,
+     "ev": 0.029,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -111,
+     "dec_ref": 1.901,
+     "p_model": 0.694,
+     "p_mkt": 0.507,
+     "cand": true,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "C",
+       "rank": 24,
+       "value": 23.5,
+       "lg": 21.8,
+       "n": 30
+      }
+     },
+     "mean": 33.8,
+     "streak": 0,
+     "watch": {
+      "t": "pts|over|tit|0.95-1.05|par",
+      "why": "titular: promedia 24.0 puntos en 36 min y la línea es 24.5; el modelo proyecta 33.8; la casa paga 1.83 (51% sin margen); el modelo le da 69%",
+      "fair": 0.507,
+      "sc": 0.187
+     },
+     "open": [
+      24.5,
+      1.799
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "DeMar DeRozan Under 9.5 Puntos",
      "player": "DeMar DeRozan",
      "team": "DEN",
@@ -590119,57 +590175,6 @@
      "open": [
       9.5,
       1.89
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Nikola Jokić Over 24.5 Puntos",
-     "player": "Nikola Jokić",
-     "team": "DEN",
-     "line": 24.5,
-     "odds": -123,
-     "dec": 1.813,
-     "odds_assumed": false,
-     "p": 0.566,
-     "implied": 0.552,
-     "edge": 0.014,
-     "ev": 0.026,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.694,
-     "p_mkt": 0.511,
-     "cand": true,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "C",
-       "rank": 24,
-       "value": 23.5,
-       "lg": 21.8,
-       "n": 30
-      }
-     },
-     "mean": 33.8,
-     "streak": 0,
-     "watch": {
-      "t": "pts|over|tit|0.95-1.05|par",
-      "why": "titular: promedia 24.0 puntos en 36 min y la línea es 24.5; el modelo proyecta 33.8; la casa paga 1.81 (51% sin margen); el modelo le da 69%",
-      "fair": 0.511,
-      "sc": 0.183
-     },
-     "open": [
-      24.5,
-      1.799
      ]
     },
     {
@@ -590268,62 +590273,6 @@
       12.5,
       1.744
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Under 4.5 Rebotes",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 4.5,
-     "odds": 102,
-     "dec": 2.018,
-     "odds_assumed": false,
-     "p": 0.506,
-     "implied": 0.496,
-     "edge": 0.01,
-     "ev": 0.02,
-     "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.615,
-     "p_mkt": 0.459,
-     "cand": false,
-     "no_value_why": "sin Unders de rookies ni de quien no jugó la temporada pasada",
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 21,
-       "value": 7.0,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 4.1,
-     "streak": 4,
-     "watch": {
-      "t": "reb|under|sup|<0.8|par",
-      "why": "suplente: promedia 3.3 rebotes en 21 min y la línea es 4.5; el modelo proyecta 4.1; la casa paga 2.02 (46% sin margen); el modelo le da 62%; minutos: sube de 16 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.459,
-      "sc": 0.156
-     },
-     "open": [
-      3.5,
-      2.152
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -590524,20 +590473,20 @@
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 3.5,
-     "odds": -167,
-     "dec": 1.597,
+     "odds": -169,
+     "dec": 1.593,
      "odds_assumed": false,
-     "p": 0.635,
-     "implied": 0.626,
+     "p": 0.636,
+     "implied": 0.628,
      "edge": 0.009,
-     "ev": 0.015,
+     "ev": 0.014,
      "value": true,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -150,
-     "dec_ref": 1.667,
+     "odds_ref": -152,
+     "dec_ref": 1.658,
      "p_model": 0.765,
-     "p_mkt": 0.58,
+     "p_mkt": 0.581,
      "cand": true,
      "hr": {
       "l10": [
@@ -590560,9 +590509,9 @@
      "streak": 13,
      "watch": {
       "t": "reb|under|sup|<0.8|par",
-      "why": "suplente: promedia 2.2 rebotes en 19 min y la línea es 3.5; el modelo proyecta 2.4; la casa paga 1.60 (58% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.58,
-      "sc": 0.185
+      "why": "suplente: promedia 2.2 rebotes en 19 min y la línea es 3.5; el modelo proyecta 2.4; la casa paga 1.59 (58% sin margen); el modelo le da 76%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.581,
+      "sc": 0.184
      },
      "open": [
       3.5,
@@ -590585,12 +590534,12 @@
      "value": false,
      "n_books": 2,
      "best": {
-      "book": "Draft Kings (ESPN)",
+      "book": "DraftKings (ESPN)",
       "line": 10.5,
-      "odds": -106,
-      "dec": 1.943,
+      "odds": -112,
+      "dec": 1.893,
       "p": 0.566,
-      "ev": 0.1
+      "ev": 0.071
      },
      "best_co": {
       "book": "BetPlay",
@@ -590754,95 +590703,6 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Under 0.5 Robos",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": 122,
-     "dec": 2.223,
-     "odds_assumed": false,
-     "p": 0.447,
-     "implied": 0.45,
-     "edge": -0.003,
-     "ev": -0.006,
-     "value": false,
-     "stat": "stl",
-     "side": "under",
-     "odds_ref": 125,
-     "dec_ref": 2.25,
-     "p_model": 0.519,
-     "p_mkt": 0.417,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 11,
-       "value": 1.7,
-       "lg": 1.8,
-       "n": 30
-      }
-     },
-     "mean": 0.7,
-     "streak": 1,
-     "open": [
-      0.5,
-      2.179
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Under 30.5 PTS+AST",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 30.5,
-     "odds": -116,
-     "dec": 1.86,
-     "odds_assumed": false,
-     "p": 0.534,
-     "implied": 0.538,
-     "edge": -0.004,
-     "ev": -0.007,
-     "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.618,
-     "p_mkt": 0.498,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ]
-     },
-     "mean": 28.2,
-     "streak": 0,
-     "watch": {
-      "t": "comb|under|tit|0.95-1.05|par",
-      "why": "titular: promedia 31.5 pts+ast en 36 min y la línea es 30.5; el modelo proyecta 28.2; la casa paga 1.86 (50% sin margen); el modelo le da 62%",
-      "fair": 0.498,
-      "sc": 0.12
-     },
-     "open": [
-      30.5,
-      1.814
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jamal Murray Doble-doble: Sí",
      "player": "Jamal Murray",
      "team": "DEN",
@@ -590876,51 +590736,6 @@
      "open": [
       0.5,
       6.708
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Under 24.5 Puntos",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 24.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.536,
-     "implied": 0.54,
-     "edge": -0.004,
-     "ev": -0.008,
-     "value": false,
-     "stat": "pts",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.619,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 12,
-       "value": 25.7,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 22.6,
-     "streak": 0,
-     "open": [
-      24.5,
-      1.828
      ]
     },
     {
@@ -591021,40 +590836,40 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Under 14.5 PTS+AST",
-     "player": "Cameron Johnson",
+     "label": "Jamal Murray Under 30.5 PTS+AST",
+     "player": "Jamal Murray",
      "team": "DEN",
-     "line": 14.5,
-     "odds": -121,
-     "dec": 1.829,
+     "line": 30.5,
+     "odds": -120,
+     "dec": 1.836,
      "odds_assumed": false,
-     "p": 0.541,
-     "implied": 0.547,
+     "p": 0.538,
+     "implied": 0.545,
      "edge": -0.006,
      "ev": -0.011,
      "value": false,
      "stat": "pa",
      "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.541,
-     "p_mkt": null,
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.618,
+     "p_mkt": 0.504,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       5,
        10
       ],
       "h2h": [
-       1,
-       2
+       3,
+       3
       ]
      },
-     "mean": 14.8,
-     "streak": 3,
+     "mean": 28.2,
+     "streak": 0,
      "open": [
-      14.5,
-      1.846
+      30.5,
+      1.814
      ]
     },
     {
@@ -591146,6 +590961,134 @@
     },
     {
      "kind": "prop",
+     "label": "Kobe Sanders Under 0.5 Robos",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": 118,
+     "dec": 2.179,
+     "odds_assumed": false,
+     "p": 0.453,
+     "implied": 0.459,
+     "edge": -0.006,
+     "ev": -0.013,
+     "value": false,
+     "stat": "stl",
+     "side": "under",
+     "odds_ref": 120,
+     "dec_ref": 2.2,
+     "p_model": 0.519,
+     "p_mkt": 0.425,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 11,
+       "value": 1.7,
+       "lg": 1.8,
+       "n": 30
+      }
+     },
+     "mean": 0.7,
+     "streak": 1,
+     "open": [
+      0.5,
+      2.179
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Under 14.5 PTS+AST",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 14.5,
+     "odds": -122,
+     "dec": 1.822,
+     "odds_assumed": false,
+     "p": 0.541,
+     "implied": 0.549,
+     "edge": -0.008,
+     "ev": -0.014,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -111,
+     "dec_ref": 1.901,
+     "p_model": 0.541,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 14.8,
+     "streak": 3,
+     "open": [
+      14.5,
+      1.846
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Under 24.5 Puntos",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 24.5,
+     "odds": -123,
+     "dec": 1.813,
+     "odds_assumed": false,
+     "p": 0.543,
+     "implied": 0.552,
+     "edge": -0.008,
+     "ev": -0.015,
+     "value": false,
+     "stat": "pts",
+     "side": "under",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.619,
+     "p_mkt": 0.511,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 12,
+       "value": 25.7,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 22.6,
+     "streak": 0,
+     "open": [
+      24.5,
+      1.828
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Cameron Johnson Over 2.5 Asistencias",
      "player": "Cameron Johnson",
      "team": "DEN",
@@ -591187,6 +591130,153 @@
      "open": [
       2.5,
       2.291
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Julian Strawther Over 0.5 Triples",
+     "player": "Julian Strawther",
+     "team": "DEN",
+     "line": 0.5,
+     "odds": -188,
+     "dec": 1.533,
+     "odds_assumed": false,
+     "p": 0.642,
+     "implied": 0.652,
+     "edge": -0.01,
+     "ev": -0.016,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -185,
+     "dec_ref": 1.541,
+     "p_model": 0.731,
+     "p_mkt": 0.604,
+     "cand": false,
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 26,
+       "value": 3.8,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "streak": 0,
+     "watch": {
+      "t": "fg3m|over|sup|>=1.2|par",
+      "why": "suplente: promedia 1.5 triples en 18 min y la línea es 0.5; el modelo proyecta 1.7; la casa paga 1.53 (60% sin margen); el modelo le da 73%",
+      "fair": 0.604,
+      "sc": 0.127
+     },
+     "open": [
+      1.5,
+      2.238
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Under 34.5 PTS+REB+AST",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 34.5,
+     "odds": -112,
+     "dec": 1.892,
+     "odds_assumed": false,
+     "p": 0.519,
+     "implied": 0.528,
+     "edge": -0.01,
+     "ev": -0.018,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.588,
+     "p_mkt": 0.489,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 9,
+       "value": 37.7,
+       "lg": 40.0,
+       "n": 30
+      }
+     },
+     "mean": 32.9,
+     "streak": 0,
+     "open": [
+      34.5,
+      1.877
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Over 0.5 Tapones",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": -123,
+     "dec": 1.815,
+     "odds_assumed": false,
+     "p": 0.541,
+     "implied": 0.551,
+     "edge": -0.01,
+     "ev": -0.018,
+     "value": false,
+     "stat": "blk",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.613,
+     "p_mkt": 0.51,
+     "cand": false,
+     "hr": {
+      "l10": [
+       8,
+       10
+      ],
+      "h2h": [
+       3,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 21,
+       "value": 1.1,
+       "lg": 1.0,
+       "n": 30
+      }
+     },
+     "mean": 1.1,
+     "streak": 3,
+     "watch": {
+      "t": "blk|over|tit|>=1.2|par",
+      "why": "titular: promedia 0.9 tapones en 24 min y la línea es 0.5; el modelo proyecta 1.1; la casa paga 1.81 (51% sin margen)",
+      "fair": 0.51,
+      "sc": 0.103
+     },
+     "open": [
+      0.5,
+      1.89
      ]
     },
     {
@@ -591241,51 +591331,6 @@
      ]
     },
     {
-     "kind": "prop",
-     "label": "Christian Braun Under 18.5 PTS+REB+AST",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 18.5,
-     "odds": -113,
-     "dec": 1.886,
-     "odds_assumed": false,
-     "p": 0.519,
-     "implied": 0.53,
-     "edge": -0.011,
-     "ev": -0.02,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.586,
-     "p_mkt": 0.491,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 17,
-       "value": 36.6,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 17.6,
-     "streak": 3,
-     "open": [
-      18.5,
-      1.868
-     ]
-    },
-    {
      "kind": "total",
      "label": "Under 230.5",
      "player": null,
@@ -591324,6 +591369,51 @@
      "open": [
       230.5,
       1.911
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Christian Braun Under 18.5 PTS+REB+AST",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 18.5,
+     "odds": -115,
+     "dec": 1.872,
+     "odds_assumed": false,
+     "p": 0.522,
+     "implied": 0.534,
+     "edge": -0.012,
+     "ev": -0.023,
+     "value": false,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -106,
+     "dec_ref": 1.943,
+     "p_model": 0.586,
+     "p_mkt": 0.495,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 17,
+       "value": 36.6,
+       "lg": 36.1,
+       "n": 30
+      }
+     },
+     "mean": 17.6,
+     "streak": 3,
+     "open": [
+      18.5,
+      1.868
      ]
     },
     {
@@ -591377,20 +591467,20 @@
      "player": "Cameron Johnson",
      "team": "DEN",
      "line": 1.5,
-     "odds": 134,
-     "dec": 2.342,
+     "odds": 131,
+     "dec": 2.312,
      "odds_assumed": false,
-     "p": 0.417,
-     "implied": 0.427,
-     "edge": -0.01,
-     "ev": -0.025,
+     "p": 0.42,
+     "implied": 0.433,
+     "edge": -0.012,
+     "ev": -0.028,
      "value": false,
      "stat": "fg3m",
      "side": "under",
-     "odds_ref": 144,
-     "dec_ref": 2.44,
+     "odds_ref": 142,
+     "dec_ref": 2.42,
      "p_model": 0.466,
-     "p_mkt": 0.395,
+     "p_mkt": 0.401,
      "cand": false,
      "hr": {
       "l10": [
@@ -591418,75 +591508,24 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Over 0.5 Tapones",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": -131,
-     "dec": 1.765,
-     "odds_assumed": false,
-     "p": 0.551,
-     "implied": 0.567,
-     "edge": -0.015,
-     "ev": -0.027,
-     "value": false,
-     "stat": "blk",
-     "side": "over",
-     "odds_ref": -130,
-     "dec_ref": 1.769,
-     "p_model": 0.613,
-     "p_mkt": 0.525,
-     "cand": false,
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       3,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 21,
-       "value": 1.1,
-       "lg": 1.0,
-       "n": 30
-      }
-     },
-     "mean": 1.1,
-     "streak": 3,
-     "watch": {
-      "t": "blk|over|tit|>=1.2|par",
-      "why": "titular: promedia 0.9 tapones en 24 min y la línea es 0.5; el modelo proyecta 1.1; la casa paga 1.76 (52% sin margen)",
-      "fair": 0.525,
-      "sc": 0.088
-     },
-     "open": [
-      0.5,
-      1.89
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Under 0.5 Tapones",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 0.5,
-     "odds": -468,
-     "dec": 1.214,
+     "odds": -479,
+     "dec": 1.209,
      "odds_assumed": false,
-     "p": 0.801,
-     "implied": 0.824,
-     "edge": -0.023,
-     "ev": -0.028,
+     "p": 0.803,
+     "implied": 0.827,
+     "edge": -0.024,
+     "ev": -0.029,
      "value": false,
      "stat": "blk",
      "side": "under",
-     "odds_ref": -440,
-     "dec_ref": 1.227,
+     "odds_ref": -450,
+     "dec_ref": 1.222,
      "p_model": 0.889,
-     "p_mkt": 0.763,
+     "p_mkt": 0.766,
      "cand": false,
      "hr": {
       "l10": [
@@ -591509,9 +591548,9 @@
      "streak": 11,
      "watch": {
       "t": "blk|under|sup|<0.8|par",
-      "why": "suplente: promedia 0.1 tapones en 19 min y la línea es 0.5; el modelo proyecta 0.1; la casa paga 1.21 (76% sin margen); el modelo le da 89%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
-      "fair": 0.763,
-      "sc": 0.126
+      "why": "suplente: promedia 0.1 tapones en 19 min y la línea es 0.5; el modelo proyecta 0.1; la casa paga 1.21 (77% sin margen); el modelo le da 89%; minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.766,
+      "sc": 0.123
      },
      "open": [
       0.5,
@@ -591565,51 +591604,6 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Under 18.5 PTS+REB+AST",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 18.5,
-     "odds": -138,
-     "dec": 1.725,
-     "odds_assumed": false,
-     "p": 0.562,
-     "implied": 0.58,
-     "edge": -0.018,
-     "ev": -0.031,
-     "value": false,
-     "stat": "pra",
-     "side": "under",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
-     "p_model": 0.562,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 37.6,
-       "lg": 38.1,
-       "n": 30
-      }
-     },
-     "mean": 18.2,
-     "streak": 0,
-     "open": [
-      18.5,
-      1.744
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Brook Lopez Under 13.5 PTS+AST",
      "player": "Brook Lopez",
      "team": "LAC",
@@ -591644,44 +591638,6 @@
      "open": [
       13.5,
       1.685
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Cameron Johnson Under 15.5 PTS+REB",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 15.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.518,
-     "implied": 0.54,
-     "edge": -0.022,
-     "ev": -0.041,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.559,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 15.4,
-     "streak": 0,
-     "open": [
-      15.5,
-      1.84
      ]
     },
     {
@@ -591776,24 +591732,107 @@
     },
     {
      "kind": "prop",
+     "label": "Cameron Johnson Under 15.5 PTS+REB",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 15.5,
+     "odds": -120,
+     "dec": 1.831,
+     "odds_assumed": false,
+     "p": 0.522,
+     "implied": 0.546,
+     "edge": -0.024,
+     "ev": -0.045,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.559,
+     "p_mkt": 0.506,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 15.4,
+     "streak": 0,
+     "open": [
+      15.5,
+      1.84
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Under 1.5 Triples",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 1.5,
+     "odds": -117,
+     "dec": 1.856,
+     "odds_assumed": false,
+     "p": 0.515,
+     "implied": 0.539,
+     "edge": -0.024,
+     "ev": -0.045,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.551,
+     "p_mkt": 0.499,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 14,
+       "value": 2.6,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 1.6,
+     "streak": 0,
+     "open": [
+      1.5,
+      1.771
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Keaton Wagler Under 0.5 Tapones",
      "player": "Keaton Wagler",
      "team": "LAC",
      "line": 0.5,
-     "odds": -543,
-     "dec": 1.184,
+     "odds": -591,
+     "dec": 1.169,
      "odds_assumed": false,
-     "p": 0.808,
-     "implied": 0.844,
-     "edge": -0.037,
-     "ev": -0.043,
+     "p": 0.815,
+     "implied": 0.855,
+     "edge": -0.04,
+     "ev": -0.047,
      "value": false,
      "stat": "blk",
      "side": "under",
-     "odds_ref": -500,
-     "dec_ref": 1.2,
+     "odds_ref": -550,
+     "dec_ref": 1.182,
      "p_model": 0.869,
-     "p_mkt": 0.782,
+     "p_mkt": 0.792,
      "cand": false,
      "hr": {
       "l10": [
@@ -591825,69 +591864,24 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Under 0.5 Robos",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 0.5,
-     "odds": 178,
-     "dec": 2.78,
-     "odds_assumed": false,
-     "p": 0.344,
-     "implied": 0.36,
-     "edge": -0.016,
-     "ev": -0.043,
-     "value": false,
-     "stat": "stl",
-     "side": "under",
-     "odds_ref": 182,
-     "dec_ref": 2.82,
-     "p_model": 0.37,
-     "p_mkt": 0.333,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       2,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 2,
-       "value": 1.1,
-       "lg": 1.6,
-       "n": 30
-      }
-     },
-     "mean": 1.1,
-     "streak": 0,
-     "open": [
-      0.5,
-      2.756
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Jamal Murray Over 0.5 Tapones",
      "player": "Jamal Murray",
      "team": "DEN",
      "line": 0.5,
-     "odds": -117,
-     "dec": 1.852,
+     "odds": -123,
+     "dec": 1.815,
      "odds_assumed": false,
-     "p": 0.516,
-     "implied": 0.54,
-     "edge": -0.024,
-     "ev": -0.044,
+     "p": 0.523,
+     "implied": 0.551,
+     "edge": -0.028,
+     "ev": -0.05,
      "value": false,
      "stat": "blk",
      "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
+     "odds_ref": -120,
+     "dec_ref": 1.833,
      "p_model": 0.554,
-     "p_mkt": 0.5,
+     "p_mkt": 0.51,
      "cand": false,
      "hr": {
       "l10": [
@@ -591910,148 +591904,13 @@
      "streak": 0,
      "watch": {
       "t": "blk|over|tit|>=1.2|par",
-      "why": "titular: promedia 1.0 tapones en 36 min y la línea es 0.5; el modelo proyecta 0.9; la casa paga 1.85 (50% sin margen)",
-      "fair": 0.5,
-      "sc": 0.054
+      "why": "titular: promedia 1.0 tapones en 36 min y la línea es 0.5; el modelo proyecta 0.9; la casa paga 1.81 (51% sin margen)",
+      "fair": 0.51,
+      "sc": 0.044
      },
      "open": [
       0.5,
       1.765
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Under 1.5 Triples",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 1.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.515,
-     "implied": 0.54,
-     "edge": -0.025,
-     "ev": -0.046,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.551,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 2.6,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.6,
-     "streak": 0,
-     "open": [
-      1.5,
-      1.771
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Julian Strawther Over 1.5 Triples",
-     "player": "Julian Strawther",
-     "team": "DEN",
-     "line": 1.5,
-     "odds": 124,
-     "dec": 2.238,
-     "odds_assumed": false,
-     "p": 0.426,
-     "implied": 0.447,
-     "edge": -0.021,
-     "ev": -0.046,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": 125,
-     "dec_ref": 2.25,
-     "p_model": 0.455,
-     "p_mkt": 0.414,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 26,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.7,
-     "streak": 0,
-     "open": [
-      1.5,
-      2.238
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Kobe Sanders Under 1.5 Triples",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 1.5,
-     "odds": -114,
-     "dec": 1.878,
-     "odds_assumed": false,
-     "p": 0.506,
-     "implied": 0.533,
-     "edge": -0.027,
-     "ev": -0.05,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -104,
-     "dec_ref": 1.962,
-     "p_model": 0.535,
-     "p_mkt": 0.493,
-     "cand": false,
-     "hr": {
-      "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 3.5,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.7,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.771
      ]
     },
     {
@@ -592097,6 +591956,51 @@
      "open": [
       0.5,
       1.278
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kobe Sanders Under 1.5 Triples",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 1.5,
+     "odds": -114,
+     "dec": 1.876,
+     "odds_assumed": false,
+     "p": 0.506,
+     "implied": 0.533,
+     "edge": -0.027,
+     "ev": -0.051,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": -106,
+     "dec_ref": 1.943,
+     "p_model": 0.535,
+     "p_mkt": 0.494,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 20,
+       "value": 3.5,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.771
      ]
     },
     {
@@ -592156,24 +592060,24 @@
     },
     {
      "kind": "prop",
-     "label": "Christian Braun Over 7.5 REB+AST",
+     "label": "Christian Braun Over 6.5 REB+AST",
      "player": "Christian Braun",
      "team": "DEN",
-     "line": 7.5,
-     "odds": 104,
-     "dec": 2.04,
+     "line": 6.5,
+     "odds": -173,
+     "dec": 1.576,
      "odds_assumed": false,
-     "p": 0.464,
-     "implied": 0.49,
-     "edge": -0.026,
-     "ev": -0.053,
+     "p": 0.6,
+     "implied": 0.634,
+     "edge": -0.035,
+     "ev": -0.054,
      "value": false,
      "stat": "ra",
      "side": "over",
-     "odds_ref": 110,
-     "dec_ref": 2.1,
-     "p_model": 0.488,
-     "p_mkt": 0.454,
+     "odds_ref": -155,
+     "dec_ref": 1.645,
+     "p_model": 0.6,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
@@ -592243,20 +592147,20 @@
      "player": "Cameron Johnson",
      "team": "DEN",
      "line": 0.5,
-     "odds": -413,
-     "dec": 1.242,
+     "odds": -424,
+     "dec": 1.236,
      "odds_assumed": false,
-     "p": 0.76,
-     "implied": 0.805,
-     "edge": -0.045,
-     "ev": -0.056,
+     "p": 0.763,
+     "implied": 0.809,
+     "edge": -0.047,
+     "ev": -0.057,
      "value": false,
      "stat": "blk",
      "side": "under",
-     "odds_ref": -380,
-     "dec_ref": 1.263,
+     "odds_ref": -390,
+     "dec_ref": 1.256,
      "p_model": 0.794,
-     "p_mkt": 0.745,
+     "p_mkt": 0.749,
      "cand": false,
      "hr": {
       "l10": [
@@ -592329,40 +592233,92 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Over 5.5 REB+AST",
+     "label": "Cameron Johnson Under 17.5 PTS+REB+AST",
      "player": "Cameron Johnson",
      "team": "DEN",
-     "line": 5.5,
-     "odds": -124,
-     "dec": 1.804,
+     "line": 17.5,
+     "odds": -112,
+     "dec": 1.894,
      "odds_assumed": false,
-     "p": 0.521,
-     "implied": 0.554,
-     "edge": -0.034,
-     "ev": -0.061,
+     "p": 0.496,
+     "implied": 0.528,
+     "edge": -0.032,
+     "ev": -0.06,
      "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.538,
-     "p_mkt": 0.513,
+     "stat": "pra",
+     "side": "under",
+     "odds_ref": -102,
+     "dec_ref": 1.98,
+     "p_model": 0.513,
+     "p_mkt": 0.489,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       5,
        10
       ],
       "h2h": [
        1,
        2
-      ]
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 14,
+       "value": 37.6,
+       "lg": 38.1,
+       "n": 30
+      }
      },
-     "mean": 6.1,
+     "mean": 18.2,
      "streak": 0,
      "open": [
-      5.5,
-      1.819
+      18.5,
+      1.744
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Under 0.5 Robos",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 0.5,
+     "odds": 163,
+     "dec": 2.625,
+     "odds_assumed": false,
+     "p": 0.358,
+     "implied": 0.381,
+     "edge": -0.023,
+     "ev": -0.061,
+     "value": false,
+     "stat": "stl",
+     "side": "under",
+     "odds_ref": 165,
+     "dec_ref": 2.65,
+     "p_model": 0.37,
+     "p_mkt": 0.353,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       2,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 2,
+       "value": 1.1,
+       "lg": 1.6,
+       "n": 30
+      }
+     },
+     "mean": 1.1,
+     "streak": 0,
+     "open": [
+      0.5,
+      2.756
      ]
     },
     {
@@ -592371,20 +592327,20 @@
      "player": "Cameron Johnson",
      "team": "DEN",
      "line": 3.5,
-     "odds": -147,
-     "dec": 1.68,
+     "odds": -148,
+     "dec": 1.678,
      "odds_assumed": false,
-     "p": 0.558,
-     "implied": 0.595,
+     "p": 0.559,
+     "implied": 0.596,
      "edge": -0.037,
      "ev": -0.062,
      "value": false,
      "stat": "reb",
      "side": "under",
-     "odds_ref": -133,
-     "dec_ref": 1.752,
+     "odds_ref": -134,
+     "dec_ref": 1.746,
      "p_model": 0.575,
-     "p_mkt": 0.551,
+     "p_mkt": 0.552,
      "cand": false,
      "hr": {
       "l10": [
@@ -592408,6 +592364,44 @@
      "open": [
       3.5,
       1.669
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Over 5.5 REB+AST",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 5.5,
+     "odds": -127,
+     "dec": 1.787,
+     "odds_assumed": false,
+     "p": 0.524,
+     "implied": 0.56,
+     "edge": -0.035,
+     "ev": -0.063,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.538,
+     "p_mkt": 0.518,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 6.1,
+     "streak": 0,
+     "open": [
+      5.5,
+      1.819
      ]
     },
     {
@@ -592461,8 +592455,8 @@
      "player": "Jamal Murray",
      "team": "DEN",
      "line": 1.5,
-     "odds": 176,
-     "dec": 2.757,
+     "odds": 175,
+     "dec": 2.753,
      "odds_assumed": false,
      "p": 0.339,
      "implied": 0.363,
@@ -592547,6 +592541,141 @@
     },
     {
      "kind": "prop",
+     "label": "Christian Braun Under 1.5 Robos",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 1.5,
+     "odds": -217,
+     "dec": 1.462,
+     "odds_assumed": false,
+     "p": 0.638,
+     "implied": 0.684,
+     "edge": -0.046,
+     "ev": -0.067,
+     "value": false,
+     "stat": "stl",
+     "side": "under",
+     "odds_ref": -210,
+     "dec_ref": 1.476,
+     "p_model": 0.649,
+     "p_mkt": 0.633,
+     "cand": false,
+     "hr": {
+      "l10": [
+       9,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 23,
+       "value": 2.0,
+       "lg": 1.8,
+       "n": 30
+      }
+     },
+     "mean": 1.3,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.481
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Under 4.5 Rebotes",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 4.5,
+     "odds": -101,
+     "dec": 1.987,
+     "odds_assumed": false,
+     "p": 0.47,
+     "implied": 0.503,
+     "edge": -0.034,
+     "ev": -0.067,
+     "value": false,
+     "stat": "reb",
+     "side": "under",
+     "odds_ref": 110,
+     "dec_ref": 2.1,
+     "p_model": 0.478,
+     "p_mkt": 0.466,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 24,
+       "value": 10.6,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.1,
+     "streak": 0,
+     "open": [
+      4.5,
+      1.991
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Over 0.5 Robos",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": 129,
+     "dec": 2.293,
+     "odds_assumed": false,
+     "p": 0.407,
+     "implied": 0.436,
+     "edge": -0.029,
+     "ev": -0.067,
+     "value": false,
+     "stat": "stl",
+     "side": "over",
+     "odds_ref": 132,
+     "dec_ref": 2.32,
+     "p_model": 0.414,
+     "p_mkt": 0.404,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 4,
+       "value": 1.2,
+       "lg": 1.6,
+       "n": 30
+      }
+     },
+     "mean": 0.6,
+     "streak": 0,
+     "open": [
+      0.5,
+      2.382
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Christian Braun Under 2.5 Asistencias",
      "player": "Christian Braun",
      "team": "DEN",
@@ -592596,20 +592725,20 @@
      "player": "Jamal Murray",
      "team": "DEN",
      "line": 2.5,
-     "odds": -112,
-     "dec": 1.892,
+     "odds": -113,
+     "dec": 1.885,
      "odds_assumed": false,
-     "p": 0.492,
-     "implied": 0.528,
+     "p": 0.493,
+     "implied": 0.531,
      "edge": -0.037,
-     "ev": -0.069,
+     "ev": -0.07,
      "value": false,
      "stat": "fg3m",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
      "p_model": 0.498,
-     "p_mkt": 0.489,
+     "p_mkt": 0.491,
      "cand": false,
      "hr": {
       "l10": [
@@ -592633,51 +592762,6 @@
      "open": [
       2.5,
       1.848
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Over 0.5 Robos",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": 127,
-     "dec": 2.267,
-     "odds_assumed": false,
-     "p": 0.41,
-     "implied": 0.441,
-     "edge": -0.031,
-     "ev": -0.07,
-     "value": false,
-     "stat": "stl",
-     "side": "over",
-     "odds_ref": 130,
-     "dec_ref": 2.3,
-     "p_model": 0.414,
-     "p_mkt": 0.408,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 4,
-       "value": 1.2,
-       "lg": 1.6,
-       "n": 30
-      }
-     },
-     "mean": 0.6,
-     "streak": 0,
-     "open": [
-      0.5,
-      2.382
      ]
     },
     {
@@ -592777,51 +592861,6 @@
      ]
     },
     {
-     "kind": "prop",
-     "label": "Christian Braun Under 1.5 Robos",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 1.5,
-     "odds": -225,
-     "dec": 1.444,
-     "odds_assumed": false,
-     "p": 0.644,
-     "implied": 0.692,
-     "edge": -0.049,
-     "ev": -0.071,
-     "value": false,
-     "stat": "stl",
-     "side": "under",
-     "odds_ref": -220,
-     "dec_ref": 1.455,
-     "p_model": 0.649,
-     "p_mkt": 0.641,
-     "cand": false,
-     "hr": {
-      "l10": [
-       9,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 23,
-       "value": 2.0,
-       "lg": 1.8,
-       "n": 30
-      }
-     },
-     "mean": 1.3,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.481
-     ]
-    },
-    {
      "kind": "total",
      "label": "Over 230.5",
      "player": null,
@@ -592837,12 +592876,12 @@
      "value": false,
      "n_books": 2,
      "best": {
-      "book": "Draft Kings (ESPN)",
-      "line": 229.5,
-      "odds": -108,
-      "dec": 1.926,
-      "p": 0.503,
-      "ev": -0.031
+      "book": "DraftKings (ESPN)",
+      "line": 228.5,
+      "odds": -115,
+      "dec": 1.87,
+      "p": 0.523,
+      "ev": -0.022
      },
      "best_co": {
       "book": "BetPlay",
@@ -593067,38 +593106,28 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Under 0.5 Robos",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": -177,
-     "dec": 1.565,
+     "label": "Jamal Murray Over 2.5 Triples",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 2.5,
+     "odds": -122,
+     "dec": 1.82,
      "odds_assumed": false,
-     "p": 0.59,
-     "implied": 0.639,
-     "edge": -0.049,
-     "ev": -0.077,
+     "p": 0.506,
+     "implied": 0.549,
+     "edge": -0.043,
+     "ev": -0.078,
      "value": false,
-     "stat": "stl",
-     "side": "under",
-     "odds_ref": -170,
-     "dec_ref": 1.588,
-     "p_model": 0.586,
-     "p_mkt": 0.592,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -113,
+     "dec_ref": 1.885,
+     "p_model": 0.501,
+     "p_mkt": 0.509,
      "cand": false,
-     "err": {
-      "r": "R",
-      "why": "promedia 0.5 robos (24 min) y la línea es 0.5; la casa paga 1.56 (59% sin margen)",
-      "p": 0.77,
-      "ev": 0.205,
-      "hit": 0.75,
-      "casa": 0.572,
-      "n": 92,
-      "per": "1-30 nov"
-     },
      "hr": {
       "l10": [
-       7,
+       5,
        10
       ],
       "h2h": [
@@ -593106,18 +593135,24 @@
        3
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 4,
-       "value": 1.2,
-       "lg": 1.6,
+       "pos": "PG",
+       "rank": 6,
+       "value": 3.3,
+       "lg": 3.7,
        "n": 30
       }
      },
-     "mean": 0.6,
-     "streak": 3,
+     "mean": 2.8,
+     "streak": 2,
+     "watch": {
+      "t": "fg3m|over|tit|>=1.2|par",
+      "why": "titular: promedia 3.1 triples en 36 min y la línea es 2.5; el modelo proyecta 2.8; la casa paga 1.82 (51% sin margen)",
+      "fair": 0.509,
+      "sc": -0.008
+     },
      "open": [
-      0.5,
-      1.515
+      2.5,
+      1.856
      ]
     },
     {
@@ -593126,8 +593161,8 @@
      "player": "Jamal Murray",
      "team": "DEN",
      "line": 1.5,
-     "odds": -254,
-     "dec": 1.394,
+     "odds": -253,
+     "dec": 1.395,
      "odds_assumed": false,
      "p": 0.661,
      "implied": 0.717,
@@ -593136,16 +593171,16 @@
      "value": false,
      "stat": "stl",
      "side": "under",
-     "odds_ref": -235,
-     "dec_ref": 1.426,
+     "odds_ref": -233,
+     "dec_ref": 1.429,
      "p_model": 0.655,
      "p_mkt": 0.664,
      "cand": false,
      "err": {
       "r": "R",
-      "why": "promedia 1.4 robos (36 min) y la línea es 1.5; la casa paga 1.39 (66% sin margen)",
+      "why": "promedia 1.4 robos (36 min) y la línea es 1.5; la casa paga 1.40 (66% sin margen)",
       "p": 0.842,
-      "ev": 0.174,
+      "ev": 0.175,
       "hit": 0.75,
       "casa": 0.572,
       "n": 92,
@@ -593173,57 +593208,6 @@
      "open": [
       1.5,
       1.399
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Over 2.5 Triples",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 2.5,
-     "odds": -123,
-     "dec": 1.813,
-     "odds_assumed": false,
-     "p": 0.508,
-     "implied": 0.552,
-     "edge": -0.044,
-     "ev": -0.079,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.501,
-     "p_mkt": 0.511,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 6,
-       "value": 3.3,
-       "lg": 3.7,
-       "n": 30
-      }
-     },
-     "mean": 2.8,
-     "streak": 2,
-     "watch": {
-      "t": "fg3m|over|tit|>=1.2|par",
-      "why": "titular: promedia 3.1 triples en 36 min y la línea es 2.5; el modelo proyecta 2.8; la casa paga 1.81 (51% sin margen)",
-      "fair": 0.511,
-      "sc": -0.01
-     },
-     "open": [
-      2.5,
-      1.856
      ]
     },
     {
@@ -593273,47 +593257,108 @@
     },
     {
      "kind": "prop",
-     "label": "Christian Braun Over 1.5 Robos",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 1.5,
-     "odds": 158,
-     "dec": 2.581,
+     "label": "Brook Lopez Under 0.5 Robos",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": -181,
+     "dec": 1.553,
      "odds_assumed": false,
-     "p": 0.356,
-     "implied": 0.388,
-     "edge": -0.031,
-     "ev": -0.08,
+     "p": 0.593,
+     "implied": 0.644,
+     "edge": -0.051,
+     "ev": -0.079,
      "value": false,
      "stat": "stl",
-     "side": "over",
-     "odds_ref": 160,
-     "dec_ref": 2.6,
-     "p_model": 0.351,
-     "p_mkt": 0.359,
+     "side": "under",
+     "odds_ref": -175,
+     "dec_ref": 1.571,
+     "p_model": 0.586,
+     "p_mkt": 0.596,
      "cand": false,
+     "err": {
+      "r": "R",
+      "why": "promedia 0.5 robos (24 min) y la línea es 0.5; la casa paga 1.55 (60% sin margen)",
+      "p": 0.774,
+      "ev": 0.202,
+      "hit": 0.75,
+      "casa": 0.572,
+      "n": 92,
+      "per": "1-30 nov"
+     },
      "hr": {
       "l10": [
-       1,
+       7,
        10
       ],
       "h2h": [
        1,
-       2
+       3
       ],
       "dvp": {
-       "pos": "SG",
-       "rank": 23,
-       "value": 2.0,
-       "lg": 1.8,
+       "pos": "PF",
+       "rank": 4,
+       "value": 1.2,
+       "lg": 1.6,
        "n": 30
       }
      },
-     "mean": 1.3,
-     "streak": 0,
+     "mean": 0.6,
+     "streak": 3,
      "open": [
-      1.5,
-      2.469
+      0.5,
+      1.515
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Over 4.5 Rebotes",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 4.5,
+     "odds": -136,
+     "dec": 1.734,
+     "odds_assumed": false,
+     "p": 0.53,
+     "implied": 0.577,
+     "edge": -0.046,
+     "ev": -0.08,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.522,
+     "p_mkt": 0.534,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 24,
+       "value": 10.6,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 5.1,
+     "streak": 1,
+     "watch": {
+      "t": "reb|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 5.1 rebotes en 24 min y la línea es 4.5; el modelo proyecta 5.1; la casa paga 1.73 (53% sin margen)",
+      "fair": 0.534,
+      "sc": -0.012
+     },
+     "open": [
+      4.5,
+      1.731
      ]
     },
     {
@@ -593369,63 +593414,85 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Over 4.5 Rebotes",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 4.5,
-     "odds": -132,
-     "dec": 1.757,
+     "label": "Cameron Johnson Over 0.5 Robos",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 0.5,
+     "odds": -232,
+     "dec": 1.43,
      "odds_assumed": false,
-     "p": 0.522,
-     "implied": 0.569,
-     "edge": -0.047,
-     "ev": -0.083,
+     "p": 0.642,
+     "implied": 0.699,
+     "edge": -0.057,
+     "ev": -0.082,
      "value": false,
-     "stat": "reb",
+     "stat": "stl",
      "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.522,
-     "p_mkt": null,
+     "odds_ref": -225,
+     "dec_ref": 1.444,
+     "p_model": 0.63,
+     "p_mkt": 0.647,
      "cand": false,
      "hr": {
       "l10": [
-       4,
+       8,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 2,
+       "value": 1.1,
+       "lg": 1.6,
+       "n": 30
+      }
+     },
+     "mean": 1.1,
+     "streak": 4,
+     "open": [
+      0.5,
+      1.395
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Under 5.5 REB+AST",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 5.5,
+     "odds": -109,
+     "dec": 1.922,
+     "odds_assumed": false,
+     "p": 0.476,
+     "implied": 0.52,
+     "edge": -0.044,
+     "ev": -0.085,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -103,
+     "dec_ref": 1.971,
+     "p_model": 0.462,
+     "p_mkt": 0.482,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
        10
       ],
       "h2h": [
        1,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 24,
-       "value": 10.6,
-       "lg": 10.1,
-       "n": 30
-      }
+       2
+      ]
      },
-     "mean": 5.1,
-     "streak": 1,
-     "watch": {
-      "t": "reb|over|tit|1.05-1.2|sin",
-      "why": "titular: promedia 5.1 rebotes en 24 min y la línea es 4.5; el modelo proyecta 5.1; la casa paga 1.76 (55% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.55,
-      "sc": -0.028
-     },
-     "err": {
-      "r": "T",
-      "why": "titular: promedia 5.1 rebotes en 24 min y la línea es 4.5; el modelo proyecta 5.1; la casa paga 1.76 (55% sin margen, estimado); Over y Under en líneas distintas. Este tipo de oferta le ganó a la casa en 2026-11b y 2026-12a",
-      "p": 0.64,
-      "ev": 0.124,
-      "hit": 0.667,
-      "casa": 0.577,
-      "n": 90,
-      "per": "2026-11b y 2026-12a"
-     },
+     "mean": 6.1,
+     "streak": 3,
      "open": [
-      4.5,
-      1.731
+      5.5,
+      1.886
      ]
     },
     {
@@ -593471,85 +593538,137 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Under 5.5 Rebotes",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 5.5,
-     "odds": -198,
-     "dec": 1.506,
+     "label": "Christian Braun Over 1.5 Robos",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 1.5,
+     "odds": 153,
+     "dec": 2.526,
      "odds_assumed": false,
-     "p": 0.607,
-     "implied": 0.664,
-     "edge": -0.057,
+     "p": 0.362,
+     "implied": 0.396,
+     "edge": -0.034,
      "ev": -0.086,
      "value": false,
-     "stat": "reb",
-     "side": "under",
-     "odds_ref": -175,
-     "dec_ref": 1.571,
-     "p_model": 0.607,
-     "p_mkt": null,
+     "stat": "stl",
+     "side": "over",
+     "odds_ref": 155,
+     "dec_ref": 2.55,
+     "p_model": 0.351,
+     "p_mkt": 0.367,
      "cand": false,
      "hr": {
       "l10": [
-       6,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 24,
-       "value": 10.6,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 5.1,
-     "streak": 0,
-     "open": [
-      4.5,
-      1.991
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Cameron Johnson Under 5.5 REB+AST",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 5.5,
-     "odds": -111,
-     "dec": 1.902,
-     "odds_assumed": false,
-     "p": 0.479,
-     "implied": 0.526,
-     "edge": -0.046,
-     "ev": -0.088,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -103,
-     "dec_ref": 1.971,
-     "p_model": 0.462,
-     "p_mkt": 0.487,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
+       1,
        10
       ],
       "h2h": [
        1,
        2
-      ]
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 23,
+       "value": 2.0,
+       "lg": 1.8,
+       "n": 30
+      }
      },
-     "mean": 6.1,
-     "streak": 3,
+     "mean": 1.3,
+     "streak": 0,
      "open": [
-      5.5,
-      1.886
+      1.5,
+      2.469
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Over 17.5 PTS+REB+AST",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 17.5,
+     "odds": -123,
+     "dec": 1.811,
+     "odds_assumed": false,
+     "p": 0.504,
+     "implied": 0.552,
+     "edge": -0.048,
+     "ev": -0.087,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.487,
+     "p_mkt": 0.511,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 14,
+       "value": 37.6,
+       "lg": 38.1,
+       "n": 30
+      }
+     },
+     "mean": 18.2,
+     "streak": 1,
+     "open": [
+      17.5,
+      1.829
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Over 3.5 Rebotes",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 3.5,
+     "odds": 107,
+     "dec": 2.066,
+     "odds_assumed": false,
+     "p": 0.441,
+     "implied": 0.484,
+     "edge": -0.043,
+     "ev": -0.088,
+     "value": false,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": 115,
+     "dec_ref": 2.15,
+     "p_model": 0.425,
+     "p_mkt": 0.448,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 4,
+       "value": 9.1,
+       "lg": 10.1,
+       "n": 30
+      }
+     },
+     "mean": 3.4,
+     "streak": 1,
+     "open": [
+      3.5,
+      2.08
      ]
     },
     {
@@ -593595,51 +593714,6 @@
      "open": [
       4.5,
       1.647
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Cameron Johnson Over 3.5 Rebotes",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 3.5,
-     "odds": 106,
-     "dec": 2.062,
-     "odds_assumed": false,
-     "p": 0.442,
-     "implied": 0.485,
-     "edge": -0.043,
-     "ev": -0.089,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": 115,
-     "dec_ref": 2.15,
-     "p_model": 0.425,
-     "p_mkt": 0.449,
-     "cand": false,
-     "hr": {
-      "l10": [
-       3,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 4,
-       "value": 9.1,
-       "lg": 10.1,
-       "n": 30
-      }
-     },
-     "mean": 3.4,
-     "streak": 1,
-     "open": [
-      3.5,
-      2.08
      ]
     },
     {
@@ -593695,140 +593769,12 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Over 0.5 Robos",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 0.5,
-     "odds": -258,
-     "dec": 1.388,
-     "odds_assumed": false,
-     "p": 0.656,
-     "implied": 0.72,
-     "edge": -0.065,
-     "ev": -0.09,
-     "value": false,
-     "stat": "stl",
-     "side": "over",
-     "odds_ref": -245,
-     "dec_ref": 1.408,
-     "p_model": 0.63,
-     "p_mkt": 0.667,
-     "cand": false,
-     "hr": {
-      "l10": [
-       8,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 2,
-       "value": 1.1,
-       "lg": 1.6,
-       "n": 30
-      }
-     },
-     "mean": 1.1,
-     "streak": 4,
-     "open": [
-      0.5,
-      1.395
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Christian Braun Under 7.5 REB+AST",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 7.5,
-     "odds": -144,
-     "dec": 1.696,
-     "odds_assumed": false,
-     "p": 0.536,
-     "implied": 0.59,
-     "edge": -0.054,
-     "ev": -0.091,
-     "value": false,
-     "stat": "ra",
-     "side": "under",
-     "odds_ref": -134,
-     "dec_ref": 1.746,
-     "p_model": 0.512,
-     "p_mkt": 0.546,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 7.7,
-     "streak": 0,
-     "open": [
-      7.5,
-      1.696
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Julian Strawther Under 1.5 Triples",
-     "player": "Julian Strawther",
-     "team": "DEN",
-     "line": 1.5,
-     "odds": -173,
-     "dec": 1.579,
-     "odds_assumed": false,
-     "p": 0.574,
-     "implied": 0.633,
-     "edge": -0.059,
-     "ev": -0.094,
-     "value": false,
-     "stat": "fg3m",
-     "side": "under",
-     "odds_ref": -170,
-     "dec_ref": 1.588,
-     "p_model": 0.545,
-     "p_mkt": 0.586,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       2,
-       3
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 26,
-       "value": 3.8,
-       "lg": 3.4,
-       "n": 30
-      }
-     },
-     "mean": 1.7,
-     "streak": 1,
-     "open": [
-      1.5,
-      1.579
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 1.5 Triples",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 1.5,
      "odds": -121,
-     "dec": 1.827,
+     "dec": 1.828,
      "odds_assumed": false,
      "p": 0.494,
      "implied": 0.547,
@@ -593837,10 +593783,10 @@
      "value": false,
      "stat": "fg3m",
      "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -112,
+     "dec_ref": 1.893,
      "p_model": 0.465,
-     "p_mkt": 0.507,
+     "p_mkt": 0.506,
      "cand": false,
      "hr": {
       "l10": [
@@ -593864,6 +593810,51 @@
      "open": [
       1.5,
       1.941
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Under 0.5 Tapones",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 0.5,
+     "odds": -112,
+     "dec": 1.89,
+     "odds_assumed": false,
+     "p": 0.477,
+     "implied": 0.529,
+     "edge": -0.052,
+     "ev": -0.099,
+     "value": false,
+     "stat": "blk",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.446,
+     "p_mkt": 0.49,
+     "cand": false,
+     "hr": {
+      "l10": [
+       3,
+       10
+      ],
+      "h2h": [
+       2,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 25,
+       "value": 0.7,
+       "lg": 0.6,
+       "n": 30
+      }
+     },
+     "mean": 0.9,
+     "streak": 1,
+     "open": [
+      0.5,
+      1.948
      ]
     },
     {
@@ -593953,57 +593944,6 @@
      "open": [
       9.5,
       1.623
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Over 1.5 Triples",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 1.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.485,
-     "implied": 0.54,
-     "edge": -0.055,
-     "ev": -0.102,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.449,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 2.6,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.6,
-     "streak": 2,
-     "watch": {
-      "t": "fg3m|over|tit|1.05-1.2|par",
-      "why": "titular: promedia 1.7 triples en 24 min y la línea es 1.5; el modelo proyecta 1.6; la casa paga 1.85 (50% sin margen)",
-      "fair": 0.5,
-      "sc": -0.051
-     },
-     "open": [
-      1.5,
-      1.941
      ]
     },
     {
@@ -594098,47 +594038,136 @@
     },
     {
      "kind": "prop",
-     "label": "Jamal Murray Under 0.5 Tapones",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 0.5,
-     "odds": -117,
-     "dec": 1.852,
+     "label": "Brook Lopez Over 1.5 Triples",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 1.5,
+     "odds": -118,
+     "dec": 1.848,
      "odds_assumed": false,
-     "p": 0.484,
-     "implied": 0.54,
+     "p": 0.485,
+     "implied": 0.541,
      "edge": -0.056,
-     "ev": -0.104,
+     "ev": -0.103,
      "value": false,
-     "stat": "blk",
-     "side": "under",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.446,
-     "p_mkt": 0.5,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -109,
+     "dec_ref": 1.917,
+     "p_model": 0.449,
+     "p_mkt": 0.501,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       4,
        10
       ],
       "h2h": [
-       2,
+       1,
        3
       ],
       "dvp": {
-       "pos": "PG",
-       "rank": 25,
-       "value": 0.7,
-       "lg": 0.6,
+       "pos": "PF",
+       "rank": 14,
+       "value": 2.6,
+       "lg": 2.6,
        "n": 30
       }
      },
-     "mean": 0.9,
+     "mean": 1.6,
+     "streak": 2,
+     "watch": {
+      "t": "fg3m|over|tit|1.05-1.2|par",
+      "why": "titular: promedia 1.7 triples en 24 min y la línea es 1.5; el modelo proyecta 1.6; la casa paga 1.85 (50% sin margen)",
+      "fair": 0.501,
+      "sc": -0.052
+     },
+     "open": [
+      1.5,
+      1.941
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Over 1.5 Triples",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 1.5,
+     "odds": -184,
+     "dec": 1.545,
+     "odds_assumed": false,
+     "p": 0.58,
+     "implied": 0.647,
+     "edge": -0.067,
+     "ev": -0.104,
+     "value": false,
+     "stat": "fg3m",
+     "side": "over",
+     "odds_ref": -162,
+     "dec_ref": 1.617,
+     "p_model": 0.534,
+     "p_mkt": 0.599,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 21,
+       "value": 2.7,
+       "lg": 2.6,
+       "n": 30
+      }
+     },
+     "mean": 1.9,
+     "streak": 2,
+     "open": [
+      1.5,
+      1.545
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Cameron Johnson Over 15.5 PTS+REB",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 15.5,
+     "odds": -115,
+     "dec": 1.873,
+     "odds_assumed": false,
+     "p": 0.478,
+     "implied": 0.534,
+     "edge": -0.056,
+     "ev": -0.104,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.441,
+     "p_mkt": 0.494,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 15.4,
      "streak": 1,
      "open": [
-      0.5,
-      1.948
+      15.5,
+      1.864
      ]
     },
     {
@@ -594184,89 +594213,6 @@
      "open": [
       2.5,
       1.637
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Cameron Johnson Over 1.5 Triples",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 1.5,
-     "odds": -188,
-     "dec": 1.531,
-     "odds_assumed": false,
-     "p": 0.583,
-     "implied": 0.653,
-     "edge": -0.07,
-     "ev": -0.107,
-     "value": false,
-     "stat": "fg3m",
-     "side": "over",
-     "odds_ref": -168,
-     "dec_ref": 1.595,
-     "p_model": 0.534,
-     "p_mkt": 0.605,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 21,
-       "value": 2.7,
-       "lg": 2.6,
-       "n": 30
-      }
-     },
-     "mean": 1.9,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.545
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Cameron Johnson Over 15.5 PTS+REB",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 15.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.482,
-     "implied": 0.54,
-     "edge": -0.058,
-     "ev": -0.107,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.441,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 15.4,
-     "streak": 1,
-     "open": [
-      15.5,
-      1.864
      ]
     },
     {
@@ -594566,69 +594512,24 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Over 17.5 PTS+REB+AST",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 17.5,
-     "odds": -123,
-     "dec": 1.814,
-     "odds_assumed": false,
-     "p": 0.487,
-     "implied": 0.551,
-     "edge": -0.064,
-     "ev": -0.117,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.487,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 14,
-       "value": 37.6,
-       "lg": 38.1,
-       "n": 30
-      }
-     },
-     "mean": 18.2,
-     "streak": 1,
-     "open": [
-      17.5,
-      1.829
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 0.5 Robos",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 0.5,
-     "odds": -170,
-     "dec": 1.587,
+     "odds": -164,
+     "dec": 1.61,
      "odds_assumed": false,
-     "p": 0.553,
-     "implied": 0.63,
-     "edge": -0.077,
-     "ev": -0.123,
+     "p": 0.547,
+     "implied": 0.621,
+     "edge": -0.074,
+     "ev": -0.12,
      "value": false,
      "stat": "stl",
      "side": "over",
-     "odds_ref": -165,
-     "dec_ref": 1.606,
+     "odds_ref": -160,
+     "dec_ref": 1.625,
      "p_model": 0.481,
-     "p_mkt": 0.583,
+     "p_mkt": 0.575,
      "cand": false,
      "hr": {
       "l10": [
@@ -594649,99 +594550,15 @@
      },
      "mean": 0.7,
      "streak": 0,
+     "watch": {
+      "t": "stl|over|sup|>=1.2|par",
+      "why": "suplente: promedia 0.7 robos en 19 min y la línea es 0.5; el modelo proyecta 0.7; la casa paga 1.61 (57% sin margen); minutos: sube de 12 a 26 min en sus últimos 3 partidos; coincide con: falta Derrick Jones Jr., falta Kris Dunn, falta Rui Hachimura (hoy ya no aplica)",
+      "fair": 0.575,
+      "sc": -0.094
+     },
      "open": [
       0.5,
       1.61
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Christian Braun Over 18.5 PTS+REB+AST",
-     "player": "Christian Braun",
-     "team": "DEN",
-     "line": 18.5,
-     "odds": -122,
-     "dec": 1.819,
-     "odds_assumed": false,
-     "p": 0.481,
-     "implied": 0.55,
-     "edge": -0.069,
-     "ev": -0.126,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.414,
-     "p_mkt": 0.509,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       2
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 17,
-       "value": 36.6,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 17.6,
-     "streak": 0,
-     "open": [
-      18.5,
-      1.836
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Brook Lopez Under 0.5 Tapones",
-     "player": "Brook Lopez",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": -106,
-     "dec": 1.948,
-     "odds_assumed": false,
-     "p": 0.449,
-     "implied": 0.513,
-     "edge": -0.064,
-     "ev": -0.126,
-     "value": false,
-     "stat": "blk",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.387,
-     "p_mkt": 0.475,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "PF",
-       "rank": 21,
-       "value": 1.1,
-       "lg": 1.0,
-       "n": 30
-      }
-     },
-     "mean": 1.1,
-     "streak": 0,
-     "open": [
-      0.5,
-      1.815
      ]
     },
     {
@@ -594750,20 +594567,20 @@
      "player": "Cameron Johnson",
      "team": "DEN",
      "line": 0.5,
-     "odds": 264,
-     "dec": 3.638,
+     "odds": 269,
+     "dec": 3.69,
      "odds_assumed": false,
-     "p": 0.24,
-     "implied": 0.275,
-     "edge": -0.035,
-     "ev": -0.127,
+     "p": 0.237,
+     "implied": 0.271,
+     "edge": -0.034,
+     "ev": -0.124,
      "value": false,
      "stat": "blk",
      "side": "over",
-     "odds_ref": 270,
-     "dec_ref": 3.7,
+     "odds_ref": 275,
+     "dec_ref": 3.75,
      "p_model": 0.206,
-     "p_mkt": 0.255,
+     "p_mkt": 0.251,
      "cand": false,
      "hr": {
       "l10": [
@@ -594787,6 +594604,51 @@
      "open": [
       0.5,
       3.741
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Christian Braun Over 18.5 PTS+REB+AST",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 18.5,
+     "odds": -120,
+     "dec": 1.832,
+     "odds_assumed": false,
+     "p": 0.478,
+     "implied": 0.546,
+     "edge": -0.068,
+     "ev": -0.124,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -111,
+     "dec_ref": 1.901,
+     "p_model": 0.414,
+     "p_mkt": 0.505,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 17,
+       "value": 36.6,
+       "lg": 36.1,
+       "n": 30
+      }
+     },
+     "mean": 17.6,
+     "streak": 0,
+     "open": [
+      18.5,
+      1.836
      ]
     },
     {
@@ -594832,6 +594694,51 @@
      "open": [
       7.5,
       1.89
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Over 34.5 PTS+REB+AST",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 34.5,
+     "odds": -123,
+     "dec": 1.813,
+     "odds_assumed": false,
+     "p": 0.481,
+     "implied": 0.552,
+     "edge": -0.071,
+     "ev": -0.128,
+     "value": false,
+     "stat": "pra",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.412,
+     "p_mkt": 0.511,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 9,
+       "value": 37.7,
+       "lg": 40.0,
+       "n": 30
+      }
+     },
+     "mean": 32.9,
+     "streak": 2,
+     "open": [
+      34.5,
+      1.828
      ]
     },
     {
@@ -594930,6 +594837,172 @@
     },
     {
      "kind": "prop",
+     "label": "Christian Braun Under 7.5 REB+AST",
+     "player": "Christian Braun",
+     "team": "DEN",
+     "line": 7.5,
+     "odds": -144,
+     "dec": 1.695,
+     "odds_assumed": false,
+     "p": 0.512,
+     "implied": 0.59,
+     "edge": -0.078,
+     "ev": -0.132,
+     "value": false,
+     "stat": "ra",
+     "side": "under",
+     "odds_ref": -130,
+     "dec_ref": 1.769,
+     "p_model": 0.512,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 7.7,
+     "streak": 0,
+     "open": [
+      7.5,
+      1.696
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Brook Lopez Under 0.5 Tapones",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": -112,
+     "dec": 1.89,
+     "odds_assumed": false,
+     "p": 0.459,
+     "implied": 0.529,
+     "edge": -0.07,
+     "ev": -0.132,
+     "value": false,
+     "stat": "blk",
+     "side": "under",
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.387,
+     "p_mkt": 0.49,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 21,
+       "value": 1.1,
+       "lg": 1.0,
+       "n": 30
+      }
+     },
+     "mean": 1.1,
+     "streak": 0,
+     "open": [
+      0.5,
+      1.815
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Over 24.5 Puntos",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 24.5,
+     "odds": -112,
+     "dec": 1.892,
+     "odds_assumed": false,
+     "p": 0.457,
+     "implied": 0.528,
+     "edge": -0.072,
+     "ev": -0.136,
+     "value": false,
+     "stat": "pts",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.381,
+     "p_mkt": 0.489,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ],
+      "dvp": {
+       "pos": "PG",
+       "rank": 12,
+       "value": 25.7,
+       "lg": 26.7,
+       "n": 30
+      }
+     },
+     "mean": 22.6,
+     "streak": 2,
+     "open": [
+      24.5,
+      1.877
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Jamal Murray Over 30.5 PTS+AST",
+     "player": "Jamal Murray",
+     "team": "DEN",
+     "line": 30.5,
+     "odds": -115,
+     "dec": 1.868,
+     "odds_assumed": false,
+     "p": 0.462,
+     "implied": 0.535,
+     "edge": -0.074,
+     "ev": -0.138,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -108,
+     "dec_ref": 1.926,
+     "p_model": 0.382,
+     "p_mkt": 0.496,
+     "cand": false,
+     "hr": {
+      "l10": [
+       5,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ]
+     },
+     "mean": 28.2,
+     "streak": 2,
+     "open": [
+      29.5,
+      1.725
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Nikola Jokić Under 1.5 Triples",
      "player": "Nikola Jokić",
      "team": "DEN",
@@ -594971,89 +595044,6 @@
      "open": [
       1.5,
       1.597
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Over 24.5 Puntos",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 24.5,
-     "odds": -117,
-     "dec": 1.852,
-     "odds_assumed": false,
-     "p": 0.464,
-     "implied": 0.54,
-     "edge": -0.076,
-     "ev": -0.14,
-     "value": false,
-     "stat": "pts",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.381,
-     "p_mkt": 0.5,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 12,
-       "value": 25.7,
-       "lg": 26.7,
-       "n": 30
-      }
-     },
-     "mean": 22.6,
-     "streak": 2,
-     "open": [
-      24.5,
-      1.877
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Over 30.5 PTS+AST",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 30.5,
-     "odds": -118,
-     "dec": 1.844,
-     "odds_assumed": false,
-     "p": 0.466,
-     "implied": 0.542,
-     "edge": -0.076,
-     "ev": -0.14,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.382,
-     "p_mkt": 0.502,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ]
-     },
-     "mean": 28.2,
-     "streak": 2,
-     "open": [
-      29.5,
-      1.725
      ]
     },
     {
@@ -595185,55 +595175,6 @@
     },
     {
      "kind": "prop",
-     "label": "Keaton Wagler Over 4.5 Rebotes",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 4.5,
-     "odds": -141,
-     "dec": 1.711,
-     "odds_assumed": false,
-     "p": 0.494,
-     "implied": 0.584,
-     "edge": -0.09,
-     "ev": -0.154,
-     "value": false,
-     "stat": "reb",
-     "side": "over",
-     "odds_ref": -128,
-     "dec_ref": 1.781,
-     "p_model": 0.385,
-     "p_mkt": 0.541,
-     "cand": false,
-     "hr": {
-      "l10": [
-       1,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 21,
-       "value": 7.0,
-       "lg": 6.7,
-       "n": 30
-      }
-     },
-     "mean": 4.1,
-     "streak": 0,
-     "open": [
-      3.5,
-      1.625
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
      "label": "Darius Garland Under 20.5 PTS+REB",
      "player": "Darius Garland",
      "team": "LAC",
@@ -595268,6 +595209,51 @@
      "open": [
       20.5,
       1.873
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Julian Strawther Under 0.5 Triples",
+     "player": "Julian Strawther",
+     "team": "DEN",
+     "line": 0.5,
+     "odds": 134,
+     "dec": 2.338,
+     "odds_assumed": false,
+     "p": 0.358,
+     "implied": 0.428,
+     "edge": -0.07,
+     "ev": -0.163,
+     "value": false,
+     "stat": "fg3m",
+     "side": "under",
+     "odds_ref": 135,
+     "dec_ref": 2.35,
+     "p_model": 0.269,
+     "p_mkt": 0.396,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 26,
+       "value": 3.8,
+       "lg": 3.4,
+       "n": 30
+      }
+     },
+     "mean": 1.7,
+     "streak": 1,
+     "open": [
+      1.5,
+      1.579
      ]
     },
     {
@@ -595445,53 +595431,53 @@
     },
     {
      "kind": "prop",
-     "label": "Cameron Johnson Over 11.5 Puntos",
-     "player": "Cameron Johnson",
-     "team": "DEN",
-     "line": 11.5,
-     "odds": -126,
-     "dec": 1.792,
+     "label": "Brook Lopez Over 10.5 Puntos",
+     "player": "Brook Lopez",
+     "team": "LAC",
+     "line": 10.5,
+     "odds": -141,
+     "dec": 1.707,
      "odds_assumed": false,
-     "p": 0.465,
-     "implied": 0.558,
-     "edge": -0.093,
-     "ev": -0.167,
+     "p": 0.485,
+     "implied": 0.586,
+     "edge": -0.101,
+     "ev": -0.172,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.465,
+     "odds_ref": -128,
+     "dec_ref": 1.781,
+     "p_model": 0.485,
      "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       6,
+       3,
        10
       ],
       "h2h": [
-       1,
-       2
+       0,
+       3
       ],
       "dvp": {
        "pos": "PF",
-       "rank": 20,
-       "value": 24.1,
+       "rank": 28,
+       "value": 26.3,
        "lg": 23.4,
        "n": 30
       }
      },
-     "mean": 12.0,
+     "mean": 11.4,
      "streak": 1,
      "watch": {
-      "t": "pts|over|tit|1.05-1.2|sin",
-      "why": "titular: promedia 12.1 puntos en 28 min y la línea es 11.5; el modelo proyecta 12.0; la casa paga 1.79 (54% sin margen, estimado); Over y Under en líneas distintas",
-      "fair": 0.539,
-      "sc": -0.074
+      "t": "pts|over|tit|>=1.2|sin",
+      "why": "titular: promedia 13.1 puntos en 24 min y la línea es 10.5; el modelo proyecta 11.4; la casa paga 1.71 (57% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.566,
+      "sc": -0.081
      },
      "open": [
-      11.5,
-      1.814
+      10.5,
+      1.707
      ]
     },
     {
@@ -595582,24 +595568,73 @@
     },
     {
      "kind": "prop",
+     "label": "Keaton Wagler Over 0.5 Tapones",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 0.5,
+     "odds": 345,
+     "dec": 4.451,
+     "odds_assumed": false,
+     "p": 0.185,
+     "implied": 0.225,
+     "edge": -0.04,
+     "ev": -0.177,
+     "value": false,
+     "stat": "blk",
+     "side": "over",
+     "odds_ref": 350,
+     "dec_ref": 4.5,
+     "p_model": 0.131,
+     "p_mkt": 0.208,
+     "cand": false,
+     "hr": {
+      "l10": [
+       0,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 13,
+       "value": 0.6,
+       "lg": 0.6,
+       "n": 30
+      }
+     },
+     "mean": 0.1,
+     "streak": 0,
+     "open": [
+      0.5,
+      4.938
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
      "label": "Nikola Jokić Under 24.5 Puntos",
      "player": "Nikola Jokić",
      "team": "DEN",
      "line": 24.5,
-     "odds": -112,
-     "dec": 1.892,
+     "odds": -114,
+     "dec": 1.877,
      "odds_assumed": false,
-     "p": 0.434,
-     "implied": 0.528,
-     "edge": -0.094,
-     "ev": -0.178,
+     "p": 0.437,
+     "implied": 0.533,
+     "edge": -0.096,
+     "ev": -0.179,
      "value": false,
      "stat": "pts",
      "side": "under",
      "odds_ref": -105,
      "dec_ref": 1.952,
      "p_model": 0.306,
-     "p_mkt": 0.489,
+     "p_mkt": 0.493,
      "cand": false,
      "hr": {
       "l10": [
@@ -595672,45 +595707,54 @@
     },
     {
      "kind": "prop",
-     "label": "Keaton Wagler Over 8.5 REB+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 8.5,
-     "odds": -129,
-     "dec": 1.777,
+     "label": "Cameron Johnson Over 11.5 Puntos",
+     "player": "Cameron Johnson",
+     "team": "DEN",
+     "line": 11.5,
+     "odds": -132,
+     "dec": 1.757,
      "odds_assumed": false,
-     "p": 0.461,
-     "implied": 0.563,
-     "edge": -0.102,
-     "ev": -0.181,
+     "p": 0.465,
+     "implied": 0.569,
+     "edge": -0.104,
+     "ev": -0.183,
      "value": false,
-     "stat": "ra",
+     "stat": "pts",
      "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.32,
-     "p_mkt": 0.521,
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.465,
+     "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       1,
+       6,
        10
       ],
       "h2h": [
-       0,
-       0
-      ]
+       1,
+       2
+      ],
+      "dvp": {
+       "pos": "PF",
+       "rank": 20,
+       "value": 24.1,
+       "lg": 23.4,
+       "n": 30
+      }
      },
-     "mean": 7.1,
-     "streak": 0,
+     "mean": 12.0,
+     "streak": 1,
+     "watch": {
+      "t": "pts|over|tit|1.05-1.2|sin",
+      "why": "titular: promedia 12.1 puntos en 28 min y la línea es 11.5; el modelo proyecta 12.0; la casa paga 1.76 (55% sin margen, estimado); Over y Under en líneas distintas",
+      "fair": 0.55,
+      "sc": -0.085
+     },
      "open": [
-      6.5,
-      1.795
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
+      11.5,
+      1.814
+     ]
     },
     {
      "kind": "prop",
@@ -595718,20 +595762,20 @@
      "player": "Keaton Wagler",
      "team": "LAC",
      "line": 3.5,
-     "odds": -158,
-     "dec": 1.631,
+     "odds": -164,
+     "dec": 1.609,
      "odds_assumed": false,
-     "p": 0.501,
-     "implied": 0.613,
-     "edge": -0.112,
-     "ev": -0.182,
+     "p": 0.507,
+     "implied": 0.622,
+     "edge": -0.115,
+     "ev": -0.184,
      "value": false,
      "stat": "ast",
      "side": "over",
-     "odds_ref": -148,
-     "dec_ref": 1.676,
+     "odds_ref": -150,
+     "dec_ref": 1.667,
      "p_model": 0.347,
-     "p_mkt": 0.568,
+     "p_mkt": 0.575,
      "cand": false,
      "hr": {
       "l10": [
@@ -595763,24 +595807,62 @@
     },
     {
      "kind": "prop",
+     "label": "DeMar DeRozan Over 11.5 PTS+REB",
+     "player": "DeMar DeRozan",
+     "team": "DEN",
+     "line": 11.5,
+     "odds": -128,
+     "dec": 1.78,
+     "odds_assumed": false,
+     "p": 0.458,
+     "implied": 0.562,
+     "edge": -0.103,
+     "ev": -0.184,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.314,
+     "p_mkt": 0.52,
+     "cand": false,
+     "hr": {
+      "l10": [
+       6,
+       10
+      ],
+      "h2h": [
+       2,
+       4
+      ]
+     },
+     "mean": 9.5,
+     "streak": 0,
+     "open": [
+      12.5,
+      1.89
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Keaton Wagler Over 15.5 Puntos",
      "player": "Keaton Wagler",
      "team": "LAC",
      "line": 15.5,
-     "odds": -120,
-     "dec": 1.836,
+     "odds": -124,
+     "dec": 1.808,
      "odds_assumed": false,
-     "p": 0.445,
-     "implied": 0.545,
-     "edge": -0.1,
-     "ev": -0.183,
+     "p": 0.45,
+     "implied": 0.553,
+     "edge": -0.103,
+     "ev": -0.186,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
      "p_model": 0.306,
-     "p_mkt": 0.504,
+     "p_mkt": 0.512,
      "cand": false,
      "hr": {
       "l10": [
@@ -595812,282 +595894,24 @@
     },
     {
      "kind": "prop",
-     "label": "Keaton Wagler Over 0.5 Tapones",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 0.5,
-     "odds": 324,
-     "dec": 4.244,
-     "odds_assumed": false,
-     "p": 0.192,
-     "implied": 0.236,
-     "edge": -0.044,
-     "ev": -0.185,
-     "value": false,
-     "stat": "blk",
-     "side": "over",
-     "odds_ref": 330,
-     "dec_ref": 4.3,
-     "p_model": 0.131,
-     "p_mkt": 0.218,
-     "cand": false,
-     "hr": {
-      "l10": [
-       0,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 13,
-       "value": 0.6,
-       "lg": 0.6,
-       "n": 30
-      }
-     },
-     "mean": 0.1,
-     "streak": 0,
-     "open": [
-      0.5,
-      4.938
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Nikola Jokić Under 35.5 PTS+REB",
-     "player": "Nikola Jokić",
-     "team": "DEN",
-     "line": 35.5,
-     "odds": -115,
-     "dec": 1.873,
-     "odds_assumed": false,
-     "p": 0.433,
-     "implied": 0.534,
-     "edge": -0.101,
-     "ev": -0.189,
-     "value": false,
-     "stat": "pr",
-     "side": "under",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.289,
-     "p_mkt": 0.494,
-     "cand": false,
-     "hr": {
-      "l10": [
-       7,
-       10
-      ],
-      "h2h": [
-       0,
-       3
-      ]
-     },
-     "mean": 46.0,
-     "streak": 1,
-     "open": [
-      36.5,
-      1.792
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Over 20.5 PTS+REB",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 20.5,
-     "odds": -122,
-     "dec": 1.82,
-     "odds_assumed": false,
-     "p": 0.445,
-     "implied": 0.549,
-     "edge": -0.104,
-     "ev": -0.19,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -113,
-     "dec_ref": 1.885,
-     "p_model": 0.297,
-     "p_mkt": 0.509,
-     "cand": false,
-     "hr": {
-      "l10": [
-       1,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 16.9,
-     "streak": 0,
-     "open": [
-      16.5,
-      1.802
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "DeMar DeRozan Over 12.5 PTS+REB",
-     "player": "DeMar DeRozan",
-     "team": "DEN",
-     "line": 12.5,
-     "odds": -108,
-     "dec": 1.93,
-     "odds_assumed": false,
-     "p": 0.417,
-     "implied": 0.518,
-     "edge": -0.102,
-     "ev": -0.196,
-     "value": false,
-     "stat": "pr",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.269,
-     "p_mkt": 0.48,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       2,
-       4
-      ]
-     },
-     "mean": 9.5,
-     "streak": 0,
-     "open": [
-      12.5,
-      1.89
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Over 19.5 PTS+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 19.5,
-     "odds": -124,
-     "dec": 1.808,
-     "odds_assumed": false,
-     "p": 0.444,
-     "implied": 0.553,
-     "edge": -0.109,
-     "ev": -0.197,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -115,
-     "dec_ref": 1.87,
-     "p_model": 0.286,
-     "p_mkt": 0.512,
-     "cand": false,
-     "hr": {
-      "l10": [
-       1,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 15.8,
-     "streak": 0,
-     "open": [
-      15.5,
-      1.831
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
-     "label": "Keaton Wagler Over 24.5 PTS+REB+AST",
-     "player": "Keaton Wagler",
-     "team": "LAC",
-     "line": 24.5,
-     "odds": -121,
-     "dec": 1.827,
-     "odds_assumed": false,
-     "p": 0.439,
-     "implied": 0.547,
-     "edge": -0.108,
-     "ev": -0.197,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.282,
-     "p_mkt": 0.507,
-     "cand": false,
-     "hr": {
-      "l10": [
-       1,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SG",
-       "rank": 20,
-       "value": 36.7,
-       "lg": 36.1,
-       "n": 30
-      }
-     },
-     "mean": 19.9,
-     "streak": 0,
-     "open": [
-      19.5,
-      1.813
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
-     }
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 3.5 Rebotes",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 3.5,
-     "odds": 120,
-     "dec": 2.203,
+     "odds": 121,
+     "dec": 2.21,
      "odds_assumed": false,
-     "p": 0.365,
-     "implied": 0.454,
+     "p": 0.364,
+     "implied": 0.452,
      "edge": -0.089,
-     "ev": -0.197,
+     "ev": -0.196,
      "value": false,
      "stat": "reb",
      "side": "over",
      "odds_ref": 130,
      "dec_ref": 2.3,
      "p_model": 0.235,
-     "p_mkt": 0.42,
+     "p_mkt": 0.419,
      "cand": false,
      "hr": {
       "l10": [
@@ -596160,53 +595984,15 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Over 11.5 PTS+AST",
-     "player": "Kobe Sanders",
-     "team": "LAC",
-     "line": 11.5,
-     "odds": -115,
-     "dec": 1.873,
-     "odds_assumed": false,
-     "p": 0.42,
-     "implied": 0.534,
-     "edge": -0.114,
-     "ev": -0.214,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -105,
-     "dec_ref": 1.952,
-     "p_model": 0.245,
-     "p_mkt": 0.494,
-     "cand": false,
-     "hr": {
-      "l10": [
-       0,
-       10
-      ],
-      "h2h": [
-       1,
-       2
-      ]
-     },
-     "mean": 8.5,
-     "streak": 0,
-     "open": [
-      10.5,
-      1.744
-     ]
-    },
-    {
-     "kind": "prop",
      "label": "Kobe Sanders Over 5.5 REB+AST",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 5.5,
-     "odds": -117,
-     "dec": 1.856,
+     "odds": -116,
+     "dec": 1.86,
      "odds_assumed": false,
      "p": 0.423,
-     "implied": 0.539,
+     "implied": 0.538,
      "edge": -0.115,
      "ev": -0.214,
      "value": false,
@@ -596215,7 +596001,7 @@
      "odds_ref": -110,
      "dec_ref": 1.909,
      "p_model": 0.247,
-     "p_mkt": 0.499,
+     "p_mkt": 0.498,
      "cand": false,
      "hr": {
       "l10": [
@@ -596236,24 +596022,100 @@
     },
     {
      "kind": "prop",
+     "label": "Kobe Sanders Over 12.5 PTS+REB",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 12.5,
+     "odds": -114,
+     "dec": 1.881,
+     "odds_assumed": false,
+     "p": 0.418,
+     "implied": 0.532,
+     "edge": -0.114,
+     "ev": -0.215,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.243,
+     "p_mkt": 0.492,
+     "cand": false,
+     "hr": {
+      "l10": [
+       0,
+       10
+      ],
+      "h2h": [
+       0,
+       2
+      ]
+     },
+     "mean": 9.2,
+     "streak": 0,
+     "open": [
+      11.5,
+      1.867
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Kobe Sanders Over 11.5 PTS+AST",
+     "player": "Kobe Sanders",
+     "team": "LAC",
+     "line": 11.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.423,
+     "implied": 0.54,
+     "edge": -0.116,
+     "ev": -0.216,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.245,
+     "p_mkt": 0.5,
+     "cand": false,
+     "hr": {
+      "l10": [
+       0,
+       10
+      ],
+      "h2h": [
+       1,
+       2
+      ]
+     },
+     "mean": 8.5,
+     "streak": 0,
+     "open": [
+      10.5,
+      1.744
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Kobe Sanders Over 0.5 Tapones",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 0.5,
-     "odds": 291,
-     "dec": 3.907,
+     "odds": 296,
+     "dec": 3.957,
      "odds_assumed": false,
-     "p": 0.199,
-     "implied": 0.256,
-     "edge": -0.057,
-     "ev": -0.222,
+     "p": 0.197,
+     "implied": 0.253,
+     "edge": -0.056,
+     "ev": -0.22,
      "value": false,
      "stat": "blk",
      "side": "over",
-     "odds_ref": 295,
-     "dec_ref": 3.95,
+     "odds_ref": 300,
+     "dec_ref": 4.0,
      "p_model": 0.111,
-     "p_mkt": 0.237,
+     "p_mkt": 0.234,
      "cand": false,
      "hr": {
       "l10": [
@@ -596319,48 +596181,52 @@
     },
     {
      "kind": "prop",
-     "label": "Brook Lopez Over 11.5 Puntos",
-     "player": "Brook Lopez",
+     "label": "Baba Miller Over 1.5 Asistencias",
+     "player": "Baba Miller",
      "team": "LAC",
-     "line": 11.5,
-     "odds": -123,
-     "dec": 1.814,
+     "line": 1.5,
+     "odds": -158,
+     "dec": 1.634,
      "odds_assumed": false,
-     "p": 0.423,
-     "implied": 0.551,
-     "edge": -0.128,
-     "ev": -0.233,
+     "p": 0.471,
+     "implied": 0.612,
+     "edge": -0.141,
+     "ev": -0.231,
      "value": false,
-     "stat": "pts",
+     "stat": "ast",
      "side": "over",
-     "odds_ref": -112,
-     "dec_ref": 1.893,
-     "p_model": 0.423,
-     "p_mkt": null,
+     "odds_ref": -155,
+     "dec_ref": 1.645,
+     "p_model": 0.247,
+     "p_mkt": 0.567,
      "cand": false,
      "hr": {
       "l10": [
-       3,
+       2,
        10
       ],
       "h2h": [
        0,
-       3
+       0
       ],
       "dvp": {
-       "pos": "PF",
-       "rank": 28,
-       "value": 26.3,
-       "lg": 23.4,
+       "pos": "SF",
+       "rank": 20,
+       "value": 4.8,
+       "lg": 4.5,
        "n": 30
       }
      },
-     "mean": 11.4,
-     "streak": 1,
+     "mean": 1.0,
+     "streak": 2,
      "open": [
-      10.5,
-      1.707
-     ]
+      1.5,
+      1.552
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -596406,55 +596272,6 @@
       16.5,
       1.93
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Baba Miller Over 1.5 Asistencias",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 1.5,
-     "odds": -181,
-     "dec": 1.552,
-     "odds_assumed": false,
-     "p": 0.492,
-     "implied": 0.644,
-     "edge": -0.153,
-     "ev": -0.237,
-     "value": false,
-     "stat": "ast",
-     "side": "over",
-     "odds_ref": -180,
-     "dec_ref": 1.556,
-     "p_model": 0.247,
-     "p_mkt": 0.597,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ],
-      "dvp": {
-       "pos": "SF",
-       "rank": 20,
-       "value": 4.8,
-       "lg": 4.5,
-       "n": 30
-      }
-     },
-     "mean": 1.0,
-     "streak": 2,
-     "open": [
-      1.5,
-      1.552
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -596669,6 +596486,48 @@
     },
     {
      "kind": "prop",
+     "label": "Baba Miller Over 9.5 PTS+AST",
+     "player": "Baba Miller",
+     "team": "LAC",
+     "line": 9.5,
+     "odds": -117,
+     "dec": 1.852,
+     "odds_assumed": false,
+     "p": 0.395,
+     "implied": 0.54,
+     "edge": -0.145,
+     "ev": -0.269,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.149,
+     "p_mkt": 0.5,
+     "cand": false,
+     "hr": {
+      "l10": [
+       4,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 5.1,
+     "streak": 2,
+     "open": [
+      9.5,
+      1.815
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
      "label": "Nikola Jokić Triple-doble: Sí",
      "player": "Nikola Jokić",
      "team": "DEN",
@@ -596703,93 +596562,6 @@
       0.5,
       2.875
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Jamal Murray Over 34.5 PTS+REB+AST",
-     "player": "Jamal Murray",
-     "team": "DEN",
-     "line": 34.5,
-     "odds": -130,
-     "dec": 1.77,
-     "odds_assumed": false,
-     "p": 0.412,
-     "implied": 0.565,
-     "edge": -0.153,
-     "ev": -0.271,
-     "value": false,
-     "stat": "pra",
-     "side": "over",
-     "odds_ref": -118,
-     "dec_ref": 1.847,
-     "p_model": 0.412,
-     "p_mkt": null,
-     "cand": false,
-     "hr": {
-      "l10": [
-       5,
-       10
-      ],
-      "h2h": [
-       1,
-       3
-      ],
-      "dvp": {
-       "pos": "PG",
-       "rank": 9,
-       "value": 37.7,
-       "lg": 40.0,
-       "n": 30
-      }
-     },
-     "mean": 32.9,
-     "streak": 2,
-     "open": [
-      34.5,
-      1.828
-     ]
-    },
-    {
-     "kind": "prop",
-     "label": "Baba Miller Over 9.5 PTS+AST",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 9.5,
-     "odds": -123,
-     "dec": 1.815,
-     "odds_assumed": false,
-     "p": 0.402,
-     "implied": 0.551,
-     "edge": -0.149,
-     "ev": -0.271,
-     "value": false,
-     "stat": "pa",
-     "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
-     "p_model": 0.149,
-     "p_mkt": 0.51,
-     "cand": false,
-     "hr": {
-      "l10": [
-       4,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 5.1,
-     "streak": 2,
-     "open": [
-      9.5,
-      1.815
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -596835,6 +596607,48 @@
       3.5,
       1.89
      ]
+    },
+    {
+     "kind": "prop",
+     "label": "Baba Miller Over 6.5 REB+AST",
+     "player": "Baba Miller",
+     "team": "LAC",
+     "line": 6.5,
+     "odds": -128,
+     "dec": 1.78,
+     "odds_assumed": false,
+     "p": 0.408,
+     "implied": 0.562,
+     "edge": -0.154,
+     "ev": -0.273,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -125,
+     "dec_ref": 1.8,
+     "p_model": 0.147,
+     "p_mkt": 0.52,
+     "cand": false,
+     "hr": {
+      "l10": [
+       2,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 3.5,
+     "streak": 2,
+     "open": [
+      7.5,
+      2.033
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -596967,20 +596781,20 @@
      "player": "Baba Miller",
      "team": "LAC",
      "line": 14.5,
-     "odds": -128,
-     "dec": 1.78,
+     "odds": -117,
+     "dec": 1.852,
      "odds_assumed": false,
-     "p": 0.402,
-     "implied": 0.562,
-     "edge": -0.16,
-     "ev": -0.285,
+     "p": 0.388,
+     "implied": 0.54,
+     "edge": -0.152,
+     "ev": -0.282,
      "value": false,
      "stat": "pra",
      "side": "over",
-     "odds_ref": -125,
-     "dec_ref": 1.8,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
      "p_model": 0.126,
-     "p_mkt": 0.52,
+     "p_mkt": 0.5,
      "cand": false,
      "hr": {
       "l10": [
@@ -597054,48 +596868,6 @@
       7.5,
       1.62
      ]
-    },
-    {
-     "kind": "prop",
-     "label": "Baba Miller Over 7.5 REB+AST",
-     "player": "Baba Miller",
-     "team": "LAC",
-     "line": 7.5,
-     "odds": 103,
-     "dec": 2.033,
-     "odds_assumed": false,
-     "p": 0.349,
-     "implied": 0.492,
-     "edge": -0.143,
-     "ev": -0.291,
-     "value": false,
-     "stat": "ra",
-     "side": "over",
-     "odds_ref": 105,
-     "dec_ref": 2.05,
-     "p_model": 0.1,
-     "p_mkt": 0.455,
-     "cand": false,
-     "hr": {
-      "l10": [
-       2,
-       10
-      ],
-      "h2h": [
-       0,
-       0
-      ]
-     },
-     "mean": 3.5,
-     "streak": 2,
-     "open": [
-      7.5,
-      2.033
-     ],
-     "flag": {
-      "t": "rookie",
-      "note": "Rookie 2026-27: sin temporada NBA previa, 22 partidos esta temporada"
-     }
     },
     {
      "kind": "prop",
@@ -597223,6 +596995,44 @@
     },
     {
      "kind": "prop",
+     "label": "Nikola Jokić Under 34.5 PTS+AST",
+     "player": "Nikola Jokić",
+     "team": "DEN",
+     "line": 34.5,
+     "odds": -115,
+     "dec": 1.871,
+     "odds_assumed": false,
+     "p": 0.354,
+     "implied": 0.535,
+     "edge": -0.18,
+     "ev": -0.338,
+     "value": false,
+     "stat": "pa",
+     "side": "under",
+     "odds_ref": -105,
+     "dec_ref": 1.952,
+     "p_model": 0.354,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       1,
+       3
+      ]
+     },
+     "mean": 42.2,
+     "streak": 1,
+     "open": [
+      34.5,
+      1.871
+     ]
+    },
+    {
+     "kind": "prop",
      "label": "Kobe Sanders Over 1.5 Asistencias",
      "player": "Kobe Sanders",
      "team": "LAC",
@@ -597268,41 +597078,52 @@
     },
     {
      "kind": "prop",
-     "label": "Nikola Jokić Under 34.5 PTS+AST",
-     "player": "Nikola Jokić",
-     "team": "DEN",
-     "line": 34.5,
-     "odds": -121,
-     "dec": 1.829,
+     "label": "Keaton Wagler Over 4.5 Rebotes",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 4.5,
+     "odds": -150,
+     "dec": 1.668,
      "odds_assumed": false,
-     "p": 0.354,
-     "implied": 0.547,
-     "edge": -0.193,
-     "ev": -0.353,
+     "p": 0.385,
+     "implied": 0.599,
+     "edge": -0.215,
+     "ev": -0.358,
      "value": false,
-     "stat": "pa",
-     "side": "under",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
-     "p_model": 0.354,
+     "stat": "reb",
+     "side": "over",
+     "odds_ref": -135,
+     "dec_ref": 1.741,
+     "p_model": 0.385,
      "p_mkt": null,
      "cand": false,
      "hr": {
       "l10": [
-       7,
+       1,
        10
       ],
       "h2h": [
-       1,
-       3
-      ]
+       0,
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 21,
+       "value": 7.0,
+       "lg": 6.7,
+       "n": 30
+      }
      },
-     "mean": 42.2,
-     "streak": 1,
+     "mean": 4.1,
+     "streak": 0,
      "open": [
-      34.5,
-      1.871
-     ]
+      3.5,
+      1.625
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -597351,22 +597172,144 @@
     },
     {
      "kind": "prop",
+     "label": "Keaton Wagler Over 8.5 REB+AST",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 8.5,
+     "odds": -123,
+     "dec": 1.814,
+     "odds_assumed": false,
+     "p": 0.32,
+     "implied": 0.551,
+     "edge": -0.231,
+     "ev": -0.42,
+     "value": false,
+     "stat": "ra",
+     "side": "over",
+     "odds_ref": -112,
+     "dec_ref": 1.893,
+     "p_model": 0.32,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       1,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 7.1,
+     "streak": 0,
+     "open": [
+      6.5,
+      1.795
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Nikola Jokić Under 36.5 PTS+REB",
+     "player": "Nikola Jokić",
+     "team": "DEN",
+     "line": 36.5,
+     "odds": -132,
+     "dec": 1.757,
+     "odds_assumed": false,
+     "p": 0.313,
+     "implied": 0.569,
+     "edge": -0.256,
+     "ev": -0.45,
+     "value": false,
+     "stat": "pr",
+     "side": "under",
+     "odds_ref": -120,
+     "dec_ref": 1.833,
+     "p_model": 0.313,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       7,
+       10
+      ],
+      "h2h": [
+       0,
+       3
+      ]
+     },
+     "mean": 46.0,
+     "streak": 1,
+     "open": [
+      36.5,
+      1.792
+     ]
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Over 20.5 PTS+REB",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 20.5,
+     "odds": -126,
+     "dec": 1.792,
+     "odds_assumed": false,
+     "p": 0.297,
+     "implied": 0.558,
+     "edge": -0.261,
+     "ev": -0.468,
+     "value": false,
+     "stat": "pr",
+     "side": "over",
+     "odds_ref": -115,
+     "dec_ref": 1.87,
+     "p_model": 0.297,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       1,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 16.9,
+     "streak": 0,
+     "open": [
+      16.5,
+      1.802
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
      "label": "Kobe Sanders Over 8.5 Puntos",
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 8.5,
-     "odds": -132,
-     "dec": 1.757,
+     "odds": -138,
+     "dec": 1.725,
      "odds_assumed": false,
      "p": 0.305,
-     "implied": 0.569,
-     "edge": -0.264,
-     "ev": -0.464,
+     "implied": 0.58,
+     "edge": -0.275,
+     "ev": -0.474,
      "value": false,
      "stat": "pts",
      "side": "over",
-     "odds_ref": -120,
-     "dec_ref": 1.833,
+     "odds_ref": -125,
+     "dec_ref": 1.8,
      "p_model": 0.305,
      "p_mkt": null,
      "cand": false,
@@ -597396,23 +597339,23 @@
     },
     {
      "kind": "prop",
-     "label": "Kobe Sanders Over 11.5 PTS+REB",
-     "player": "Kobe Sanders",
+     "label": "Keaton Wagler Over 24.5 PTS+REB+AST",
+     "player": "Keaton Wagler",
      "team": "LAC",
-     "line": 11.5,
-     "odds": -150,
-     "dec": 1.668,
+     "line": 24.5,
+     "odds": -121,
+     "dec": 1.829,
      "odds_assumed": false,
-     "p": 0.293,
-     "implied": 0.599,
-     "edge": -0.307,
-     "ev": -0.511,
+     "p": 0.282,
+     "implied": 0.547,
+     "edge": -0.265,
+     "ev": -0.484,
      "value": false,
-     "stat": "pr",
+     "stat": "pra",
      "side": "over",
-     "odds_ref": -135,
-     "dec_ref": 1.741,
-     "p_model": 0.293,
+     "odds_ref": -110,
+     "dec_ref": 1.909,
+     "p_model": 0.282,
      "p_mkt": null,
      "cand": false,
      "hr": {
@@ -597422,15 +597365,68 @@
       ],
       "h2h": [
        0,
-       2
-      ]
+       0
+      ],
+      "dvp": {
+       "pos": "SG",
+       "rank": 20,
+       "value": 36.7,
+       "lg": 36.1,
+       "n": 30
+      }
      },
-     "mean": 9.2,
+     "mean": 19.9,
      "streak": 0,
      "open": [
-      11.5,
-      1.867
-     ]
+      19.5,
+      1.813
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
+    },
+    {
+     "kind": "prop",
+     "label": "Keaton Wagler Over 19.5 PTS+AST",
+     "player": "Keaton Wagler",
+     "team": "LAC",
+     "line": 19.5,
+     "odds": -131,
+     "dec": 1.763,
+     "odds_assumed": false,
+     "p": 0.286,
+     "implied": 0.567,
+     "edge": -0.281,
+     "ev": -0.496,
+     "value": false,
+     "stat": "pa",
+     "side": "over",
+     "odds_ref": -119,
+     "dec_ref": 1.84,
+     "p_model": 0.286,
+     "p_mkt": null,
+     "cand": false,
+     "hr": {
+      "l10": [
+       1,
+       10
+      ],
+      "h2h": [
+       0,
+       0
+      ]
+     },
+     "mean": 15.8,
+     "streak": 0,
+     "open": [
+      15.5,
+      1.831
+     ],
+     "flag": {
+      "t": "rookie",
+      "note": "Rookie 2026-27: sin temporada NBA previa, 27 partidos esta temporada"
+     }
     },
     {
      "kind": "prop",
@@ -597438,18 +597434,18 @@
      "player": "Kobe Sanders",
      "team": "LAC",
      "line": 14.5,
-     "odds": -121,
-     "dec": 1.829,
+     "odds": -126,
+     "dec": 1.792,
      "odds_assumed": false,
      "p": 0.243,
-     "implied": 0.547,
-     "edge": -0.304,
-     "ev": -0.556,
+     "implied": 0.558,
+     "edge": -0.315,
+     "ev": -0.565,
      "value": false,
      "stat": "pra",
      "side": "over",
-     "odds_ref": -110,
-     "dec_ref": 1.909,
+     "odds_ref": -115,
+     "dec_ref": 1.87,
      "p_model": 0.243,
      "p_mkt": null,
      "cand": false,
@@ -597559,51 +597555,35 @@
        "picks": [
         {
          "kind": "prop",
-         "label": "Nikola Jokić Over 35.5 PTS+REB",
+         "label": "Nikola Jokić Over 24.5 Puntos",
          "player": "Nikola Jokić",
          "team": "DEN",
-         "stat": "pr",
+         "stat": "pts",
          "side": "over",
-         "line": 35.5,
-         "dec": 1.831,
-         "p": 0.642,
-         "base_p": 0.567,
-         "ev": 0.176,
+         "line": 24.5,
+         "dec": 1.828,
+         "p": 0.629,
+         "base_p": 0.563,
+         "ev": 0.15,
          "if_out": "Jamal Murray",
-         "mean": 52.1,
-         "mean0": 46.0
+         "mean": 38.7,
+         "mean0": 33.8
         },
         {
          "kind": "prop",
-         "label": "Christian Braun Over 7.5 REB+AST",
-         "player": "Christian Braun",
-         "team": "DEN",
-         "stat": "ra",
-         "side": "over",
-         "line": 7.5,
-         "dec": 2.04,
-         "p": 0.559,
-         "base_p": 0.464,
-         "ev": 0.141,
-         "if_out": "Jamal Murray",
-         "mean": 8.9,
-         "mean0": 7.7
-        },
-        {
-         "kind": "prop",
-         "label": "Cameron Johnson Over 15.5 PTS+REB",
+         "label": "Cameron Johnson Over 17.5 PTS+REB+AST",
          "player": "Cameron Johnson",
          "team": "DEN",
-         "stat": "pr",
+         "stat": "pra",
          "side": "over",
-         "line": 15.5,
-         "dec": 1.852,
-         "p": 0.606,
-         "base_p": 0.482,
-         "ev": 0.122,
+         "line": 17.5,
+         "dec": 1.811,
+         "p": 0.629,
+         "base_p": 0.504,
+         "ev": 0.14,
          "if_out": "Jamal Murray",
-         "mean": 18.8,
-         "mean0": 15.4
+         "mean": 22.0,
+         "mean0": 18.2
         },
         {
          "kind": "prop",
@@ -597613,13 +597593,29 @@
          "stat": "pra",
          "side": "over",
          "line": 18.5,
-         "dec": 1.819,
-         "p": 0.609,
-         "base_p": 0.481,
-         "ev": 0.108,
+         "dec": 1.832,
+         "p": 0.606,
+         "base_p": 0.478,
+         "ev": 0.111,
          "if_out": "Jamal Murray",
          "mean": 20.8,
          "mean0": 17.6
+        },
+        {
+         "kind": "prop",
+         "label": "Nikola Jokić Over 20.5 REB+AST",
+         "player": "Nikola Jokić",
+         "team": "DEN",
+         "stat": "ra",
+         "side": "over",
+         "line": 20.5,
+         "dec": 1.906,
+         "p": 0.575,
+         "base_p": 0.485,
+         "ev": 0.096,
+         "if_out": "Jamal Murray",
+         "mean": 22.6,
+         "mean0": 20.6
         }
        ]
       },
@@ -597629,19 +597625,19 @@
        "picks": [
         {
          "kind": "prop",
-         "label": "Cameron Johnson Over 15.5 PTS+REB",
+         "label": "Cameron Johnson Over 17.5 PTS+REB+AST",
          "player": "Cameron Johnson",
          "team": "DEN",
-         "stat": "pr",
+         "stat": "pra",
          "side": "over",
-         "line": 15.5,
-         "dec": 1.852,
-         "p": 0.64,
-         "base_p": 0.482,
-         "ev": 0.186,
+         "line": 17.5,
+         "dec": 1.811,
+         "p": 0.659,
+         "base_p": 0.504,
+         "ev": 0.194,
          "if_out": "Nikola Jokić",
-         "mean": 20.0,
-         "mean0": 15.4
+         "mean": 23.2,
+         "mean0": 18.2
         },
         {
          "kind": "prop",
@@ -597651,45 +597647,45 @@
          "stat": "pra",
          "side": "over",
          "line": 18.5,
-         "dec": 1.819,
-         "p": 0.641,
-         "base_p": 0.481,
-         "ev": 0.167,
+         "dec": 1.832,
+         "p": 0.639,
+         "base_p": 0.478,
+         "ev": 0.17,
          "if_out": "Nikola Jokić",
          "mean": 21.9,
          "mean0": 17.6
         },
         {
          "kind": "prop",
-         "label": "Christian Braun Over 7.5 REB+AST",
-         "player": "Christian Braun",
+         "label": "Jamal Murray Over 34.5 PTS+REB+AST",
+         "player": "Jamal Murray",
          "team": "DEN",
-         "stat": "ra",
+         "stat": "pra",
          "side": "over",
-         "line": 7.5,
-         "dec": 2.04,
-         "p": 0.552,
-         "base_p": 0.464,
-         "ev": 0.127,
+         "line": 34.5,
+         "dec": 1.813,
+         "p": 0.623,
+         "base_p": 0.481,
+         "ev": 0.129,
          "if_out": "Nikola Jokić",
-         "mean": 8.9,
-         "mean0": 7.7
+         "mean": 39.2,
+         "mean0": 32.9
         },
         {
          "kind": "prop",
-         "label": "Jamal Murray Over 30.5 PTS+AST",
-         "player": "Jamal Murray",
+         "label": "Julian Strawther Over 7.5 Puntos",
+         "player": "Julian Strawther",
          "team": "DEN",
-         "stat": "pa",
+         "stat": "pts",
          "side": "over",
-         "line": 30.5,
-         "dec": 1.844,
-         "p": 0.603,
-         "base_p": 0.466,
-         "ev": 0.112,
+         "line": 7.5,
+         "dec": 1.89,
+         "p": 0.586,
+         "base_p": 0.462,
+         "ev": 0.107,
          "if_out": "Nikola Jokić",
-         "mean": 34.2,
-         "mean0": 28.2
+         "mean": 9.9,
+         "mean0": 7.2
         }
        ]
       },
@@ -597699,32 +597695,16 @@
        "picks": [
         {
          "kind": "prop",
-         "label": "Nikola Jokić Over 35.5 PTS+REB",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "pr",
-         "side": "over",
-         "line": 35.5,
-         "dec": 1.831,
-         "p": 0.609,
-         "base_p": 0.567,
-         "ev": 0.115,
-         "if_out": "Christian Braun",
-         "mean": 48.8,
-         "mean0": 46.0
-        },
-        {
-         "kind": "prop",
          "label": "Cameron Johnson Over 5.5 REB+AST",
          "player": "Cameron Johnson",
          "team": "DEN",
          "stat": "ra",
          "side": "over",
          "line": 5.5,
-         "dec": 1.804,
-         "p": 0.592,
-         "base_p": 0.521,
-         "ev": 0.067,
+         "dec": 1.787,
+         "p": 0.595,
+         "base_p": 0.524,
+         "ev": 0.062,
          "if_out": "Christian Braun",
          "mean": 6.9,
          "mean0": 6.1
@@ -597747,19 +597727,19 @@
         },
         {
          "kind": "prop",
-         "label": "Cameron Johnson Over 15.5 PTS+REB",
+         "label": "Cameron Johnson Over 17.5 PTS+REB+AST",
          "player": "Cameron Johnson",
          "team": "DEN",
-         "stat": "pr",
+         "stat": "pra",
          "side": "over",
-         "line": 15.5,
-         "dec": 1.852,
-         "p": 0.552,
-         "base_p": 0.482,
-         "ev": 0.022,
+         "line": 17.5,
+         "dec": 1.811,
+         "p": 0.581,
+         "base_p": 0.504,
+         "ev": 0.051,
          "if_out": "Christian Braun",
-         "mean": 17.1,
-         "mean0": 15.4
+         "mean": 20.2,
+         "mean0": 18.2
         }
        ]
       },
@@ -597767,22 +597747,6 @@
        "p_play": 1.0,
        "min": 28.9,
        "picks": [
-        {
-         "kind": "prop",
-         "label": "Nikola Jokić Over 35.5 PTS+REB",
-         "player": "Nikola Jokić",
-         "team": "DEN",
-         "stat": "pr",
-         "side": "over",
-         "line": 35.5,
-         "dec": 1.831,
-         "p": 0.617,
-         "base_p": 0.567,
-         "ev": 0.13,
-         "if_out": "Cameron Johnson",
-         "mean": 49.6,
-         "mean0": 46.0
-        },
         {
          "kind": "prop",
          "label": "Nikola Jokić Over 20.5 REB+AST",
@@ -597823,10 +597787,10 @@
          "stat": "pra",
          "side": "over",
          "line": 18.5,
-         "dec": 1.819,
-         "p": 0.564,
-         "base_p": 0.481,
-         "ev": 0.026,
+         "dec": 1.832,
+         "p": 0.561,
+         "base_p": 0.478,
+         "ev": 0.028,
          "if_out": "Cameron Johnson",
          "mean": 19.6,
          "mean0": 17.6
@@ -598040,19 +598004,19 @@
         },
         {
          "kind": "prop",
-         "label": "Keaton Wagler Over 20.5 PTS+REB",
-         "player": "Keaton Wagler",
+         "label": "Brook Lopez Over 4.5 Rebotes",
+         "player": "Brook Lopez",
          "team": "LAC",
-         "stat": "pr",
+         "stat": "reb",
          "side": "over",
-         "line": 20.5,
-         "dec": 1.82,
-         "p": 0.607,
-         "base_p": 0.445,
-         "ev": 0.105,
+         "line": 4.5,
+         "dec": 1.734,
+         "p": 0.625,
+         "base_p": 0.53,
+         "ev": 0.084,
          "if_out": "Brandon Ingram",
-         "mean": 22.4,
-         "mean0": 16.9
+         "mean": 6.2,
+         "mean0": 5.1
         }
        ]
       },
@@ -598110,19 +598074,19 @@
         },
         {
          "kind": "prop",
-         "label": "Keaton Wagler Over 24.5 PTS+REB+AST",
-         "player": "Keaton Wagler",
+         "label": "Brook Lopez Over 4.5 Rebotes",
+         "player": "Brook Lopez",
          "team": "LAC",
-         "stat": "pra",
+         "stat": "reb",
          "side": "over",
-         "line": 24.5,
-         "dec": 1.827,
-         "p": 0.552,
-         "base_p": 0.439,
-         "ev": 0.009,
+         "line": 4.5,
+         "dec": 1.734,
+         "p": 0.607,
+         "base_p": 0.53,
+         "ev": 0.053,
          "if_out": "Max Strus",
-         "mean": 24.0,
-         "mean0": 19.9
+         "mean": 6.0,
+         "mean0": 5.1
         }
        ]
       },
@@ -598148,35 +598112,35 @@
         },
         {
          "kind": "prop",
-         "label": "Keaton Wagler Over 20.5 PTS+REB",
-         "player": "Keaton Wagler",
+         "label": "Brook Lopez Over 4.5 Rebotes",
+         "player": "Brook Lopez",
          "team": "LAC",
-         "stat": "pr",
+         "stat": "reb",
          "side": "over",
-         "line": 20.5,
-         "dec": 1.82,
-         "p": 0.591,
-         "base_p": 0.445,
-         "ev": 0.075,
+         "line": 4.5,
+         "dec": 1.734,
+         "p": 0.617,
+         "base_p": 0.53,
+         "ev": 0.07,
          "if_out": "Darius Garland",
-         "mean": 21.9,
-         "mean0": 16.9
+         "mean": 6.1,
+         "mean0": 5.1
         },
         {
          "kind": "prop",
-         "label": "Brook Lopez Over 0.5 Tapones",
-         "player": "Brook Lopez",
+         "label": "Keaton Wagler Over 15.5 Puntos",
+         "player": "Keaton Wagler",
          "team": "LAC",
-         "stat": "blk",
+         "stat": "pts",
          "side": "over",
-         "line": 0.5,
-         "dec": 1.765,
-         "p": 0.593,
-         "base_p": 0.551,
-         "ev": 0.047,
+         "line": 15.5,
+         "dec": 1.808,
+         "p": 0.584,
+         "base_p": 0.45,
+         "ev": 0.056,
          "if_out": "Darius Garland",
-         "mean": 1.3,
-         "mean0": 1.1
+         "mean": 16.9,
+         "mean0": 12.8
         },
         {
          "kind": "prop",
@@ -598186,10 +598150,10 @@
          "stat": "fg3m",
          "side": "over",
          "line": 1.5,
-         "dec": 1.827,
+         "dec": 1.828,
          "p": 0.554,
          "base_p": 0.494,
-         "ev": 0.012,
+         "ev": 0.013,
          "if_out": "Darius Garland",
          "mean": 2.1,
          "mean0": 1.7
@@ -598269,6 +598233,22 @@
          "if_out": "Keaton Wagler",
          "mean": 20.8,
          "mean0": 18.2
+        },
+        {
+         "kind": "prop",
+         "label": "Brook Lopez Over 4.5 Rebotes",
+         "player": "Brook Lopez",
+         "team": "LAC",
+         "stat": "reb",
+         "side": "over",
+         "line": 4.5,
+         "dec": 1.734,
+         "p": 0.581,
+         "base_p": 0.53,
+         "ev": 0.007,
+         "if_out": "Keaton Wagler",
+         "mean": 5.7,
+         "mean0": 5.1
         }
        ]
       }
