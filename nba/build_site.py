@@ -1083,10 +1083,9 @@ DREAM_STATS = {"pra": ("pts", "reb", "ast"), "pr": ("pts", "reb"), "pa": ("pts",
 
 def read_sample(gid):
     """docs/data/sims/<id>.bin → {columna: array} (ver write_sample)."""
-    path = sample_path(gid)
-    if not os.path.exists(path):
+    if not ensure_sample(gid):
         return None
-    raw = open(path, "rb").read()
+    raw = open(sample_path(gid), "rb").read()
     hl = int.from_bytes(raw[:4], "little")
     head = json.loads(raw[4:4 + hl])
     n, body = head["n"], np.frombuffer(raw[4 + hl:], np.uint8)
@@ -2278,6 +2277,8 @@ def game_id(path):
 # triples), combinadas (PRA, R+T...) y doble-doble se rehacen en la web. La web usa la muestra solo para la
 # correlación (conjunta / producto de las marginales en la muestra) y la aplica a las probabilidades publicadas.
 # Solo de partidos sin jugar: al cargar el resultado se borra (la combinada ya se liquida con el box score).
+# 22-dic: ya no se guardan en git (eran la mitad del peso del repo); la web las lee de R2 (auto/subir_r2.py). Si hace
+# falta la de un partido publicado y no está en el disco, ensure_sample la rehace: misma semilla, sale idéntica.
 SIMS_OUT = os.path.join(OUT, "sims")
 SAMPLE_N = 1500
 SAMPLE_STATS = ("pts", "reb", "ast", "fg3m", "stl", "blk", "tov", "pf", "fg2m", "fg2a", "fg3a", "ftm", "fta")
@@ -2304,6 +2305,28 @@ def write_sample(gid, s):
     head = json.dumps(dict(n=k, cols=cols), ensure_ascii=False).encode()
     with open(sample_path(gid), "wb") as f:
         f.write(len(head).to_bytes(4, "little") + head + b"".join(data))
+
+
+def remake_sample(gid):
+    """Rehace la muestra de un partido ya publicado (misma semilla y mismo número de simulaciones que lo publicado)."""
+    date, teams = gid[:10], gid[11:].replace("-at-", "@")
+    r = json.load(open(os.path.join(OUT, f"{gid}.json")))
+    write_sample(gid, simulate(load_game(os.path.join(HERE, "datos", "games", f"{date}_{teams}.json"), r["used_db"]), r["sims"]))
+
+
+def ensure_sample(gid):
+    """¿Hay muestra de este partido? La rehace si está publicado y sin jugar (un checkout limpio no trae las .bin)."""
+    if os.path.exists(sample_path(gid)):
+        return True
+    out_path = os.path.join(OUT, f"{gid}.json")
+    if not os.path.exists(out_path) or "result" in json.load(open(out_path)):
+        return False
+    try:
+        remake_sample(gid)
+    except Exception as e:  # sin muestra se sigue como antes: solo falta la correlación de ese partido
+        print(f"AVISO muestra {gid}: {e}")
+        return False
+    return True
 
 
 def drop_sample(gid):
@@ -2583,10 +2606,11 @@ def main():
             gid, out_path = game_id(p), os.path.join(OUT, f"{game_id(p)}.json")
             if not os.path.exists(out_path) or load_results(os.path.basename(p)[:10]).get(os.path.basename(p)[11:-5]):
                 continue
-            r = json.load(open(out_path))
-            cfg = load_game(p, r["used_db"])
-            write_sample(gid, simulate(cfg, r["sims"]))
-            print(f"OK muestra {gid}")
+            try:
+                remake_sample(gid)
+                print(f"OK muestra {gid}")
+            except Exception as e:  # un partido con problemas no deja a los demás sin muestra
+                print(f"::warning::muestra {gid}: {e}")
         return
     idx_path = os.path.join(OUT, "index.json")
     index = json.load(open(idx_path)) if os.path.exists(idx_path) else {"games": []}
@@ -2638,7 +2662,7 @@ def main():
             continue
         if res:
             ceil_settle(r, res)
-        elif os.path.exists(sample_path(gid)):
+        elif ensure_sample(gid):
             smp_c = read_sample(gid)
             r["ceil"] = ceilings(r, smp_c)  # techo alto (29-nov): solo lee la muestra
             r["ceil_shadow"] = [c for c in ceilings(r, smp_c, noline=CEIL_SHADOW) if c.get("noline") and c["stat"] in CEIL_SHADOW]

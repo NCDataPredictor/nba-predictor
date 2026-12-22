@@ -2,12 +2,14 @@
 Sube docs/data/ al bucket de R2 (nba/data/...), de donde lo lee la web sin gastar builds de Cloudflare Pages
 (functions/nba/data/[[path]].js de serieA-predictor). Solo sube lo que cambió (compara el MD5 con el ETag de R2) y
 borra lo que ya no existe. index.json va de último: cuando la portada cambia, los partidos que enlaza ya están.
+Las simulaciones (sims/<id>.bin) no están en git: se suben las que haya en el disco y solo se borran de R2 las de
+partidos que ya tienen resultado (o que ya no están publicados).
 
     python auto/subir_r2.py [--ensayo]     # --ensayo: dice qué haría, sin tocar nada
 
 Variables: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET.
 """
-import hashlib, os, sys
+import hashlib, json, os, sys
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -35,12 +37,21 @@ def remotos(s3, bucket):
     return out
 
 
+def sim_vigente(k):
+    """¿k es la muestra de un partido publicado y sin jugar? Que falte en el disco no quiere decir que sobre."""
+    p = os.path.join(DATA, os.path.basename(k)[:-4] + ".json")
+    if not (k.startswith("sims/") and os.path.exists(p)):
+        return False
+    with open(p, encoding="utf-8") as f:
+        return "result" not in json.load(f)
+
+
 def sincronizar(s3, bucket, ensayo=False):
     loc, rem = locales(), remotos(s3, bucket)
     if "index.json" not in loc:
         raise SystemExit("No está docs/data/index.json: no se toca R2.")
     subir = sorted(k for k, (_, md5) in loc.items() if rem.get(k) != md5)
-    sobra = sorted(set(rem) - set(loc))
+    sobra = sorted(k for k in set(rem) - set(loc) if not sim_vigente(k))
     print(f"{len(loc)} archivos, {len(rem)} en R2: {len(subir)} por subir, {len(sobra)} por borrar")
     if ensayo:
         return subir, sobra

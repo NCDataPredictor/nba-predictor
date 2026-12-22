@@ -22,7 +22,7 @@ permissions:
 jobs:
   subir:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,14 +30,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q boto3==1.45.6
+      - run: pip install -q boto3==1.45.6 numpy pandas
       - name: Subir lo que cambió
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET || 'ncdata' }}
-        run: python auto/subir_r2.py
+        run: |
+          python auto/subir_r2.py   # primero los datos: se ven ya
+          # Las simulaciones de los partidos sin jugar no están en git (22-dic): se rehacen con la misma semilla, salen
+          # idénticas y solo se suben las que cambiaron. Hace falta para la jornada que publica la sesión de la mañana
+          # con un PR (la sesión no tiene claves de R2). Tarda ~5 s por partido: si main avanzó mientras tanto, se repite.
+          for i in 1 2 3; do
+            python nba/build_site.py --samples-only || echo "::warning::No se pudieron rehacer las simulaciones."
+            antes=$(git rev-parse HEAD); git pull -q --ff-only origin main
+            [ "$antes" = "$(git rev-parse HEAD)" ] && break
+          done
+          python auto/subir_r2.py
       - name: Comprobar que el sitio entrega esos datos desde R2
         run: |
           # la portada y las bajas del sitio deben venir de R2 (cabecera x-datos) y ser iguales a las de main

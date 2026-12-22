@@ -54,10 +54,10 @@ que no coincide con ningún partido reconstruye solo `index.json`). `index.json`
 hora UTC}}` (últimas 14 jornadas) y `last_stage`.
 
 **Commit de cada etapa: siempre `git add -A docs/`** (no solo `docs/data/*.json`). Desde "Mi combinada" (PR #40),
-`build_site.py` escribe `docs/data/sims/<id>.bin` para cada partido sin jugar y lo borra al cargar su resultado: la
-mañana y la revisión de bajas tienen que subir los `.bin` nuevos, y la de resultados tiene que subir los borrados.
-Si una jornada ya publicada quedó sin esos archivos, `python nba/build_site.py <fecha> --samples-only` los regenera sin
-cambiar los picks.
+`build_site.py` escribe `docs/data/sims/<id>.bin` para cada partido sin jugar y lo borra al cargar su resultado. Desde
+el 22-dic esos `.bin` **no van a git** (están en `.gitignore`: eran la mitad del peso del repo), solo a R2: los sube la
+propia corrida o, si la jornada entró por PR, la acción "Datos a R2", que los rehace idénticos (misma semilla) con
+`python nba/build_site.py --samples-only`. Si a `build_site.py` le falta el de un partido sin jugar, lo rehace solo.
 
 **Parlay soñador (9-nov):** una combinada larga por jornada con cuota total entre 50 y 200 (`index.json` →
 `dream` = `{jornada: parlay}`), armada por `build_site.py` con las patas más probables (player props con cuota a los
