@@ -1,6 +1,6 @@
 # Sube docs/data/ a R2 cada vez que cambia (22-dic): la web lee los datos de ahí y no hace falta un build de Cloudflare
-# Pages por cada revisión. Mientras se prueba, el build sigue saliendo como siempre y sirve de respaldo.
-# Mismos disparadores que ncdata.yml (los push con el token de Actions no disparan push). Sin los secretos no hace nada.
+# Pages por cada revisión. La copia que trae cada build queda de respaldo.
+# Corre con cada push y al terminar las rutinas (los push con el token de Actions no disparan push). Sin los secretos no hace nada.
 name: Datos a R2
 on:
   push:
@@ -38,3 +38,16 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET || 'ncdata' }}
         run: python auto/subir_r2.py
+      - name: Comprobar que el sitio entrega esos datos desde R2
+        run: |
+          # la portada y las bajas del sitio deben venir de R2 (cabecera x-datos) y ser iguales a las de main
+          sitio=https://ncdatapredictor.pages.dev/nba/data; mal=0
+          for f in index.json bajas.json; do
+            curl -fsS --compressed --retry 3 -D /tmp/h -o /tmp/f "$sitio/$f?t=$(date +%s)"
+            de=$(tr -d '\r' < /tmp/h | awk -F': ' 'tolower($1)=="x-datos"{print $2}')
+            comp=$(tr -d '\r' < /tmp/h | awk -F': ' 'tolower($1)=="content-encoding"{print $2}')
+            igual=no; cmp -s /tmp/f "docs/data/$f" && igual=si
+            echo "$f: origen=${de:-build} compresión=${comp:-ninguna} igual a main=$igual"
+            [ "$de" = r2 ] && [ "$igual" = si ] || mal=1
+          done
+          [ $mal = 0 ] || echo "::warning::El sitio no está entregando los datos de R2 (¿falta el enlace DATOS o el build?)."

@@ -3,18 +3,15 @@
 # así que cuando varios repos publican a la vez alguno puede no salir. Esta acción mira version.json en el sitio
 # (lo escribe scripts/pages_build.sh del repo de la Serie A) y, si este repo aún no está, vuelve a pedir el build
 # con el deploy hook (secreto CF_DEPLOY_HOOK_NCDATA) hasta que salga.
-# Corre tras cada push a main que toque docs/ y al terminar las rutinas que publican (esas hacen push con el token
-# de Actions, que no dispara push).
+# Corre tras cada push a main que cambie la web (docs/ sin docs/data/) y tras un merge automático (ese push se hace con
+# el token de Actions, que no dispara push). Los datos no pasan por aquí: datos-r2.yml los sube a R2 (22-dic).
 name: Actualizar NCData Predictor (/nba)
 on:
   push:
     branches: [main]
-    paths: [docs/**]
+    paths: [docs/**, "!docs/data/**"]   # los datos van a R2 (datos-r2.yml), sin build
   workflow_run:
     workflows:
-      - "Autopiloto NBA - picks de la mañana"
-      - "Autopiloto NBA - resultados"
-      - "Autopiloto NBA - revisión de bajas y cuotas"
       - "Merge automático (rutinas)"
     types: [completed]
   workflow_dispatch:
@@ -33,10 +30,9 @@ jobs:
           ref: main
       - name: Esperar a que el sitio publique este repo (y reintentar el build si no sale)
         env:
+          SIN: docs/data   # no cuenta para saber si falta publicar: la web lo lee de R2
           HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
           PEDIR_YA: ${{ (github.event_name == 'push' && '1') || (github.event_name == 'workflow_dispatch' && '1') || '0' }}
         run: |
-          # revisión guardada sin publicar (auto/revision.py): sale con el siguiente build
-          if git log -1 --format=%s | grep -qF "[sin publicar]"; then echo "Último commit sin publicar a propósito."; exit 0; fi
           curl -fsSL --retry 3 -o /tmp/verificar.sh https://raw.githubusercontent.com/NCDataPredictor/serieA-predictor/main/scripts/verificar_publicacion.sh
           bash /tmp/verificar.sh nba docs
