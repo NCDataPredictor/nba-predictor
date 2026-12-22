@@ -65,8 +65,8 @@ jobs:
           BEFORE: ${{ steps.merge.outputs.before }}
           SHA: ${{ steps.merge.outputs.sha }}
         run: |
-          if git diff --quiet "$BEFORE" "$SHA" -- docs; then
-            echo "El PR no cambió docs/: no hace falta redesplegar."
+          if git diff --quiet "$BEFORE" "$SHA" -- docs ':(exclude)docs/data'; then
+            echo "El PR no cambió la web fuera de docs/data/ (los datos van a R2): no hace falta redesplegar."
           elif [ -n "$HOOK" ]; then
             if curl -fsS -X POST "$HOOK" > /dev/null; then echo "Redespliegue pedido (/nba)."; else echo "::warning::El deploy hook de Cloudflare falló"; fi
           fi

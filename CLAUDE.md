@@ -14,7 +14,7 @@ etiqueta `auto-merge` (la acción `.github/workflows/automerge.yml` los mergea; 
 | `datos/` | `games/` `slates/` (+`borrador/`) `raw/` `results/` `odds/` (`props/`, `co/`, `combos/`) `h2h/` `players/` `gamelogs/nba/` `tracking/` `roles/` `matchups/nba/` `cup/` `db/` (`raw/` + sqlite/json generados, ignorados) |
 | `auto/` | autopiloto en GitHub Actions: `manana.py`, `revision.py`, `fetch_results.py`, `reloj.py`, `publicar.sh` |
 | `pc/` | tareas de Windows del PC (`correr.bat rankings|betano|tracking` → `tarea_pc.py`); no mover: las tareas instaladas apuntan aquí |
-| `docs/` | la web (Cloudflare Pages); `docs/data/` lo escribe `build_site.py`. `docs/README.md` = guía de publicación y rutinas |
+| `docs/` | la web (Cloudflare Pages); `docs/data/` lo escribe `build_site.py` y la web lo lee de R2 (lo sube `datos-r2.yml` con cada cambio en main, sin build). `docs/README.md` = guía de publicación y rutinas |
 | `guias/` | `tareas/` (prompts de tareas programadas), `futbol/`, `migracion/` |
 
 ## Comandos frecuentes

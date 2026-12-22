@@ -89,6 +89,11 @@ falta bajarlos cada día. Para refrescar los % de una jornada ya publicada sin r
 cruces que falten, sin WebFetch a basketball-reference. Si el CSV va atrasado, avisa: entonces se sigue con B-Ref.
 
 ## Publicación (Cloudflare Pages, desde 15-nov)
+
+- **Datos y web van por separado (22-dic).** `docs/data/` lo sube a R2 (bucket `ncdata`) la acción "Datos a R2" con cada
+  cambio en main, y la web lo lee de ahí: una revisión de bajas o cuotas no gasta un build de Cloudflare (500 al mes).
+  Solo un cambio de `docs/` fuera de `docs/data/` pide build. Para saber si un dato salió, mirar esa acción (dice
+  `origen=r2 ... igual a main=si`), no el check "Actualizar NCData Predictor".
 - Repo: `NCDataPredictor/nba-predictor` (antes `ncerva1/nba-predictor`, transferido el 15-nov).
 - Cloudflare Pages publica la carpeta `docs/` de `main` en cada push (sin comando de build). Dirección:
   `https://nba-predictor-9hf.pages.dev/` (más adelante, dominio propio); cada partido en `#<id>`.

@@ -1,6 +1,6 @@
 # Sube docs/data/ a R2 cada vez que cambia (22-dic): la web lee los datos de ahí y no hace falta un build de Cloudflare
-# Pages por cada revisión. Mientras se prueba, el build sigue saliendo como siempre y sirve de respaldo.
-# Mismos disparadores que ncdata.yml (los push con el token de Actions no disparan push). Sin los secretos no hace nada.
+# Pages por cada revisión. La copia que trae cada build queda de respaldo.
+# Corre con cada push y al terminar las rutinas (los push con el token de Actions no disparan push). Sin los secretos no hace nada.
 name: Datos a R2
 on:
   push:
