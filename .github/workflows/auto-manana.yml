@@ -82,6 +82,10 @@ jobs:
         env:
           HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ncdata
           D: ${{ steps.run.outputs.fecha }}
         run: |
           auto/publicar.sh "Picks jornada $D (autopiloto)" docs datos/slates datos/games datos/raw datos/db/raw datos/odds datos/h2h
