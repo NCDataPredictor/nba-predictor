@@ -36,5 +36,7 @@ jobs:
           HOOK: ${{ secrets.CF_DEPLOY_HOOK_NCDATA }}
           PEDIR_YA: ${{ (github.event_name == 'push' && '1') || (github.event_name == 'workflow_dispatch' && '1') || '0' }}
         run: |
+          # revisión guardada sin publicar (auto/revision.py): sale con el siguiente build
+          if git log -1 --format=%s | grep -qF "[sin publicar]"; then echo "Último commit sin publicar a propósito."; exit 0; fi
           curl -fsSL --retry 3 -o /tmp/verificar.sh https://raw.githubusercontent.com/NCDataPredictor/serieA-predictor/main/scripts/verificar_publicacion.sh
           bash /tmp/verificar.sh nba docs

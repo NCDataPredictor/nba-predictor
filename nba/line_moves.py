@@ -9,7 +9,7 @@ de cada prop y refresca index.json.
 """
 import glob, json, os, subprocess, sys
 
-from build_site import OUT, HERE, add_means, bet_key, index_entry
+from build_site import OUT, HERE, add_means, bet_key, index_entry, slim_old, write_index
 
 
 def first_version(path):
@@ -43,16 +43,13 @@ if __name__ == "__main__":
     idx_path = os.path.join(OUT, "index.json")
     index = json.load(open(idx_path))
     by_id = {g["id"]: i for i, g in enumerate(index["games"])}
-    last = max(g["date"] for g in index["games"])
     for p in sorted(glob.glob(os.path.join(OUT, "20??-??-??-*.json"))):
         gid = os.path.basename(p)[:-5]
         if pre and not any(gid.startswith(x) for x in pre):
             continue
         r, n = backfill(p)
         if gid in by_id:
-            e = index_entry(r)
-            if e["date"] != last:
-                e.pop("all_bets", None)
-            index["games"][by_id[gid]] = e
+            index["games"][by_id[gid]] = index_entry(r)
         print(f"OK {gid}: {n} líneas o cuotas movidas desde la apertura")
-    json.dump(index, open(idx_path, "w"), ensure_ascii=False, indent=1)
+    slim_old(index["games"])
+    write_index(index, idx_path)
