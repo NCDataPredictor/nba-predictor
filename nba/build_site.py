@@ -2481,6 +2481,29 @@ def wo_index(r):
     return out
 
 
+# Detalle que la portada solo usa en la última jornada. De los partidos ya jugados de jornadas anteriores no va a
+# index.json (22-dic: pesaba 9,8 MB y Cloudflare Pages no admite archivos de más de 25 MiB): sigue completo en
+# docs/data/<id>.json, y los récords salen de "result", "value_bets" y "parlays", que se quedan.
+OLD_DROP = ("model_picks", "err_bets", "obs_bets", "watch_bets")
+
+
+def slim_old(games):
+    """Quita de los partidos que no son de la última jornada lo que la portada no usa."""
+    last = max((g["date"] for g in games), default=None)
+    for g in games:
+        if g["date"] != last:
+            g.pop("all_bets", None)  # la lista completa de apuestas solo de la última jornada
+            if "result" in g:
+                for k in OLD_DROP:
+                    g.pop(k, None)
+    return games
+
+
+def write_index(index, path):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def index_entry(r):
     g, sm = r["game"], r["summary"]
     vb = [b for b in r["bets"] if b["value"]]
@@ -2644,9 +2667,7 @@ def main():
               f"(de {sum(b.get('cand', False) for r in rs for b in r['bets'])} candidatos)")
     games = sorted(keep.values(), key=lambda g: (g["date"], g.get("tip_et") or "", g["id"]), reverse=False)
     last = max((g["date"] for g in games), default=None)
-    for g in games:  # la lista completa de apuestas ("Ver todo" y top por categoría) solo de la última jornada
-        if g["date"] != last:
-            g.pop("all_bets", None)
+    slim_old(games)
     for date, lbg in legs_by_date.items():
         # solo se rehacen si se simularon todos los partidos aún sin jugar de esa jornada
         if len(lbg) == sum(g["date"] == date and "result" not in g for g in games):
@@ -2753,8 +2774,8 @@ def main():
         day = stage_for or max((os.path.basename(p)[:10] for p in paths), default=last)
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
-    json.dump(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), open(idx_path, "w"), ensure_ascii=False, indent=1)
+    write_index(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), idx_path)
     try:  # widget de iPhone (16-dic): docs/data/widget.json, picks con valor de las 2 últimas jornadas
         import widget_feed
         widget_feed.build(games, OUT, now, ceil_top=ceil_days)

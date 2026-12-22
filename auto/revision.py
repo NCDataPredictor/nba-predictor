@@ -11,17 +11,24 @@ Compara slates/<fecha>.json con lo actual:
   - props de scoresandodds: línea movida de un jugador con pick publicado
 Si algo cambió: anota las bajas en docs/data/bajas.json (bajas.py), actualiza el slate y las cuotas, re-simula solo
 los partidos pendientes (build_slate + build_site --stage pregame) y deja los avisos (avisos.py snap/diff).
-Código de salida: 0 = re-simuló, 4 = sin cambios, 5 = sin partidos pendientes. No hace commit (lo hace la acción).
+Qué se publica (22-dic, para no gastar los builds de Cloudflare): se publica al momento si hay una baja o duda nueva;
+si solo se movieron cuotas o picks, se guarda en main sin pedir build y sale cuando falten PUBLICAR_MIN minutos o menos
+para el próximo partido (o con la siguiente baja). Mientras tanto datos/slates/pendiente/<fecha>.json guarda la foto de
+lo último publicado, para que el aviso al celular compare contra lo que la gente vio. Si no toca publicar, deja
+"publicar=0" en $GITHUB_OUTPUT.
+Código de salida: 0 = hay algo que guardar, 4 = sin cambios, 5 = sin partidos pendientes. No hace commit (lo hace la acción).
 """
-import json, os, subprocess, sys
+import json, os, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "auto"))
 sys.path.insert(0, os.path.join(HERE, "nba"))
+import avisos as A  # noqa: E402
 import manana as M  # noqa: E402
 
 PY = sys.executable
+PUBLICAR_MIN = 120  # los cron de GitHub se atrasan: con 2 h de margen hay al menos una revisión publicada antes del partido
 
 
 def run(*a, soft=False):
@@ -33,6 +40,13 @@ def run(*a, soft=False):
         print(r.stdout[-2000:], r.stderr[-2000:])
         raise SystemExit(f"falló: {' '.join(a)}")
     return r.stdout
+
+
+def salida(publicar):
+    p = os.environ.get("GITHUB_OUTPUT")
+    if p:
+        with open(p, "a", encoding="utf-8") as f:
+            f.write(f"publicar={int(publicar)}\n")
 
 
 def main():
@@ -54,6 +68,28 @@ def main():
         return 5
     print(f"{label}: {len(pend)} partidos pendientes: " + ", ".join(f"{g['away']}@{g['home']}" for g in pend))
     run("nba/avisos.py", "snap", date)
+    snap = os.path.join(A.SNAP_DIR, f"snap_{date}.json")
+    pend_dir = os.path.join(HERE, "datos", "slates", "pendiente")
+    pend_p = os.path.join(pend_dir, f"{date}.json")
+    pendiente = os.path.exists(pend_p)  # una revisión anterior guardó cambios sin publicar
+    if pendiente:
+        shutil.copy(pend_p, snap)
+    cerca = min(tip(g) for g in pend) - now <= timedelta(minutes=PUBLICAR_MIN)
+
+    def cerrar(urgente):
+        """Publica (aviso incluido) o deja la foto de lo publicado para la próxima revisión."""
+        cambio = A.current(date) != json.load(open(snap, encoding="utf-8"))  # picks o bajas frente a lo publicado
+        publicar = urgente or (cerca and cambio)
+        if publicar:
+            print(run("nba/avisos.py", "diff", date, "--label", label)[-800:])
+        elif cambio:
+            os.makedirs(pend_dir, exist_ok=True)
+            shutil.copy(snap, pend_p)
+        if pendiente and (publicar or not cambio):
+            os.remove(pend_p)
+        if not publicar:
+            print("Sin bajas nuevas: se guarda sin publicar" + (" (picks movidos, salen antes del partido)." if cambio else "."))
+        salida(publicar)
 
     import csv
     cur = list(csv.DictReader(open(os.path.join(HERE, "datos", "raw", date, "cur.csv"), encoding="utf-8")))
@@ -62,6 +98,7 @@ def main():
     out, gtd, notes = M.injuries(date, teams, cur_names)
     live = {f"{g['away']}@{g['home']}": g for g in M.schedule(date)}
     changes, resim, new_out = [], [], []
+    urgente = False  # baja o duda nueva: se publica al momento
     stamp = f"{now:%H:%M} ET"
     PPG = {r["Player"]: (r["Team"], float(r["PTS"]) if int(r["G"] or 0) >= 3 else 0.0) for r in cur}
     who = lambda n: PPG.get(n, ("", 0.0))  # noqa: E731
@@ -75,6 +112,7 @@ def main():
         lost = {}  # puntos por partido que se pierden de más por equipo (para mover el adj que ya tenía el slate)
         for n in sorted(o_new - o_old):
             ch.append(f"{n} OUT")
+            urgente = True
             new_out.append((n, key))
             t, ppg = who(n)
             lost[t] = lost.get(t, 0) + ppg * gt_old.get(n, 1.0)
@@ -88,6 +126,7 @@ def main():
             a_ = gt_old.get(n, 1.0)
             if abs(a_ - b_) >= 0.2:
                 ch.append(f"{n} duda {a_:.2f}→{b_:.2f}")
+                urgente = True
                 t, ppg = who(n)
                 lost[t] = lost.get(t, 0) + ppg * (a_ - b_)
         mk_new, mk_old = (live.get(key) or {}).get("market") or {}, g.get("market") or {}
@@ -142,6 +181,10 @@ def main():
 
     if not changes:
         print(f"{label}: sin cambios en bajas ni cuotas.")
+        if pendiente and cerca:
+            print("Se publica lo que una revisión anterior dejó guardado.")
+            cerrar(False)
+            return 0
         return 4
     print("\n".join(changes))
     for n, key in new_out:
@@ -158,7 +201,7 @@ def main():
     run("nba/build_slate.py", f"datos/slates/{date}.json", "40000")
     ids = [f"{date}_{g['away']}@{g['home']}" for g in resim]
     print(run("nba/build_site.py", *ids, "--sims", "40000", "--stage", "pregame", "--for", date)[-1500:])
-    print(run("nba/avisos.py", "diff", date, "--label", label)[-800:])
+    cerrar(urgente)
     return 0
 
 

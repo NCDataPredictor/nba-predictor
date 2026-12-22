@@ -1,6 +1,6 @@
 # Autopiloto NBA (3-dic): revisión de bajas y cuotas cada hora mientras queden partidos de HOY por empezar,
 # sin sesiones de Claude (auto/revision.py: parte de ESPN, cuotas DraftKings vía ESPN, props de scoresandodds).
-# Re-simula y publica solo si algo cambió; si no quedan partidos por empezar, no hace nada.
+# Re-simula solo si algo cambió. Publica al momento las bajas y dudas; lo demás, desde 2 h antes de cada partido; si no quedan partidos por empezar, no hace nada.
 # Modo (variable de repositorio AUTOPILOTO_REVISION): "publicar" (por defecto desde el 3-dic, pedido de Nicolas) trabaja
 # sobre main y reemplaza la cadena de revisiones de Claude; "ensayo" sobre la rama autopiloto-ensayo.
 name: Autopiloto NBA - revisión de bajas y cuotas
@@ -53,6 +53,7 @@ jobs:
           ONESIGNAL_REST_API_KEY: ${{ steps.modo.outputs.modo == 'publicar' && secrets.ONESIGNAL_REST_API_KEY || '' }}
           D: ${{ steps.run.outputs.fecha }}
           REF: ${{ steps.modo.outputs.ref }}
+          PUBLICAR: ${{ steps.run.outputs.publicar }}   # 0 = solo se movieron cuotas y falta para el partido
         run: |
           if [ "$REF" = main ]; then
             auto/publicar.sh "Revisión $D $(TZ=America/New_York date +%H:%M) ET: bajas/cuotas (autopiloto)" docs datos/slates datos/games datos/odds
