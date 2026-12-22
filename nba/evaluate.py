@@ -20,9 +20,15 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del 
 STATS = {"pts": 1, "reb": 2, "ast": 3, "fg3m": 4}
 
 
+# Jugadores que las fuentes llaman distinto (nba.com y ESPN: "Ronald Holland II"; basketball-reference y casas: "Ron
+# Holland"). Lista a mano: unir por apellido + 3 letras mezclaría a jugadores distintos (Mouhamed y Mouhamadou Gueye).
+ALIAS = {"ronald holland": "ron holland"}
+
+
 def norm(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
-    return s.replace(".", "").replace("'", "").replace(" jr", "").replace(" iii", "").replace(" ii", "").strip()
+    s = s.replace(".", "").replace("'", "").replace(" jr", "").replace(" iii", "").replace(" ii", "").strip()
+    return ALIAS.get(s, s)
 
 
 def actual_line(players, name):
