@@ -33,6 +33,7 @@ from datetime import datetime, timezone
 
 import numpy as np
 
+import por_partido
 from db_link import PT, _positions
 from evaluate import is_over
 from model import (BINARY, american_to_prob, current_h2h_games, load_game, prior_season, prob_to_american, season_of,
@@ -2715,10 +2716,12 @@ def main():
     dream = index.get("dream", {})  # parlay soñador por jornada
     dream_lad = index.get("dream_ladder", {})  # soñador escalonado por jornada (prueba desde 17-nov, DREAM_TRIAL)
     dream_ceil = index.get("dream_ceil", {})  # soñadora de techo por jornada (29-nov)
+    dream_pp = index.get("dream_pp", {})  # soñadora por partido (23-dic): reemplaza a la mixta y a la de techo desde PP_FROM
     dream_mix = index.get("dream_mix", {})  # soñadora mixta (1-dic): reemplaza a la normal y la escalonada desde MIX_FROM
     if DREAM_MIX:  # las dos de la prueba solo se liquidan (y se arman para jornadas anteriores a MIX_FROM)
         kinds = [("Soñador", dream, dream_parlay), ("Soñador escalonado", dream_lad, ladder_dream),
-                 ("Soñadora", dream_mix, mixed_dream), ("Soñadora de techo", dream_ceil, ceil_dream)]
+                 ("Soñadora", dream_mix, mixed_dream), ("Soñadora de techo", dream_ceil, ceil_dream),
+                 ("Soñadora por partido", dream_pp, por_partido.build)]
     else:
         kinds = [("Soñador", dream, dream_parlay)] + ([("Soñador escalonado", dream_lad, ladder_dream)] if DREAM_TRIAL else []) \
             + [("Soñadora de techo", dream_ceil, ceil_dream)]
@@ -2741,7 +2744,9 @@ def main():
         if build is ceil_dream and opt("--ceil-dream"):  # --ceil-dream <fecha>: solo la de techo, sin tocar las demás
             redo.add(opt("--ceil-dream"))
         if DREAM_MIX:  # desde MIX_FROM solo la mixta; antes, solo las de la prueba
-            redo = {d for d in redo if (d >= MIX_FROM) == (build is mixed_dream) or build is ceil_dream}
+            redo = {d for d in redo if (d >= MIX_FROM) == (build is mixed_dream) or build in (ceil_dream, por_partido.build)}
+            # desde PP_FROM solo la soñadora por partido (pedido de Nicolas, 23-dic); las publicadas antes se siguen liquidando
+            redo = {d for d in redo if (d >= por_partido.PP_FROM) == (build is por_partido.build)}
         for date in sorted(redo):
             ps = [os.path.join(OUT, f"{g['id']}.json") for g in games if g["date"] == date and "result" not in g
                   and (build is not ceil_dream or f"{date} {g.get('tip_et') or '00:00':>5}" > now_et)]  # techo: sin empezar
@@ -2753,13 +2758,15 @@ def main():
                 print(f"{name} {date}: {pl['n']} patas, cuota {pl['dec']}, prob. {pl['p']:.1%}")
             else:
                 store.pop(date, None)
-                print(f"{name} {date}: ninguna combinación llega a cuota {DREAM_MIN:g}-{DREAM_MAX:g}")
+                print(f"{name} {date}: sin combinación que cumpla las reglas")
         for date, pl in store.items():
             res = load_results(date)
             rs = {g["id"]: dict(game=dict(home=g["home"], away=g["away"]), res=res[f"{g['away']}@{g['home']}"])
                   for g in games if g["date"] == date and f"{g['away']}@{g['home']}" in res}
             pl["result"] = settle_parlay(pl, rs)
             pl["units"] = dream_units(pl)
+            if pl.get("style") == "partido":
+                por_partido.settle_short(pl)
     for date, pls in cross.items():
         res = load_results(date)
         rs = {g["id"]: dict(game=dict(home=g["home"], away=g["away"]), res=res[f"{g['away']}@{g['home']}"])
@@ -2799,7 +2806,7 @@ def main():
         updates.setdefault(day, {})[stage] = now
     updates = {d: updates[d] for d in sorted(updates)[-14:]}
     write_index(dict(generated=now, value_ev=VALUE_EV, min_p=MIN_P, model=MODEL, mkt_w=MKT_W, max_daily=MAX_DAILY, last_stage=stage or index.get("last_stage"), updates=updates,
-                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), idx_path)
+                   history=history, versions=versions, parlays=cross, dream=dream, dream_ladder=dream_lad, dream_mix=dream_mix, dream_ceil=dream_ceil, dream_pp=dream_pp, ceil_top=ceil_days, ceil_cruce=cruce_days, cup=cup_summary(), watch_types=wtypes, watch_promoted=wpromo, games=games), idx_path)
     try:  # widget de iPhone (16-dic): docs/data/widget.json, picks con valor de las 2 últimas jornadas
         import widget_feed
         widget_feed.build(games, OUT, now, ceil_top=ceil_days)

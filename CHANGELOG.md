@@ -1,5 +1,16 @@
 # Cambios del modelo
 
+## Soñadora por partido — desde el 23-dic-2026 (pedido de Nicolas)
+- La mixta (0-11) y la de techo (1-21) dejan de armarse. En su lugar, `nba/por_partido.py` va partido a partido y saca 1 o 2 líneas
+  X+ que la casa ofrece muy por debajo de la proyección (3 si hay mucho valor, ninguna si casi coinciden). Margen =
+  (proyección - línea) / desviación en las simulaciones >= 0,60; cuota REAL entre 1,20 y 1,50; index `dream_pp`.
+- Con ellas, la combinada del día (la mejor de cada partido, hasta 5) y la cuota de todas juntas. No cambia en el día.
+- Backtest 3 al 22-dic (19 jornadas, 116 partidos, cuotas X+ reales de Rushbet/BetPlay; `nba/backtests/bt_por_partido.py`):
+  picks 145-43 (77,1%, decía 78,3%), -2,1 u; combinada del día 10-8, +5,4 u; todos juntos 3-15. Los picks sueltos
+  empatan con la casa: la ganancia de la combinada son 18 días, puede ser azar. Las reglas se eligieron con esas mismas
+  jornadas: volver a medir con las nuevas.
+- El PC guarda además las escaleras X+ de Betano (`datos/odds/props/<fecha>_COX.json`), que tienen prioridad.
+
 ## Temporada anterior con el nombre escrito distinto — desde el 23-dic-2026 (aprobado por Nicolas)
 - `build_slate.py` buscaba a cada jugador en `prior.csv` por nombre exacto; 12 (Şengün, Portis, Clayton...) salían sin
   temporada anterior. `match_prior` los une por apellido + 3 letras del nombre si no hay otro parecido.

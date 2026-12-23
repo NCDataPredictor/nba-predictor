@@ -17,7 +17,8 @@ rankings: las 54 peticiones de nba/fuentes/fetch_nbacom.js (una a una, 1,5 s ent
 betano:   props O/U de jugador de los partidos NBA de <fecha> (hora del Este) desde la API pública de betano.co, SOLO
           LECTURA (sin cookies ni cuenta) -> odds/props/<fecha>_CO.json {jugador: {stat: [línea, over, under]}} con
           cuotas americanas y la línea principal (cuotas más parejas), el formato que usan compare_books.py y la
-          regla P de build_site.py.
+          regla P de build_site.py. Además las escaleras "N+" (27+ puntos...) -> odds/props/<fecha>_COX.json
+          {jugador: {stat: [[N, cuota decimal], ...]}}, para la soñadora por partido (nba/por_partido.py).
 tracking: 4 consultas leaguedashptstats (Passing/Rebounding, últimos 10 y temporada) -> tracking/<fecha>.csv para el
           modelo 1.8.2 (asistencias potenciales y oportunidades de rebote); lista antes de las 10:30 Bogotá.
 roles:    uso (USG%), % de asistencias/rebotes, penetraciones, toques y play types por jugador -> datos/roles/<fecha>.json
@@ -522,6 +523,7 @@ def jugadas(date, push, max_games=500):
 BETANO = "https://www.betano.co"
 # título del mercado (sin "Más/Menos", minúsculas, sin acentos) -> estadística del modelo
 STATS = [
+    ("tiros de tres puntos anotados", "fg3m"),
     ("robos + bloqueos", "stocks"), ("bloqueos", "blk"), ("perdidas de balon", "tov"),
     ("total de tiros de tres puntos anotados", "fg3m"),
     ("puntos + rebotes + asistencias", "pra"), ("puntos + rebotes", "pr"), ("puntos + asistencias", "pa"),
@@ -536,10 +538,11 @@ def plain(s):
     return " ".join(unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().split())
 
 
-def stat_of(title):
+def stat_of(title, xplus=False):
     t = plain(title)
-    if "mas/menos" not in t and "mas / menos" not in t:
-        return None  # escalonadas X+, primera canasta, etc.
+    ou = "mas/menos" in t or "mas / menos" in t
+    if ou == xplus:
+        return None  # O/U cuando se piden escalonadas X+ y al revés
     t = t.replace("mas/menos", "").replace("mas / menos", "").strip(" -")
     t = t.replace(" y ", " + ").replace("+", " + ")
     t = " ".join(t.split())
@@ -573,7 +576,7 @@ def betano(date, push):
                 continue
         todays.append(e)
     log(f"Betano: {len(evs)} partidos NBA en la lista, {len(todays)} del {date}")
-    props, unknown = {}, set()
+    props, unknown, ladder = {}, set(), {}
     for e in todays:
         time.sleep(2)
         try:
@@ -585,6 +588,19 @@ def betano(date, push):
         for m in ev.get("markets", []):
             tl = m.get("tableLayout") or {}
             title = tl.get("title") or m.get("name") or ""
+            sx = stat_of(title, xplus=True)  # escalera "N+" (23-dic): cuotas reales para la soñadora por partido
+            if sx:
+                for row in tl.get("rows", []):
+                    player = (row.get("title") or "").strip()
+                    rungs = {}
+                    for gs in row.get("groupSelections", []):
+                        for sel in gs.get("selections", []):
+                            nm = (sel.get("name") or "").strip()
+                            if nm.endswith("+") and nm[:-1].isdigit() and (sel.get("price") or 0) > 1:
+                                rungs[int(nm[:-1])] = sel["price"]
+                    if player and rungs:
+                        ladder.setdefault(player, {})[sx] = [[k, rungs[k]] for k in sorted(rungs)]
+                continue
             st = stat_of(title)
             if not st:
                 if "mas/menos" in plain(title):
@@ -618,8 +634,14 @@ def betano(date, push):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(props, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log(f"Betano: {len(props)} jugadores, {sum(len(v) for v in props.values())} props -> odds/props/{date}_CO.json")
+    files = [f"datos/odds/props/{date}_CO.json"]
+    if ladder:
+        json.dump(ladder, open(p.replace("_CO.json", "_COX.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        files.append(f"datos/odds/props/{date}_COX.json")
+    log(f"Betano X+: {len(ladder)} jugadores, {sum(len(v) for v in ladder.values())} escaleras"
+        + (f" -> odds/props/{date}_COX.json" if ladder else " (sin mercados N+)"))
     if push:
-        publish([f"datos/odds/props/{date}_CO.json"], f"Props Betano {date} (tarea del PC, sin Claude)")
+        publish(files, f"Props Betano {date} (tarea del PC, sin Claude)")
 
 
 def main():

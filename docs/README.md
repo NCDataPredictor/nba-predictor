@@ -59,6 +59,12 @@ el 22-dic esos `.bin` **no van a git** (están en `.gitignore`: eran la mitad de
 propia corrida o, si la jornada entró por PR, la acción "Datos a R2", que los rehace idénticos (misma semilla) con
 `python nba/build_site.py --samples-only`. Si a `build_site.py` le falta el de un partido sin jugar, lo rehace solo.
 
+**Soñadora por partido (23-dic, la vigente):** `nba/por_partido.py` → `index.json` `dream_pp` = `{jornada: combinada}`. Va
+partido a partido y saca 1-2 líneas X+ (3 si hay mucho valor, ninguna si no hay margen) con cuota real entre 1,20 y 1,50 que la
+casa ofrece muy por debajo de la proyección; `short` es la combinada del día (la mejor de cada partido, hasta 5). Cuotas:
+`datos/odds/props/<fecha>_COX.json` (escaleras de Betano, las baja el PC) y si no hay, Rushbet/BetPlay. Sin cuota real no sale.
+Las de abajo (soñador, escalonada, mixta y techo) ya no se arman; quedan en el historial.
+
 **Parlay soñador (9-nov):** una combinada larga por jornada con cuota total entre 50 y 200 (`index.json` →
 `dream` = `{jornada: parlay}`), armada por `build_site.py` con las patas más probables (player props con cuota a los
 dos lados, prob. ≥ 55%, EV ≥ 0, sin jugadores en duda ni rookies): como mucho 2 por partido y solo si en la muestra

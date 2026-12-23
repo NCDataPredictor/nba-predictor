@@ -631,6 +631,25 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .dream-card .ds-opt { display: grid; gap: 2px; text-align: left; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: inherit; font: inherit; cursor: pointer }
 .dream-card .ds-opt:hover { border-color: var(--accent, currentColor) }
 .dream-card .ds-soft { color: var(--hot) }
+/* soñadora por partido (23-dic) */
+.pp-top { display: grid; gap: 10px; margin: 0 0 14px }
+.pp-sum { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px }
+.pp-sum.main { border-color: var(--accent) }
+.pp-sum h3 { margin: 0 }
+.pp-sum .btn { grid-column: 1 / -1; justify-self: start }
+.pp-nums { display: flex; gap: 16px } .pp-nums > span { display: grid; justify-items: end }
+.pp-nums b { font-size: 20px }
+.pp-games { display: grid; gap: 10px }
+.pp-game { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px 4px }
+.pp-game h4 { margin: 0; font: 700 17px/1.2 var(--display); letter-spacing: .02em } .pp-game h4 a { color: inherit; text-decoration: none }
+.pp-legs { list-style: none; margin: 0; padding: 0 }
+.pp-legs li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line) }
+.pp-game .pp-legs li:first-child { border-top: 0 }
+.pp-gap { font-size: 13.5px; margin-top: 2px }
+.pp-star { color: var(--accent) } .pp-star .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.pp-r { display: grid; justify-items: end; gap: 1px; white-space: nowrap }
+.pp-out { opacity: .6 }
+@media (min-width: 900px) { .pp-top { grid-template-columns: 1fr 1fr } .pp-games { grid-template-columns: 1fr 1fr; align-items: start } }
 /* escritorio (13-nov, pedido de Nicolas): el soñador a lo ancho, patas en filas de tarjetas; en móvil sigue vertical */
 @media (min-width: 900px) {
   #sonador .pl-list { grid-template-columns: 1fr }
@@ -1599,7 +1618,7 @@ function bajasIndex() {
   }
   const legOut = l => isOut(l.gid, l.player);
   for (const [d, pls] of Object.entries(INDEX.parlays || {})) INDEX.parlays[d] = pls.filter(pl => pl.result || !pl.legs.some(legOut));
-  for (const pl of ["dream", "dream_ladder", "dream_mix", "dream_ceil"].flatMap(k => Object.values(INDEX[k] || {}))) {
+  for (const pl of ["dream", "dream_ladder", "dream_mix", "dream_ceil", "dream_pp"].flatMap(k => Object.values(INDEX[k] || {}))) {
     if (pl.result) continue;
     pl.legs.forEach(l => { l._out = legOut(l); if (l.swaps) l.swaps = l.swaps.filter(x => !legOut(x)); });
   }
@@ -2264,7 +2283,11 @@ function perfDreams() {
     const w = done.filter(d => all[d].result === "won").length, l = done.length - w, u = done.reduce((s, d) => s + all[d].units, 0);
     return `<div class="kpi"><span class="eyebrow">${esc(t)}</span><b class="num ${u >= 0 ? "pos" : "neg"}">${uTxt(u)}</b><span class="muted">${w}–${l} · ROI ${(100 * u / done.length) >= 0 ? "+" : ""}${(100 * u / done.length).toFixed(1)}%</span></div>`;
   }).join("");
-  return rows ? `<section class="section"><h2>Parlay soñador</h2><p class="lede" style="margin-top:-4px">Récord acumulado de cada soñadora, a 1 unidad por jornada. El detalle de las últimas 5 jornadas está en la pestaña <a href="#">Liga regular</a>, sección Parlay soñador.</p><div class="kpis">${rows}</div></section>` : "";
+  const pp = INDEX.dream_pp || {}, pd = Object.keys(pp).filter(d => pp[d].short.result);
+  const kpi = (t, u, w, l) => `<div class="kpi"><span class="eyebrow">${t}</span><b class="num ${u >= 0 ? "pos" : "neg"}">${uTxt(u)}</b><span class="muted">${w}–${l}${w + l ? ` · ROI ${(100 * u / (w + l)).toFixed(1)}%` : ""}</span></div>`;
+  const pk = pd.flatMap(d => pp[d].legs), cnt = (xs, r) => xs.filter(x => x === r).length, sr = pd.map(d => pp[d].short.result), kr = pk.map(x => x.result);
+  const ppRows = pd.length ? kpi("Por partido · combinada", pd.reduce((t, d) => t + pp[d].short.units, 0), cnt(sr, "won"), cnt(sr, "lost")) + kpi("Por partido · picks", pd.reduce((t, d) => t + (pp[d].legs_units || 0), 0), cnt(kr, "won"), cnt(kr, "lost")) : "";
+  return rows || ppRows ? `<section class="section"><h2>Parlay soñador</h2><p class="lede" style="margin-top:-4px">Récord acumulado de cada soñadora, a 1 unidad por jornada. El detalle de las últimas 5 jornadas está en la pestaña <a href="#">Liga regular</a>, sección de la soñadora.</p><div class="kpis">${ppRows}${rows}</div></section>` : "";
 }
 function renderPerf() {
   const h = (INDEX.history || []).length ? perfHtml() : `<section class="section"><h2>Cómo le ha ido al modelo</h2><div class="panel"><div class="empty">Todavía no hay jornadas liquidadas.</div></div></section>`;
@@ -2498,7 +2521,8 @@ const DREAM_KINDS = [["dream_mix", "Soñadora", "Las líneas más probables del 
   ["dream_ceil", "Soñadora de techo", "Solo 2 líneas de techo alto (3 si la tercera es muy probable), las de más probabilidad juntas entre las de la sección Techo alto del día, hasta una cuota de 6 a 40. Cuotas (≈) estimadas: confírmalas en tu casa."]];
 const CEIL_DREAM_DEC = [6, 40];
 // 1-dic: la normal y la escalonada (prueba 17-nov a 1-dic) se reemplazan por la mixta; solo se muestran en sus jornadas
-const DREAM_RETIRED = ["dream", "dream_ladder"];
+// 23-dic: la mixta y la de techo se reemplazan por la soñadora por partido (dream_pp, ppBlock)
+const DREAM_RETIRED = ["dream", "dream_ladder", "dream_mix", "dream_ceil"];
 const dreamShown = k => DREAM_RETIRED.includes(k) ? !!(INDEX[k] || {})[DAY] : Object.keys(INDEX[k] || {}).length > 0;
 const dreamKinds = () => DREAM_KINDS.filter(([k]) => dreamShown(k)).length;
 const DREAM_PAST_MAX = 5;   // 24-nov, pedido de Nicolas: el seguimiento muestra solo las 5 últimas jornadas de cada soñadora
@@ -2510,7 +2534,7 @@ function dreamBlock(kind, title, note, scope, thr) {
   if (DREAM_RETIRED.includes(kind) && !pl) return "";
   const w = done.filter(d => all[d].result === "won").length, l = done.filter(d => all[d].result === "lost").length;
   const u = done.reduce((s, d) => s + all[d].units, 0), uTxt = x => `${x >= 0 ? "+" : ""}${x.toFixed(2)} u`;
-  const two = dreamKinds() > 1;
+  const two = dreamKinds() > 1 || !!(INDEX.dream_pp || {})[DAY];
   return `${two ? `<h3>${esc(title)}</h3><p class="muted">${note}</p>` : ""}
     ${pl ? `<p class="muted dl-hint">Toca el nombre de un jugador para ver su ficha con la línea de esa pata: sus últimos partidos, H2H y cuántas veces la habría pasado.</p><div class="pl-list">${dreamCard(pl, thr)}</div>` : `<div class="panel"><div class="empty">${kind === "dream_ceil" ? "Hoy no hay líneas de techo que juntas lleguen a cuota 6." : (kind === "dream_mix" ? "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 27." : "Hoy ninguna combinación de patas con buena probabilidad llega a cuota 50.")}</div></div>`}
     ${done.length ? `<h3>Seguimiento${two ? ` · ${esc(title)}` : " del soñador"}</h3>
@@ -2585,17 +2609,67 @@ function ceilTab(d) {
     }).join("")).join("")}</ol>
   </section>`;
 }
+// Soñadora por partido (nba/por_partido.py, pedido de Nicolas, 23-dic): 1-2 líneas X+ por partido que arrancan muy por
+// debajo de la proyección del modelo, solo con cuota real. "short" = las de la combinada del día (la mejor de cada partido).
+const ppK = l => Math.round(l.line + 0.5);
+function ppTot(legs) {
+  const p = legs.reduce((x, l) => x * l.p, 1), d = legs.reduce((x, l) => x * l.dec, 1);
+  return { n: legs.length, p, dec: d };
+}
+function ppLeg(l, live) {
+  const lab = (STAT_LABEL[l.stat] || l.stat).toLowerCase(), [aw, hm] = (l.game || "").split(" @ "), rival = l.team === hm ? aw : hm;
+  const v = l.dvp, soft = v && v.rank >= 21;
+  return `<li class="${l.result ? "leg-" + l.result : ""}${l._out ? " pp-out" : ""}">
+    <div class="pp-l"><div class="lg">${dlbl(l)}${l.short ? ` <span class="pp-star" title="Va en la combinada del día">★<span class="vh"> en la combinada del día</span></span>` : ""}</div>
+      <div class="pp-gap"><b>Proyección ${l.mean.toFixed(1)}</b> · línea ${ppK(l)}+${l.main != null ? ` · línea principal ${l.main}` : ""}</div>
+      ${soft ? `<div class="kind">${esc(rival)} es ${v.rank}.º de ${v.n} en ${lab} que concede a los ${esc(v.pos)}: de los que más dan</div>` : ""}
+      ${l._out && !l.result ? `<div class="kind bj-w">No juega: no la metas (si ya la tenías, la casa la anula)</div>` : ""}
+      ${l.result ? `<div class="kind">${l.actual != null ? `hizo <b>${l.actual}</b>` : "no jugó"}</div>` : ""}</div>
+    <div class="pp-r"><span class="num"><b>${l.dec.toFixed(2)}</b></span><span class="kind">${esc(l.book || "")}</span><span class="kind">prob. ${pct(l.p, 0)}</span></div>
+    ${l.result ? resPill(l.result) : live && !l._out ? addBtn(regLeg(l, l.gid, l.game)) : "<span></span>"}</li>`;
+}
+function ppGroups(legs, live) {
+  const by = new Map(); legs.forEach(l => by.set(l.gid, [...(by.get(l.gid) || []), l]));
+  return `<div class="pp-games">${[...by].map(([gid, ls]) => `<div class="pp-game"><h4><a href="#${esc(gid)}">${esc(ls[0].game)}</a></h4><ul class="pp-legs">${ls.map(l => ppLeg(l, live)).join("")}</ul></div>`).join("")}</div>`;
+}
+function ppBlock(scope) {
+  const all = Object.fromEntries(Object.entries(INDEX.dream_pp || {}).filter(([, x]) => dreamIn(x, scope))), pl = all[DAY];
+  const done = Object.keys(all).sort().reverse().filter(d => all[d].short.result), uTxt = x => `${x >= 0 ? "+" : ""}${x.toFixed(2)} u`;
+  if (!pl && !done.length) return "";
+  const card = (t, sub, legs, res, units, main) => { const x = ppTot(legs); return `<div class="pp-sum${main ? " main" : ""}"><div><h3>${t}</h3><span class="kind">${sub}</span></div>
+      <div class="pp-nums"><span><b class="num">${x.dec.toFixed(2)}</b><span class="kind">cuota</span></span><span><b class="num">${pct(x.p, x.p < 0.1 ? 1 : 0)}</b><span class="kind">prob.</span></span></div>
+      ${res ? `<div>${resPill(res)} <span class="num">${uTxt(units)}</span></div>` : legs.length ? plAddBtn({ legs }) : ""}</div>`; };
+  let today = "";
+  if (pl) {
+    const live = !pl.result && !pl.short.result, ok = pl.legs.filter(l => !l._out || l.result), sh = ok.filter(l => l.short);
+    const no = w => (pl.skipped || []).filter(x => x.why === w).map(x => esc(x.game)).join(", ");
+    today = `<div class="pp-top">${card("Combinada del día ★", "la mejor de cada partido, hasta 5", sh, pl.short.result, pl.short.units, true)}
+        ${ok.length > sh.length ? card("Todos juntos", `${ok.length} picks: mucha cuota, casi nunca entra`, ok, pl.result, pl.units) : ""}</div>
+      ${ppGroups(pl.legs, live)}
+      ${no("margen") ? `<p class="muted">Sin valor hoy (la proyección casi iguala las líneas): ${no("margen")}.</p>` : ""}
+      ${no("cuotas") ? `<p class="muted">Sin cuotas X+ publicadas todavía: ${no("cuotas")}.</p>` : ""}`;
+  } else today = `<div class="panel"><div class="empty">Hoy no hay al menos dos partidos con líneas X+ claramente por debajo de la proyección.</div></div>`;
+  let past = "";
+  if (done.length) {
+    const w = done.filter(d => all[d].short.result === "won").length, l = done.filter(d => all[d].short.result === "lost").length, u = done.reduce((t, d) => t + all[d].short.units, 0);
+    const k = done.flatMap(d => all[d].legs), kw = k.filter(x => x.result === "won").length, kl = k.filter(x => x.result === "lost").length, ku = done.reduce((t, d) => t + (all[d].legs_units || 0), 0);
+    past = `<h3>Seguimiento</h3><p class="muted">Combinada del día: <b>${w}–${l}</b> · ${uTxt(u)}. Picks sueltos: <b>${kw}–${kl}</b>${kw + kl ? ` (${pct(kw / (kw + kl), 0)})` : ""} · ${uTxt(ku)}. A 1 unidad cada uno.</p>
+      <div class="dream-past">${done.slice(0, DREAM_PAST_MAX).map(d => { const x = all[d], n = x.legs.filter(q => q.result === "won").length;
+        return `<details class="pgroup dream-day"><summary><span class="pg-t">${esc(d)}</span><span class="pg-x">${n} de ${x.n} picks · combinada a ${x.short.dec.toFixed(2)}</span>
+          <span class="pg-r">${resPill(x.short.result)}<span class="pg-u ${x.short.units >= 0 ? "up" : "down"}">${uTxt(x.short.units)}</span></span></summary><div class="pg-body">${ppGroups(x.legs, false)}</div></details>`; }).join("")}</div>`;
+  }
+  return today + past;
+}
 function dreamSection(scope = "reg") {
   const thr = INDEX.value_ev, prev = DK;
-  const body = DREAM_KINDS.map(([k, t, n]) => dreamBlock(k, t, n, scope, thr)).join("");
+  const pp = ppBlock(scope), old = DREAM_KINDS.map(([k, t, n]) => dreamBlock(k, t, n, scope, thr)).join("");
   useDream(prev);
-  if (!body.trim()) return "";
-  const two = dreamKinds() > 1;
+  if (!(pp + old).trim()) return "";
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
-    <h2>Parlay soñador</h2>
-    <p class="lede">${two ? "Varias combinadas por día, para soñar, cada una con su récord" : "Una combinada larga por día, para soñar"}: las líneas que el modelo ve más probables de la jornada, juntas hasta una cuota total de unos 30 (desde el 2-dic; antes, entre 50 y 200; la de techo, solo 2 o 3 líneas altas hasta cuota 40). Entre partidos las patas son independientes; del mismo partido van como mucho 2 y solo si en las simulaciones no se estorban. Una vez publicada, no cambia en el día. Es muy difícil de acertar: apuesta poco. Si tu casa no ofrece alguna pata, toca <b>No está en mi casa</b> y elige uno de los reemplazos: cumplen las mismas reglas y la cuota se recalcula.</p>
-    ${body}
+    <h2>${pp ? "Soñadora por partido" : "Parlay soñador"}</h2>
+    ${pp ? `<p class="lede">Partido a partido, 1 o 2 líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo (más si hay mucho valor; ninguna si casi coinciden). Solo con cuota real de la casa. En la prueba con 116 partidos de diciembre pasaron 77 de cada 100 y la combinada del día ganó 10 de 18. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
+    ${old}
   </section>`;
 }
 
