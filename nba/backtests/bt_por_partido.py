@@ -23,7 +23,7 @@ def main():
             r = json.load(open(f, encoding="utf-8"))
             if r.get("result"):
                 days.setdefault(d, []).append(r)
-    allp, sh, full = [], [], []
+    allp, sh, full, pairs = [], [], [], []
     for d, rs in days.items():
         act = {(r["id"], p["name"]): p.get("actual") for r in rs for p in r["summary"]["players"]}
         pl = PP.build(rs)
@@ -38,6 +38,7 @@ def main():
         full.append(math.prod(l["dec"] for l in pl["legs"] if l["result"] != "push") - 1 if "lost" not in rr else -1)
         sh.append(pl["short"])
         allp += pl["legs"]
+        pairs += pl["pairs"]
         print(d, len(rs), "partidos:", f"{rr.count('won')}/{len(rr)} picks, combinada de {pl['short']['n']} a {pl['short']['dec']}: "
               f"{pl['short']['result']}, todos a {pl['dec']}: {'won' if full[-1] > 0 else 'lost'}")
     k = [l for l in allp if l["result"] != "push"]
@@ -46,6 +47,8 @@ def main():
           f"{sum(l['dec'] - 1 if l['result'] == 'won' else -1 for l in k):+.2f} u")
     print(f"combinada del día {sum(s['result'] == 'won' for s in sh)}-{sum(s['result'] == 'lost' for s in sh)}, "
           f"{sum(s['units'] for s in sh):+.2f} u, prob. media {sum(s['p'] for s in sh) / len(sh):.1%}")
+    print(f"por partido {sum(s['result'] == 'won' for s in pairs)}-{sum(s['result'] == 'lost' for s in pairs)}, "
+          f"{sum(s['units'] for s in pairs):+.2f} u")
     print(f"todos juntos {sum(u > 0 for u in full)}-{sum(u < 0 for u in full)}, {sum(full):+.2f} u")
 
 

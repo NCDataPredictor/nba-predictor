@@ -1,5 +1,12 @@
 # Cambios del modelo
 
+## Soñadora por partido: líneas individuales primero y combinada por partido — 23-dic-2026 (pedido de Nicolas)
+- Salían casi solo sumas (68% PRA, P+R...) porque su margen es más estable. Ahora van primero puntos, rebotes, asistencias y
+  triples, y las sumas solo rellenan (15%). Cada partido con 2 o más picks trae su combinada (`dream_pp[fecha].pairs`).
+- Mismo backtest (3 al 22-dic): picks 152-46 (76,8%), +0,1 u (antes 145-43, -2,1 u); por partido 52-32, +5,8 u; todos juntos
+  1-17. Combinada del día: Nicolas eligió los 3 partidos de más margen con todas sus líneas, 3-15, -5,5 u (con una línea de
+  cada uno de 5 partidos, 8-10, +2,2 u). Aflojar la regla de cuota (p x cuota >= 0,95) baja los picks a -8 u. Diferencias dentro del azar.
+
 ## Soñadora por partido — desde el 23-dic-2026 (pedido de Nicolas)
 - La mixta (0-11) y la de techo (1-21) dejan de armarse. En su lugar, `nba/por_partido.py` va partido a partido y saca 1 o 2 líneas
   X+ que la casa ofrece muy por debajo de la proyección (3 si hay mucho valor, ninguna si casi coinciden). Margen =
