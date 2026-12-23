@@ -59,7 +59,11 @@ def main():
     cur = list(csv.DictReader(open(os.path.join(HERE, "datos", "raw", date, "cur.csv"), encoding="utf-8")))
     cur_names = {M.norm(r["Player"]): r["Player"] for r in cur}
     teams = {t for g in pend for t in (g["away"], g["home"])}
-    out, gtd, notes = M.injuries(date, teams, cur_names)
+    viejos = set()
+    out, gtd, notes = M.injuries(date, teams, cur_names, viejos)
+    if viejos:  # la nota es de un partido ya jugado: no dice nada del de hoy, se deja lo que decidió la mañana
+        print("Nota de ESPN de un partido anterior, no se toca: " + ", ".join(sorted(viejos)))
+        gtd = {t: {n: p for n, p in d.items() if n not in viejos} for t, d in gtd.items()}
     live = {f"{g['away']}@{g['home']}": g for g in M.schedule(date)}
     changes, resim, new_out = [], [], []
     stamp = f"{now:%H:%M} ET"
