@@ -6,6 +6,7 @@ líneas difíciles, y así la combinada casi nunca entra.
 Reglas (margen = (proyección - línea X+) / desviación del jugador en las simulaciones):
   - solo cuotas REALES de "N+": Betano (datos/odds/props/<fecha>_COX.json, lo baja el PC) y si no la tiene, Rushbet /
     BetPlay (alt_bets). Si un partido no tiene esas cuotas, no sale: nunca se supone una cuota;
+  - si ese día hay cuotas de Betano, solo Betano: la combinada se tiene que poder armar en una sola casa;
   - cuota entre PP_DEC, margen >= PP_MARGIN y prob. del modelo x cuota >= PP_VALUE;
   - jugador que casi seguro juega (p_play >= PP_PLAY); sin robos ni tapones (en el backtest perdían);
   - sin tope por partido: entran todas las líneas con valor claro, sean ninguna, una o cinco (una por jugador). Si no hay
@@ -23,9 +24,9 @@ import os
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PP_FROM = "2026-12-23"
-PP_DEC = (1.20, 1.50)
+PP_DEC = (1.12, 1.60)   # una cuota baja también vale: lo que cuenta es la distancia (Nicolas, 23-dic)
 PP_MARGIN = 0.70     # valor claro: la proyección lejos de la línea...
-PP_VALUE = 1.10      # ...y la prob. del modelo un 10% mejor que lo que paga la casa (p x cuota)
+PP_VALUE = 1.00      # ...y el modelo cree que pasa al menos tanto como pide la cuota (p x cuota)
 PP_PLAY = 0.9
 PP_W = 0.5          # prob. publicada: mitad modelo, mitad casa sin margen (PP_OVERROUND); la del modelo sola exagera
 PP_OVERROUND = 1.06
@@ -64,7 +65,7 @@ def candidates(r, betano=None):
             if not isinstance(v, dict) or "mean" not in v:
                 continue
             bet = {int(k): d for k, d in (betano.get(norm(p["name"])) or {}).get(st, [])}
-            quotes, book = (bet, "Betano") if bet else (kush.get((p["name"], st)) or {}, "Rushbet/BetPlay")
+            quotes, book = (bet, "Betano") if betano else (kush.get((p["name"], st)) or {}, "Rushbet/BetPlay")
             sd = max((v["p90"] - v["p10"]) / 2.563, 0.5)
             for k, dec in quotes.items():
                 pm = (v.get("ladder") or {}).get(str(k))

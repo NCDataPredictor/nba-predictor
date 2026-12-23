@@ -1,5 +1,14 @@
 # Cambios del modelo
 
+## Soñadora por partido: manda la distancia, también a cuota baja — 23-dic-2026 (pedido de Nicolas)
+- Nicolas mandó una combinada suya de ejemplo (19 líneas, 10 partidos): el valor es que la línea arranque muy por debajo de la
+  proyección, "así sea una cuota baja". Ahora entran cuotas de 1,12 a 1,60 (antes 1,20-1,50) con margen >= 0,70, y la prob. del
+  modelo x cuota solo tiene que llegar a 1 (antes 1,10). Quitar del todo ese piso perdía 37 u en la misma prueba.
+- Si ese día hay cuotas de Betano, solo Betano: antes se podían mezclar casas y la combinada no se podía armar en ninguna.
+- Mismo backtest (3 al 22-dic, 116 partidos): solo 6 partidos por fuera; picks 260-68 (79,3%), +1,8 u; varias del mismo partido
+  juntas 41-49, -1,4 u; combinada del día 2-17, -13,6 u (cuotas de 2 a 30.000). La regla de 1,10 había dado mejor (73-20, +8,3 u; 6-9),
+  con muchas menos líneas.
+
 ## Soñadora por partido: sin tope de líneas por partido — 23-dic-2026 (pedido de Nicolas)
 - Ya no se busca un número de picks: entra toda línea con valor claro (margen >= 0,70 y prob. del modelo x cuota >= 1,10), una por
   jugador, y el partido sin ninguna no se incluye. Todas forman la combinada del día.
