@@ -212,14 +212,15 @@ def day(date, force=False):
     pending = [g for g in games if not (tip_dt(date, g.get("tip_et")) and tip_dt(date, g.get("tip_et")) <= now)]
     n_val = sum(len(g.get("value_bets") or []) for g in pending)
     dream, ladder = (index.get("dream") or {}).get(date), (index.get("dream_ladder") or {}).get(date)
-    if not pending or not (n_val or dream or ladder):
+    pp = ((index.get("dream_pp") or {}).get(date) or {}).get("short")  # soñadora por partido (23-dic): su combinada del día
+    if not pending or not (n_val or dream or ladder or pp):
         print(f"Jornada {date} sin picks con valor ni soñadora en partidos por empezar: todavía no hay aviso.")
         return None
     n_g = sum(1 for g in pending if g.get("value_bets"))
     parts = []
     if n_val:
         parts.append(f"{n_val} pick{'s' if n_val > 1 else ''} con valor en {n_g} partido{'s' if n_g > 1 else ''}.")
-    sd = [f"{lab} cuota {_dec(x['dec'])}" for lab, x in (("Soñadora", dream), ("escalonada", ladder)) if x and x.get("dec")]
+    sd = [f"{lab} cuota {_dec(x['dec'])}" for lab, x in (("Soñadora", dream), ("escalonada", ladder), ("Combinada por partido", pp)) if x and x.get("dec")]
     if sd:
         parts.append(" y ".join(sd) + ".")
     first = min((g.get("tip_et") for g in pending if g.get("tip_et")), default=None)
