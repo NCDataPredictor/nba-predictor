@@ -2609,8 +2609,8 @@ function ceilTab(d) {
     }).join("")).join("")}</ol>
   </section>`;
 }
-// Soñadora por partido (nba/por_partido.py, pedido de Nicolas, 23-dic): 1-2 líneas X+ por partido que arrancan muy por
-// debajo de la proyección del modelo, solo con cuota real. "short" = las de la combinada del día (la mejor de cada partido).
+// Soñadora por partido (nba/por_partido.py, pedido de Nicolas, 23-dic): las líneas X+ de cada partido que arrancan muy
+// por debajo de la proyección del modelo, sin número fijo y solo con cuota real. "short" = las de la combinada del día (todas).
 const ppK = l => Math.round(l.line + 0.5);
 function ppTot(legs) {
   const p = legs.reduce((x, l) => x * l.p, 1), d = legs.reduce((x, l) => x * l.dec, 1);
@@ -2648,7 +2648,7 @@ function ppBlock(scope) {
   if (pl) {
     const live = !pl.result && !pl.short.result, ok = pl.legs.filter(l => !l._out || l.result), sh = ok.filter(l => l.short);
     const no = w => (pl.skipped || []).filter(x => x.why === w).map(x => esc(x.game)).join(", ");
-    today = `<div class="pp-top">${card("Combinada del día", "todas las líneas con valor claro", sh, pl.short.result, pl.short.units, true)}
+    today = `<div class="pp-top">${card("Combinada del día", "todas las líneas con valor", sh, pl.short.result, pl.short.units, true)}
         ${ok.length > sh.length ? card("Todos juntos", `${ok.length} picks: mucha cuota, casi nunca entra`, ok, pl.result, pl.units) : ""}</div>
       ${ppGroups(pl.legs, live, pl.pairs)}
       ${no("margen") ? `<p class="muted">Sin valor hoy (la proyección casi iguala las líneas): ${no("margen")}.</p>` : ""}
@@ -2673,7 +2673,7 @@ function dreamSection(scope = "reg") {
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>${pp ? "Soñadora por partido" : "Parlay soñador"}</h2>
-    ${pp ? `<p class="lede">Partido a partido, las líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo. Sin número fijo: entran todas las que tienen valor claro, y el partido sin ninguna no se incluye. Solo con cuota real. En la prueba con 116 partidos de diciembre pasaron 78 de cada 100 y la combinada del día ganó 6 de 15. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
+    ${pp ? `<p class="lede">Partido a partido, las líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo. Sin número fijo: entran todas las que tienen valor, también a cuota baja, y el partido sin ninguna no se incluye. En la prueba con 116 partidos de diciembre pasaron 79 de cada 100 líneas, pero la combinada del día, con todas juntas, ganó 2 de 19: paga mucho y es para jugar con poco. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
     ${old}
   </section>`;
 }
