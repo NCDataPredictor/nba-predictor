@@ -911,6 +911,8 @@ def add_hit_rates(cfg, bets):
             b["hr"]["dvp"] = dict(pos=pos, rank=row["rank"], value=row["value"], lg=lg[(pos, col)], n=len(R["teams"]))
 
 
+por_partido.HIT_RATES = add_hit_rates   # la soñadora por partido exige que la línea se sostenga en los últimos 10
+
 # Parlays recomendados (estilo SGP de Linemate). Mismo partido: la prob. conjunta sale de contar en
 # cuántas simulaciones aciertan TODAS las patas a la vez, así entra la correlación (si un equipo anota
 # mucho, suben el over y los puntos de sus jugadores). Entre partidos: los partidos son independientes y

@@ -8,6 +8,9 @@ Reglas (margen = (proyección - línea X+) / desviación del jugador en las simu
     BetPlay (alt_bets). Si un partido no tiene esas cuotas, no sale: nunca se supone una cuota;
   - si ese día hay cuotas de Betano, solo Betano: la combinada se tiene que poder armar en una sola casa;
   - cuota entre PP_DEC, margen >= PP_MARGIN y prob. del modelo x cuota >= PP_VALUE;
+  - la línea se tiene que sostener también fuera del modelo: el jugador la pasó en al menos PP_L10 de sus últimos 10
+    partidos (Nicolas, 23-dic: que haya una justificación aparte de la proyección). Cada línea guarda además su H2H y el
+    puesto del rival (`hr`) para mostrarlos; no filtran, porque en la prueba el puesto del rival no separa las que pasan;
   - jugador que casi seguro juega (p_play >= PP_PLAY); sin robos ni tapones (en el backtest perdían);
   - sin tope por partido: entran todas las líneas con valor claro, sean ninguna, una o cinco (una por jugador). Si no hay
     ninguna, el partido no se incluye (Nicolas, 23-dic: "no debes restringirte a solo una o solo dos o solo tres");
@@ -27,11 +30,14 @@ PP_FROM = "2026-12-23"
 PP_DEC = (1.12, 1.60)   # una cuota baja también vale: lo que cuenta es la distancia (Nicolas, 23-dic)
 PP_MARGIN = 0.70     # valor claro: la proyección lejos de la línea...
 PP_VALUE = 1.00      # ...y el modelo cree que pasa al menos tanto como pide la cuota (p x cuota)
+PP_L10 = 0.8         # ...y la pasó en 8 de sus últimos 10 (con menos de PP_L10_MIN partidos no hay cómo saberlo)
+PP_L10_MIN = 5
 PP_PLAY = 0.9
 PP_W = 0.5          # prob. publicada: mitad modelo, mitad casa sin margen (PP_OVERROUND); la del modelo sola exagera
 PP_OVERROUND = 1.06
 PP_STATS = ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra")
 PP_SINGLE = ("pts", "reb", "ast", "fg3m")  # van antes que las sumas (PRA, P+R...), que solo rellenan (Nicolas, 23-dic)
+HIT_RATES = None     # build_site.add_hit_rates: Últ.10, H2H y puesto del rival en cada línea (lo asigna build_site)
 LABEL = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "fg3m": "Triples", "pra": "PTS+REB+AST",
          "pr": "PTS+REB", "pa": "PTS+AST", "ra": "REB+AST"}
 
@@ -56,6 +62,8 @@ def candidates(r, betano=None):
     hr = {(b.get("player"), b.get("stat")): b["hr"] for b in r["bets"] + (r.get("alt_bets") or [])
           if b.get("side") == "over" and (b.get("hr") or {}).get("dvp")}
     main = {(b.get("player"), b.get("stat")): b["line"] for b in r["bets"] if b.get("side") == "over"}
+    exact = {(b.get("player"), b.get("stat"), b["line"]): b["hr"] for b in r["bets"] + (r.get("alt_bets") or [])
+             if b.get("side") == "over" and b.get("hr")}
     out = []
     for p in r["summary"]["players"]:
         if p.get("p_play", 1) < PP_PLAY:
@@ -79,10 +87,17 @@ def candidates(r, betano=None):
                            line=k - 0.5, stat=st, side="over", p=round(pb, 3), p_model=round(pm, 3), dec=round(dec, 3),
                            ev=round(pb * dec - 1, 3), alt=True, book=book, mean=v["mean"], margin=round(m, 2),
                            main=main.get((p["name"], st)), gid=r["id"], game=f"{g['away']} @ {g['home']}")
-                d = (hr.get((p["name"], st)) or {}).get("dvp")
-                if d:
-                    leg["dvp"] = d
+                leg["hr"] = exact.get((p["name"], st, k - 0.5))
                 out.append(leg)
+    faltan = [l for l in out if not l["hr"]]
+    if faltan and HIT_RATES:
+        HIT_RATES(dict(game=g, players=r["summary"]["players"]), faltan)
+    for l in out:
+        l["hr"] = l["hr"] or {}
+        d = (hr.get((l["player"], l["stat"])) or {}).get("dvp") or l["hr"].get("dvp")
+        if d:
+            l["hr"]["dvp"] = d
+    out = [l for l in out if (l["hr"].get("l10") or [0, 0])[1] >= PP_L10_MIN and l["hr"]["l10"][0] >= PP_L10 * l["hr"]["l10"][1]]
     return sorted(out, key=lambda l: (l["stat"] not in PP_SINGLE, -l["margin"], -l["p"], l["label"]))
 
 
