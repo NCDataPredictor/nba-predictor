@@ -1,5 +1,9 @@
 # Cambios del modelo
 
+## Soñadoras largas en el celular — 23-dic-2026 (pedido de Nicolas, solo web)
+- Con más de 6 líneas, en el celular los partidos (o las patas, en las soñadoras viejas) se reparten en columnas que se deslizan a
+  los lados, como los picks (`DREAM_LONG`, `ppCols`). Las cortas y el computador quedan igual.
+
 ## Soñadora por partido: manda la distancia, también a cuota baja — 23-dic-2026 (pedido de Nicolas)
 - Nicolas mandó una combinada suya de ejemplo (19 líneas, 10 partidos): el valor es que la línea arranque muy por debajo de la
   proyección, "así sea una cuota baja". Ahora entran cuotas de 1,12 a 1,60 (antes 1,20-1,50) con margen >= 0,70, y la prob. del
