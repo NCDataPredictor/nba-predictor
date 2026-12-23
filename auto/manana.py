@@ -202,7 +202,23 @@ def latest_before(pattern, date):
 
 
 # ---------------------------------------------------------------- bajas (ESPN)
-def injuries(date, teams, cur_names):
+DIAS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+
+
+def parte_de(com, i, date):
+    """A qué partido se refiere el comentario de ESPN ("... for Tuesday's game"): "hoy", "viejo" o None (no se sabe).
+    "viejo" solo si nombra otro día y ESPN espera al jugador de vuelta para `date` o antes: en un back-to-back ESPN deja
+    todo el día la nota (y a veces el estado Out) del partido de ayer (23-dic: Curry, Green, Duren, Poeltl...)."""
+    dias = set(re.findall(r"\b(" + "|".join(DIAS) + r")\b", com))
+    if DIAS[D.fromisoformat(date).weekday()] in dias:
+        return "hoy"
+    vuelve = ((i.get("details") or {}).get("returnDate") or "")[:10]
+    return "viejo" if dias and vuelve and vuelve <= date else None
+
+
+def injuries(date, teams, cur_names, viejos=None):
+    """(out, gtd, notas) por equipo según ESPN. Quien solo tiene la nota de un partido ya jugado queda en duda (0.5) y
+    se añade a `viejos` (un set, si se pasa): ESPN todavía no dice nada del partido de hoy."""
     data = fetch(f"{ESPN}/injuries", "espn_injuries.json")
     now = datetime.fromisoformat(date + "T12:00:00+00:00")
     out, gtd, notes = {}, {}, {}
@@ -227,6 +243,15 @@ def injuries(date, teams, cur_names):
         except (KeyError, ValueError):
             pass
         word = next((w for w in GTD_P if w in com), None) if fresh else None
+        parte = parte_de(com, i, date) if fresh and st != "suspension" else None
+        if parte == "viejo":
+            gtd.setdefault(team, {})[name] = 0.5
+            notes.setdefault(team, []).append(f"{name} en duda (ESPN solo tiene la nota del partido anterior)")
+            if viejos is not None:
+                viejos.add(name)
+            continue
+        if parte == "hoy" and word and st == "out":
+            st = ""  # "Out ... questionable for Wednesday's game": manda la nota del partido de hoy
         if st in ("out", "suspension") or (fresh and re.search(r"\b(ruled out|will not play|won't play|is out|will miss)\b", com)):
             out.setdefault(team, []).append(name)
             why = "suspendido" if st == "suspension" else (com.split("(")[1].split(")")[0] if "(" in com else "lesión")
