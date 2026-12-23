@@ -648,14 +648,16 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .pp-pair { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 6px 0 8px }
 .pp-gap { font-size: 13.5px; margin-top: 2px }
 .pp-r { display: grid; justify-items: end; gap: 1px; white-space: nowrap }
-.pp-why { font-size: 13.5px; margin-top: 2px }
+.pp-why { list-style: none; margin: 4px 0 0; padding: 0; font-size: 13px; display: grid; gap: 1px }
+.pp-legs .pp-why li { display: flex; gap: 6px; padding: 0; border: 0 } .pp-why i { flex: none; width: 12px; font-style: normal; font-weight: 700 } .pp-why i.pos { color: var(--good) } .pp-why i.neg { color: var(--bad) }
+.pp-dh { all: unset; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px } .pp-dh:focus-visible { outline: 2px solid var(--accent) }
 .pp-out { opacity: .6 }
 /* Soñadora larga en el celular (más de DREAM_LONG líneas, pedido de Nicolas, 23-dic): los partidos se reparten en columnas
    de alto parecido que se deslizan a los lados. Las cortas y el computador quedan igual. */
 .pp-col { display: contents }
 @media (max-width: 640px) {
-  .pp-legs li { row-gap: 1px } .pp-l { display: contents }   /* celular: el porqué ocupa todo el ancho, debajo del pick */
-  .pp-l > .lg { grid-area: 1 / 1 } .pp-r { grid-area: 1 / 2 } .pp-legs li > :last-child { grid-area: 1 / 3 } .pp-l > :not(.lg) { grid-column: 1 / -1 }
+  .pp-legs > li { row-gap: 1px } .pp-l { display: contents }   /* celular: el porqué ocupa todo el ancho, debajo del pick */
+  .pp-l > .lg { grid-area: 1 / 1 } .pp-r { grid-area: 1 / 2 } .pp-legs > li > :last-child { grid-area: 1 / 3 } .pp-l > :not(.lg) { grid-column: 1 / -1 }
   .pp-games.long, .dream-card .pl-legs.long { grid-auto-flow: column; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none }
   .pp-games.long::-webkit-scrollbar, .dream-card .pl-legs.long::-webkit-scrollbar { display: none }
   .pp-games.long { margin: 0 -16px; padding: 4px 16px 10px; scroll-padding-left: 16px; align-items: start }
@@ -2634,16 +2636,23 @@ function ppTot(legs) {
   const p = legs.reduce((x, l) => x * l.p, 1), d = legs.reduce((x, l) => x * l.dec, 1);
   return { n: legs.length, p, dec: d };
 }
+// Por qué va cada línea, aparte de la proyección (nba/por_partido.py `justify`): recientes, H2H, rival y otros de su posición
+function ppWhy(l, rival, lab) {
+  const w = l.why; if (!w) return "";
+  const d = (l.hr || {}).dvp, [ho, hn] = w.h2h, [po, pn, pd] = w.peers, P = w.pts, one = DH_KEYS.includes(l.stat);
+  const row = (v, t) => `<li><i class="${v > 0 ? "pos" : v < 0 ? "neg" : "muted"}" aria-label="${v > 0 ? "a favor" : v < 0 ? "en contra" : "neutro"}">${v > 0 ? "✓" : v < 0 ? "✗" : "–"}</i><span>${t}</span></li>`;
+  return `<ul class="pp-why">${row(P.rec, `<b>${w.l10[0]} de sus últimos ${w.l10[1]}</b>, promedio ${w.avg}`)}
+    ${row(P.h2h, hn ? `<b>${ho} de ${hn}</b> contra ${esc(rival)} esta temporada (hizo ${w.h2h_v.join(", ")})` : `No se han enfrentado a ${esc(rival)} esta temporada`)}
+    ${d ? row(P.dvp, `${esc(rival)} es ${d.rank}.º de ${d.n} en ${lab} que concede a los ${esc(d.pos)}`) : ""}
+    ${pn ? row(P.peers, `${one ? `<button type="button" class="pp-dh"${dhAttrs(rival, w.pos, l.stat, l.gid.slice(0, 10))}>` : ""}Otros ${esc(w.pos)} contra ${esc(rival)}: <b>${po} de ${pn}</b> pasaron su línea (${pd >= 0 ? "+" : ""}${pd})${one ? "</button>" : ""}`) : ""}</ul>`;
+}
+const DH_KEYS = ["pts", "reb", "ast", "fg3m"];
 function ppLeg(l, live) {
   const lab = (STAT_LABEL[l.stat] || l.stat).toLowerCase(), [aw, hm] = (l.game || "").split(" @ "), rival = l.team === hm ? aw : hm;
-  const hr = l.hr || {}, [h, n] = hr.l10 || [0, 0], [hh, hn] = hr.h2h || [0, 0], v = hr.dvp || l.dvp;
-  const por = [n ? `la pasó en <b>${h} de sus últimos ${n}</b>` : "", hn ? `<b>${hh} de ${hn}</b> contra ${esc(rival)}` : ""].filter(Boolean).join(" · ");
-  const riv = v && (v.rank >= 21 ? "de los que más dan" : v.rank <= 10 ? "de los que menos dan" : "");
   return `<li class="${l.result ? "leg-" + l.result : ""}${l._out ? " pp-out" : ""}">
     <div class="pp-l"><div class="lg">${dlbl(l)}</div>
       <div class="pp-gap"><b>Proyección ${l.mean.toFixed(1)}</b> · línea ${ppK(l)}+${l.main != null ? ` · línea principal ${l.main}` : ""}</div>
-      ${por ? `<div class="pp-why">Por qué: ${por}</div>` : ""}
-      ${riv ? `<div class="kind">${v.rank <= 10 ? "En contra: " : ""}${esc(rival)} es ${riv} en ${lab} a los ${esc(v.pos)} (${v.rank}.º de ${v.n})</div>` : ""}
+      ${ppWhy(l, rival, lab)}
       ${l._out && !l.result ? `<div class="kind bj-w">No juega: no la metas (si ya la tenías, la casa la anula)</div>` : ""}
       ${l.result ? `<div class="kind">${l.actual != null ? `hizo <b>${l.actual}</b>` : "no jugó"}</div>` : ""}</div>
     <div class="pp-r"><span class="num"><b>${l.dec.toFixed(2)}</b></span><span class="kind">${esc(l.book || "")}</span><span class="kind">prob. ${pct(l.p, 0)}</span></div>
@@ -2656,8 +2665,8 @@ function ppPair(ls, live, x) {   // la combinada del partido, cuando tiene 2 o m
 }
 const DREAM_LONG = 6;   // con más líneas que estas, en el celular se desliza a los lados
 const dreamHint = n => n > DREAM_LONG ? `<div class="pcards-hint">Desliza → ${n} líneas</div>` : "";
-function ppCols(games) {   // reparte los partidos, en orden, en columnas de alto parecido (cada una, máx. unas 4 líneas)
-  const h = ls => ls.length + (ls.length > 1 ? 1 : 0.5), max = Math.max(4.5, ...games.map(g => h(g[1]))), cols = [];
+function ppCols(games) {   // reparte los partidos, en orden, en columnas de alto parecido (cada una, máx. unas 3 líneas)
+  const h = ls => ls.length + (ls.length > 1 ? 1 : 0.5), max = Math.max(3.5, ...games.map(g => h(g[1]))), cols = [];
   let sum = Infinity;
   games.forEach(g => { if (sum + h(g[1]) > max) { cols.push([]); sum = 0; } cols[cols.length - 1].push(g); sum += h(g[1]); });
   return cols;
@@ -2704,7 +2713,7 @@ function dreamSection(scope = "reg") {
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>${pp ? "Soñadora por partido" : "Parlay soñador"}</h2>
-    ${pp ? `<p class="lede">Partido a partido, las líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo. Sin número fijo: entran todas las que tienen valor, también a cuota baja, si además el jugador pasó esa línea en al menos 8 de sus últimos 10 partidos. En la prueba con 116 partidos de diciembre pasaron 82 de cada 100 líneas, pero la combinada del día, con todas juntas, ganó 3 de 19: paga mucho y es para jugar con poco. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
+    ${pp ? `<p class="lede">Partido a partido, las líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo. Sin número fijo: entran todas las que tienen valor, también a cuota baja, si además la sostienen sus partidos recientes, el H2H, el rival y lo que hicieron otros de su posición. En la prueba con 116 partidos de diciembre pasaron 80 de cada 100 líneas, pero la combinada del día, con todas juntas, ganó 4 de 19: paga mucho y es para jugar con poco. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
     ${old}
   </section>`;
 }

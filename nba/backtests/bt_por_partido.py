@@ -11,6 +11,7 @@ import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(HERE, "nba"))
+import build_site  # noqa: E402,F401  (le da a por_partido los partidos de cada jugador)
 import por_partido as PP  # noqa: E402
 
 
