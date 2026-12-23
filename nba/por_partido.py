@@ -12,7 +12,8 @@ Reglas (margen = (proyección - línea X+) / desviación del jugador en las simu
     valor (margen >= PP_EXTRA). Un partido donde la proyección casi iguala la línea se salta;
   - primero las líneas individuales (puntos, rebotes, asistencias, triples); las sumas solo si no hay individuales;
   - cada partido con 2 o más picks tiene su propia combinada (`pairs`);
-  - combinada del día: el mejor de cada partido, los PP_SHORT de más margen. Además se da la cuota de todos juntos.
+  - combinada del día: los PP_GAMES partidos de más margen, cada uno con todas sus líneas. Además se da la cuota de
+    todos juntos.
 
 Backtest 3 al 22-dic (19 jornadas, 116 partidos, cuotas y simulaciones tal como se publicaron): ver CHANGELOG.
 """
@@ -28,7 +29,7 @@ PP_STRONG = 0.80
 PP_EXTRA = 1.00
 PP_MANY = 8
 PP_PLAY = 0.9
-PP_SHORT = 5
+PP_GAMES = 3        # partidos de la combinada del día, cada uno con todas sus líneas (elección de Nicolas, 23-dic)
 PP_W = 0.5          # prob. publicada: mitad modelo, mitad casa sin margen (PP_OVERROUND); la del modelo sola exagera
 PP_OVERROUND = 1.06
 PP_STATS = ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra")
@@ -124,8 +125,9 @@ def build(rs):
             g = r["game"]
             has = bool(betano) or any(b.get("side") == "over" for b in r.get("alt_bets") or [])
             skipped.append(dict(gid=r["id"], game=f"{g['away']} @ {g['home']}", why="margen" if has else "cuotas"))
-    short = sorted(first, key=lambda l: -l["margin"])[:PP_SHORT]
-    if len(short) < 2:
+    top = [l["gid"] for l in sorted(first, key=lambda l: -l["margin"])[:PP_GAMES]]
+    short = [l for l in legs if l["gid"] in top]
+    if len(top) < 2:
         return None
     for l in short:
         l["short"] = True
