@@ -649,6 +649,19 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .pp-gap { font-size: 13.5px; margin-top: 2px }
 .pp-r { display: grid; justify-items: end; gap: 1px; white-space: nowrap }
 .pp-out { opacity: .6 }
+/* Soñadora larga en el celular (más de DREAM_LONG líneas, pedido de Nicolas, 23-dic): los partidos se reparten en columnas
+   de alto parecido que se deslizan a los lados. Las cortas y el computador quedan igual. */
+.pp-col { display: contents }
+@media (max-width: 640px) {
+  .pp-games.long, .dream-card .pl-legs.long { grid-auto-flow: column; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none }
+  .pp-games.long::-webkit-scrollbar, .dream-card .pl-legs.long::-webkit-scrollbar { display: none }
+  .pp-games.long { margin: 0 -16px; padding: 4px 16px 10px; scroll-padding-left: 16px; align-items: start }
+  .pp-games.long > .pp-col { display: grid; gap: 10px; align-content: start; min-width: 0; scroll-snap-align: start }
+  .dream-day .pp-games.long { margin: 0; padding: 4px 0 10px; scroll-padding-left: 0 }
+  .dream-card .pl-legs.long { grid-template-rows: repeat(4, auto); column-gap: 16px }
+  .dream-card .pl-legs.long li { scroll-snap-align: start; align-content: start }
+  .dream-card .pl-legs.long li:nth-child(4n+1) { border-top: 0 }
+}
 @media (min-width: 900px) { .pp-top { grid-template-columns: 1fr 1fr } .pp-games { grid-template-columns: 1fr 1fr; align-items: start } }
 /* escritorio (13-nov, pedido de Nicolas): el soñador a lo ancho, patas en filas de tarjetas; en móvil sigue vertical */
 @media (min-width: 900px) {
@@ -2460,7 +2473,7 @@ function dreamCard(pl, thr) {
   const out = anySw && (t.dec < rng[0] || t.dec > rng[1]);
   return `<article class="pl-card dream-card" id="dream-card-${DK}" data-dk="${DK}">
     <header><h3>${pl.n} patas</h3><span class="kind">${games} partido${games > 1 ? "s" : ""}${anySw ? " · con tus cambios" : ""}</span>${resPill(pl.result)}</header>
-    <ol class="pl-legs">${pl.legs.map((_, i) => dreamLegLi(pl, i, DREAM_OPEN === i)).join("")}</ol>
+    ${dreamHint(pl.legs.length)}<ol class="pl-legs${pl.legs.length > DREAM_LONG ? " long" : ""}">${pl.legs.map((_, i) => dreamLegLi(pl, i, DREAM_OPEN === i)).join("")}</ol>
     <div class="pl-stats">
       <div class="cell main"><span class="k">Cuota aprox.</span><span class="v">${t.dec.toFixed(2)}</span></div>
       <div class="cell"><span class="k">Prob. modelo</span><span class="v">${pct(t.p)}</span></div>
@@ -2478,7 +2491,9 @@ function dreamCard(pl, thr) {
 function dreamRedraw() {
   const pl = (INDEX[DK] || {})[DAY], c = $(`#dream-card-${DK}`);
   if (!pl || !c) return;
+  const x = $(".pl-legs", c)?.scrollLeft || 0;   // que el cambio de una pata no devuelva la lista al principio
   c.outerHTML = dreamCard(pl, INDEX.value_ev);
+  const l = $(`#dream-card-${DK} .pl-legs`); if (l) l.scrollLeft = x;
   syncAddBtns();
 }
 document.addEventListener("click", e => {
@@ -2633,9 +2648,19 @@ function ppPair(ls, live, x) {   // la combinada del partido, cuando tiene 2 o m
   const t = ppTot(ok);
   return `<div class="pp-pair"><span>Las ${ok.length} juntas: <b class="num">${t.dec.toFixed(2)}</b> <span class="kind">prob. ${pct(t.p, 0)}</span></span>${x.result ? resPill(x.result) : live ? plAddBtn({ legs: ok }) : ""}</div>`;
 }
+const DREAM_LONG = 6;   // con más líneas que estas, en el celular se desliza a los lados
+const dreamHint = n => n > DREAM_LONG ? `<div class="pcards-hint">Desliza → ${n} líneas</div>` : "";
+function ppCols(games) {   // reparte los partidos, en orden, en columnas de alto parecido (cada una, máx. unas 4 líneas)
+  const h = ls => ls.length + (ls.length > 1 ? 1 : 0.5), max = Math.max(4.5, ...games.map(g => h(g[1]))), cols = [];
+  let sum = Infinity;
+  games.forEach(g => { if (sum + h(g[1]) > max) { cols.push([]); sum = 0; } cols[cols.length - 1].push(g); sum += h(g[1]); });
+  return cols;
+}
 function ppGroups(legs, live, pairs = []) {
   const by = new Map(); legs.forEach(l => by.set(l.gid, [...(by.get(l.gid) || []), l]));
-  return `<div class="pp-games">${[...by].map(([gid, ls]) => `<div class="pp-game"><h4><a href="#${esc(gid)}">${esc(ls[0].game)}</a></h4>${ppPair(ls, live, pairs.find(x => x.gid === gid))}<ul class="pp-legs">${ls.map(l => ppLeg(l, live)).join("")}</ul></div>`).join("")}</div>`;
+  const game = ([gid, ls]) => `<div class="pp-game"><h4><a href="#${esc(gid)}">${esc(ls[0].game)}</a></h4>${ppPair(ls, live, pairs.find(x => x.gid === gid))}<ul class="pp-legs">${ls.map(l => ppLeg(l, live)).join("")}</ul></div>`;
+  if (legs.length <= DREAM_LONG) return `<div class="pp-games">${[...by].map(game).join("")}</div>`;
+  return `${dreamHint(legs.length)}<div class="pp-games long">${ppCols([...by]).map(c => `<div class="pp-col">${c.map(game).join("")}</div>`).join("")}</div>`;
 }
 function ppBlock(scope) {
   const all = Object.fromEntries(Object.entries(INDEX.dream_pp || {}).filter(([, x]) => dreamIn(x, scope))), pl = all[DAY];
@@ -5354,7 +5379,7 @@ const VISTA = { est: {}, hist: [], actual: null, atras: false, clic: 0, yClic: 0
 try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
 // la altura se toma al tocar (antes de que el navegador salte a un ancla con el mismo nombre)
 document.addEventListener("click", e => { VISTA.yClic = scrollY; if (e.target.closest && e.target.closest('a[href^="#"], [data-go]')) VISTA.clic = Date.now(); else VISTA.clic = 0; }, true);
-const VISTA_CAR = "#app .mcards, #app .pcards, #app .grid";
+const VISTA_CAR = "#app .mcards, #app .pcards, #app .grid, #app .pp-games.long, #app .pl-legs.long";
 // Enlaces a una sección de la misma página (#cruces, #techo; 14-dic, pedido de Nicolas): bajan a esa sección en vez de
 // pasar por el enrutador, que los tomaba como una vista nueva y volvía al inicio de la portada
 document.addEventListener("click", e => {
