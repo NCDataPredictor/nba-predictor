@@ -1,5 +1,15 @@
 # Cambios del modelo
 
+## Soñadora por partido: cada línea con su justificación — 23-dic-2026 (pedido de Nicolas)
+- Entraba solo por proyección contra línea: 7 de las 20 de hoy el jugador las pasó en 5 o menos de sus últimos 10. Ahora cada
+  línea se puntúa (`justify`) con: recientes (+2 si la pasó en 8+ de 10, +1 si en 6-7 y el promedio llega; menos, no entra), H2H de
+  esta temporada (+1 / -1; 0 si no se han enfrentado), rival (+1 si es de los 10 que más conceden a su posición, -1 si de los que
+  menos) y otros de su posición contra ese rival frente a su línea (+1 / -1). Entra con 2 o más. La web muestra las cuatro.
+- Prueba (3 al 22-dic): líneas 198-51 (79,5%), +0,9 u (solo distancia: 260-68, 79,3%, +1,8 u); por partido 36-33, +5,0 u (antes
+  41-49, -1,4 u); combinada del día 4-15, -11,5 u (antes 2-17, -13,6 u).
+- Lo que más separa son los recientes: con margen >= 0,70, 5 o menos de 10 pasa el 72%; 9 o 10, el 85%. Rival, H2H y otros de su
+  posición casi no separan por encima de lo que ya dice la cuota (12.699 líneas): dan contexto, no ventaja.
+
 ## Soñadoras largas en el celular — 23-dic-2026 (pedido de Nicolas, solo web)
 - Con más de 6 líneas, en el celular los partidos (o las patas, en las soñadoras viejas) se reparten en columnas que se deslizan a
   los lados, como los picks (`DREAM_LONG`, `ppCols`). Las cortas y el computador quedan igual.

@@ -34,7 +34,8 @@ def _slots(date, away, home):
         return {}
 
 
-def build(date=None):
+def table(date=None, n_games=N_GAMES):
+    """{equipo: {posición: [últimos n_games partidos]}}; n_games=None = todos."""
     files = sorted(glob.glob(os.path.join(DOCS, "20??-??-??-*-at-*.json")), reverse=True)
     out = {}  # date = solo partidos anteriores a esa fecha (para backtests); sin fecha, todos los ya jugados
     for f in files:
@@ -67,9 +68,14 @@ def build(date=None):
             by.setdefault((dfn, pos), []).append([P["name"], round(a["min"]), st])
         for (t, pos), rows in by.items():
             L = out.setdefault(t, {}).setdefault(pos, [])
-            if len(L) < N_GAMES:
+            if n_games is None or len(L) < n_games:
                 rows.sort(key=lambda x: -x[1])
                 L.append(dict(d=d, opp=g["away"] if t == g["home"] else g["home"], gid=r["id"], rows=rows[:PER_GAME]))
+    return out
+
+
+def build(date=None):
+    out = table(date)
     json.dump(dict(date=date or max((x["d"] for t in out.values() for L in t.values() for x in L), default=None), teams=out), open(os.path.join(DOCS, "dvp_hist.json"), "w"), ensure_ascii=False,
               separators=(",", ":"))
     return out
