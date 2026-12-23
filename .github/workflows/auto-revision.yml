@@ -59,7 +59,15 @@ jobs:
           REF: ${{ steps.modo.outputs.ref }}
         run: |
           if [ "$REF" = main ]; then
-            auto/publicar.sh "Revisión $D $(TZ=America/New_York date +%H:%M) ET: bajas/cuotas (autopiloto)" docs datos/slates datos/games datos/odds
+            for i in 1 2 3; do
+              rc=0; auto/publicar.sh "Revisión $D $(TZ=America/New_York date +%H:%M) ET: bajas/cuotas (autopiloto)" docs datos/slates datos/games datos/odds || rc=$?
+              [ $rc = 3 ] || exit $rc
+              # otro cambio llegó a main mientras se simulaba y choca: se revisa otra vez sobre lo nuevo (23-dic)
+              [ $i = 3 ] && { echo "::error::Chocó 3 veces con main: la revisión no se publicó."; exit 1; }
+              rv=0; python auto/revision.py "$D" || rv=$?
+              if [ $rv = 4 ] || [ $rv = 5 ]; then echo "Con lo nuevo de main ya no hay cambios."; exit 0; fi
+              [ $rv = 0 ] || exit $rv
+            done
           else
             git config user.name "NCData autopiloto"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

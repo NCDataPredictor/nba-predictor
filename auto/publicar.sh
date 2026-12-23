@@ -2,6 +2,8 @@
 # Sube a main lo que dejó una rutina automática (GitHub Actions), sin PR ni sesión de Claude.
 # Uso: auto/publicar.sh "mensaje del commit" ruta1 [ruta2 ...]
 # - commit como "NCData autopiloto"; si main avanzó mientras tanto, rebase y reintento (hasta 4 veces)
+# - si el rebase choca (p. ej. un PR que también rehízo docs/data/index.json): descarta el commit, deja la carpeta igual
+#   a main y termina con código 3, para que quien llama rehaga su trabajo sobre lo nuevo (23-dic)
 # - si cambió docs/data/: sube los datos a R2 aquí mismo, antes de los avisos (22-dic). No basta datos-r2.yml: lo que
 #   lanza el reloj con el token de Actions no dispara otras acciones. Si R2 falla 3 veces, termina en error sin avisar.
 # - si cambió docs/ fuera de docs/data/: pide el redespliegue de ncdatapredictor.pages.dev (/nba) con CF_DEPLOY_HOOK_NCDATA
@@ -19,7 +21,12 @@ git commit -qm "$MSG"
 for i in 1 2 3 4; do
   if git push -q origin HEAD:main; then break; fi
   [ "$i" = 4 ] && { echo "::error::No se pudo subir a main"; exit 1; }
-  sleep $((i * 5)); git pull -q --rebase origin main
+  sleep $((i * 5))
+  if ! git pull -q --rebase origin main; then
+    git rebase --abort 2>/dev/null || true
+    git fetch -q origin main && git reset -q --hard origin/main
+    echo "::warning::Choca con lo que acaba de llegar a main: hay que rehacerlo sobre lo nuevo."; exit 3
+  fi
   BEFORE=$(git rev-parse HEAD~1)
 done
 echo "Publicado: $(git rev-parse HEAD)"
