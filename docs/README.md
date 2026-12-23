@@ -60,8 +60,8 @@ propia corrida o, si la jornada entró por PR, la acción "Datos a R2", que los 
 `python nba/build_site.py --samples-only`. Si a `build_site.py` le falta el de un partido sin jugar, lo rehace solo.
 
 **Soñadora por partido (23-dic, la vigente):** `nba/por_partido.py` → `index.json` `dream_pp` = `{jornada: combinada}`. Va
-partido a partido y saca 1-2 líneas X+ (3 si hay mucho valor, ninguna si no hay margen) con cuota real entre 1,20 y 1,50 que la
-casa ofrece muy por debajo de la proyección; `short` es la combinada del día (los 3 partidos de más margen, con todas sus líneas). Cuotas:
+partido a partido y saca todas las líneas X+ con valor claro (sin tope; ninguna si no hay margen) con cuota real entre 1,20 y 1,50 que la
+casa ofrece muy por debajo de la proyección; `short` es la combinada del día (todas esas líneas). Cuotas:
 `datos/odds/props/<fecha>_COX.json` (escaleras de Betano, las baja el PC) y si no hay, Rushbet/BetPlay. Sin cuota real no sale.
 Las de abajo (soñador, escalonada, mixta y techo) ya no se arman; quedan en el historial.
 

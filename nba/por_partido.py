@@ -1,4 +1,4 @@
-"""Soñadora por partido (pedido de Nicolas, 23-dic-2026): partido a partido, 1 o 2 líneas de jugador que arrancan muy
+"""Soñadora por partido (pedido de Nicolas, 23-dic-2026): partido a partido, las líneas de jugador que arrancan muy
 por debajo de lo que proyecta el modelo (p. ej. proyecta 11 rebotes y la casa paga 1.30 por 9+), y con ellas la
 combinada del día. Reemplaza a la soñadora mixta y a la de techo (0-31 y 1-21 entre todas): juntaban 6-10 patas o
 líneas difíciles, y así la combinada casi nunca entra.
@@ -6,14 +6,14 @@ líneas difíciles, y así la combinada casi nunca entra.
 Reglas (margen = (proyección - línea X+) / desviación del jugador en las simulaciones):
   - solo cuotas REALES de "N+": Betano (datos/odds/props/<fecha>_COX.json, lo baja el PC) y si no la tiene, Rushbet /
     BetPlay (alt_bets). Si un partido no tiene esas cuotas, no sale: nunca se supone una cuota;
-  - cuota entre PP_DEC, margen >= PP_MARGIN, y que con la prob. del modelo no pierda valor (p x cuota >= 1);
+  - cuota entre PP_DEC, margen >= PP_MARGIN y prob. del modelo x cuota >= PP_VALUE;
   - jugador que casi seguro juega (p_play >= PP_PLAY); sin robos ni tapones (en el backtest perdían);
-  - hasta 2 por partido (con más de PP_MANY partidos, el 2.º solo si su margen es >= PP_STRONG); un 3.º si hay mucho
-    valor (margen >= PP_EXTRA). Un partido donde la proyección casi iguala la línea se salta;
-  - primero las líneas individuales (puntos, rebotes, asistencias, triples); las sumas solo si no hay individuales;
+  - sin tope por partido: entran todas las líneas con valor claro, sean ninguna, una o cinco (una por jugador). Si no hay
+    ninguna, el partido no se incluye (Nicolas, 23-dic: "no debes restringirte a solo una o solo dos o solo tres");
+  - primero las líneas individuales (puntos, rebotes, asistencias, triples); las sumas (PRA, P+R...) solo si el
+    jugador no tiene una individual con valor;
   - cada partido con 2 o más picks tiene su propia combinada (`pairs`);
-  - combinada del día: los PP_GAMES partidos de más margen, cada uno con todas sus líneas. Además se da la cuota de
-    todos juntos.
+  - combinada del día: todas las líneas de la jornada (hacen falta 2).
 
 Backtest 3 al 22-dic (19 jornadas, 116 partidos, cuotas y simulaciones tal como se publicaron): ver CHANGELOG.
 """
@@ -24,12 +24,9 @@ import os
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PP_FROM = "2026-12-23"
 PP_DEC = (1.20, 1.50)
-PP_MARGIN = 0.60
-PP_STRONG = 0.80
-PP_EXTRA = 1.00
-PP_MANY = 8
+PP_MARGIN = 0.70     # valor claro: la proyección lejos de la línea...
+PP_VALUE = 1.10      # ...y la prob. del modelo un 10% mejor que lo que paga la casa (p x cuota)
 PP_PLAY = 0.9
-PP_GAMES = 3        # partidos de la combinada del día, cada uno con todas sus líneas (elección de Nicolas, 23-dic)
 PP_W = 0.5          # prob. publicada: mitad modelo, mitad casa sin margen (PP_OVERROUND); la del modelo sola exagera
 PP_OVERROUND = 1.06
 PP_STATS = ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra")
@@ -74,7 +71,7 @@ def candidates(r, betano=None):
                 if pm is None or not PP_DEC[0] <= dec <= PP_DEC[1]:
                     continue
                 m = (v["mean"] - k) / sd
-                if m < PP_MARGIN or pm * dec < 1:
+                if m < PP_MARGIN or pm * dec < PP_VALUE:
                     continue
                 pb = PP_W * pm + (1 - PP_W) / (dec * PP_OVERROUND)
                 leg = dict(kind="prop", label=f"{p['name']} {k}+ {LABEL[st]}", player=p["name"], team=p["team"],
@@ -88,19 +85,12 @@ def candidates(r, betano=None):
     return sorted(out, key=lambda l: (l["stat"] not in PP_SINGLE, -l["margin"], -l["p"], l["label"]))
 
 
-def of_game(cands, many):
-    """1-2 picks del partido (3 si hay mucho valor), de jugadores distintos."""
-    best = []
+def of_game(cands):
+    """Todas las líneas con valor claro del partido (ninguna, una o varias), una por jugador."""
+    best = {}
     for l in cands:
-        if l["player"] in {x["player"] for x in best}:
-            continue
-        need = (PP_MARGIN, PP_STRONG if many else PP_MARGIN, PP_EXTRA)[len(best)]
-        if l["margin"] < need:
-            continue
-        best.append(l)
-        if len(best) == 3:
-            break
-    return best
+        best.setdefault(l["player"], l)
+    return list(best.values())
 
 
 def _total(legs):
@@ -113,26 +103,22 @@ def build(rs):
     if not rs:
         return None
     betano = load_betano(rs[0]["game"]["date"])
-    legs, skipped, first, pairs = [], [], [], []
+    legs, skipped, pairs = [], [], []
     for r in rs:
-        best = of_game(candidates(r, betano), len(rs) > PP_MANY)
+        best = of_game(candidates(r, betano))
         legs += best
-        if best:
-            first.append(best[0])
         if len(best) > 1:
             pairs.append(dict(gid=r["id"], **_total(best)))
         if not best:
             g = r["game"]
             has = bool(betano) or any(b.get("side") == "over" for b in r.get("alt_bets") or [])
             skipped.append(dict(gid=r["id"], game=f"{g['away']} @ {g['home']}", why="margen" if has else "cuotas"))
-    top = [l["gid"] for l in sorted(first, key=lambda l: -l["margin"])[:PP_GAMES]]
-    short = [l for l in legs if l["gid"] in top]
-    if len(top) < 2:
+    if len(legs) < 2:
         return None
-    for l in short:
+    for l in legs:
         l["short"] = True
-    return dict(_total(legs), type="dream", style="partido", legs=legs, games=len(first), skipped=skipped,
-                pairs=pairs, short=_total(short))
+    return dict(_total(legs), type="dream", style="partido", legs=legs, games=len({l["gid"] for l in legs}), skipped=skipped,
+                pairs=pairs, short=_total(legs))
 
 
 def settle_short(pl):

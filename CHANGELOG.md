@@ -1,5 +1,13 @@
 # Cambios del modelo
 
+## Soñadora por partido: sin tope de líneas por partido — 23-dic-2026 (pedido de Nicolas)
+- Ya no se busca un número de picks: entra toda línea con valor claro (margen >= 0,70 y prob. del modelo x cuota >= 1,10), una por
+  jugador, y el partido sin ninguna no se incluye. Todas forman la combinada del día.
+- Mismo backtest (3 al 22-dic): casi la mitad de los 116 partidos queda por fuera; picks 73-20 (78,5%), +8,3 u; varias del
+  mismo partido juntas 15-11, +9,9 u; combinada del día 6-9, +15,8 u, casi toda por un solo día (8 de 8 el 6-dic, a 17,46).
+  La regla se eligió entre unas 30 variantes con esas mismas jornadas y las vecinas dan de -10 a +14 u en la combinada: hay que
+  volver a medirla con jornadas nuevas.
+
 ## Soñadora por partido: líneas individuales primero y combinada por partido — 23-dic-2026 (pedido de Nicolas)
 - Salían casi solo sumas (68% PRA, P+R...) porque su margen es más estable. Ahora van primero puntos, rebotes, asistencias y
   triples, y las sumas solo rellenan (15%). Cada partido con 2 o más picks trae su combinada (`dream_pp[fecha].pairs`).
