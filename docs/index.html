@@ -647,7 +647,6 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .pp-game .pp-legs li:first-child { border-top: 0 }
 .pp-pair { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 6px 0 8px }
 .pp-gap { font-size: 13.5px; margin-top: 2px }
-.pp-star { color: var(--accent) } .pp-star .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 .pp-r { display: grid; justify-items: end; gap: 1px; white-space: nowrap }
 .pp-out { opacity: .6 }
 @media (min-width: 900px) { .pp-top { grid-template-columns: 1fr 1fr } .pp-games { grid-template-columns: 1fr 1fr; align-items: start } }
@@ -2621,7 +2620,7 @@ function ppLeg(l, live) {
   const lab = (STAT_LABEL[l.stat] || l.stat).toLowerCase(), [aw, hm] = (l.game || "").split(" @ "), rival = l.team === hm ? aw : hm;
   const v = l.dvp, soft = v && v.rank >= 21;
   return `<li class="${l.result ? "leg-" + l.result : ""}${l._out ? " pp-out" : ""}">
-    <div class="pp-l"><div class="lg">${dlbl(l)}${l.short ? ` <span class="pp-star" title="Va en la combinada del día">★<span class="vh"> en la combinada del día</span></span>` : ""}</div>
+    <div class="pp-l"><div class="lg">${dlbl(l)}</div>
       <div class="pp-gap"><b>Proyección ${l.mean.toFixed(1)}</b> · línea ${ppK(l)}+${l.main != null ? ` · línea principal ${l.main}` : ""}</div>
       ${soft ? `<div class="kind">${esc(rival)} es ${v.rank}.º de ${v.n} en ${lab} que concede a los ${esc(v.pos)}: de los que más dan</div>` : ""}
       ${l._out && !l.result ? `<div class="kind bj-w">No juega: no la metas (si ya la tenías, la casa la anula)</div>` : ""}
@@ -2649,7 +2648,7 @@ function ppBlock(scope) {
   if (pl) {
     const live = !pl.result && !pl.short.result, ok = pl.legs.filter(l => !l._out || l.result), sh = ok.filter(l => l.short);
     const no = w => (pl.skipped || []).filter(x => x.why === w).map(x => esc(x.game)).join(", ");
-    today = `<div class="pp-top">${card("Combinada del día ★", "los 3 partidos con más margen, con todas sus líneas", sh, pl.short.result, pl.short.units, true)}
+    today = `<div class="pp-top">${card("Combinada del día", "todas las líneas con valor claro", sh, pl.short.result, pl.short.units, true)}
         ${ok.length > sh.length ? card("Todos juntos", `${ok.length} picks: mucha cuota, casi nunca entra`, ok, pl.result, pl.units) : ""}</div>
       ${ppGroups(pl.legs, live, pl.pairs)}
       ${no("margen") ? `<p class="muted">Sin valor hoy (la proyección casi iguala las líneas): ${no("margen")}.</p>` : ""}
@@ -2674,7 +2673,7 @@ function dreamSection(scope = "reg") {
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>${pp ? "Soñadora por partido" : "Parlay soñador"}</h2>
-    ${pp ? `<p class="lede">Partido a partido, 1 o 2 líneas de jugador (primero puntos, rebotes, asistencias o triples; las sumas solo de relleno) que la casa ofrece muy por debajo de lo que proyecta el modelo (más si hay mucho valor; ninguna si casi coinciden). Solo con cuota real de la casa. En la prueba con 116 partidos de diciembre pasaron 77 de cada 100, las de un mismo partido juntas ganaron 52 de 84 y la combinada del día 3 de 18: paga más, pero falla más. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
+    ${pp ? `<p class="lede">Partido a partido, las líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo. Sin número fijo: entran todas las que tienen valor claro, y el partido sin ninguna no se incluye. Solo con cuota real. En la prueba con 116 partidos de diciembre pasaron 78 de cada 100 y la combinada del día ganó 6 de 15. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
     ${old}
   </section>`;
 }
