@@ -10,9 +10,11 @@ Reglas (margen = (proyección - línea X+) / desviación del jugador en las simu
   - jugador que casi seguro juega (p_play >= PP_PLAY); sin robos ni tapones (en el backtest perdían);
   - hasta 2 por partido (con más de PP_MANY partidos, el 2.º solo si su margen es >= PP_STRONG); un 3.º si hay mucho
     valor (margen >= PP_EXTRA). Un partido donde la proyección casi iguala la línea se salta;
+  - primero las líneas individuales (puntos, rebotes, asistencias, triples); las sumas solo si no hay individuales;
+  - cada partido con 2 o más picks tiene su propia combinada (`pairs`);
   - combinada del día: el mejor de cada partido, los PP_SHORT de más margen. Además se da la cuota de todos juntos.
 
-Backtest 3 al 22-dic (18 jornadas, 116 partidos, cuotas y simulaciones tal como se publicaron): ver CHANGELOG.
+Backtest 3 al 22-dic (19 jornadas, 116 partidos, cuotas y simulaciones tal como se publicaron): ver CHANGELOG.
 """
 import json
 import math
@@ -30,6 +32,7 @@ PP_SHORT = 5
 PP_W = 0.5          # prob. publicada: mitad modelo, mitad casa sin margen (PP_OVERROUND); la del modelo sola exagera
 PP_OVERROUND = 1.06
 PP_STATS = ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra")
+PP_SINGLE = ("pts", "reb", "ast", "fg3m")  # van antes que las sumas (PRA, P+R...), que solo rellenan (Nicolas, 23-dic)
 LABEL = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "fg3m": "Triples", "pra": "PTS+REB+AST",
          "pr": "PTS+REB", "pa": "PTS+AST", "ra": "REB+AST"}
 
@@ -44,7 +47,7 @@ def load_betano(date):
 
 
 def candidates(r, betano=None):
-    """Todas las líneas X+ del partido que cumplen las reglas, de más a menos margen."""
+    """Todas las líneas X+ del partido que cumplen las reglas: primero las individuales, de más a menos margen."""
     from evaluate import norm
     g, betano = r["game"], betano or {}
     kush = {}  # (jugador, stat) -> {k: cuota} de Rushbet / BetPlay
@@ -81,7 +84,7 @@ def candidates(r, betano=None):
                 if d:
                     leg["dvp"] = d
                 out.append(leg)
-    return sorted(out, key=lambda l: (-l["margin"], -l["p"], l["label"]))
+    return sorted(out, key=lambda l: (l["stat"] not in PP_SINGLE, -l["margin"], -l["p"], l["label"]))
 
 
 def of_game(cands, many):
@@ -92,7 +95,7 @@ def of_game(cands, many):
             continue
         need = (PP_MARGIN, PP_STRONG if many else PP_MARGIN, PP_EXTRA)[len(best)]
         if l["margin"] < need:
-            break
+            continue
         best.append(l)
         if len(best) == 3:
             break
@@ -109,35 +112,38 @@ def build(rs):
     if not rs:
         return None
     betano = load_betano(rs[0]["game"]["date"])
-    legs, skipped = [], []
+    legs, skipped, first, pairs = [], [], [], []
     for r in rs:
         best = of_game(candidates(r, betano), len(rs) > PP_MANY)
         legs += best
+        if best:
+            first.append(best[0])
+        if len(best) > 1:
+            pairs.append(dict(gid=r["id"], **_total(best)))
         if not best:
             g = r["game"]
             has = bool(betano) or any(b.get("side") == "over" for b in r.get("alt_bets") or [])
             skipped.append(dict(gid=r["id"], game=f"{g['away']} @ {g['home']}", why="margen" if has else "cuotas"))
-    first = {}
-    for l in sorted(legs, key=lambda l: -l["margin"]):
-        first.setdefault(l["gid"], l)
-    short = list(first.values())[:PP_SHORT]
+    short = sorted(first, key=lambda l: -l["margin"])[:PP_SHORT]
     if len(short) < 2:
         return None
     for l in short:
         l["short"] = True
     return dict(_total(legs), type="dream", style="partido", legs=legs, games=len(first), skipped=skipped,
-                short=_total(short))
+                pairs=pairs, short=_total(short))
 
 
 def settle_short(pl):
-    """Combinada del día (patas con short) una vez liquidadas las patas: las anuladas no cuentan en la cuota."""
-    legs = [l for l in pl["legs"] if l.get("short")]
-    rs = [l.get("result") for l in legs]
-    if None in rs:
+    """Liquida la combinada del día (patas con short) y la de cada partido, una vez liquidadas las patas: las anuladas no
+    cuentan en la cuota."""
+    if any(l.get("result") is None for l in pl["legs"]):
         return pl
-    res = "lost" if "lost" in rs else "push" if all(x == "push" for x in rs) else "won"
-    dec = math.prod(l["dec"] for l in legs if l["result"] != "push")
-    pl["short"].update(result=res, units=round(dec - 1, 2) if res == "won" else -1.0 if res == "lost" else 0.0)
+    for tot, legs in [(pl["short"], [l for l in pl["legs"] if l.get("short")])] + [
+            (x, [l for l in pl["legs"] if l["gid"] == x["gid"]]) for x in pl.get("pairs") or []]:
+        rs = [l["result"] for l in legs]
+        res = "lost" if "lost" in rs else "push" if all(x == "push" for x in rs) else "won"
+        dec = math.prod(l["dec"] for l in legs if l["result"] != "push")
+        tot.update(result=res, units=round(dec - 1, 2) if res == "won" else -1.0 if res == "lost" else 0.0)
     pl["legs_units"] = round(sum(l["dec"] - 1 if l["result"] == "won" else -1 if l["result"] == "lost" else 0
                                  for l in pl["legs"]), 2)
     return pl

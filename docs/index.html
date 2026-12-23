@@ -645,6 +645,7 @@ button.h2h-g:focus-visible { outline: 2px solid var(--accent); outline-offset: 2
 .pp-legs { list-style: none; margin: 0; padding: 0 }
 .pp-legs li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line) }
 .pp-game .pp-legs li:first-child { border-top: 0 }
+.pp-pair { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 6px 0 8px }
 .pp-gap { font-size: 13.5px; margin-top: 2px }
 .pp-star { color: var(--accent) } .pp-star .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 .pp-r { display: grid; justify-items: end; gap: 1px; white-space: nowrap }
@@ -2628,9 +2629,14 @@ function ppLeg(l, live) {
     <div class="pp-r"><span class="num"><b>${l.dec.toFixed(2)}</b></span><span class="kind">${esc(l.book || "")}</span><span class="kind">prob. ${pct(l.p, 0)}</span></div>
     ${l.result ? resPill(l.result) : live && !l._out ? addBtn(regLeg(l, l.gid, l.game)) : "<span></span>"}</li>`;
 }
-function ppGroups(legs, live) {
+function ppPair(ls, live, x) {   // la combinada del partido, cuando tiene 2 o más picks
+  const ok = ls.filter(l => !l._out || l.result); if (!x || ok.length < 2) return "";
+  const t = ppTot(ok);
+  return `<div class="pp-pair"><span>Las ${ok.length} juntas: <b class="num">${t.dec.toFixed(2)}</b> <span class="kind">prob. ${pct(t.p, 0)}</span></span>${x.result ? resPill(x.result) : live ? plAddBtn({ legs: ok }) : ""}</div>`;
+}
+function ppGroups(legs, live, pairs = []) {
   const by = new Map(); legs.forEach(l => by.set(l.gid, [...(by.get(l.gid) || []), l]));
-  return `<div class="pp-games">${[...by].map(([gid, ls]) => `<div class="pp-game"><h4><a href="#${esc(gid)}">${esc(ls[0].game)}</a></h4><ul class="pp-legs">${ls.map(l => ppLeg(l, live)).join("")}</ul></div>`).join("")}</div>`;
+  return `<div class="pp-games">${[...by].map(([gid, ls]) => `<div class="pp-game"><h4><a href="#${esc(gid)}">${esc(ls[0].game)}</a></h4>${ppPair(ls, live, pairs.find(x => x.gid === gid))}<ul class="pp-legs">${ls.map(l => ppLeg(l, live)).join("")}</ul></div>`).join("")}</div>`;
 }
 function ppBlock(scope) {
   const all = Object.fromEntries(Object.entries(INDEX.dream_pp || {}).filter(([, x]) => dreamIn(x, scope))), pl = all[DAY];
@@ -2645,18 +2651,18 @@ function ppBlock(scope) {
     const no = w => (pl.skipped || []).filter(x => x.why === w).map(x => esc(x.game)).join(", ");
     today = `<div class="pp-top">${card("Combinada del día ★", "la mejor de cada partido, hasta 5", sh, pl.short.result, pl.short.units, true)}
         ${ok.length > sh.length ? card("Todos juntos", `${ok.length} picks: mucha cuota, casi nunca entra`, ok, pl.result, pl.units) : ""}</div>
-      ${ppGroups(pl.legs, live)}
+      ${ppGroups(pl.legs, live, pl.pairs)}
       ${no("margen") ? `<p class="muted">Sin valor hoy (la proyección casi iguala las líneas): ${no("margen")}.</p>` : ""}
       ${no("cuotas") ? `<p class="muted">Sin cuotas X+ publicadas todavía: ${no("cuotas")}.</p>` : ""}`;
   } else today = `<div class="panel"><div class="empty">Hoy no hay al menos dos partidos con líneas X+ claramente por debajo de la proyección.</div></div>`;
   let past = "";
   if (done.length) {
     const w = done.filter(d => all[d].short.result === "won").length, l = done.filter(d => all[d].short.result === "lost").length, u = done.reduce((t, d) => t + all[d].short.units, 0);
-    const k = done.flatMap(d => all[d].legs), kw = k.filter(x => x.result === "won").length, kl = k.filter(x => x.result === "lost").length, ku = done.reduce((t, d) => t + (all[d].legs_units || 0), 0);
-    past = `<h3>Seguimiento</h3><p class="muted">Combinada del día: <b>${w}–${l}</b> · ${uTxt(u)}. Picks sueltos: <b>${kw}–${kl}</b>${kw + kl ? ` (${pct(kw / (kw + kl), 0)})` : ""} · ${uTxt(ku)}. A 1 unidad cada uno.</p>
+    const pr = done.flatMap(d => all[d].pairs || []).filter(x => x.result), k = done.flatMap(d => all[d].legs), kw = k.filter(x => x.result === "won").length, kl = k.filter(x => x.result === "lost").length, ku = done.reduce((t, d) => t + (all[d].legs_units || 0), 0);
+    past = `<h3>Seguimiento</h3><p class="muted">Combinada del día: <b>${w}–${l}</b> · ${uTxt(u)}. ${pr.length ? `Por partido: <b>${pr.filter(x => x.result === "won").length}–${pr.filter(x => x.result === "lost").length}</b> · ${uTxt(pr.reduce((t, x) => t + x.units, 0))}. ` : ""}Picks sueltos: <b>${kw}–${kl}</b>${kw + kl ? ` (${pct(kw / (kw + kl), 0)})` : ""} · ${uTxt(ku)}. A 1 unidad cada uno.</p>
       <div class="dream-past">${done.slice(0, DREAM_PAST_MAX).map(d => { const x = all[d], n = x.legs.filter(q => q.result === "won").length;
         return `<details class="pgroup dream-day"><summary><span class="pg-t">${esc(d)}</span><span class="pg-x">${n} de ${x.n} picks · combinada a ${x.short.dec.toFixed(2)}</span>
-          <span class="pg-r">${resPill(x.short.result)}<span class="pg-u ${x.short.units >= 0 ? "up" : "down"}">${uTxt(x.short.units)}</span></span></summary><div class="pg-body">${ppGroups(x.legs, false)}</div></details>`; }).join("")}</div>`;
+          <span class="pg-r">${resPill(x.short.result)}<span class="pg-u ${x.short.units >= 0 ? "up" : "down"}">${uTxt(x.short.units)}</span></span></summary><div class="pg-body">${ppGroups(x.legs, false, x.pairs)}</div></details>`; }).join("")}</div>`;
   }
   return today + past;
 }
@@ -2668,7 +2674,7 @@ function dreamSection(scope = "reg") {
   return `<section class="section" id="sonador">
     <span class="eyebrow">${scope === "cup" ? "NBA Cup · " : ""}Jornada ${esc(DAY)}</span>
     <h2>${pp ? "Soñadora por partido" : "Parlay soñador"}</h2>
-    ${pp ? `<p class="lede">Partido a partido, 1 o 2 líneas de jugador que la casa ofrece muy por debajo de lo que proyecta el modelo (más si hay mucho valor; ninguna si casi coinciden). Solo con cuota real de la casa. En la prueba con 116 partidos de diciembre pasaron 77 de cada 100 y la combinada del día ganó 10 de 18. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
+    ${pp ? `<p class="lede">Partido a partido, 1 o 2 líneas de jugador (primero puntos, rebotes, asistencias o triples; las sumas solo de relleno) que la casa ofrece muy por debajo de lo que proyecta el modelo (más si hay mucho valor; ninguna si casi coinciden). Solo con cuota real de la casa. En la prueba con 116 partidos de diciembre pasaron 77 de cada 100, las de un mismo partido juntas ganaron 52 de 84 y la combinada del día 8 de 18. Una vez publicada, no cambia en el día.</p>${pp}` : `<p class="lede">Una combinada larga por día, para soñar: las líneas que el modelo ve más probables de la jornada. Es muy difícil de acertar: apuesta poco.</p>`}
     ${old}
   </section>`;
 }
