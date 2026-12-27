@@ -9,18 +9,21 @@
   "notes": [
    "POR: Damian Lillard OUT (calf); Vít Krejčí OUT (lesión); Shaedon Sharpe OUT (lesión)",
    "DET: John Collins en duda (ESPN solo tiene la nota del partido anterior); Cade Cunningham OUT (knee); Jalen Duren en duda (ESPN solo tiene la nota del partido anterior); Taurean Prince OUT (lesión)",
-   "Parte oficial de las 9:15 ET (TalkBasket), ESPN y CBS contrastados a mano el 27-dic"
+   "Parte oficial de las 9:15 ET (TalkBasket), ESPN y CBS contrastados a mano el 27-dic",
+   "Revisión 14:15 ET: Jalen Duren OUT; John Collins OUT; Robert Williams OUT; Tolu Smith duda 1.00→0.50; spread_home -2.5→-1.5"
   ],
   "out": [
    "Cade Cunningham",
    "Damian Lillard",
+   "Jalen Duren",
+   "John Collins",
+   "Robert Williams",
    "Shaedon Sharpe",
    "Taurean Prince",
    "Vít Krejčí"
   ],
   "gtd": {
-   "John Collins": 0.2,
-   "Jalen Duren": 0.5
+   "Tolu Smith": 0.5
   },
   "reserves": {
    "POR": [
@@ -72,13 +75,13 @@
     "pace": 100.16
    },
    "adj": {
-    "o": -1.4,
+    "o": -1.75,
     "d": 1.25,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": "Cunningham (24,2 ppg) ya casi todo reflejado; Collins (12,2) lesionado ayer y Duren en duda por p_play"
+    "roster_note": "Cunningham (24,2 ppg) ya casi todo reflejado; Collins (12,2) lesionado ayer y Duren en duda por p_play; Revisión 14:15 ET: +10.3 ppg (regla)"
    }
   },
   "POR": {
@@ -94,13 +97,13 @@
     "pace": 101.91
    },
    "adj": {
-    "o": -1.35,
-    "d": 1.15,
+    "o": -1.5,
+    "d": 1.25,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": "Lillard (20,9 ppg) desde el 15-dic, casi todo reflejado; Sharpe y Krejčí largos"
+    "roster_note": "Lillard (20,9 ppg) desde el 15-dic, casi todo reflejado; Sharpe y Krejčí largos; Revisión 14:15 ET: +5.6 ppg (regla)"
    }
   }
  },
@@ -114,7 +117,7 @@
    "name": "Daniss Jenkins",
    "pos": "PG",
    "starter": true,
-   "min": 26.4,
+   "min": 31.1,
    "g_cur": 31,
    "p_play": 1.0,
    "cur": {
@@ -156,7 +159,7 @@
    "name": "Duncan Robinson",
    "pos": "SF",
    "starter": true,
-   "min": 24.9,
+   "min": 29.3,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -191,14 +194,14 @@
     "ftm": 1.08,
     "fta": 1.43
    },
-   "slot": "SG"
+   "slot": "SF"
   },
   {
    "team": "DET",
    "name": "Ausar Thompson",
    "pos": "SF",
    "starter": true,
-   "min": 24.7,
+   "min": 29.2,
    "g_cur": 30,
    "p_play": 1.0,
    "cur": {
@@ -233,14 +236,14 @@
     "ftm": 1.49,
     "fta": 2.62
    },
-   "slot": "SF"
+   "slot": "PF"
   },
   {
    "team": "DET",
    "name": "Kevin Huerter",
    "pos": "SG",
    "starter": false,
-   "min": 22.5,
+   "min": 26.6,
    "g_cur": 30,
    "p_play": 1.0,
    "cur": {
@@ -280,8 +283,8 @@
    "team": "DET",
    "name": "Isaiah Joe",
    "pos": "SG",
-   "starter": false,
-   "min": 22.2,
+   "starter": true,
+   "min": 26.2,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -315,56 +318,15 @@
     "pf": 1.7,
     "ftm": 1.55,
     "fta": 1.73
-   }
-  },
-  {
-   "team": "DET",
-   "name": "John Collins",
-   "pos": "PF",
-   "starter": true,
-   "min": 21.1,
-   "g_cur": 31,
-   "p_play": 0.2,
-   "cur": {
-    "min": 25.3,
-    "pts": 12.2,
-    "reb": 5.3,
-    "ast": 1.0,
-    "fg3m": 1.6,
-    "fgm": 4.5,
-    "fga": 9.0,
-    "fg3a": 3.8,
-    "stl": 0.6,
-    "blk": 0.9,
-    "tov": 1.5,
-    "pf": 2.8,
-    "ftm": 1.5,
-    "fta": 2.1
    },
-   "prior": {
-    "min": 27.1,
-    "pts": 13.55,
-    "reb": 5.32,
-    "ast": 1.01,
-    "fg3m": 1.29,
-    "fgm": 5.28,
-    "fga": 9.55,
-    "fg3a": 3.17,
-    "stl": 0.87,
-    "blk": 0.74,
-    "tov": 1.38,
-    "pf": 2.71,
-    "ftm": 1.71,
-    "fta": 2.23
-   },
-   "slot": "PF"
+   "slot": "SG"
   },
   {
    "team": "DET",
    "name": "Paul Reed",
    "pos": "C",
-   "starter": false,
-   "min": 20.2,
+   "starter": true,
+   "min": 23.8,
    "g_cur": 25,
    "p_play": 1.0,
    "cur": {
@@ -398,47 +360,6 @@
     "pf": 1.85,
     "ftm": 1.12,
     "fta": 1.69
-   }
-  },
-  {
-   "team": "DET",
-   "name": "Jalen Duren",
-   "pos": "C",
-   "starter": true,
-   "min": 15.6,
-   "g_cur": 3,
-   "p_play": 0.5,
-   "cur": {
-    "min": 18.7,
-    "pts": 12.3,
-    "reb": 7.0,
-    "ast": 2.3,
-    "fg3m": 0.7,
-    "fgm": 4.3,
-    "fga": 8.3,
-    "fg3a": 0.7,
-    "stl": 0.7,
-    "blk": 1.0,
-    "tov": 1.3,
-    "pf": 0.7,
-    "ftm": 3.0,
-    "fta": 3.7
-   },
-   "prior": {
-    "min": 28.3,
-    "pts": 19.5,
-    "reb": 10.53,
-    "ast": 1.97,
-    "fg3m": 0.0,
-    "fgm": 7.46,
-    "fga": 11.47,
-    "fg3a": 0.0,
-    "stl": 0.81,
-    "blk": 0.84,
-    "tov": 1.86,
-    "pf": 2.79,
-    "ftm": 4.59,
-    "fta": 6.14
    },
    "slot": "C"
   },
@@ -447,7 +368,7 @@
    "name": "Javonte Green",
    "pos": "SG",
    "starter": false,
-   "min": 14.3,
+   "min": 16.9,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -488,7 +409,7 @@
    "name": "Ron Holland",
    "pos": "SF",
    "starter": false,
-   "min": 13.8,
+   "min": 16.3,
    "g_cur": 28,
    "p_play": 1.0,
    "cur": {
@@ -529,7 +450,7 @@
    "name": "Ebuka Okorie",
    "pos": "PG",
    "starter": false,
-   "min": 9.7,
+   "min": 11.4,
    "g_cur": 14,
    "p_play": 1.0,
    "cur": {
@@ -570,9 +491,9 @@
    "name": "Tolu Smith",
    "pos": "PF",
    "starter": false,
-   "min": 8.8,
+   "min": 10.3,
    "g_cur": 19,
-   "p_play": 1.0,
+   "p_play": 0.5,
    "cur": {
     "min": 10.5,
     "pts": 3.4,
@@ -611,7 +532,7 @@
    "name": "Elijah Harkless",
    "pos": "SG",
    "starter": false,
-   "min": 8.5,
+   "min": 10.0,
    "g_cur": 13,
    "p_play": 1.0,
    "cur": {
@@ -652,7 +573,7 @@
    "name": "Chaz Lanier",
    "pos": "SG",
    "starter": false,
-   "min": 7.3,
+   "min": 8.7,
    "g_cur": 17,
    "p_play": 1.0,
    "cur": {
@@ -693,7 +614,7 @@
    "name": "Deni Avdija",
    "pos": "SF",
    "starter": true,
-   "min": 30.7,
+   "min": 32.8,
    "g_cur": 29,
    "p_play": 1.0,
    "cur": {
@@ -735,7 +656,7 @@
    "name": "Toumani Camara",
    "pos": "PF",
    "starter": true,
-   "min": 29.6,
+   "min": 31.6,
    "g_cur": 31,
    "p_play": 1.0,
    "cur": {
@@ -777,7 +698,7 @@
    "name": "Ja Morant",
    "pos": "PG",
    "starter": true,
-   "min": 27.8,
+   "min": 29.7,
    "g_cur": 15,
    "p_play": 1.0,
    "cur": {
@@ -819,7 +740,7 @@
    "name": "Jrue Holiday",
    "pos": "PG",
    "starter": false,
-   "min": 26.2,
+   "min": 28.0,
    "g_cur": 26,
    "p_play": 1.0,
    "cur": {
@@ -860,7 +781,7 @@
    "name": "Donovan Clingan",
    "pos": "C",
    "starter": true,
-   "min": 25.1,
+   "min": 26.8,
    "g_cur": 31,
    "p_play": 1.0,
    "cur": {
@@ -902,7 +823,7 @@
    "name": "Scoot Henderson",
    "pos": "PG",
    "starter": false,
-   "min": 23.6,
+   "min": 25.2,
    "g_cur": 31,
    "p_play": 1.0,
    "cur": {
@@ -943,7 +864,7 @@
    "name": "Sidy Cissoko",
    "pos": "SF",
    "starter": true,
-   "min": 22.9,
+   "min": 24.4,
    "g_cur": 31,
    "p_play": 1.0,
    "cur": {
@@ -982,51 +903,10 @@
   },
   {
    "team": "POR",
-   "name": "Robert Williams",
-   "pos": "C",
-   "starter": false,
-   "min": 15.1,
-   "g_cur": 25,
-   "p_play": 1.0,
-   "cur": {
-    "min": 16.5,
-    "pts": 5.6,
-    "reb": 6.6,
-    "ast": 0.9,
-    "fg3m": 0.0,
-    "fgm": 2.4,
-    "fga": 3.8,
-    "fg3a": 0.0,
-    "stl": 0.5,
-    "blk": 1.1,
-    "tov": 0.8,
-    "pf": 1.5,
-    "ftm": 0.8,
-    "fta": 1.0
-   },
-   "prior": {
-    "min": 17.1,
-    "pts": 6.73,
-    "reb": 7.03,
-    "ast": 1.02,
-    "fg3m": 0.15,
-    "fgm": 3.0,
-    "fga": 4.24,
-    "fg3a": 0.39,
-    "stl": 0.59,
-    "blk": 1.47,
-    "tov": 0.83,
-    "pf": 1.25,
-    "ftm": 0.58,
-    "fta": 0.97
-   }
-  },
-  {
-   "team": "POR",
    "name": "Jayson Kent",
    "pos": "SF",
    "starter": false,
-   "min": 13.8,
+   "min": 14.7,
    "g_cur": 20,
    "p_play": 1.0,
    "cur": {
@@ -1067,7 +947,7 @@
    "name": "Chris Youngblood",
    "pos": "SG",
    "starter": false,
-   "min": 9.5,
+   "min": 10.1,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -1108,7 +988,7 @@
    "name": "Micah Potter",
    "pos": "C",
    "starter": false,
-   "min": 8.1,
+   "min": 8.6,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -1149,7 +1029,7 @@
    "name": "Branden Carlson",
    "pos": "C",
    "starter": false,
-   "min": 7.5,
+   "min": 8.0,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -1188,11 +1068,11 @@
  ],
  "market": {
   "source": "ESPN scoreboard API (12 partidos, ids 401910195, 401910196, 401910197, 401910198, 401910199, 401910200, 401910201, 401910202, 401910203, 401910204, 401910205, 401910206); cuotas DraftKings vía ESPN",
-  "ml_home": -134,
-  "ml_away": 113,
-  "spread_home": -2.5,
-  "spread_odds_home": -108,
-  "spread_odds_away": -112,
+  "ml_home": -124,
+  "ml_away": 105,
+  "spread_home": -1.5,
+  "spread_odds_home": -113,
+  "spread_odds_away": -107,
   "total": 218.5,
   "over_odds": -109,
   "under_odds": -111
@@ -1200,53 +1080,53 @@
  "prop_lines": {
   "Deni Avdija": {
    "pts": [
-    22.5,
-    -107,
+    21.5,
+    -120,
     -115,
     23.5
    ],
    "reb": [
     7.5,
-    105,
+    104,
     -115
    ],
    "ast": [
     5.5,
+    -140,
     -135,
-    -154,
     6.5
    ],
    "fg3m": [
     1.5,
-    -135,
+    -130,
     115
    ],
    "stl": [
     0.5,
-    -180,
-    144
+    -188,
+    151
    ],
    "blk": [
     0.5,
-    110,
-    -150
+    105,
+    -140
    ],
    "pr": [
     29.5,
-    -115,
-    -120,
+    -112,
+    -135,
     31.5
    ],
    "pa": [
     28.5,
-    -112,
+    -110,
     -115,
     29.5
    ],
    "pra": [
-    35.5,
-    -120,
-    -115,
+    36.5,
+    -105,
+    -116,
     37.5
    ],
    "ra": [
@@ -1269,17 +1149,17 @@
    "pts": [
     20.5,
     -105,
-    -110
+    -107
    ],
    "reb": [
     3.5,
-    116,
-    -141
+    115,
+    -115
    ],
    "ast": [
     5.5,
-    -132,
-    105
+    -130,
+    102
    ],
    "fg3m": [
     1.5,
@@ -1293,29 +1173,29 @@
    ],
    "blk": [
     0.5,
-    210,
-    -300
+    202,
+    -280
    ],
    "pr": [
     23.5,
-    -115,
-    -115,
+    -118,
+    -112,
     24.5
    ],
    "pa": [
     26.5,
-    -110,
-    -110
+    -105,
+    -111
    ],
    "ra": [
     9.5,
-    106,
-    -130
+    105,
+    -119
    ],
    "pra": [
     29.5,
-    -115,
-    -112,
+    -120,
+    -110,
     30.5
    ],
    "dd": [
@@ -1328,35 +1208,35 @@
    "pts": [
     15.5,
     -105,
-    -120,
+    -115,
     16.5
    ],
    "ast": [
     2.5,
-    -152,
-    -165,
+    -148,
+    -170,
     3.5
    ],
    "fg3m": [
     2.5,
-    -155,
-    -155,
+    -172,
+    -150,
     3.5
    ],
    "stl": [
-    0.5,
-    -245,
-    182
+    1.5,
+    170,
+    -230
    ],
    "blk": [
     0.5,
-    255,
-    -360
+    220,
+    -320
    ],
    "pr": [
     18.5,
     -105,
-    -120,
+    -110,
     19.5
    ],
    "pa": [
@@ -1367,15 +1247,15 @@
    ],
    "ra": [
     5.5,
-    -131,
-    -140,
+    -135,
+    -155,
     6.5
    ],
    "pra": [
     21.5,
-    -105,
-    -110,
-    22.5
+    -111,
+    -115,
+    23.5
    ]
   },
   "Daniss Jenkins": {
@@ -1386,23 +1266,23 @@
    ],
    "reb": [
     3.5,
-    130,
-    -148
+    116,
+    -135
    ],
    "ast": [
     4.5,
-    -138,
-    116
+    -136,
+    120
    ],
    "fg3m": [
     2.5,
     137,
-    -145
+    -160
    ],
    "stl": [
     0.5,
-    -225,
-    165
+    -220,
+    160
    ],
    "blk": [
     0.5,
@@ -1411,17 +1291,17 @@
    ],
    "pa": [
     20.5,
-    -110,
+    -114,
     -105
    ],
    "ra": [
     8.5,
-    106,
-    -125
+    108,
+    -120
    ],
    "pra": [
     23.5,
-    -120,
+    -125,
     -120,
     24.5
    ]
@@ -1429,154 +1309,161 @@
   "Toumani Camara": {
    "pts": [
     12.5,
-    -115,
-    -113,
+    -125,
+    -107,
     13.5
    ],
    "reb": [
     4.5,
-    -140,
-    122
+    -138,
+    -190,
+    5.5
    ],
    "ast": [
     1.5,
-    125,
-    -160
+    130,
+    -165
    ],
    "fg3m": [
     2.5,
     -105,
-    -110
+    -112
    ],
    "stl": [
     0.5,
-    -190,
-    140
+    -200,
+    150
    ],
    "blk": [
     0.5,
-    105,
-    -140
+    -105,
+    -130
    ],
    "pr": [
-    17.5,
-    -105,
-    -107,
-    18.5
+    18.5,
+    -102,
+    -105
    ],
    "ra": [
-    5.5,
-    -135,
-    105
+    6.5,
+    -105,
+    -120
    ],
    "pra": [
-    18.5,
-    -115,
-    -110
+    19.5,
+    -120,
+    -105
+   ],
+   "pa": [
+    14.5,
+    -112,
+    -112
    ]
   },
   "Duncan Robinson": {
    "pts": [
-    13.5,
-    -101,
-    -125,
-    14.5
+    12.5,
+    -126,
+    -110,
+    13.5
    ],
    "fg3m": [
     2.5,
-    -155,
-    129
+    -145,
+    128
    ],
    "stl": [
     0.5,
-    -210,
-    -240,
+    -200,
+    -235,
     1.5
    ],
    "blk": [
     0.5,
-    275,
-    -390
+    290,
+    -425
    ],
    "pr": [
     15.5,
     -119,
-    -112,
+    -120,
     16.5
    ],
    "pa": [
     15.5,
-    -123,
-    -110,
+    -118,
+    -115,
     16.5
    ],
    "ra": [
     4.5,
-    -135,
-    122
+    -140,
+    -160,
+    5.5
    ],
    "pra": [
     18.5,
-    -110,
-    -120,
-    19.5
+    -105,
+    -105
    ]
   },
   "Jrue Holiday": {
    "pts": [
     11.5,
     -130,
-    -106,
+    -110,
     12.5
    ],
    "reb": [
     3.5,
-    -125,
-    104
+    -130,
+    -152,
+    4.5
    ],
    "ast": [
     3.5,
     -160,
-    -160,
+    -155,
     4.5
    ],
    "fg3m": [
     1.5,
     -150,
-    120
+    122
    ],
    "stl": [
     0.5,
-    -225,
-    -250,
+    -230,
+    -235,
     1.5
    ],
    "blk": [
     0.5,
-    220,
-    -320
+    202,
+    -280
    ],
    "pr": [
-    15.5,
-    -125,
-    -112,
-    16.5
+    16.5,
+    -111,
+    -105
    ],
    "pa": [
     16.5,
     -105,
-    -104
+    -120,
+    17.5
    ],
    "ra": [
     7.5,
+    -140,
     -125,
-    105
+    8.5
    ],
    "pra": [
-    19.5,
-    -140,
-    -106,
-    20.5
+    20.5,
+    -118,
+    -115,
+    21.5
    ],
    "dd": [
     0.5,
@@ -1598,24 +1485,23 @@
    ],
    "fg3m": [
     1.5,
-    -132,
-    115
+    -117,
+    110
    ],
    "stl": [
     0.5,
-    -130,
-    -105
+    -140,
+    105
    ],
    "blk": [
     0.5,
-    260,
-    -365
+    220,
+    -320
    ],
    "pr": [
-    13.5,
-    -135,
-    -109,
-    14.5
+    14.5,
+    -105,
+    -105
    ],
    "pa": [
     14.5,
@@ -1624,13 +1510,13 @@
    ],
    "ra": [
     4.5,
-    -115,
-    -110
+    -155,
+    122
    ],
    "pra": [
-    16.5,
-    -120,
-    -105
+    17.5,
+    -105,
+    -120
    ],
    "reb": [
     2.5,
@@ -1641,13 +1527,13 @@
   "Ausar Thompson": {
    "pts": [
     11.5,
-    -115,
-    103
+    -120,
+    104
    ],
    "reb": [
     7.5,
-    -105,
-    -110
+    -112,
+    -104
    ],
    "ast": [
     5.5,
@@ -1656,18 +1542,18 @@
    ],
    "stl": [
     1.5,
-    -121,
+    -118,
     -104
    ],
    "blk": [
     0.5,
-    -180,
-    135
+    -190,
+    140
    ],
    "pr": [
     19.5,
     -105,
-    -120,
+    -115,
     20.5
    ],
    "pa": [
@@ -1679,62 +1565,63 @@
    "ra": [
     12.5,
     -125,
-    -125,
+    -130,
     13.5
    ],
    "pra": [
     24.5,
-    -115,
     -120,
-    26.5
+    -110,
+    25.5
    ]
   },
   "Kevin Huerter": {
    "pts": [
     10.5,
-    -120,
+    -125,
     -125,
     11.5
    ],
    "reb": [
-    2.5,
-    -155,
-    122
+    3.5,
+    105,
+    -135
    ],
    "ast": [
     3.5,
-    -120,
-    -105
+    -125,
+    105
    ],
    "stl": [
     0.5,
-    -190,
-    140
+    -210,
+    155
    ],
    "blk": [
     0.5,
-    -105,
-    -130
+    -110,
+    -120
    ],
    "pr": [
-    13.5,
-    -120,
-    -105
+    14.5,
+    -112,
+    -112
    ],
    "pa": [
     14.5,
-    -115,
-    -110
+    -125,
+    -135,
+    15.5
    ],
    "ra": [
-    6.5,
-    -120,
-    -105
+    7.5,
+    110,
+    -140
    ],
    "pra": [
-    17.5,
-    -115,
-    -110
+    18.5,
+    -112,
+    -112
    ]
   },
   "Donovan Clingan": {
@@ -1746,30 +1633,41 @@
    ],
    "fg3m": [
     0.5,
-    -105,
-    -120
+    -112,
+    -112
    ],
    "stl": [
     0.5,
-    -110,
-    -120
+    -115,
+    -115
    ],
    "pr": [
-    20.5,
-    -120,
-    -105,
-    21.5
-   ],
-   "pra": [
     22.5,
+    -111,
     -120,
-    -114,
     23.5
    ],
+   "pra": [
+    24.5,
+    -120,
+    -120,
+    25.5
+   ],
    "pts": [
-    9.5,
-    -129.87,
-    -103.09
+    10.5,
+    -120,
+    102
+   ],
+   "blk": [
+    1.5,
+    -130,
+    112
+   ],
+   "pa": [
+    12.5,
+    -125,
+    -132,
+    13.5
    ]
   }
  },
