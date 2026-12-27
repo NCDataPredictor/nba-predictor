@@ -129,7 +129,10 @@ def played_on(date):
 def bref_rows(t, table_id):
     i = t.find(f'id="{table_id}"')
     if i < 0:
-        raise ValueError(f"basketball-reference sin tabla {table_id}")
+        title = re.search(r"<title[^>]*>(.*?)</title>", t, re.S)
+        ids = re.findall(r"<table[^>]*\bid=[\"']?([\w-]+)", t)
+        raise ValueError(f"basketball-reference sin tabla {table_id} (página de {len(t)} caracteres, título "
+                         f"{title.group(1).strip()[:80] if title else '-'!r}, tablas {ids[:8]})")
     body = t[t.find("<tbody", i):t.find("</tbody>", i)]
     out = []
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
@@ -186,6 +189,40 @@ def bref_teams():
             raise ValueError(f"{tid}: {len(rows)} equipos (se esperaban 30)")
         out[tid] = [{k: r[k] for k in cols} for r in rows]
     return out["per_game-team"], out["per_game-opponent"]
+
+
+def cur_respaldo(date):
+    """Medias por jugador sin basketball-reference: el último cur.csv del repo (de la mañana de su fecha) más los
+    datos/results/ de esa fecha en adelante. Devuelve (filas, fecha del cur.csv de partida)."""
+    from evaluate import norm as key_of  # une los nombres de ESPN con los de B-Ref (p. ej. Ronald Holland II)
+    path = latest_before(os.path.join(HERE, "datos", "raw", "*", "cur.csv"), date)
+    base = os.path.basename(os.path.dirname(path))
+    rows = list(csv.DictReader(open(path, encoding="utf-8")))
+    by = {key_of(r["Player"]): r for r in rows}
+    cols = ["MP", "PTS", "TRB", "AST", "3P", "FG", "FGA", "3PA", "STL", "BLK", "TOV", "PF", "FT", "FTA"]  # orden de results/
+    d, new = D.fromisoformat(base), []
+    while d.isoformat() < date:
+        p = os.path.join(HERE, "datos", "results", f"{d.isoformat()}.json")
+        for key, g in (json.load(open(p, encoding="utf-8"))["games"] if os.path.exists(p) else {}).items():
+            starters = {t: 5 for t in key.split("@")}  # en cada equipo los titulares van primero
+            for n, v in g["players"].items():
+                if not v[0] or len(v) < len(cols):
+                    continue
+                r = by.get(key_of(n))
+                if not r:
+                    new.append(n)
+                    continue
+                G = int(r["G"])
+                for c, x in zip(cols, v):
+                    r[c] = f"{(float(r[c]) * G + x) / (G + 1):.1f}"
+                r["G"] = str(G + 1)
+                if starters.get(r["Team"], 0) > 0:
+                    starters[r["Team"]] -= 1
+                    r["GS"] = str(int(r["GS"]) + 1)
+        d += timedelta(days=1)
+    if new:
+        print(f"  respaldo: sin medias previas (quedan fuera): {', '.join(new)}")
+    return rows, base
 
 
 def write_csv(path, rows):
@@ -337,13 +374,19 @@ def main():
                             f"{', '.join(g['espn_id'] for g in games)}); cuotas DraftKings vía ESPN")
 
     # jugadores
-    cur = bref_cur(date)
+    try:
+        cur, cur_src = bref_cur(date), "basketball-reference leagues/NBA_2027_per_game.html"
+    except Exception as e:  # noqa: BLE001  (27-dic: B-Ref respondió sin la tabla y no hubo borrador)
+        print(f"  jugadores: {e}")
+        cur, base = cur_respaldo(date)
+        cur_src = f"respaldo sin basketball-reference: cur.csv del {base} + datos/results/ posteriores"
+        print(f"  jugadores: {cur_src}")
     write_csv(os.path.join(HERE, "datos", "raw", date, "cur.csv"), cur)
     pp = latest_before(os.path.join(HERE, "datos", "raw", "*", "prior.csv"), date)
     shutil.copy(pp, os.path.join(HERE, "datos", "raw", date, "prior.csv"))
     cur_names = {norm(r["Player"]): r["Player"] for r in cur}
     stamp = datetime.now(timezone.utc).astimezone(ET).strftime("%Y-%m-%d %H:%M ET")
-    src["players_cur"] = f"basketball-reference leagues/NBA_2027_per_game.html ({stamp}, autopiloto)"
+    src["players_cur"] = f"{cur_src} ({stamp}, autopiloto)"
     src["players_prior"] = f"copia de {os.path.relpath(pp, HERE)}"
 
     # BD: snapshot nuevo = último snapshot + per game de equipos de B-Ref (en --borrador lo hace la sesión de Claude)
@@ -354,7 +397,12 @@ def main():
     last = latest_before(os.path.join(HERE, "datos", "db", "raw", "*"), date)
     if snap and not os.path.exists(snap):
         shutil.copytree(last, snap)
-    tp, op = bref_teams()
+    try:
+        tp, op = bref_teams()
+    except Exception as e:  # noqa: BLE001
+        print(f"  equipos: {e}; se usan los per game del snapshot {os.path.basename(last)}")
+        tp, op = (list(csv.DictReader(open(os.path.join(last, f), encoding="utf-8")))
+                  for f in ("team_pergame.csv", "opp_pergame.csv"))
     if snap:
         write_csv(os.path.join(snap, "team_pergame.csv"), sorted(tp, key=lambda r: -float(r["PTS"] or 0)))
         write_csv(os.path.join(snap, "opp_pergame.csv"), sorted(op, key=lambda r: float(r["PTS"] or 0)))
