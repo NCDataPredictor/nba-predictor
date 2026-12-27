@@ -12,19 +12,22 @@
    "Parte oficial de las 9:15 ET (TalkBasket), ESPN y CBS contrastados a mano el 27-dic",
    "Revisión 14:15 ET: total 221.5→220.5",
    "Revisión 15:16 ET: total 220.5→222.5",
-   "Revisión 15:40 ET: total 222.5→221.5"
+   "Revisión 15:40 ET: total 222.5→221.5",
+   "Revisión 16:16 ET: Quinten Post OUT; Scotty Pippen Jr. duda 1.00→0.50; Kris Murray duda 1.00→0.50; total 221.5→222.5"
   ],
   "out": [
    "GG Jackson II",
    "Karim López",
+   "Quinten Post",
    "Richie Saunders",
    "Ty Jerome"
   ],
   "gtd": {
-   "Quinten Post": 0.35,
    "Lawson Lovering": 0.6,
    "Cameron Carr": 0.5,
-   "Luka Dončić": 0.2
+   "Luka Dončić": 0.2,
+   "Scotty Pippen Jr.": 0.5,
+   "Kris Murray": 0.5
   },
   "reserves": {
    "MEM": [
@@ -116,13 +119,13 @@
     "pace": 101.97
    },
    "adj": {
-    "o": -1.25,
-    "d": 1.05,
+    "o": -1.5,
+    "d": 1.25,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": "Jerome (21,9 ppg) desde el 5-dic, casi todo reflejado; GG Jackson largo"
+    "roster_note": "Jerome (21,9 ppg) desde el 5-dic, casi todo reflejado; GG Jackson largo; Revisión 16:16 ET: +7.5 ppg (regla)"
    }
   }
  },
@@ -633,7 +636,7 @@
    "name": "Cedric Coward",
    "pos": "SG",
    "starter": true,
-   "min": 25.8,
+   "min": 26.7,
    "g_cur": 32,
    "p_play": 1.0,
    "cur": {
@@ -675,7 +678,7 @@
    "name": "Cameron Boozer",
    "pos": "PF",
    "starter": true,
-   "min": 25.5,
+   "min": 26.4,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -717,7 +720,7 @@
    "name": "Cam Spencer",
    "pos": "PG",
    "starter": false,
-   "min": 23.0,
+   "min": 23.8,
    "g_cur": 33,
    "p_play": 1.0,
    "cur": {
@@ -758,7 +761,7 @@
    "name": "Jaylen Wells",
    "pos": "SG",
    "starter": true,
-   "min": 22.0,
+   "min": 22.8,
    "g_cur": 33,
    "p_play": 1.0,
    "cur": {
@@ -800,7 +803,7 @@
    "name": "Jerami Grant",
    "pos": "PF",
    "starter": false,
-   "min": 19.1,
+   "min": 19.8,
    "g_cur": 23,
    "p_play": 1.0,
    "cur": {
@@ -841,7 +844,7 @@
    "name": "Zach Edey",
    "pos": "C",
    "starter": true,
-   "min": 17.8,
+   "min": 18.5,
    "g_cur": 27,
    "p_play": 1.0,
    "cur": {
@@ -883,9 +886,9 @@
    "name": "Kris Murray",
    "pos": "SF",
    "starter": true,
-   "min": 17.6,
+   "min": 18.2,
    "g_cur": 29,
-   "p_play": 1.0,
+   "p_play": 0.5,
    "cur": {
     "min": 20.1,
     "pts": 4.5,
@@ -925,7 +928,7 @@
    "name": "Isaiah Stewart",
    "pos": "C",
    "starter": false,
-   "min": 16.2,
+   "min": 16.8,
    "g_cur": 27,
    "p_play": 1.0,
    "cur": {
@@ -966,7 +969,7 @@
    "name": "Javon Small",
    "pos": "PG",
    "starter": false,
-   "min": 15.5,
+   "min": 16.1,
    "g_cur": 25,
    "p_play": 1.0,
    "cur": {
@@ -1007,7 +1010,7 @@
    "name": "Taylor Hendricks",
    "pos": "PF",
    "starter": false,
-   "min": 15.3,
+   "min": 15.8,
    "g_cur": 28,
    "p_play": 1.0,
    "cur": {
@@ -1048,9 +1051,9 @@
    "name": "Scotty Pippen Jr.",
    "pos": "PG",
    "starter": false,
-   "min": 14.2,
+   "min": 14.8,
    "g_cur": 14,
-   "p_play": 1.0,
+   "p_play": 0.5,
    "cur": {
     "min": 16.3,
     "pts": 8.1,
@@ -1089,7 +1092,7 @@
    "name": "Jahmai Mashack",
    "pos": "SG",
    "starter": false,
-   "min": 10.0,
+   "min": 10.3,
    "g_cur": 19,
    "p_play": 1.0,
    "cur": {
@@ -1130,7 +1133,7 @@
    "name": "Olivier-Maxence Prosper",
    "pos": "PF",
    "starter": false,
-   "min": 9.4,
+   "min": 9.8,
    "g_cur": 23,
    "p_play": 1.0,
    "cur": {
@@ -1165,47 +1168,6 @@
     "ftm": 1.65,
     "fta": 2.19
    }
-  },
-  {
-   "team": "MEM",
-   "name": "Quinten Post",
-   "pos": "C",
-   "starter": false,
-   "min": 8.6,
-   "g_cur": 17,
-   "p_play": 0.35,
-   "cur": {
-    "min": 9.8,
-    "pts": 3.5,
-    "reb": 2.1,
-    "ast": 0.3,
-    "fg3m": 0.4,
-    "fgm": 1.4,
-    "fga": 3.3,
-    "fg3a": 1.9,
-    "stl": 0.3,
-    "blk": 0.1,
-    "tov": 0.5,
-    "pf": 1.6,
-    "ftm": 0.4,
-    "fta": 0.5
-   },
-   "prior": {
-    "min": 17.3,
-    "pts": 7.66,
-    "reb": 4.01,
-    "ast": 1.4,
-    "fg3m": 1.39,
-    "fgm": 2.88,
-    "fga": 6.55,
-    "fg3a": 4.13,
-    "stl": 0.39,
-    "blk": 0.52,
-    "tov": 0.84,
-    "pf": 1.87,
-    "ftm": 0.51,
-    "fta": 0.64
-   }
   }
  ],
  "market": {
@@ -1215,9 +1177,9 @@
   "spread_home": -2.5,
   "spread_odds_home": -109,
   "spread_odds_away": -111,
-  "total": 221.5,
-  "over_odds": -115,
-  "under_odds": -106
+  "total": 222.5,
+  "over_odds": -112,
+  "under_odds": -108
  },
  "prop_lines": {
   "Austin Reaves": {
@@ -1287,10 +1249,9 @@
     20.5
    ],
    "reb": [
-    6.5,
-    -150,
-    -135,
-    7.5
+    7.5,
+    105,
+    -135
    ],
    "ast": [
     3.5,
@@ -1355,7 +1316,7 @@
    ],
    "fg3m": [
     1.5,
-    -185,
+    -195,
     -185,
     2.5
    ],
@@ -1371,7 +1332,7 @@
    ],
    "pr": [
     21.5,
-    -115,
+    -120,
     -124,
     22.5
    ],
@@ -1413,7 +1374,7 @@
    "ast": [
     7.5,
     105,
-    -126
+    -122
    ],
    "fg3m": [
     2.5,
@@ -1443,7 +1404,7 @@
    "ra": [
     10.5,
     -112,
-    104
+    107
    ],
    "pra": [
     26.5,
@@ -1475,7 +1436,7 @@
    ],
    "fg3m": [
     0.5,
-    -220,
+    -210,
     -210,
     1.5
    ],
@@ -1696,7 +1657,7 @@
    "fg3m": [
     1.5,
     140,
-    -158
+    -155
    ],
    "stl": [
     0.5,
@@ -1710,7 +1671,7 @@
    ],
    "pr": [
     9.5,
-    -119,
+    -121,
     -110,
     10.5
    ],
@@ -1776,7 +1737,7 @@
    "pts": [
     6.5,
     -105,
-    -111
+    -112
    ],
    "fg3m": [
     1.5,
