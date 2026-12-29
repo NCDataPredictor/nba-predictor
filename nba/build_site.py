@@ -33,6 +33,7 @@ from datetime import datetime, timezone
 
 import numpy as np
 
+import dos_min
 import por_partido
 from db_link import PT, _positions
 from evaluate import is_over
@@ -2375,6 +2376,7 @@ def run_game(path, n):
     add_means(r)
     streak_obs(g["date"], r["bets"], summ["players"])  # rachas en observación (1-dic)
     watch_offers(cfg, r["bets"], load_watch_promo())  # todas las ofertas en observación (3-dic)
+    dos_min.mark(s, r["bets"], r["id"], MKT_W)  # ¿aguanta 2 minutos en contra? en observación (29-dic), no cambia picks
     base = {bet_key(b): b for b in r["bets"] if b["kind"] == "prop" and not b.get("alt")}
     flags = player_flags(g["date"], path)
     r["without"] = without_view(cfg, s, n, plan_b=lambda a, t, sw: plan_b_bets(cfg, base, flags, a, t, sw))  # "Sin un jugador" + picks plan B

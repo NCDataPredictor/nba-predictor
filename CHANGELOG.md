@@ -1,5 +1,10 @@
 # Cambios del modelo
 
+## Prueba de los dos minutos, en observación — 29-dic-2026 (aprobada por Nicolas)
+- Cada prop guarda `m2`: su probabilidad y EV si los minutos salen dos en contra (Más con 2 menos, Menos con 2 más). No quita ni
+  cambia picks y no sale en la web. Se mide con `python nba/dos_min.py`; revisar el 12-ene (picks que aguantan contra los que no).
+- Punto de partida (4 al 28-dic, cálculo aproximado): aguantan 90, 61%, +1,5 u; no aguantan 74, 53%, -9,4 u.
+
 ## Soñadora por partido: cada línea con su justificación — 23-dic-2026 (pedido de Nicolas)
 - Entraba solo por proyección contra línea: 7 de las 20 de hoy el jugador las pasó en 5 o menos de sus últimos 10. Ahora cada
   línea se puntúa (`justify`) con: recientes (+2 si la pasó en 8+ de 10, +1 si en 6-7 y el promedio llega; menos, no entra), H2H de
