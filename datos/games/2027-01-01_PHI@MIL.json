@@ -11,18 +11,19 @@
    "MIL: Ryan Rollins en duda (ESPN solo tiene la nota del partido anterior); Kyle Kuzma en duda (ESPN solo tiene la nota del partido anterior); Jaime Jaquez Jr. OUT (ankle); Myles Turner OUT (lesión)",
    "PHI: James y Embiid fuera del parte. MIL jugó ayer, su parte aún no sale",
    "Revisado a mano 1-ene: parte oficial de la noche (TalkBasket), ESPN y CBS",
-   "Revisión 12:16 ET: spread_home 12.5→13.5; total 228.5→229.5; ml_home 481→503; ml_away -660→-700"
+   "Revisión 12:16 ET: spread_home 12.5→13.5; total 228.5→229.5; ml_home 481→503; ml_away -660→-700",
+   "Revisión 14:16 ET: Kyle Kuzma OUT; ml_home 503→485; ml_away -700→-670"
   ],
   "out": [
    "Ariel Hukporti",
    "Jaime Jaquez Jr.",
+   "Kyle Kuzma",
    "Myles Turner"
   ],
   "gtd": {
    "Kentavious Caldwell-Pope": 0.5,
    "VJ Edgecombe": 0.5,
-   "Ryan Rollins": 0.5,
-   "Kyle Kuzma": 0.35
+   "Ryan Rollins": 0.5
   },
   "reserves": {
    "PHI": [
@@ -104,13 +105,13 @@
     "pace": 98.61
    },
    "adj": {
-    "o": -1.5,
-    "d": 1.2,
+    "o": -1.75,
+    "d": 1.25,
     "pace": -0.5
    },
    "context": {
     "b2b": true,
-    "roster_note": "Jaquez (14,8 ppg) y Turner ya reflejados; Rollins (12,7) faltó a los últ. 2 y Kuzma (13,1) a 7 de 10, ambos en duda"
+    "roster_note": "Jaquez (14,8 ppg) y Turner ya reflejados; Rollins (12,7) faltó a los últ. 2 y Kuzma (13,1) a 7 de 10, ambos en duda; Revisión 14:16 ET: +4.6 ppg (regla)"
    }
   },
   "PHI": {
@@ -146,7 +147,7 @@
    "name": "Tyler Herro",
    "pos": "SG",
    "starter": true,
-   "min": 30.4,
+   "min": 34.2,
    "g_cur": 29,
    "p_play": 1.0,
    "cur": {
@@ -185,52 +186,10 @@
   },
   {
    "team": "MIL",
-   "name": "Kyle Kuzma",
-   "pos": "PF",
-   "starter": true,
-   "min": 26.5,
-   "g_cur": 26,
-   "p_play": 0.35,
-   "cur": {
-    "min": 27.7,
-    "pts": 13.1,
-    "reb": 5.0,
-    "ast": 2.5,
-    "fg3m": 1.7,
-    "fgm": 4.9,
-    "fga": 10.9,
-    "fg3a": 5.1,
-    "stl": 0.7,
-    "blk": 0.4,
-    "tov": 1.6,
-    "pf": 1.9,
-    "ftm": 1.5,
-    "fta": 2.9
-   },
-   "prior": {
-    "min": 26.2,
-    "pts": 12.99,
-    "reb": 4.54,
-    "ast": 2.67,
-    "fg3m": 1.2,
-    "fgm": 4.91,
-    "fga": 9.99,
-    "fg3a": 3.46,
-    "stl": 0.67,
-    "blk": 0.41,
-    "tov": 1.72,
-    "pf": 1.94,
-    "ftm": 1.96,
-    "fta": 2.7
-   },
-   "slot": "PF"
-  },
-  {
-   "team": "MIL",
    "name": "Ryan Rollins",
    "pos": "PG",
    "starter": true,
-   "min": 25.1,
+   "min": 28.2,
    "g_cur": 31,
    "p_play": 0.5,
    "cur": {
@@ -272,7 +231,7 @@
    "name": "Brayden Burries",
    "pos": "SG",
    "starter": true,
-   "min": 24.6,
+   "min": 27.6,
    "g_cur": 35,
    "p_play": 1.0,
    "cur": {
@@ -314,7 +273,7 @@
    "name": "Kel'el Ware",
    "pos": "C",
    "starter": true,
-   "min": 23.3,
+   "min": 26.1,
    "g_cur": 35,
    "p_play": 1.0,
    "cur": {
@@ -355,8 +314,8 @@
    "team": "MIL",
    "name": "Pete Nance",
    "pos": "PF",
-   "starter": false,
-   "min": 19.4,
+   "starter": true,
+   "min": 21.8,
    "g_cur": 18,
    "p_play": 1.0,
    "cur": {
@@ -390,14 +349,15 @@
     "pf": 1.32,
     "ftm": 0.09,
     "fta": 0.23
-   }
+   },
+   "slot": "PF"
   },
   {
    "team": "MIL",
    "name": "Nate Ament",
    "pos": "SF",
    "starter": false,
-   "min": 18.7,
+   "min": 21.0,
    "g_cur": 29,
    "p_play": 1.0,
    "cur": {
@@ -438,7 +398,7 @@
    "name": "Ousmane Dieng",
    "pos": "PF",
    "starter": false,
-   "min": 17.6,
+   "min": 19.8,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -479,7 +439,7 @@
    "name": "A.J. Green",
    "pos": "SG",
    "starter": false,
-   "min": 17.3,
+   "min": 19.5,
    "g_cur": 34,
    "p_play": 1.0,
    "cur": {
@@ -520,7 +480,7 @@
    "name": "Kasparas Jakučionis",
    "pos": "SG",
    "starter": false,
-   "min": 16.6,
+   "min": 18.6,
    "g_cur": 24,
    "p_play": 1.0,
    "cur": {
@@ -561,7 +521,7 @@
    "name": "Caris LeVert",
    "pos": "SG",
    "starter": false,
-   "min": 10.4,
+   "min": 11.7,
    "g_cur": 11,
    "p_play": 1.0,
    "cur": {
@@ -602,7 +562,7 @@
    "name": "Jericho Sims",
    "pos": "C",
    "starter": false,
-   "min": 10.1,
+   "min": 11.4,
    "g_cur": 21,
    "p_play": 1.0,
    "cur": {
@@ -1097,8 +1057,8 @@
  ],
  "market": {
   "source": "ESPN scoreboard API (6 partidos, ids 401910235, 401910236, 401910237, 401910238, 401910239, 401910240); cuotas DraftKings vía ESPN",
-  "ml_home": 503,
-  "ml_away": -700,
+  "ml_home": 485,
+  "ml_away": -670,
   "spread_home": 13.5,
   "spread_odds_home": -111,
   "spread_odds_away": -109,
@@ -1115,8 +1075,8 @@
    ],
    "reb": [
     3.5,
-    130,
-    -158
+    133,
+    -160
    ],
    "ast": [
     4.5,
@@ -1132,7 +1092,7 @@
    "stl": [
     1.5,
     159,
-    -140
+    -130
    ],
    "blk": [
     0.5,
@@ -1142,19 +1102,19 @@
    "pr": [
     26.5,
     -115,
-    -120,
+    -128,
     27.5
    ],
    "ra": [
     7.5,
-    -152,
-    -110,
+    -148,
+    -112,
     8.5
    ],
    "pra": [
     31.5,
-    -115,
-    -115,
+    -120,
+    -120,
     32.5
    ],
    "pa": [
@@ -1187,8 +1147,8 @@
    ],
    "stl": [
     0.5,
-    -190,
-    140
+    -200,
+    150
    ],
    "blk": [
     0.5,
@@ -1209,14 +1169,14 @@
    ],
    "ra": [
     11.5,
-    -128,
-    -125,
+    -122,
+    -130,
     12.5
    ],
    "pra": [
     33.5,
     -105,
-    -125,
+    -120,
     34.5
    ],
    "dd": [
@@ -1249,12 +1209,12 @@
    "stl": [
     1.5,
     180,
-    -180
+    -170
    ],
    "blk": [
     0.5,
-    150,
-    -200
+    140,
+    -190
    ],
    "pr": [
     25.5,
@@ -1265,14 +1225,13 @@
    "pa": [
     23.5,
     -125,
-    -118,
+    -114,
     24.5
    ],
    "pra": [
-    29.5,
-    -125,
-    -115,
-    30.5
+    30.5,
+    -109,
+    -115
    ],
    "reb": [
     5.5,
@@ -1286,26 +1245,26 @@
    ],
    "ra": [
     9.5,
-    102,
+    108,
     -115
    ]
   },
   "Tyler Herro": {
    "pts": [
     19.5,
-    -115,
-    -115,
+    -110,
+    -112,
     20.5
    ],
    "reb": [
     3.5,
     -135,
-    120
+    122
    ],
    "ast": [
     4.5,
     -115,
-    102
+    -102
    ],
    "fg3m": [
     2.5,
@@ -1319,25 +1278,25 @@
    ],
    "pr": [
     23.5,
-    -117,
-    -115,
+    -112,
+    -110,
     24.5
    ],
    "pa": [
     24.5,
-    -117,
-    -115,
+    -110,
+    -114,
     25.5
    ],
    "ra": [
     8.5,
     -115,
-    110
+    -104
    ],
    "pra": [
     28.5,
-    -115,
-    -115,
+    -110,
+    -111,
     29.5
    ],
    "dd": [
@@ -1347,30 +1306,30 @@
    ],
    "stl": [
     0.5,
-    -105,
-    -130
+    105,
+    -140
    ]
   },
   "LeBron James": {
    "pts": [
     16.5,
-    -100,
+    -102,
     -110
    ],
    "reb": [
     6.5,
-    105,
-    -112
+    109,
+    -110
    ],
    "ast": [
     6.5,
-    -100,
-    102
+    102,
+    105
    ],
    "stl": [
     1.5,
-    194,
-    -214
+    198,
+    -190
    ],
    "blk": [
     0.5,
@@ -1379,26 +1338,26 @@
    ],
    "pr": [
     22.5,
-    -114,
+    -118,
     -115,
     23.5
    ],
    "pa": [
     22.5,
     -118,
-    -110,
+    -105,
     23.5
    ],
    "ra": [
     12.5,
     -125,
-    -115,
+    -112,
     13.5
    ],
    "pra": [
     29.5,
     -106,
-    -115,
+    -112,
     30.5
    ],
    "dd": [
@@ -1420,19 +1379,20 @@
   "Kel'el Ware": {
    "pts": [
     15.5,
-    -117,
-    -132,
+    -120,
+    -125,
     16.5
    ],
    "reb": [
     9.5,
-    -120,
-    110
+    -112,
+    -130,
+    10.5
    ],
    "ast": [
     1.5,
-    -180,
-    140
+    -165,
+    130
    ],
    "fg3m": [
     1.5,
@@ -1441,28 +1401,29 @@
    ],
    "stl": [
     0.5,
-    -130,
-    -105
+    -120,
+    -110
    ],
    "blk": [
     1.5,
-    140,
-    -190
+    150,
+    -200
    ],
    "pr": [
     25.5,
-    -118,
-    -104
+    -112,
+    -114,
+    26.5
    ],
    "ra": [
     11.5,
-    -130,
-    102
+    -112,
+    -112
    ],
    "pra": [
-    28.5,
-    -105,
-    -120
+    27.5,
+    -115,
+    -110
    ],
    "dd": [
     0.5,
@@ -1470,16 +1431,16 @@
     null
    ],
    "pa": [
-    18.5,
-    -105,
-    -120
+    17.5,
+    -120,
+    -105
    ]
   },
   "Anfernee Simons": {
    "pts": [
     7.5,
     -112,
-    -128,
+    -125,
     8.5
    ],
    "reb": [
@@ -1489,13 +1450,13 @@
    ],
    "ast": [
     1.5,
-    115,
-    -145
+    102,
+    -130
    ],
    "fg3m": [
     1.5,
     -140,
-    112
+    114
    ],
    "stl": [
     0.5,
@@ -1504,13 +1465,13 @@
    ],
    "blk": [
     0.5,
-    475,
-    -800
+    450,
+    -750
    ],
    "pa": [
     11.5,
-    -105,
-    -120
+    -110,
+    -115
    ],
    "ra": [
     3.5,
@@ -1518,9 +1479,9 @@
     -140
    ],
    "pra": [
-    12.5,
-    -112,
-    -112
+    13.5,
+    -105,
+    -120
    ],
    "pr": [
     11.5,
@@ -1541,18 +1502,18 @@
    ],
    "ast": [
     0.5,
-    -220,
-    170
+    -210,
+    160
    ],
    "fg3m": [
     0.5,
-    290,
-    -400
+    300,
+    -425
    ],
    "stl": [
     0.5,
-    -175,
-    132
+    -180,
+    135
    ],
    "blk": [
     0.5,
@@ -1566,8 +1527,8 @@
    ],
    "pa": [
     7.5,
-    -115,
-    -110
+    -112,
+    -112
    ],
    "ra": [
     4.5,
@@ -1578,6 +1539,49 @@
     11.5,
     -115,
     -110
+   ]
+  },
+  "Brayden Burries": {
+   "pts": [
+    16.5,
+    -124,
+    -103
+   ],
+   "reb": [
+    6.5,
+    116,
+    -136
+   ],
+   "ast": [
+    3.5,
+    -150,
+    120
+   ],
+   "fg3m": [
+    1.5,
+    -130,
+    102
+   ],
+   "pr": [
+    23.5,
+    -108,
+    -115
+   ],
+   "pa": [
+    20.5,
+    -127,
+    -125,
+    21.5
+   ],
+   "ra": [
+    10.5,
+    104,
+    -126
+   ],
+   "pra": [
+    27.5,
+    -114,
+    -114
    ]
   }
  },
